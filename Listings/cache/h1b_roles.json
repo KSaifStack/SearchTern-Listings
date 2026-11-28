@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28T21:39:32Z",
+ "built_at": "2026-11-28T22:11:39Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -9447,6 +9447,11 @@
     }
    ]
   },
+  "bristolmyerssquibb": {
+   "fetched_at": "2026-11-28T22:11:37Z",
+   "label": "Bristolmyerssquibb",
+   "titles": []
+  },
   "brown and caldwell": {
    "fetched_at": "2026-11-15T17:31:52Z",
    "label": "Brown and Caldwell",
@@ -18009,6 +18014,17 @@
    "label": "Eicl",
    "titles": []
   },
+  "eisneramper": {
+   "fetched_at": "2026-11-28T22:11:38Z",
+   "label": "EisnerAmper",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 198150,
+     "title": "PARTNER, AUDIT &AMP; ASSURANCE"
+    }
+   ]
+  },
   "ejhp": {
    "fetched_at": "2026-10-25T05:38:03Z",
    "label": "Ejhp",
@@ -18443,6 +18459,11 @@
      "title": "POSTDOCTORAL RESEARCH SCHOLAR"
     }
    ]
+  },
+  "embryriddle": {
+   "fetched_at": "2026-11-28T22:11:38Z",
+   "label": "Embryriddle",
+   "titles": []
   },
   "emc": {
    "fetched_at": "2026-10-25T18:39:11Z",

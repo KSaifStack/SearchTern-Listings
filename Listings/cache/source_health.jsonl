@@ -1,7 +1,3 @@
-{"ts": 1794987447.7853575, "source": "ecr", "discovered": 9875, "valid": 5532, "new": 11, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "breadth", "discovered": 0, "valid": 0, "new": 4, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "freehire-pages", "discovered": 8500, "valid": 8401, "new": 0, "seconds": 38.757, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "oracle:WSP", "discovered": 2000, "valid": 2000, "new": 0, "seconds": 34.853, "status": "truncated"}
 {"ts": 1794987447.7853575, "source": "oracle:Stantec", "discovered": 1645, "valid": 1645, "new": 0, "seconds": 22.423, "status": "ok"}
 {"ts": 1794987447.7853575, "source": "adp:Carolina Power", "discovered": 326, "valid": 326, "new": 0, "seconds": 5.827, "status": "ok"}
 {"ts": 1794987447.7853575, "source": "adp:Pennoni", "discovered": 234, "valid": 234, "new": 0, "seconds": 4.569, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1795902022.4902003, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795902022.4902003, "source": "jobspy (indeed)", "discovered": 62, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795902022.4902003, "source": "jobspy (linkedin)", "discovered": 30, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795903925.4055831, "source": "ats", "discovered": 0, "valid": 0, "new": 3, "seconds": 0.0, "status": "ok"}
+{"ts": 1795903925.4055831, "source": "jobhive-closure", "discovered": 110855, "valid": 110753, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795903925.4055831, "source": "jobhive", "discovered": 0, "valid": 25189, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795903925.4055831, "source": "ats-probe", "discovered": 9999, "valid": 1429, "new": 0, "seconds": 821.265, "status": "ok"}
