@@ -1,48 +1,3 @@
-{"ts": 1794987447.7853575, "source": "oracle:Stantec", "discovered": 1645, "valid": 1645, "new": 0, "seconds": 22.423, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "adp:Carolina Power", "discovered": 326, "valid": 326, "new": 0, "seconds": 5.827, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "adp:Pennoni", "discovered": 234, "valid": 234, "new": 0, "seconds": 4.569, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "eightfold:Applied Materials", "discovered": 221, "valid": 221, "new": 0, "seconds": 26.428, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "eightfold:CACI", "discovered": 109, "valid": 109, "new": 0, "seconds": 13.65, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Intuitive Machines", "discovered": 100, "valid": 100, "new": 0, "seconds": 2.664, "status": "truncated"}
-{"ts": 1794987447.7853575, "source": "eightfold:Arcadis", "discovered": 86, "valid": 86, "new": 0, "seconds": 14.55, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:North Wind", "discovered": 53, "valid": 53, "new": 0, "seconds": 1.267, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Patriot Group International", "discovered": 50, "valid": 50, "new": 0, "seconds": 1.292, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Community Care Plan", "discovered": 44, "valid": 44, "new": 0, "seconds": 1.067, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Drt Holdings", "discovered": 41, "valid": 41, "new": 0, "seconds": 1.054, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Veterinary United", "discovered": 39, "valid": 39, "new": 0, "seconds": 0.628, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:The Bernard Group", "discovered": 34, "valid": 34, "new": 0, "seconds": 0.606, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Pathstone", "discovered": 30, "valid": 30, "new": 0, "seconds": 0.623, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "eightfold:Starbucks", "discovered": 29, "valid": 29, "new": 0, "seconds": 4.911, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Avalon", "discovered": 26, "valid": 26, "new": 0, "seconds": 0.618, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "icims:Peraton", "discovered": 25, "valid": 25, "new": 0, "seconds": 19.785, "status": "truncated"}
-{"ts": 1794987447.7853575, "source": "icims:Novelis", "discovered": 25, "valid": 25, "new": 0, "seconds": 21.748, "status": "truncated"}
-{"ts": 1794987447.7853575, "source": "icims:General Dynamics Mission Systems", "discovered": 20, "valid": 20, "new": 0, "seconds": 16.715, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "icims:Dewberry", "discovered": 20, "valid": 20, "new": 0, "seconds": 16.837, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "icims:Sargent & Lundy", "discovered": 20, "valid": 20, "new": 0, "seconds": 18.37, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Steinberg Diagnostic Medical Imaging", "discovered": 15, "valid": 15, "new": 0, "seconds": 0.158, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "bamboohr:Lunar Outpost", "discovered": 11, "valid": 11, "new": 0, "seconds": 8.601, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Arcadia", "discovered": 10, "valid": 10, "new": 0, "seconds": 0.122, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Meazure Learning", "discovered": 9, "valid": 9, "new": 0, "seconds": 0.117, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "eightfold:Qualcomm", "discovered": 8, "valid": 8, "new": 0, "seconds": 2.414, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Curious Plot", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.124, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Carlos Rosario Public Charter School", "discovered": 6, "valid": 6, "new": 0, "seconds": 0.12, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "wfn:Canaccord Genuity", "discovered": 1, "valid": 1, "new": 0, "seconds": 0.206, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "breadth:Arbeitnow", "discovered": 300, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "breadth:RemoteOK", "discovered": 97, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "breadth:Jobicy", "discovered": 50, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "breadth:HN who-is-hiring", "discovered": 36, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "breadth:Working Nomads", "discovered": 35, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "breadth:WeWorkRemotely", "discovered": 25, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "breadth:Himalayas", "discovered": 20, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "breadth:Remotive", "discovered": 16, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1794987447.7853575, "source": "icims:Kimley-Horn", "discovered": 0, "valid": 0, "new": 0, "seconds": 0.44, "status": "ok"}
-{"ts": 1794989241.3326147, "source": "ats", "discovered": 0, "valid": 0, "new": 866, "seconds": 0.0, "status": "ok"}
-{"ts": 1794989241.3326147, "source": "md", "discovered": 0, "valid": 0, "new": 38, "seconds": 0.0, "status": "ok"}
-{"ts": 1794989241.3326147, "source": "freehire", "discovered": 8404, "valid": 5822, "new": 17, "seconds": 0.0, "status": "ok"}
-{"ts": 1794989241.3326147, "source": "jobhive", "discovered": 0, "valid": 20715, "new": 4, "seconds": 0.0, "status": "ok"}
-{"ts": 1794989241.3326147, "source": "priority", "discovered": 0, "valid": 0, "new": 1, "seconds": 0.0, "status": "ok"}
-{"ts": 1794989241.3326147, "source": "jobhive-closure", "discovered": 94415, "valid": 94363, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1794989241.3326147, "source": "freehire-pages", "discovered": 8500, "valid": 8404, "new": 0, "seconds": 22.185, "status": "ok"}
 {"ts": 1794989241.3326147, "source": "ecr", "discovered": 9863, "valid": 5523, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1794989241.3326147, "source": "ats-probe", "discovered": 53892, "valid": 3922, "new": 0, "seconds": 153.175, "status": "ok"}
 {"ts": 1794989241.3326147, "source": "oracle:WSP", "discovered": 2000, "valid": 2000, "new": 0, "seconds": 34.008, "status": "truncated"}
@@ -4998,3 +4953,48 @@
 {"ts": 1795903925.4055831, "source": "jobhive-closure", "discovered": 110855, "valid": 110753, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795903925.4055831, "source": "jobhive", "discovered": 0, "valid": 25189, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795903925.4055831, "source": "ats-probe", "discovered": 9999, "valid": 1429, "new": 0, "seconds": 821.265, "status": "ok"}
+{"ts": 1795909563.322521, "source": "breadth", "discovered": 0, "valid": 0, "new": 3, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "freehire", "discovered": 9239, "valid": 3267, "new": 2, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "ats", "discovered": 0, "valid": 0, "new": 2, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "jobhive", "discovered": 0, "valid": 25189, "new": 1, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "freehire-pages", "discovered": 9300, "valid": 9239, "new": 0, "seconds": 25.394, "status": "ok"}
+{"ts": 1795909563.322521, "source": "ecr", "discovered": 9563, "valid": 5297, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "oracle:WSP", "discovered": 2000, "valid": 2000, "new": 0, "seconds": 31.218, "status": "truncated"}
+{"ts": 1795909563.322521, "source": "oracle:Stantec", "discovered": 1630, "valid": 1630, "new": 0, "seconds": 21.375, "status": "ok"}
+{"ts": 1795909563.322521, "source": "adp:Carolina Power", "discovered": 301, "valid": 301, "new": 0, "seconds": 5.687, "status": "ok"}
+{"ts": 1795909563.322521, "source": "adp:Pennoni", "discovered": 237, "valid": 237, "new": 0, "seconds": 3.421, "status": "ok"}
+{"ts": 1795909563.322521, "source": "eightfold:Applied Materials", "discovered": 222, "valid": 222, "new": 0, "seconds": 31.03, "status": "ok"}
+{"ts": 1795909563.322521, "source": "eightfold:Qualcomm", "discovered": 128, "valid": 128, "new": 0, "seconds": 19.963, "status": "ok"}
+{"ts": 1795909563.322521, "source": "eightfold:CACI", "discovered": 103, "valid": 103, "new": 0, "seconds": 16.34, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Intuitive Machines", "discovered": 100, "valid": 100, "new": 0, "seconds": 2.353, "status": "truncated"}
+{"ts": 1795909563.322521, "source": "eightfold:Arcadis", "discovered": 83, "valid": 83, "new": 0, "seconds": 13.748, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Patriot Group International", "discovered": 60, "valid": 60, "new": 0, "seconds": 1.311, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:North Wind", "discovered": 57, "valid": 57, "new": 0, "seconds": 1.097, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Veterinary United", "discovered": 45, "valid": 45, "new": 0, "seconds": 0.963, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Community Care Plan", "discovered": 39, "valid": 39, "new": 0, "seconds": 0.499, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:The Bernard Group", "discovered": 32, "valid": 32, "new": 0, "seconds": 0.546, "status": "ok"}
+{"ts": 1795909563.322521, "source": "eightfold:Starbucks", "discovered": 25, "valid": 25, "new": 0, "seconds": 5.512, "status": "ok"}
+{"ts": 1795909563.322521, "source": "icims:Peraton", "discovered": 25, "valid": 25, "new": 0, "seconds": 16.275, "status": "truncated"}
+{"ts": 1795909563.322521, "source": "icims:Novelis", "discovered": 25, "valid": 25, "new": 0, "seconds": 16.478, "status": "truncated"}
+{"ts": 1795909563.322521, "source": "wfn:Avalon", "discovered": 24, "valid": 24, "new": 0, "seconds": 0.521, "status": "ok"}
+{"ts": 1795909563.322521, "source": "icims:General Dynamics Mission Systems", "discovered": 20, "valid": 20, "new": 0, "seconds": 12.656, "status": "ok"}
+{"ts": 1795909563.322521, "source": "icims:Dewberry", "discovered": 20, "valid": 20, "new": 0, "seconds": 12.947, "status": "ok"}
+{"ts": 1795909563.322521, "source": "icims:Sargent & Lundy", "discovered": 20, "valid": 20, "new": 0, "seconds": 14.057, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Drt Holdings", "discovered": 20, "valid": 20, "new": 0, "seconds": 0.517, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Pathstone", "discovered": 19, "valid": 19, "new": 0, "seconds": 0.142, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Steinberg Diagnostic Medical Imaging", "discovered": 14, "valid": 14, "new": 0, "seconds": 0.121, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Arcadia", "discovered": 12, "valid": 12, "new": 0, "seconds": 0.082, "status": "ok"}
+{"ts": 1795909563.322521, "source": "bamboohr:Lunar Outpost", "discovered": 9, "valid": 9, "new": 0, "seconds": 6.347, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Meazure Learning", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.091, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Curious Plot", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.074, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Carlos Rosario Public Charter School", "discovered": 5, "valid": 5, "new": 0, "seconds": 0.084, "status": "ok"}
+{"ts": 1795909563.322521, "source": "wfn:Canaccord Genuity", "discovered": 1, "valid": 1, "new": 0, "seconds": 0.065, "status": "ok"}
+{"ts": 1795909563.322521, "source": "breadth:Arbeitnow", "discovered": 300, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "breadth:RemoteOK", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "breadth:Jobicy", "discovered": 50, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "breadth:Working Nomads", "discovered": 36, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "breadth:HN who-is-hiring", "discovered": 35, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "breadth:WeWorkRemotely", "discovered": 25, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "breadth:Himalayas", "discovered": 20, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "breadth:Remotive", "discovered": 16, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795909563.322521, "source": "icims:Kimley-Horn", "discovered": 0, "valid": 0, "new": 0, "seconds": 0.278, "status": "ok"}
