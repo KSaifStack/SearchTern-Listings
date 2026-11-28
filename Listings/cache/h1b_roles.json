@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28T03:15:51Z",
+ "built_at": "2026-11-28T21:39:32Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -14176,6 +14176,67 @@
    "fetched_at": "2026-11-16T18:39:28Z",
    "label": "Coldwell Banker",
    "titles": []
+  },
+  "colliers": {
+   "fetched_at": "2026-11-28T21:39:31Z",
+   "label": "Colliers",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 76419,
+     "title": "ENGINEERING DESIGNER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 65000,
+     "title": "DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 72665,
+     "title": "ENGINEERING DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 91780,
+     "title": "ENGINEERING SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 85000,
+     "title": "LANDSCAPE DESIGNER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 126049,
+     "title": "OWNER&#39;S PROJECT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 89229,
+     "title": "SENIOR DESIGN ENGINEER HIGHWAY-ROADWAY"
+    },
+    {
+     "count": 1,
+     "median_salary": 84344,
+     "title": "SENIOR ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 106122,
+     "title": "SENIOR FINANCIAL ANALYST - CAPITAL MARKETS"
+    },
+    {
+     "count": 1,
+     "median_salary": 94696,
+     "title": "SENIOR PROJECT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 145000,
+     "title": "SOFTWARE ARCHITECT"
+    }
+   ]
   },
   "collins aerospace": {
    "fetched_at": "2026-10-25T04:07:10Z",
