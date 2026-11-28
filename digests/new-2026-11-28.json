@@ -1,74 +1,98 @@
 [
   {
-    "company": "BlackRock",
-    "role": "2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - San Francisco",
-    "location": "San Francisco, CA",
-    "link": "https://blackrock.wd1.myworkdayjobs.com/job/San-Francisco-CA/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---San-Francisco_R266476",
+    "company": "Landor",
+    "role": "Design Praktikum (m/w/d) - Hamburg / München",
+    "location": "Hamburg",
+    "link": "https://job-boards.greenhouse.io/landor/jobs/7899176",
     "source": "ats",
-    "observed_at": "2026-11-28T08:23:38.443161+00:00"
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
   },
   {
-    "company": "TensorOps",
-    "role": "Junior Data Scientist",
-    "location": "Portugal",
-    "link": "https://job-boards.eu.greenhouse.io/tensorops/jobs/5053913101",
+    "company": "mthree",
+    "role": "Développeur génie logiciel / Junior Software Developer  – Canada (Montreal)",
+    "location": "Montréal, Quebec, Canada",
+    "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374534006",
     "source": "ats",
-    "observed_at": "2026-11-28T08:23:38.443161+00:00"
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
   },
   {
-    "company": "Roche",
-    "role": "2027 Summer Intern - Software Applications and Pipelines - R&D Internal Solutions - Computational Science and Informatics",
-    "location": "Santa Clara, CA",
-    "link": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Software-Applications-and-Pipelines--R-D-Internal-Solutions--Computational-Science-and-Informatics-_202611-128312",
+    "company": "Plexus",
+    "role": "Intern - IT",
+    "location": "Guadalajara, Mexico",
+    "link": "https://plexus.wd504.myworkdayjobs.com/job/Guadalajara-Mexico/Intern---IT_R044022",
+    "source": "ats",
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
+  },
+  {
+    "company": "Plexus",
+    "role": "Intern - Manufacturing Engineering",
+    "location": "Guadalajara, Mexico",
+    "link": "https://plexus.wd504.myworkdayjobs.com/job/Guadalajara-Mexico/Intern---Industrial-engineering_R043983",
+    "source": "ats",
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
+  },
+  {
+    "company": "Luni",
+    "role": "Freelance AI Microdrama Director - Junior · Shorts by Luni",
+    "location": "France",
+    "link": "https://himalayas.app/companies/luni/jobs/freelance-ai-microdrama-director-junior-shorts-by-luni?utm_source=api",
+    "source": "breadth",
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
+  },
+  {
+    "company": "P G Procter Gamble",
+    "role": "R&D PhD Summer Intern: Data Science & AI - Grooming",
+    "location": "Boston, MA",
+    "link": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/BOSTON-GO--TECH-CENTER/R-D-PhD-Summer-Intern--Grooming-M-S_R000159786",
     "source": "ecr",
-    "observed_at": "2026-11-28T08:23:38.443161+00:00"
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
   },
   {
-    "company": "Exvaxr Wptyjff Gmzo",
-    "role": "Junior Software Development Engineer in Test (SDET)",
-    "location": "Colombia",
-    "link": "https://skillexchange.xyz/job/junior-software-development-engineer-in-test-sdet/97131",
-    "source": "skillexchange",
-    "observed_at": "2026-11-28T08:23:38.443161+00:00"
+    "company": "[Hudson River Trading](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845)",
+    "role": "Algorithm Developer Intern - Quant Research & Trading",
+    "location": "London, UK, NYC, Singapore",
+    "link": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845",
+    "source": "SuryaHarikrishnan Quant",
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
   },
   {
-    "company": "Intel",
-    "role": "Design Verification Engineer Intern",
-    "location": "Austin, TX Santa Clara, CA Hillsboro, OR Fort Collins, CO",
-    "link": "https://go.vansh.nyc/1M3?s=y",
-    "source": "vanshb03 Summer 2027",
-    "observed_at": "2026-11-28T08:23:38.443161+00:00"
-  },
-  {
-    "company": "Jones Lang LaSalle (JLL)",
-    "role": "Property Engineering Summer 2027 Internship - Minneapolis, MN",
-    "location": "Minneapolis, MN",
-    "link": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Minneapolis-MN/Property-Management-Summer-2027-Internship----Minneapolis--MN_REQ540465",
-    "source": "GodlyDonuts keryx Internships",
-    "observed_at": "2026-11-28T08:23:38.443161+00:00"
-  },
-  {
-    "company": "Northrop Grumman",
-    "role": "Security Coordinator - Level 3",
-    "location": "United States-Virginia-Dulles",
-    "link": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10261936?s=gh-new-grad-software-engineering-jobs-2027",
+    "company": "JLL",
+    "role": "Planner/Scheduler, Data Centers",
+    "location": "Colorado City, TX",
+    "link": "https://zapply.jobs/l/d/workday-jll-jllcareers-REQ551289?s=gh-new-grad-software-engineering-jobs-2027",
     "source": "zapplyjobs New Grad SWE 2027",
-    "observed_at": "2026-11-28T08:23:38.443161+00:00"
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
   },
   {
-    "company": "PQShield",
-    "role": "Internship - Software Engineer - Placement Year 2027",
-    "location": "Remote - United Kingdom",
-    "link": "https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101",
-    "source": "speedyapply SWE 2027 Intern Intl",
-    "observed_at": "2026-11-28T08:23:38.443161+00:00"
+    "company": "Lumentum",
+    "role": "AI Engineer - Co-op/Intern",
+    "location": "Ottawa, ON",
+    "link": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/Canada---Ottawa-Bill-Leathem/AI-Engineer---Co-op-Intern_20261778?utm_source=aprameyak",
+    "source": "aprameyak Off-Cycle/Co-op",
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
   },
   {
-    "company": "Vicav Bjmmkx Shrycft",
-    "role": "Production Assistant Intern",
-    "location": "Remote",
-    "link": "https://skillexchange.xyz/job/production-assistant-intern/58702",
-    "source": "skillexchange",
-    "observed_at": "2026-11-28T08:23:38.443161+00:00"
+    "company": "Magnet Forensics",
+    "role": "Information Security Analyst Co-op (Winter 2027)",
+    "location": "Waterloo, ON",
+    "link": "https://zapply.jobs/l/d/lever-magnetforensics-21c3d181-2751-4255-8084-f82cdc799483?s=gh-canada-internships-2027",
+    "source": "zapplyjobs Canada 2027",
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
+  },
+  {
+    "company": "Magnet Forensics",
+    "role": "Software Developer Co-op (Winter 2027)",
+    "location": "Waterloo, ON",
+    "link": "https://zapply.jobs/l/d/lever-magnetforensics-6eba87dc-f110-47b2-8015-31311ca60f52?s=gh-canada-internships-2027",
+    "source": "zapplyjobs Canada 2027",
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
+  },
+  {
+    "company": "UPS",
+    "role": "2027 Industrial Engineering Summer Intern - Los Angeles CA - Fremont CA",
+    "location": "LOS ANGELES, California",
+    "link": "https://zapply.jobs/l/d/phenom-ups-R26030706?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-11-28T17:10:37.330981+00:00"
   }
 ]
