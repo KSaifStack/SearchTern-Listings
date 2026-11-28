@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:57:16.693356+00:00",
+  "generated_at": "2026-11-28T16:55:24.443923+00:00",
   "count": 49,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://storage.stapply.ai/jobhive/v1/manifest.json",
       "type": "internship/newgrad",
       "season": "",
-      "count": 19562
+      "count": 19561
     },
     {
       "name": "SimplifyJobs Off-Season 2027",
@@ -28,14 +28,14 @@
       "url": "",
       "type": "internship/newgrad",
       "season": "",
-      "count": 3196
+      "count": 3190
     },
     {
       "name": "New ATS boards (Eightfold/Oracle/iCIMS/ADP/BambooHR/WorkforceNow)",
       "url": "https://github.com/KSaifStack/SearchTern-Listings/blob/main/Listings/ats_new_sources.py",
       "type": "internship/newgrad",
       "season": "",
-      "count": 3196
+      "count": 3190
     },
     {
       "name": "aprameyak Summer 2027",
@@ -49,7 +49,7 @@
       "url": "https://freehire.me",
       "type": "internship/newgrad",
       "season": "",
-      "count": 2350
+      "count": 2303
     },
     {
       "name": "lilguy Live Feed",
@@ -84,7 +84,7 @@
       "url": "https://earlycareerradar.com/summer-internships",
       "type": "internship/newgrad",
       "season": "",
-      "count": 1354
+      "count": 1347
     },
     {
       "name": "aprameyak New Grad 2027",
