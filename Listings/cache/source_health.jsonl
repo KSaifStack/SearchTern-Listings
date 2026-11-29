@@ -1,6 +1,3 @@
-{"ts": 1795022528.6371663, "source": "jobhive", "discovered": 0, "valid": 21853, "new": 1017, "seconds": 0.0, "status": "ok"}
-{"ts": 1795022528.6371663, "source": "freehire", "discovered": 8464, "valid": 5849, "new": 255, "seconds": 0.0, "status": "ok"}
-{"ts": 1795022528.6371663, "source": "ecr", "discovered": 9843, "valid": 5504, "new": 22, "seconds": 0.0, "status": "ok"}
 {"ts": 1795022528.6371663, "source": "md", "discovered": 0, "valid": 0, "new": 9, "seconds": 0.0, "status": "ok"}
 {"ts": 1795022528.6371663, "source": "breadth", "discovered": 0, "valid": 0, "new": 4, "seconds": 0.0, "status": "ok"}
 {"ts": 1795022528.6371663, "source": "ats", "discovered": 0, "valid": 0, "new": 2, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4995,6 @@
 {"ts": 1795921024.6174045, "source": "md:zapplyjobs Canada 2027", "discovered": 121, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795921024.6174045, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795921024.6174045, "source": "jobspy (indeed)", "discovered": 33, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795922959.7835913, "source": "jobhive-closure", "discovered": 117715, "valid": 117304, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795922959.7835913, "source": "jobhive", "discovered": 0, "valid": 24872, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795922959.7835913, "source": "ats-probe", "discovered": 144864, "valid": 8983, "new": 0, "seconds": 275.784, "status": "ok"}

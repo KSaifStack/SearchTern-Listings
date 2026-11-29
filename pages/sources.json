@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:52:25.438682+00:00",
+  "generated_at": "2026-11-29T03:21:51.764024+00:00",
   "count": 49,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://storage.stapply.ai/jobhive/v1/manifest.json",
       "type": "internship/newgrad",
       "season": "",
-      "count": 19721
+      "count": 19715
     },
     {
       "name": "SimplifyJobs Off-Season 2027",
@@ -28,28 +28,28 @@
       "url": "",
       "type": "internship/newgrad",
       "season": "",
-      "count": 3199
+      "count": 3189
     },
     {
       "name": "New ATS boards (Eightfold/Oracle/iCIMS/ADP/BambooHR/WorkforceNow)",
       "url": "https://github.com/KSaifStack/SearchTern-Listings/blob/main/Listings/ats_new_sources.py",
       "type": "internship/newgrad",
       "season": "",
-      "count": 3199
+      "count": 3189
     },
     {
       "name": "aprameyak Summer 2027",
       "url": "https://raw.githubusercontent.com/aprameyak/2027-tech-jobs/main/SUMMER.md",
       "type": "internship",
       "season": "2027",
-      "count": 2564
+      "count": 2565
     },
     {
       "name": "freehire.me",
       "url": "https://freehire.me",
       "type": "internship/newgrad",
       "season": "",
-      "count": 2259
+      "count": 2258
     },
     {
       "name": "lilguy Live Feed",
@@ -98,7 +98,7 @@
       "url": "https://raw.githubusercontent.com/GodlyDonuts/keryx/main/internships/summer-2027.md",
       "type": "internship",
       "season": "2027",
-      "count": 1323
+      "count": 1325
     },
     {
       "name": "vanshb03 Off-Season",
@@ -189,7 +189,7 @@
       "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
       "type": "internship",
       "season": "2027",
-      "count": 398
+      "count": 402
     },
     {
       "name": "zapplyjobs New Grad 2027",
@@ -238,7 +238,7 @@
       "url": "https://raw.githubusercontent.com/SuryaHarikrishnan/2027-internship-tracker/master/listings/product-management.md",
       "type": "internship",
       "season": "2027",
-      "count": 184
+      "count": 185
     },
     {
       "name": "zshah101 Automated List",
