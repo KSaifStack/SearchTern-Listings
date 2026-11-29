@@ -1,98 +1,250 @@
 [
   {
-    "company": "mthree",
-    "role": "Junior Software Engineer",
-    "location": "USA",
-    "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4383912006",
-    "source": "ats",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "Agnostic Intelligence AG",
+    "role": "Junior IT Security Consultant (m/w/d)- 100%",
+    "location": "Zug",
+    "link": "https://www.arbeitnow.ch/jobs/companies/agnostic-intelligence-ag/junior-it-security-consultant-100-zug-423585",
+    "source": "breadth",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "Argonne National Laboratory",
-    "role": "Business Systems Administration Internship",
-    "location": "Lemont, IL USA",
-    "link": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Business-Systems-Administration-Internship_413528?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "KI Bundesverband",
+    "role": "Werkstudent:in für das Projekt AI Village (m/w/d)",
+    "location": "Hürth",
+    "link": "https://www.arbeitnow.com/jobs/companies/ki-bundesverband/werkstudentin-fur-das-projekt-ai-village-hurth-54771",
+    "source": "breadth",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "asterdex",
-    "role": "Developer Relations Intern",
-    "location": "North America",
-    "link": "https://jobs.lever.co/pioneer-services/193f4aff-1b07-46cd-9c3c-abcb09354299?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "Transreport Limited",
+    "role": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
+    "location": "London",
+    "link": "https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002",
+    "source": "breadth",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "clinicaromero",
-    "role": "SUD Quality Assurance Specialist (Alvarado)",
-    "location": "Los Angeles , California, United States",
-    "link": "https://clinicaromero.bamboohr.com/careers/1359?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "Airbus",
+    "role": "IPC Light Twin Civil Range Technical Data Engineer",
+    "location": "Albacete, Spain",
+    "link": "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Albacete/IPC-Light-Twin-Civil-Range-Technical-Data-Engineer_JR10460471",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "DHL",
-    "role": "AI Engineer Intern - Performance Testing & UI Automation",
-    "location": "Cyberjaya, Selangor",
-    "link": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV363665ENGLOBALEXTERNAL?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "Canadian Tire",
+    "role": "Programmer Analyst Intern (Winter 2027)",
+    "location": "Mississauga, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "DeFiner",
-    "role": "UI UX Graphic Designer Intern",
-    "location": "Remote",
-    "link": "https://definer.freshteam.com/jobs/_xHgZlVUfKwQ/ui-ux-graphic-designer-remote?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "MDA Space",
+    "role": "Engineering Student Intern - Digital Electronics Test Station Design",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "link": "",
+    "source": "SimplifyJobs Off-Season 2027",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "Orderly Network",
-    "role": "Data Analyst Intern",
-    "location": "Anywhere",
-    "link": "https://job-boards.greenhouse.io/orderly/jobs/5202834008?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "MDA Space",
+    "role": "Engineering Student Intern - FPGA Verification",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "link": "",
+    "source": "SimplifyJobs Off-Season 2027",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "Speak",
-    "role": "Full-stack Engineer, Internship (Summer 2026)",
-    "location": "US",
-    "link": "https://www.ycombinator.com/companies/speak/jobs/uuV4pZJ-full-stack-engineer-internship-summer-2026?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "MDA Space",
+    "role": "Engineering Student Intern - FPGA",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "link": "",
+    "source": "SimplifyJobs Off-Season 2027",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "SurplusMap",
-    "role": "Internship Data Engineer",
-    "location": "Oslo, Oslo, Norway",
-    "link": "https://thehub.io/jobs/67086b0ef14032ef0ac58b6e?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "MDA Space",
+    "role": "Engineering Student Intern - PCB Design and Electronic Integration",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "link": "",
+    "source": "SimplifyJobs Off-Season 2027",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "traceroot",
-    "role": "Software Engineering Intern",
-    "location": "US",
-    "link": "https://www.ycombinator.com/companies/traceroot/jobs/RCbNRRq-software-engineering-intern?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "MDA Space",
+    "role": "Engineering Student Intern - Python Test Data Processing",
+    "location": "Sainte-Anne-de-Bellevue, QC, Canada",
+    "link": "",
+    "source": "SimplifyJobs Off-Season 2027",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "Unbound",
-    "role": "Software Engineering Intern",
-    "location": "US",
-    "link": "https://www.ycombinator.com/companies/unbound/jobs/hn66xKN-software-engineering-intern?utm_source=freehire.me",
-    "source": "freehire",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "company": "Mindrift",
+    "role": "Record Videos at Home for AI - $70 One-Time Task",
+    "location": "Brussels, Belgium +4",
+    "link": "https://apply.workable.com/toloka-ai/j/341782D761/",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   },
   {
-    "company": "Ecolab",
-    "role": "Technical Sales Representative (San Francisco, CA)",
-    "location": "San Francisco, California",
-    "link": "https://zapply.jobs/l/d/phenom-ecolab-R00305719?s=gh-new-grad-jobs-2027",
+    "company": "Mindrift",
+    "role": "Record Videos at Home for AI - $70 One-Time Task",
+    "location": "Copenhagen, Denmark +4",
+    "link": "https://apply.workable.com/toloka-ai/j/3B1A8FDC77/",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Mindrift",
+    "role": "Record Videos at Home for AI - $70 One-Time Task",
+    "location": "Fargo, ND +4",
+    "link": "https://apply.workable.com/toloka-ai/j/AEC0AB05AC/",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Mindrift",
+    "role": "Record Videos at Home for AI - $70 One-Time Task",
+    "location": "Lisbon, Portugal +4",
+    "link": "https://apply.workable.com/toloka-ai/j/1B0CA09B86/",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Mindrift",
+    "role": "Record Videos at Home for AI - $70 One-Time Task",
+    "location": "Madrid, Spain +3",
+    "link": "https://apply.workable.com/toloka-ai/j/4D0A6A3760/",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Mindrift",
+    "role": "Record Videos at Home for AI - $70 One-Time Task",
+    "location": "Providence, RI +4",
+    "link": "https://apply.workable.com/toloka-ai/j/E8BF6102AB/",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "NTT",
+    "role": "Associate cloud Security Engineer",
+    "location": "Hyderabad, India",
+    "link": "https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/hyderabad/Associate-cloud-Security-Engineer_R-152241",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Performance Software Engineer",
+    "location": "Chengdu, China",
+    "link": "https://careers.qualcomm.com/careers/job/446721898983",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Rnrcqcgw",
+    "role": "Junior GRC Analyst Apprentice",
+    "location": "United States",
+    "link": "https://skillexchange.xyz/job/junior-grc-analyst-apprentice/60712",
+    "source": "skillexchange",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "AI Engineer Co-op, Global Equities (Summer 2027)",
+    "location": "Toronto, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Sandia National Laboratories",
+    "role": "Undergraduate Cyber Security Initiatives Intern 🇺🇸",
+    "location": "Albuquerque, NM",
+    "link": "https://go.vansh.nyc/1M9?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "SpaceX",
+    "role": "AI Deployment Manager",
+    "location": "San Francisco, CA",
+    "link": "https://zapply.jobs/l/d/greenhouse-spacex-8946031002?s=gh-new-grad-jobs-2027",
     "source": "zapplyjobs New Grad 2027",
-    "observed_at": "2026-11-29T13:45:07.403274+00:00"
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Sparksoft Corporation",
+    "role": "Jr. Full Stack Developer",
+    "location": "Remote, U.S.",
+    "link": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5257361007",
+    "source": "ApplyGuy New Grad",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Starbucks",
+    "role": "barista - Store# 05961 - LOS ALAMITOS & ST CLOUD",
+    "location": "Seal Beach, CA",
+    "link": "https://apply.starbucks.com/careers/job/481080862786",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Starbucks",
+    "role": "barista - Store# 27891 - US 192 & OLD CANOE CREEK - ST. CLOUD",
+    "location": "Saint Cloud, FL",
+    "link": "https://apply.starbucks.com/careers/job/481080964830",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "TikTok",
+    "role": "Research Scientist/Engineer – Neural Graphics and World Models Graduate - Engine & Tools",
+    "location": "San Jose, CA",
+    "link": "https://lifeattiktok.com/search/7668831188103481605",
+    "source": "GodlyDonuts keryx New Grad",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "TikTok",
+    "role": "Research Scientist/Software Engineer - Neural Graphics and World Models",
+    "location": "San Jose, CA",
+    "link": "https://lifeattiktok.com/search/7668854153882011957",
+    "source": "GodlyDonuts keryx New Grad",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Tplink",
+    "role": "2026 Early Career Embedded Software Engineer",
+    "location": "US 10 Mauchly",
+    "link": "https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032",
+    "source": "ApplyGuy New Grad",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "United Media",
+    "role": "AI Projects",
+    "location": "London, United Kingdom",
+    "link": "https://job-boards.greenhouse.io/unitedmedia/jobs/8217829003",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "United Media",
+    "role": "Special Projects - AI",
+    "location": "London, United Kingdom",
+    "link": "https://job-boards.greenhouse.io/unitedmedia/jobs/8217834003",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "company": "Upwind",
+    "role": "Junior Software Engineer - Platforms",
+    "location": "Tel Aviv, Israel",
+    "link": "https://www.upwind.io/careers/co/tel-aviv/1F.574/junior-software-engineer-platforms/all",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-11-29T22:51:59.074896+00:00"
   }
 ]

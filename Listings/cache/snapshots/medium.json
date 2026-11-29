@@ -1,9 +1,9 @@
 {
  "class": "aggregators",
  "etag": "",
- "fetched_at": "2026-11-29T16:59:20.166279+00:00",
+ "fetched_at": "2026-11-29T22:53:25.637024+00:00",
  "provenance": "fetch",
- "rejections": 1,
+ "rejections": 2,
  "rows": 3192,
  "source": "medium",
  "status": "rejected:shrunken",
