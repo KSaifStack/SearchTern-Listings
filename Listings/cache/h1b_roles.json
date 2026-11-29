@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28T22:11:39Z",
+ "built_at": "2026-11-29T20:04:44Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -6357,6 +6357,112 @@
      "count": 1,
      "median_salary": 110000,
      "title": "FINANCIAL ANALYST"
+    }
+   ]
+  },
+  "avera": {
+   "fetched_at": "2026-11-29T20:04:38Z",
+   "label": "Avera",
+   "titles": [
+    {
+     "count": 9,
+     "median_salary": 320000,
+     "title": "HOSPITALIST INTERNIST"
+    },
+    {
+     "count": 5,
+     "median_salary": 61000,
+     "title": "MEDICAL LABORATORY SCIENTIST"
+    },
+    {
+     "count": 5,
+     "median_salary": 66100,
+     "title": "MEDICAL TECHNOLOGIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 265000,
+     "title": "PEDIATRICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 425000,
+     "title": "ANATOMIC AND CLINICAL PATHOLOGIST CYTOPATHOLOGIST MED. DIREC"
+    },
+    {
+     "count": 1,
+     "median_salary": 59060,
+     "title": "CLINICAL DIETICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 220000,
+     "title": "FAMILY MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 472500,
+     "title": "HEMATOLOGIST ONCOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 550000,
+     "title": "HEMATOLOGY, BONE MARROW TRANSPLANT, AND CELLULAR THERAPY PHY"
+    },
+    {
+     "count": 1,
+     "median_salary": 500000,
+     "title": "HEPATOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 853840,
+     "title": "INTERVENTIONAL AND DIAGNOSTIC RADIOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 853840,
+     "title": "INTERVENTIONAL AND DIAGNOSTIC RADIOLOGIST MEDICAL DIRECTOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 387500,
+     "title": "NEUROLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 360000,
+     "title": "PEDIATRICIAN NEONATOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 111876,
+     "title": "RESEARCH SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 94640,
+     "title": "SENIOR APPLICATION SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 227266,
+     "title": "SENIOR DIAGNOSTIC PHYSICIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 106600,
+     "title": "SENIOR HEALTHCARE SOLUTIONS ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 69628,
+     "title": "SOFTWARE APPLICATION DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 325000,
+     "title": "TRANSPLANT NEPHROLOGIST"
     }
    ]
   },
@@ -16220,6 +16326,11 @@
     }
    ]
   },
+  "dealertire": {
+   "fetched_at": "2026-11-29T20:04:39Z",
+   "label": "Dealertire",
+   "titles": []
+  },
   "dell technologies": {
    "fetched_at": "2026-11-03T18:17:50Z",
    "label": "Dell Technologies",
@@ -21893,6 +22004,11 @@
    "label": "freeformfuturecorp",
    "titles": []
   },
+  "freseniusmedicalcare": {
+   "fetched_at": "2026-11-29T20:04:40Z",
+   "label": "Freseniusmedicalcare",
+   "titles": []
+  },
   "gaf https gafsgi wd5 myworkdayjobs com gaf careers job parsippany nj data management intern 26425": {
    "fetched_at": "2026-10-27T14:22:01Z",
    "label": "[GAF](https://gafsgi.wd5.myworkdayjobs.com/GAF_Careers/job/Parsippany-NJ/Data-Management-Intern_26425)",
@@ -23032,6 +23148,11 @@
   "generalmatter": {
    "fetched_at": "2026-11-07T00:19:26Z",
    "label": "generalmatter",
+   "titles": []
+  },
+  "generalmotors": {
+   "fetched_at": "2026-11-29T20:04:41Z",
+   "label": "Generalmotors",
    "titles": []
   },
   "genesis global": {
@@ -26928,6 +27049,62 @@
    "fetched_at": "2026-11-07T00:19:27Z",
    "label": "IMC Trading",
    "titles": []
+  },
+  "imeg": {
+   "fetched_at": "2026-11-29T20:04:41Z",
+   "label": "IMEG",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 78000,
+     "title": "CIVIL ENGINEERING GRADUATE- DESIGNER 2"
+    },
+    {
+     "count": 2,
+     "median_salary": 71000,
+     "title": "STRUCTURAL INSPECTOR 2"
+    },
+    {
+     "count": 1,
+     "median_salary": 106000,
+     "title": "ELECTRICAL PROJECT ENGINEER 1"
+    },
+    {
+     "count": 1,
+     "median_salary": 104000,
+     "title": "ELECTRICAL PROJECT ENGINEER I"
+    },
+    {
+     "count": 1,
+     "median_salary": 67000,
+     "title": "LANDSCAPE ARCHITECTURE GRADUATE - DESIGNER 1"
+    },
+    {
+     "count": 1,
+     "median_salary": 68000,
+     "title": "LANDSCAPE ARCHITECTURE GRADUATE - DESIGNER 2"
+    },
+    {
+     "count": 1,
+     "median_salary": 68640,
+     "title": "MECHANICAL ENGINEERING GRADUATE- DESIGNER 2"
+    },
+    {
+     "count": 1,
+     "median_salary": 92000,
+     "title": "PROJECT ENGINEER 1"
+    },
+    {
+     "count": 1,
+     "median_salary": 116896,
+     "title": "SENIOR MECHANICAL ENGINEER 1"
+    },
+    {
+     "count": 1,
+     "median_salary": 118269,
+     "title": "STRUCTURAL PROJECT DESIGNER 1"
+    }
+   ]
   },
   "impulse space": {
    "fetched_at": "2026-10-25T14:02:19Z",
@@ -33008,6 +33185,11 @@
    "label": "MAS Holdings",
    "titles": []
   },
+  "massgeneralbrigham": {
+   "fetched_at": "2026-11-29T20:04:42Z",
+   "label": "Massgeneralbrigham",
+   "titles": []
+  },
   "mastercard": {
    "fetched_at": "2026-10-26T04:10:29Z",
    "label": "Mastercard",
@@ -34685,6 +34867,11 @@
   "mitre": {
    "fetched_at": "2026-11-03T22:44:21Z",
    "label": "MITRE",
+   "titles": []
+  },
+  "mmc": {
+   "fetched_at": "2026-11-29T20:04:43Z",
+   "label": "Mmc",
    "titles": []
   },
   "mnp": {
@@ -48884,6 +49071,112 @@
    "fetched_at": "2026-10-31T14:40:14Z",
    "label": "T-Mobile",
    "titles": []
+  },
+  "takeda": {
+   "fetched_at": "2026-11-29T20:04:44Z",
+   "label": "Takeda",
+   "titles": [
+    {
+     "count": 7,
+     "median_salary": 128500,
+     "title": "SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 163987,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 169455,
+     "title": "PRINCIPAL DATA ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 138452,
+     "title": "RESEARCH SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 160000,
+     "title": "SENIOR MANAGER, STATISTICS"
+    },
+    {
+     "count": 2,
+     "median_salary": 206046,
+     "title": "ASSOCIATE DIRECTOR, STATISTICS"
+    },
+    {
+     "count": 2,
+     "median_salary": 118233,
+     "title": "ASSOCIATE SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 115000,
+     "title": "ASSOCIATE SCIENTIST, PROTEIN CHEMISTRY"
+    },
+    {
+     "count": 2,
+     "median_salary": 166144,
+     "title": "DDT ENGINEER STRATEGY &AMP; BUSINESS EXCELLENCE"
+    },
+    {
+     "count": 2,
+     "median_salary": 250000,
+     "title": "DIRECTOR, EXTERNAL DATA EXECUTION &AMP; GOVERNANCE"
+    },
+    {
+     "count": 2,
+     "median_salary": 246000,
+     "title": "DIRECTOR, GLOBAL ONCOLOGY FORECASTING"
+    },
+    {
+     "count": 2,
+     "median_salary": 180250,
+     "title": "GLOBAL DIGITAL HEALTH TECHNICAL PRODUCT OWNER"
+    },
+    {
+     "count": 2,
+     "median_salary": 129375,
+     "title": "MANAGER, GLOBAL REGULATORY AFFAIRS GEM"
+    },
+    {
+     "count": 2,
+     "median_salary": 287077,
+     "title": "MEDICAL DIRECTOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 159014,
+     "title": "PRINCIPAL PHARMACOVIGILANCE SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 201890,
+     "title": "PRODUCT MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 174879,
+     "title": "PRODUCT MANAGER, INSIGHTS &AMP; ANALYTICS"
+    },
+    {
+     "count": 2,
+     "median_salary": 118000,
+     "title": "RESEARCH ASSOCIATE SCIENTIST, CMC, CELL THERAPY"
+    },
+    {
+     "count": 2,
+     "median_salary": 104121,
+     "title": "RESEARCH SENIOR ASSOCIATE"
+    },
+    {
+     "count": 2,
+     "median_salary": 178360,
+     "title": "SENIOR MANAGER, CLINICAL DATA MANAGEMENT"
+    }
+   ]
   },
   "tallgrass": {
    "fetched_at": "2026-11-07T09:13:31Z",
