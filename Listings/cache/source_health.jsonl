@@ -1,7 +1,3 @@
-{"ts": 1795054360.5135334, "source": "wfn:Curious Plot", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.093, "status": "ok"}
-{"ts": 1795054360.5135334, "source": "wfn:Carlos Rosario Public Charter School", "discovered": 5, "valid": 5, "new": 0, "seconds": 0.091, "status": "ok"}
-{"ts": 1795054360.5135334, "source": "wfn:Canaccord Genuity", "discovered": 1, "valid": 1, "new": 0, "seconds": 0.092, "status": "ok"}
-{"ts": 1795054360.5135334, "source": "md:lilguy Live Feed", "discovered": 8398, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795054360.5135334, "source": "md:SimplifyJobs Off-Season 2027", "discovered": 5206, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795054360.5135334, "source": "md:GodlyDonuts keryx Internships", "discovered": 5108, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795054360.5135334, "source": "md:aprameyak Summer 2027", "discovered": 4399, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1795982734.331447, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795982734.331447, "source": "jobspy (linkedin)", "discovered": 50, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795982734.331447, "source": "jobspy (indeed)", "discovered": 19, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795990348.4598646, "source": "ats", "discovered": 0, "valid": 0, "new": 4, "seconds": 0.0, "status": "ok"}
+{"ts": 1795990348.4598646, "source": "jobhive-closure", "discovered": 142185, "valid": 141711, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795990348.4598646, "source": "jobhive", "discovered": 0, "valid": 32313, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1795990348.4598646, "source": "ats-probe", "discovered": 153541, "valid": 9746, "new": 0, "seconds": 683.298, "status": "ok"}

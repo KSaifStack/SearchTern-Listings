@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-29T20:04:44Z",
+ "built_at": "2026-11-29T22:11:52Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -11445,6 +11445,57 @@
    "label": "carousellgroup",
    "titles": []
   },
+  "carrier": {
+   "fetched_at": "2026-11-29T22:11:50Z",
+   "label": "Carrier",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 130437,
+     "title": "STAFF ENGINEER, MODELING &AMP; CONTROLS ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 161866,
+     "title": "DIGITAL FACTORY SITE LEADER"
+    },
+    {
+     "count": 1,
+     "median_salary": 204298,
+     "title": "DIRECTOR, DIGITAL BUSINESS PARTNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 111758,
+     "title": "SENIOR ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 101691,
+     "title": "SENIOR ENGINEER, MECHANICAL ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 89419,
+     "title": "SENIOR ENGINEER, MODELING &AMP; CONTROLS ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 97552,
+     "title": "SENIOR ENGINEER, STRUCTURAL ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 117229,
+     "title": "STAFF ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 117229,
+     "title": "STAFF ENGINEER, MECHANICAL ENGINEERING"
+    }
+   ]
+  },
   "carrier global": {
    "fetched_at": "2026-11-05T08:46:49Z",
    "label": "Carrier Global",
@@ -20038,6 +20089,57 @@
     }
    ]
   },
+  "eversource": {
+   "fetched_at": "2026-11-29T22:11:50Z",
+   "label": "Eversource",
+   "titles": [
+    {
+     "count": 4,
+     "median_salary": 114105,
+     "title": "ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 122596,
+     "title": "SENIOR ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 94090,
+     "title": "SOURCING AGENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 92000,
+     "title": "ASSOCIATE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 156060,
+     "title": "IT LEAD DATABASE ADMINISTRATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 169867,
+     "title": "IT SENIOR CLOUD ARCHITECT, ENTERPRISE"
+    },
+    {
+     "count": 1,
+     "median_salary": 139000,
+     "title": "IT SENIOR DATA ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 130000,
+     "title": "SENIOR DATA SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 136733,
+     "title": "SUPERVISOR, ELECTRIC FIELD OPERATIONS"
+    }
+   ]
+  },
   "excellus bcbs": {
    "fetched_at": "2026-10-25T18:06:04Z",
    "label": "Excellus BCBS",
@@ -26618,6 +26720,11 @@
   "hp": {
    "fetched_at": "2026-10-30T15:20:39Z",
    "label": "HP",
+   "titles": []
+  },
+  "hp exteu ac careersite": {
+   "fetched_at": "2026-11-29T22:11:51Z",
+   "label": "Hp (Exteu Ac Careersite)",
    "titles": []
   },
   "hp iq": {
