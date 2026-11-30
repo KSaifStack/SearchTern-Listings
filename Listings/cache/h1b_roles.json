@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-30T16:32:57Z",
+ "built_at": "2026-11-30T23:30:51Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -47733,6 +47733,11 @@
    "label": "SLB",
    "titles": []
   },
+  "slihrms": {
+   "fetched_at": "2026-11-30T23:30:48Z",
+   "label": "Slihrms",
+   "titles": []
+  },
   "sluhn nursing recruiting": {
    "fetched_at": "2026-11-22T16:45:29Z",
    "label": "Sluhn (Nursing Recruiting)",
@@ -52522,6 +52527,11 @@
     }
    ]
   },
+  "tql": {
+   "fetched_at": "2026-11-30T23:30:49Z",
+   "label": "Tql",
+   "titles": []
+  },
   "trace3": {
    "fetched_at": "2026-11-08T00:01:36Z",
    "label": "trace3",
@@ -53335,6 +53345,11 @@
      "title": "SENIOR SOFTWARE DEVELOPER - WEB"
     }
    ]
+  },
+  "ummh": {
+   "fetched_at": "2026-11-30T23:30:49Z",
+   "label": "Ummh",
+   "titles": []
   },
   "unavailable": {
    "fetched_at": "2026-11-05T17:49:19Z",
@@ -57167,6 +57182,32 @@
    "fetched_at": "2026-11-20T13:52:04Z",
    "label": "WGI",
    "titles": []
+  },
+  "white cap": {
+   "fetched_at": "2026-11-30T23:30:50Z",
+   "label": "White Cap",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 165374,
+     "title": "LEAD CLOUD ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 137886,
+     "title": "LEAD DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 113575,
+     "title": "MLOPS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 138971,
+     "title": "SENIOR E-BUSINESS SUITE EBS DEVELOPER"
+    }
+   ]
   },
   "wing": {
    "fetched_at": "2026-10-26T11:48:37Z",
