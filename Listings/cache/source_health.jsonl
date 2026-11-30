@@ -1,8 +1,3 @@
-{"ts": 1795118953.589818, "source": "md:SuryaHarikrishnan Product", "discovered": 269, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795118953.589818, "source": "md:SuryaHarikrishnan Quant", "discovered": 205, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795118953.589818, "source": "jobspy (indeed)", "discovered": 200, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795118953.589818, "source": "jobspy (linkedin)", "discovered": 185, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795118953.589818, "source": "md:LorenzoLaCorte EU Internships 2026", "discovered": 168, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795118953.589818, "source": "md:zapplyjobs Canada 2027", "discovered": 126, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795118953.589818, "source": "md:sndsh404 Summer 2027", "discovered": 124, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795118953.589818, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1796029569.6101897, "source": "breadth:Remotive", "discovered": 16, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796029569.6101897, "source": "jobspy (indeed)", "discovered": 13, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796029569.6101897, "source": "icims:Kimley-Horn", "discovered": 0, "valid": 0, "new": 0, "seconds": 0.323, "status": "ok"}
+{"ts": 1796056425.451119, "source": "jobhive", "discovered": 0, "valid": 36025, "new": 3390, "seconds": 0.0, "status": "ok"}
+{"ts": 1796056425.451119, "source": "ats", "discovered": 0, "valid": 0, "new": 22, "seconds": 0.0, "status": "ok"}
+{"ts": 1796056425.451119, "source": "md", "discovered": 0, "valid": 0, "new": 3, "seconds": 0.0, "status": "ok"}
+{"ts": 1796056425.451119, "source": "jobhive-closure", "discovered": 152639, "valid": 151944, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796056425.451119, "source": "ats-probe", "discovered": 167564, "valid": 10532, "new": 0, "seconds": 763.464, "status": "ok"}

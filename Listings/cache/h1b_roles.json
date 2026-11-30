@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-30T03:54:30Z",
+ "built_at": "2026-11-30T16:32:57Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -777,6 +777,102 @@
      "count": 7,
      "median_salary": 154565,
      "title": "SMTS PRODUCT DEVELOPMENT ENG."
+    }
+   ]
+  },
+  "advocate health": {
+   "fetched_at": "2026-11-30T16:32:38Z",
+   "label": "Advocate Health",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 391420,
+     "title": "ANESTHESIOLOGIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 107224,
+     "title": "CLINICAL PSYCHOLOGIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 265000,
+     "title": "ENDOCRINOLOGIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 82039,
+     "title": "FULL STACK DEVELOPER"
+    },
+    {
+     "count": 3,
+     "median_salary": 89211,
+     "title": "PHYSICAL THERAPIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 172348,
+     "title": "MARKET INSIGHTS &AMP; PRODUCTIZATION DIRECTOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 235000,
+     "title": "MEDICAL PHYSICIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 625000,
+     "title": "CARDIAC ELECTROPHYSIOLOGY PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 114317,
+     "title": "CLINICAL ETHICIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 112008,
+     "title": "CLINICAL PSYCHOLOGIST - PEDIATRIC"
+    },
+    {
+     "count": 1,
+     "median_salary": 220000,
+     "title": "DEVELOPMENTAL &AMP; BEHAVIORAL PEDIATRICS PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 352488,
+     "title": "FAMILY MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 305989,
+     "title": "NEONATOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 200340,
+     "title": "PEDIATRIC HOSPITALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 80205,
+     "title": "SALESFORCE ADMINISTRATOR DATA ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 122500,
+     "title": "SR. SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 144456,
+     "title": "STATISTICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 78560,
+     "title": "TECHNICAL LABORATORY LEAD"
     }
    ]
   },
@@ -2999,6 +3095,17 @@
    "fetched_at": "2026-10-24T20:11:17Z",
    "label": "americanincomelifeaokevinblomquist",
    "titles": []
+  },
+  "amerilife": {
+   "fetched_at": "2026-11-30T16:32:39Z",
+   "label": "Amerilife",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 155543,
+     "title": "SOFTWARE ENGINEER IV"
+    }
+   ]
   },
   "amerisourcebergen": {
    "fetched_at": "2026-11-06T16:44:47Z",
@@ -6886,6 +6993,11 @@
      "title": "SENIOR SOFTWARE ENGINEER"
     }
    ]
+  },
+  "bah": {
+   "fetched_at": "2026-11-30T16:32:40Z",
+   "label": "Bah",
+   "titles": []
   },
   "baird": {
    "fetched_at": "2026-11-05T10:41:14Z",
@@ -13860,6 +13972,112 @@
      "count": 2,
      "median_salary": 82250,
      "title": "ASSISTANT COLLEGE LECTURER"
+    }
+   ]
+  },
+  "cleveland clinic": {
+   "fetched_at": "2026-11-30T16:32:41Z",
+   "label": "Cleveland Clinic",
+   "titles": [
+    {
+     "count": 10,
+     "median_salary": 68655,
+     "title": "GRADUATE PHYSICIAN TRAINEE"
+    },
+    {
+     "count": 4,
+     "median_salary": 530000,
+     "title": "ASSOCIATE STAFF, ANESTHESIOLOGY"
+    },
+    {
+     "count": 3,
+     "median_salary": 490000,
+     "title": "ASSOCIATE STAFF, UROLOGIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 380000,
+     "title": "STAFF PHYSICIAN"
+    },
+    {
+     "count": 2,
+     "median_salary": 341500,
+     "title": "ASSOCIATE STAFF, DEPARTMENT OF GENERAL SURGERY"
+    },
+    {
+     "count": 2,
+     "median_salary": 510000,
+     "title": "ASSOCIATE STAFF, PEDIATRIC ANESTHESIOLOGY"
+    },
+    {
+     "count": 2,
+     "median_salary": 362500,
+     "title": "ASSOCIATE STAFF, PREVENTIVE CARDIOLOGY"
+    },
+    {
+     "count": 2,
+     "median_salary": 425000,
+     "title": "ASSOCIATE STAFF, VASCULAR MEDICINE"
+    },
+    {
+     "count": 2,
+     "median_salary": 205000,
+     "title": "CLINICAL ASSOCIATE"
+    },
+    {
+     "count": 2,
+     "median_salary": 95719,
+     "title": "DATA SCIENTIST I"
+    },
+    {
+     "count": 2,
+     "median_salary": 475000,
+     "title": "RADIATION ONCOLOGIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 71634,
+     "title": "RESEARCH SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 114444,
+     "title": "SOFTWARE DEVELOPER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 204000,
+     "title": "ADOLESCENT MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 103500,
+     "title": "ASSISTANT STAFF"
+    },
+    {
+     "count": 1,
+     "median_salary": 700000,
+     "title": "ASSOCIATE STAFF PHYSICIAN NEUROSURGERY"
+    },
+    {
+     "count": 1,
+     "median_salary": 400000,
+     "title": "ASSOCIATE STAFF, ADVANCED HEART FAILURE CARDIOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 450000,
+     "title": "ASSOCIATE STAFF, CARDIOVASCULAR IMAGING"
+    },
+    {
+     "count": 1,
+     "median_salary": 450000,
+     "title": "ASSOCIATE STAFF, CARDIOVASCULAR MEDICINE"
+    },
+    {
+     "count": 1,
+     "median_salary": 240000,
+     "title": "ASSOCIATE STAFF, DEPT. OF INTERNAL MEDICINE AND GERIATRICS"
     }
    ]
   },
@@ -23476,6 +23694,112 @@
     }
    ]
   },
+  "georgia state government": {
+   "fetched_at": "2026-11-30T16:32:42Z",
+   "label": "Georgia State Government",
+   "titles": [
+    {
+     "count": 34,
+     "median_salary": 65873,
+     "title": "POSTDOCTORAL FELLOW"
+    },
+    {
+     "count": 29,
+     "median_salary": 130000,
+     "title": "ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 22,
+     "median_salary": 93140,
+     "title": "RESEARCH ENGINEER II"
+    },
+    {
+     "count": 10,
+     "median_salary": 75460,
+     "title": "RESEARCH SCIENTIST II"
+    },
+    {
+     "count": 8,
+     "median_salary": 102500,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 5,
+     "median_salary": 70470,
+     "title": "ENVIRONMENTAL ENGINEER 3"
+    },
+    {
+     "count": 5,
+     "median_salary": 60000,
+     "title": "POST-DOCTORAL ASSOCIATE"
+    },
+    {
+     "count": 4,
+     "median_salary": 77000,
+     "title": "ACADEMIC PROFESSIONAL"
+    },
+    {
+     "count": 4,
+     "median_salary": 52082,
+     "title": "ASSISTANT PROFESSOR OF PHILOSOPHY"
+    },
+    {
+     "count": 4,
+     "median_salary": 128080,
+     "title": "ASSOCIATE PROFESSOR"
+    },
+    {
+     "count": 4,
+     "median_salary": 85265,
+     "title": "LECTURER"
+    },
+    {
+     "count": 4,
+     "median_salary": 61274,
+     "title": "POSTDOCTORAL RESEARCH ASSOCIATE"
+    },
+    {
+     "count": 4,
+     "median_salary": 130000,
+     "title": "SENIOR EWM SYSTEMS ANALYST"
+    },
+    {
+     "count": 4,
+     "median_salary": 99382,
+     "title": "SENIOR RESEARCH ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 112000,
+     "title": "ASSISTANT PROFESSOR COMPUTER SCIENCE"
+    },
+    {
+     "count": 3,
+     "median_salary": 99500,
+     "title": "DEVELOPER 3"
+    },
+    {
+     "count": 3,
+     "median_salary": 85000,
+     "title": "LECTURER COMPUTER SCIENCE"
+    },
+    {
+     "count": 3,
+     "median_salary": 100000,
+     "title": "REMOTE ASSET PROCESS ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 79589,
+     "title": "RESEARCH ASSOCIATE II"
+    },
+    {
+     "count": 3,
+     "median_salary": 68400,
+     "title": "VISITING ASSISTANT PROFESSOR"
+    }
+   ]
+  },
   "geotab": {
    "fetched_at": "2026-10-29T21:13:58Z",
    "label": "Geotab",
@@ -24355,6 +24679,17 @@
      "count": 1,
      "median_salary": 186559,
      "title": "SENIOR ENTERPRISE ARCHITECT"
+    }
+   ]
+  },
+  "great hearts academies": {
+   "fetched_at": "2026-11-30T16:32:43Z",
+   "label": "Great Hearts Academies",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 57687,
+     "title": "LEAD MUSIC TEACHER"
     }
    ]
   },
@@ -27249,6 +27584,11 @@
     }
    ]
   },
+  "imh": {
+   "fetched_at": "2026-11-30T16:32:44Z",
+   "label": "Imh",
+   "titles": []
+  },
   "impulse space": {
    "fetched_at": "2026-10-25T14:02:19Z",
    "label": "Impulse Space",
@@ -28222,6 +28562,11 @@
    "label": "internship-wginc",
    "titles": []
   },
+  "intervarsity christian fellowship": {
+   "fetched_at": "2026-11-30T16:32:45Z",
+   "label": "InterVarsity Christian Fellowship",
+   "titles": []
+  },
   "intuit": {
    "fetched_at": "2026-10-28T14:49:45Z",
    "label": "Intuit",
@@ -28939,6 +29284,11 @@
    "label": "Jabil",
    "titles": []
   },
+  "jci": {
+   "fetched_at": "2026-11-30T16:32:46Z",
+   "label": "Jci",
+   "titles": []
+  },
   "jdi": {
    "fetched_at": "2026-11-10T02:48:43Z",
    "label": "JDI",
@@ -28954,6 +29304,11 @@
      "title": "DATA ANALYST"
     }
    ]
+  },
+  "jeffersonhealth": {
+   "fetched_at": "2026-11-30T16:32:47Z",
+   "label": "Jeffersonhealth",
+   "titles": []
   },
   "jm family enterprises": {
    "fetched_at": "2026-11-03T10:23:48Z",
@@ -30067,6 +30422,17 @@
    "fetched_at": "2026-11-03T10:23:49Z",
    "label": "kensingtontours",
    "titles": []
+  },
+  "keppel": {
+   "fetched_at": "2026-11-30T16:32:47Z",
+   "label": "Keppel",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 146141,
+     "title": "REAL ESTATE INVESTMENT MANAGER"
+    }
+   ]
   },
   "kering": {
    "fetched_at": "2026-11-20T09:49:23Z",
@@ -34010,6 +34376,112 @@
     }
    ]
   },
+  "meijer stores hourly": {
+   "fetched_at": "2026-11-30T16:32:49Z",
+   "label": "Meijer Stores Hourly",
+   "titles": [
+    {
+     "count": 17,
+     "median_salary": 135000,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 134775,
+     "title": "SENIOR APPLICATION ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 129733,
+     "title": "SR. SOFTWARE ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 148004,
+     "title": "DOMAIN ARCHITECT"
+    },
+    {
+     "count": 5,
+     "median_salary": 156832,
+     "title": "PLATFORM ARCHITECT"
+    },
+    {
+     "count": 3,
+     "median_salary": 133903,
+     "title": "ADVANCED SCRUM MASTER"
+    },
+    {
+     "count": 2,
+     "median_salary": 116953,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 153741,
+     "title": "IT MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 149972,
+     "title": "QUALITY ENGINEERING LEAD"
+    },
+    {
+     "count": 2,
+     "median_salary": 133325,
+     "title": "SR. APPLICATION ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 147530,
+     "title": "SR. DATABASE ADMINISTRATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "DATA ENGINEER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 139725,
+     "title": "ENGINEER, SR. EDW SYSTEMS"
+    },
+    {
+     "count": 1,
+     "median_salary": 159908,
+     "title": "ENTERPRISE QUALITY ENGINEERING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 106988,
+     "title": "FINANCE IT ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 129375,
+     "title": "IT SYSTEMS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 178538,
+     "title": "MANAGER, INFORMATION TECHNOLOGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 153444,
+     "title": "PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 145000,
+     "title": "SENIOR PLATFORM ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 115000,
+     "title": "SENIOR SOFTWARE DEVELOPMENT ENGINEER"
+    }
+   ]
+  },
   "meituan": {
    "fetched_at": "2026-11-11T17:58:41Z",
    "label": "Meituan",
@@ -35711,6 +36183,37 @@
    "label": "muonspace",
    "titles": []
   },
+  "musc": {
+   "fetched_at": "2026-11-30T16:32:49Z",
+   "label": "Musc",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 96304,
+     "title": "R&AMP;D SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 98301,
+     "title": "COMPLIANCE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 96304,
+     "title": "EMBEDDED C DEVELOPER I"
+    },
+    {
+     "count": 1,
+     "median_salary": 83667,
+     "title": "FULL STACK DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 96304,
+     "title": "RESEARCH AND DEVELOPMENT SOFTWARE ENGINEER"
+    }
+   ]
+  },
   "nana": {
    "fetched_at": "2026-10-25T14:47:30Z",
    "label": "nana",
@@ -37044,6 +37547,27 @@
    "fetched_at": "2026-11-08T00:15:58Z",
    "label": "nex",
    "titles": []
+  },
+  "nexstar": {
+   "fetched_at": "2026-11-30T16:32:50Z",
+   "label": "Nexstar",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 68200,
+     "title": "DIGITAL CONTENT COORDINATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 77250,
+     "title": "MARKETING LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 135252,
+     "title": "SR. SOFTWARE ENGINEER"
+    }
+   ]
   },
   "niagara bottling": {
    "fetched_at": "2026-11-15T17:16:50Z",
@@ -38422,9 +38946,24 @@
     }
    ]
   },
+  "oshkoshcorporation": {
+   "fetched_at": "2026-11-30T16:32:51Z",
+   "label": "Oshkoshcorporation",
+   "titles": []
+  },
+  "osu": {
+   "fetched_at": "2026-11-30T16:32:52Z",
+   "label": "Osu",
+   "titles": []
+  },
   "own retail": {
    "fetched_at": "2026-11-06T16:45:00Z",
    "label": "Own Retail",
+   "titles": []
+  },
+  "p g": {
+   "fetched_at": "2026-11-30T16:32:53Z",
+   "label": "P&G",
    "titles": []
   },
   "pa consulting": {
@@ -40594,6 +41133,11 @@
      "title": "TALENT ACQUISTION MANAGER"
     }
    ]
+  },
+  "psu": {
+   "fetched_at": "2026-11-30T16:32:54Z",
+   "label": "Psu",
+   "titles": []
   },
   "ptc": {
    "fetched_at": "2026-11-15T07:31:54Z",
@@ -43507,6 +44051,11 @@
     }
    ]
   },
+  "rockwellautomation external rockwell automation early careers": {
+   "fetched_at": "2026-11-30T16:32:55Z",
+   "label": "Rockwellautomation (External Rockwell Automation Early Careers)",
+   "titles": []
+  },
   "rolandberger": {
    "fetched_at": "2026-11-08T00:16:02Z",
    "label": "rolandberger",
@@ -45343,6 +45892,11 @@
   "saxbys": {
    "fetched_at": "2026-11-07T06:11:30Z",
    "label": "saxbys",
+   "titles": []
+  },
+  "sbdinc": {
+   "fetched_at": "2026-11-30T16:32:56Z",
+   "label": "Sbdinc",
    "titles": []
   },
   "scale ai": {
