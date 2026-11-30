@@ -1,7 +1,3 @@
-{"ts": 1795087042.6676426, "source": "md:ApplyGuy New Grad", "discovered": 273, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795087042.6676426, "source": "md:SuryaHarikrishnan Product", "discovered": 271, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795087042.6676426, "source": "md:SuryaHarikrishnan Quant", "discovered": 207, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795087042.6676426, "source": "jobspy (indeed)", "discovered": 200, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795087042.6676426, "source": "md:LorenzoLaCorte EU Internships 2026", "discovered": 168, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795087042.6676426, "source": "md:zapplyjobs Canada 2027", "discovered": 126, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795087042.6676426, "source": "md:sndsh404 Summer 2027", "discovered": 124, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1796003602.519452, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796003602.519452, "source": "jobspy (indeed)", "discovered": 14, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796003602.519452, "source": "jobspy (linkedin)", "discovered": 10, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796010906.907309, "source": "ats", "discovered": 0, "valid": 0, "new": 4, "seconds": 0.0, "status": "ok"}
+{"ts": 1796010906.907309, "source": "jobhive-closure", "discovered": 129225, "valid": 128940, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796010906.907309, "source": "jobhive", "discovered": 0, "valid": 31942, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796010906.907309, "source": "ats-probe", "discovered": 32357, "valid": 2607, "new": 0, "seconds": 245.388, "status": "ok"}

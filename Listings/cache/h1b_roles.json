@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-29T22:58:47Z",
+ "built_at": "2026-11-30T03:54:30Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -38084,6 +38084,11 @@
      "title": "SYSTEMS INTEGRATION ADVISOR"
     }
    ]
+  },
+  "ntu": {
+   "fetched_at": "2026-11-30T03:54:30Z",
+   "label": "Ntu",
+   "titles": []
   },
   "nvidia": {
    "fetched_at": "2026-10-25T18:39:17Z",
