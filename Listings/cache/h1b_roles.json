@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-01T07:28:33Z",
+ "built_at": "2026-12-01T18:50:31Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -8436,6 +8436,11 @@
   "bmo financial": {
    "fetched_at": "2026-11-12T17:25:32Z",
    "label": "BMO Financial Group",
+   "titles": []
+  },
+  "bmo privileged": {
+   "fetched_at": "2026-12-01T18:50:29Z",
+   "label": "BMO (Privileged)",
    "titles": []
   },
   "bny": {
@@ -32490,6 +32495,11 @@
     }
    ]
   },
+  "livenation": {
+   "fetched_at": "2026-12-01T18:50:30Z",
+   "label": "Livenation",
+   "titles": []
+  },
   "lja": {
    "fetched_at": "2026-11-16T18:39:31Z",
    "label": "LJA",
@@ -43697,6 +43707,112 @@
    "label": "rivianvw.tech",
    "titles": []
   },
+  "robinhood": {
+   "fetched_at": "2026-12-01T18:50:30Z",
+   "label": "Robinhood",
+   "titles": [
+    {
+     "count": 38,
+     "median_salary": 157000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 21,
+     "median_salary": 187574,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 217000,
+     "title": "STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 176000,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 4,
+     "median_salary": 187942,
+     "title": "SENIOR DATA SCIENTIST"
+    },
+    {
+     "count": 4,
+     "median_salary": 153000,
+     "title": "SENIOR QUALITY ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 179000,
+     "title": "STAFF QUALITY ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 132000,
+     "title": "DATA SCIENTIST - ANALYTICS"
+    },
+    {
+     "count": 3,
+     "median_salary": 217000,
+     "title": "ENGINEERING MANAGER"
+    },
+    {
+     "count": 3,
+     "median_salary": 161500,
+     "title": "SENIOR DATA SCIENTIST - ANALYTICS"
+    },
+    {
+     "count": 3,
+     "median_salary": 188885,
+     "title": "SENIOR MACHINE LEARNING ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 160000,
+     "title": "SENIOR PRODUCT DESIGNER"
+    },
+    {
+     "count": 3,
+     "median_salary": 205220,
+     "title": "SENIOR SECURITY ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 187741,
+     "title": "SOFTWARE ENGINEER, FINCRIMES"
+    },
+    {
+     "count": 2,
+     "median_salary": 138091,
+     "title": "BENCHMARKING &AMP; STRATEGY MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 116105,
+     "title": "BROKERAGE RISK SENIOR ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 257525,
+     "title": "DATA SCIENCE MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 174400,
+     "title": "DATA SCIENTIST, PRODUCT"
+    },
+    {
+     "count": 2,
+     "median_salary": 123532,
+     "title": "DATA SOLUTIONS &AMP; ANALYTICS SENIOR ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 278000,
+     "title": "DIRECTOR OF ENGINEERING"
+    }
+   ]
+  },
   "roblox": {
    "fetched_at": "2026-10-25T18:39:27Z",
    "label": "Roblox",
@@ -44191,6 +44307,11 @@
   "rolandberger": {
    "fetched_at": "2026-11-08T00:16:02Z",
    "label": "rolandberger",
+   "titles": []
+  },
+  "rollsroyce intern graduate": {
+   "fetched_at": "2026-12-01T18:50:31Z",
+   "label": "Rollsroyce (Intern Graduate)",
    "titles": []
   },
   "rose roofing restoration": {
