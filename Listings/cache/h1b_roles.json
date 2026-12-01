@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-30T23:30:51Z",
+ "built_at": "2026-12-01T01:21:20Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -15700,6 +15700,112 @@
    "fetched_at": "2026-11-03T10:23:43Z",
    "label": "crestwoodcareers",
    "titles": []
+  },
+  "crowdstrike": {
+   "fetched_at": "2026-12-01T01:21:19Z",
+   "label": "CrowdStrike",
+   "titles": [
+    {
+     "count": 8,
+     "median_salary": 209959,
+     "title": "SENIOR ENGINEER - CLOUD"
+    },
+    {
+     "count": 6,
+     "median_salary": 179088,
+     "title": "ENGINEER III - CLOUD"
+    },
+    {
+     "count": 6,
+     "median_salary": 224528,
+     "title": "MANAGER, ENGINEERING"
+    },
+    {
+     "count": 5,
+     "median_salary": 162135,
+     "title": "ENGINEER III - LOG PLATFORM"
+    },
+    {
+     "count": 3,
+     "median_salary": 179375,
+     "title": "PRODUCT MANAGER"
+    },
+    {
+     "count": 3,
+     "median_salary": 178568,
+     "title": "PROGRAM MANAGER III - ENGINEERING"
+    },
+    {
+     "count": 3,
+     "median_salary": 217239,
+     "title": "SENIOR ENGINEER - SENSOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 170000,
+     "title": "DEVOPS ENGINEER III - LOGSCALE"
+    },
+    {
+     "count": 2,
+     "median_salary": 174808,
+     "title": "MANAGER, SOX IT"
+    },
+    {
+     "count": 2,
+     "median_salary": 165000,
+     "title": "MARKETING DATA ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 280000,
+     "title": "PRINCIPAL PRODUCT MANAGER, CDR"
+    },
+    {
+     "count": 2,
+     "median_salary": 300000,
+     "title": "PRINCIPAL PRODUCT MANAGER, THREAT DETECTION CONTENT"
+    },
+    {
+     "count": 2,
+     "median_salary": 270000,
+     "title": "PRINCIPAL SOFTWARE ENGINEER, DATA PLATFORM"
+    },
+    {
+     "count": 2,
+     "median_salary": 200000,
+     "title": "PROFESSIONAL SERVICES TECHNICAL LEAD"
+    },
+    {
+     "count": 2,
+     "median_salary": 189431,
+     "title": "SENIOR ENGINEER - DATA"
+    },
+    {
+     "count": 2,
+     "median_salary": 196590,
+     "title": "SENIOR ENGINEER - FRONT END"
+    },
+    {
+     "count": 2,
+     "median_salary": 198568,
+     "title": "SR. DATA SCIENTIST II"
+    },
+    {
+     "count": 1,
+     "median_salary": 196100,
+     "title": "AEM BACKEND ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 150000,
+     "title": "ASSOCIATE PRODUCT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 170888,
+     "title": "BUSINESS SYSTEMS ANALYST, MARKETING TECHNOLOGIES"
+    }
+   ]
   },
   "crowe": {
    "fetched_at": "2026-10-25T09:13:34Z",
