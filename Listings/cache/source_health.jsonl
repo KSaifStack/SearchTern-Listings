@@ -1,7 +1,3 @@
-{"ts": 1795130562.4944, "source": "bamboohr:Lunar Outpost", "discovered": 10, "valid": 10, "new": 0, "seconds": 6.896, "status": "ok"}
-{"ts": 1795130562.4944, "source": "wfn:Meazure Learning", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.101, "status": "ok"}
-{"ts": 1795130562.4944, "source": "wfn:Curious Plot", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.083, "status": "ok"}
-{"ts": 1795130562.4944, "source": "wfn:Carlos Rosario Public Charter School", "discovered": 5, "valid": 5, "new": 0, "seconds": 0.089, "status": "ok"}
 {"ts": 1795130562.4944, "source": "wfn:Canaccord Genuity", "discovered": 1, "valid": 1, "new": 0, "seconds": 0.077, "status": "ok"}
 {"ts": 1795130562.4944, "source": "md:lilguy Live Feed", "discovered": 8398, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795130562.4944, "source": "md:SimplifyJobs Off-Season 2027", "discovered": 5208, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1796088111.2853696, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796088111.2853696, "source": "jobspy (linkedin)", "discovered": 66, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796088111.2853696, "source": "jobspy (indeed)", "discovered": 40, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796110141.0955095, "source": "ats", "discovered": 0, "valid": 0, "new": 33, "seconds": 0.0, "status": "ok"}
+{"ts": 1796110141.0955095, "source": "jobhive", "discovered": 0, "valid": 37468, "new": 5, "seconds": 0.0, "status": "ok"}
+{"ts": 1796110141.0955095, "source": "jobhive-closure", "discovered": 155510, "valid": 154955, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796110141.0955095, "source": "ats-probe", "discovered": 161228, "valid": 9314, "new": 0, "seconds": 273.193, "status": "ok"}

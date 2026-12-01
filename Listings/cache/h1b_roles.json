@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-01T01:21:20Z",
+ "built_at": "2026-12-01T07:28:33Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -12285,6 +12285,32 @@
      "count": 3,
      "median_salary": 750000,
      "title": "PEDIATRIC ANESTHESIOLOGIST"
+    }
+   ]
+  },
+  "choa": {
+   "fetched_at": "2026-12-01T07:28:33Z",
+   "label": "Choa",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 111280,
+     "title": "STRATEGIC FINANCIAL ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 77999,
+     "title": "ARCHITECTURAL PROJECT DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 85000,
+     "title": "PROJECT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 126920,
+     "title": "SOFTWARE ENGINEER"
     }
    ]
   },
