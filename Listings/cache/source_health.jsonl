@@ -1,8 +1,3 @@
-{"ts": 1795130562.4944, "source": "breadth:Jobicy", "discovered": 50, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795130562.4944, "source": "breadth:Working Nomads", "discovered": 36, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795130562.4944, "source": "breadth:HN who-is-hiring", "discovered": 36, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795130562.4944, "source": "breadth:WeWorkRemotely", "discovered": 25, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795130562.4944, "source": "breadth:Himalayas", "discovered": 20, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795130562.4944, "source": "breadth:Remotive", "discovered": 15, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795130562.4944, "source": "icims:Kimley-Horn", "discovered": 0, "valid": 0, "new": 0, "seconds": 0.507, "status": "ok"}
 {"ts": 1795139434.431147, "source": "md", "discovered": 0, "valid": 0, "new": 58, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1796151071.4661934, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796151071.4661934, "source": "jobspy (linkedin)", "discovered": 70, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796151071.4661934, "source": "jobspy (indeed)", "discovered": 63, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796192730.5714755, "source": "ats", "discovered": 0, "valid": 0, "new": 75, "seconds": 0.0, "status": "ok"}
+{"ts": 1796192730.5714755, "source": "md", "discovered": 0, "valid": 0, "new": 2, "seconds": 0.0, "status": "ok"}
+{"ts": 1796192730.5714755, "source": "jobhive-closure", "discovered": 155438, "valid": 154963, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796192730.5714755, "source": "jobhive", "discovered": 0, "valid": 37308, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796192730.5714755, "source": "ats-probe", "discovered": 163336, "valid": 9968, "new": 0, "seconds": 503.522, "status": "ok"}
