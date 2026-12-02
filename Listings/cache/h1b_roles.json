@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-01T18:50:31Z",
+ "built_at": "2026-12-02T15:35:42Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -34950,6 +34950,112 @@
      "count": 2,
      "median_salary": 150872,
      "title": "ASSOCIATE DIRECTOR, TECHNICAL PRODUCT MANAGEMENT"
+    }
+   ]
+  },
+  "mercy": {
+   "fetched_at": "2026-12-02T15:35:41Z",
+   "label": "Mercy",
+   "titles": [
+    {
+     "count": 18,
+     "median_salary": 154856,
+     "title": "INTERNAL MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 15,
+     "median_salary": 239200,
+     "title": "HOSPITALIST"
+    },
+    {
+     "count": 15,
+     "median_salary": 67444,
+     "title": "RESIDENT"
+    },
+    {
+     "count": 13,
+     "median_salary": 210000,
+     "title": "FAMILY MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 12,
+     "median_salary": 67260,
+     "title": "MEDICAL LABORATORY SCIENTIST"
+    },
+    {
+     "count": 12,
+     "median_salary": 53747,
+     "title": "RESIDENT I PGY1"
+    },
+    {
+     "count": 10,
+     "median_salary": 68707,
+     "title": "RESIDENT PHYSICIAN"
+    },
+    {
+     "count": 4,
+     "median_salary": 242278,
+     "title": "ENDOCRINOLOGY AND METABOLISM PHYSICIAN"
+    },
+    {
+     "count": 4,
+     "median_salary": 406080,
+     "title": "GASTROENTEROLOGIST"
+    },
+    {
+     "count": 4,
+     "median_salary": 153899,
+     "title": "PEDIATRICIAN"
+    },
+    {
+     "count": 4,
+     "median_salary": 70428,
+     "title": "RESIDENT FELLOW PHYSICIAN"
+    },
+    {
+     "count": 3,
+     "median_salary": 214011,
+     "title": "HOSPITALIST - INTERNAL MEDICINE"
+    },
+    {
+     "count": 3,
+     "median_salary": 220085,
+     "title": "HOSPITALIST - NOCTURNIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 197475,
+     "title": "INTERNAL MEDICINE - HOSPITALIST - NOCTURNIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 148304,
+     "title": "INTERNAL MEDICINE PHYSICIAN - AMBULATORY CARE"
+    },
+    {
+     "count": 3,
+     "median_salary": 228696,
+     "title": "PSYCHIATRIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 511786,
+     "title": "PULMONARY CRITICAL CARE PHYSICIAN"
+    },
+    {
+     "count": 3,
+     "median_salary": 186160,
+     "title": "PULMONOLOGY - CRITICAL CARE PHYSICIAN"
+    },
+    {
+     "count": 2,
+     "median_salary": 239200,
+     "title": "CARDIOLOGIST: NONINVASIVE"
+    },
+    {
+     "count": 2,
+     "median_salary": 240739,
+     "title": "CRITICAL CARE INTENSIVIST"
     }
    ]
   },
