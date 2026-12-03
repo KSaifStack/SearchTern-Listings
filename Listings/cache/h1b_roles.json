@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-03T08:27:43Z",
+ "built_at": "2026-12-03T17:59:28Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -6789,6 +6789,11 @@
      "title": "DATA SCIENTIST"
     }
    ]
+  },
+  "avisbudget": {
+   "fetched_at": "2026-12-03T17:59:26Z",
+   "label": "Avisbudget",
+   "titles": []
   },
   "axos": {
    "fetched_at": "2026-11-24T15:57:20Z",
@@ -35737,6 +35742,11 @@
    "label": "mineralstech",
    "titles": []
   },
+  "minitab": {
+   "fetched_at": "2026-12-03T17:59:27Z",
+   "label": "Minitab",
+   "titles": []
+  },
   "mitre": {
    "fetched_at": "2026-11-03T22:44:21Z",
    "label": "MITRE",
@@ -55137,6 +55147,11 @@
   "ups": {
    "fetched_at": "2026-11-04T03:57:49Z",
    "label": "UPS",
+   "titles": []
+  },
+  "ur": {
+   "fetched_at": "2026-12-03T17:59:28Z",
+   "label": "UR",
    "titles": []
   },
   "us envoyair": {
