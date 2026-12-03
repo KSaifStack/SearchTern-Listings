@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-02T15:35:42Z",
+ "built_at": "2026-12-03T08:27:43Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -22302,6 +22302,11 @@
     }
    ]
   },
+  "fortive": {
+   "fetched_at": "2026-12-03T08:27:38Z",
+   "label": "Fortive",
+   "titles": []
+  },
   "foth": {
    "fetched_at": "2026-10-25T09:13:40Z",
    "label": "foth",
@@ -24002,6 +24007,11 @@
      "title": "SERVICE MANAGEMENT SPECIALIST"
     }
    ]
+  },
+  "gevernova only confidential executive recruiting": {
+   "fetched_at": "2026-12-03T08:27:39Z",
+   "label": "Gevernova (Only Confidential Executive Recruiting)",
+   "titles": []
   },
   "gft": {
    "fetched_at": "2026-11-12T17:25:41Z",
@@ -36462,6 +36472,11 @@
     }
    ]
   },
+  "my7elevenhr": {
+   "fetched_at": "2026-12-03T08:27:40Z",
+   "label": "My7elevenhr",
+   "titles": []
+  },
   "nana": {
    "fetched_at": "2026-10-25T14:47:30Z",
    "label": "nana",
@@ -38971,6 +38986,11 @@
   "nxp semiconductors": {
    "fetched_at": "2026-11-05T16:02:45Z",
    "label": "Nxp Semiconductors",
+   "titles": []
+  },
+  "oak island accommodations": {
+   "fetched_at": "2026-12-03T08:27:41Z",
+   "label": "Oak Island Accommodations",
    "titles": []
   },
   "occ": {
@@ -47636,6 +47656,11 @@
     }
    ]
   },
+  "signet jewelers": {
+   "fetched_at": "2026-12-03T08:27:42Z",
+   "label": "Signet Jewelers",
+   "titles": []
+  },
   "signify https lighting wd3 myworkdayjobs com jobs and careers job peachtree city product management intern cooper lighting solutions spring 2027 366870": {
    "fetched_at": "2026-11-03T17:29:23Z",
    "label": "[Signify](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Peachtree-City/Product-Management-Intern--Cooper-Lighting-Solutions---Spring-2027_366870)",
@@ -51954,6 +51979,11 @@
      "title": "SR SYSTEMS ANALYST"
     }
    ]
+  },
+  "thermofisher": {
+   "fetched_at": "2026-12-03T08:27:43Z",
+   "label": "Thermofisher",
+   "titles": []
   },
   "thesemleragency": {
    "fetched_at": "2026-10-28T14:53:02Z",
