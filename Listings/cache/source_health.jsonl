@@ -1,8 +1,3 @@
-{"ts": 1795161064.8789632, "source": "md:SuryaHarikrishnan Other 2027", "discovered": 1841, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795161064.8789632, "source": "md:SuryaHarikrishnan DS/AI", "discovered": 1709, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795161064.8789632, "source": "md:aprameyak New Grad 2027", "discovered": 1536, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795161064.8789632, "source": "md:SuryaHarikrishnan SWE Track", "discovered": 1375, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795161064.8789632, "source": "md:SimplifyJobs Summer 2027", "discovered": 1299, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795161064.8789632, "source": "md:GodlyDonuts keryx New Grad", "discovered": 1299, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795161064.8789632, "source": "md:zshah101 Summer 2027 US", "discovered": 1243, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795161064.8789632, "source": "md:aprameyak Off-Cycle/Co-op", "discovered": 1177, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1796376968.1986296, "source": "md:sndsh404 Summer 2027", "discovered": 124, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796376968.1986296, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796376968.1986296, "source": "jobspy (linkedin)", "discovered": 88, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796405836.1458912, "source": "ats", "discovered": 0, "valid": 0, "new": 88, "seconds": 0.0, "status": "ok"}
+{"ts": 1796405836.1458912, "source": "md", "discovered": 0, "valid": 0, "new": 1, "seconds": 0.0, "status": "ok"}
+{"ts": 1796405836.1458912, "source": "jobhive-closure", "discovered": 153535, "valid": 153013, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796405836.1458912, "source": "jobhive", "discovered": 0, "valid": 38343, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796405836.1458912, "source": "ats-probe", "discovered": 157969, "valid": 8715, "new": 0, "seconds": 329.865, "status": "ok"}
