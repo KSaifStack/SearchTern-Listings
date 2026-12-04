@@ -1,8 +1,3 @@
-{"ts": 1795161064.8789632, "source": "freehire", "discovered": 8751, "valid": 5882, "new": 142, "seconds": 0.0, "status": "ok"}
-{"ts": 1795161064.8789632, "source": "jobhive", "discovered": 0, "valid": 21787, "new": 5, "seconds": 0.0, "status": "ok"}
-{"ts": 1795161064.8789632, "source": "ecr", "discovered": 10084, "valid": 5628, "new": 5, "seconds": 0.0, "status": "ok"}
-{"ts": 1795161064.8789632, "source": "ats", "discovered": 0, "valid": 0, "new": 1, "seconds": 0.0, "status": "ok"}
-{"ts": 1795161064.8789632, "source": "priority", "discovered": 0, "valid": 0, "new": 1, "seconds": 0.0, "status": "ok"}
 {"ts": 1795161064.8789632, "source": "breadth", "discovered": 0, "valid": 0, "new": 1, "seconds": 0.0, "status": "ok"}
 {"ts": 1795161064.8789632, "source": "jobhive-closure", "discovered": 96890, "valid": 96837, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795161064.8789632, "source": "freehire-pages", "discovered": 8800, "valid": 8751, "new": 0, "seconds": 38.555, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1796320816.7223237, "source": "md:sndsh404 Summer 2027", "discovered": 124, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796320816.7223237, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796320816.7223237, "source": "jobspy (linkedin)", "discovered": 56, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796367795.950047, "source": "ats", "discovered": 0, "valid": 0, "new": 96, "seconds": 0.0, "status": "ok"}
+{"ts": 1796367795.950047, "source": "md", "discovered": 0, "valid": 0, "new": 4, "seconds": 0.0, "status": "ok"}
+{"ts": 1796367795.950047, "source": "jobhive", "discovered": 0, "valid": 38343, "new": 2, "seconds": 0.0, "status": "ok"}
+{"ts": 1796367795.950047, "source": "jobhive-closure", "discovered": 145634, "valid": 144959, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796367795.950047, "source": "ats-probe", "discovered": 51494, "valid": 3862, "new": 0, "seconds": 327.33, "status": "ok"}

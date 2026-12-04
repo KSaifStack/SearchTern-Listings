@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-03T17:59:28Z",
+ "built_at": "2026-12-04T07:02:35Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -53181,6 +53181,52 @@
      "count": 1,
      "median_salary": 115919,
      "title": "MOBILE MAPPING PRODUCT MANAGER"
+    }
+   ]
+  },
+  "trinity health": {
+   "fetched_at": "2026-12-04T07:02:35Z",
+   "label": "Trinity Health",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 57100,
+     "title": "MEDICAL LABORATORY SCIENTIST TECHNOLOGIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 66760,
+     "title": "MEDICAL TECHNOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 750000,
+     "title": "HEMATOLOGIST ONCOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 326000,
+     "title": "HOSPITALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 870000,
+     "title": "INTERVENTIONAL CARDIOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 71220,
+     "title": "MEDICAL LABORATORY TECHNOLOGIST LAB SUPERVISOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 67160,
+     "title": "PHYSICAL THERAPIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 540000,
+     "title": "PHYSICIAN - GENERAL SURGERY"
     }
    ]
   },
