@@ -1,7 +1,3 @@
-{"ts": 1795179627.021042, "source": "eightfold:CACI", "discovered": 113, "valid": 113, "new": 0, "seconds": 17.583, "status": "ok"}
-{"ts": 1795179627.021042, "source": "wfn:Intuitive Machines", "discovered": 100, "valid": 100, "new": 0, "seconds": 2.354, "status": "truncated"}
-{"ts": 1795179627.021042, "source": "eightfold:Arcadis", "discovered": 85, "valid": 85, "new": 0, "seconds": 13.143, "status": "ok"}
-{"ts": 1795179627.021042, "source": "wfn:Patriot Group International", "discovered": 57, "valid": 57, "new": 0, "seconds": 0.985, "status": "ok"}
 {"ts": 1795179627.021042, "source": "wfn:North Wind", "discovered": 54, "valid": 54, "new": 0, "seconds": 1.125, "status": "ok"}
 {"ts": 1795179627.021042, "source": "wfn:Community Care Plan", "discovered": 43, "valid": 43, "new": 0, "seconds": 0.895, "status": "ok"}
 {"ts": 1795179627.021042, "source": "wfn:Veterinary United", "discovered": 40, "valid": 40, "new": 0, "seconds": 0.981, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1796466159.0821965, "source": "md:zapplyjobs Canada 2027", "discovered": 123, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796466159.0821965, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796466159.0821965, "source": "jobspy (linkedin)", "discovered": 60, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796469825.44687, "source": "ats", "discovered": 0, "valid": 0, "new": 26, "seconds": 0.0, "status": "ok"}
+{"ts": 1796469825.44687, "source": "jobhive", "discovered": 0, "valid": 38091, "new": 11, "seconds": 0.0, "status": "ok"}
+{"ts": 1796469825.44687, "source": "jobhive-closure", "discovered": 153181, "valid": 152665, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796469825.44687, "source": "ats-probe", "discovered": 156409, "valid": 8558, "new": 0, "seconds": 365.622, "status": "ok"}
