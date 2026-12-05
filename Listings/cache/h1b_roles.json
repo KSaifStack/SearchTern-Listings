@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-05T01:37:04Z",
+ "built_at": "2026-12-05T21:12:00Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -33409,6 +33409,22 @@
      "count": 1,
      "median_salary": 74940,
      "title": "MEDICAL LABORATORY SCIENTIST"
+    }
+   ]
+  },
+  "marmon": {
+   "fetched_at": "2026-12-05T21:11:59Z",
+   "label": "Marmon",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 98966,
+     "title": "ACS DESIGN ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 117083,
+     "title": "MECHANICAL DESIGN ENGINEER"
     }
    ]
   },

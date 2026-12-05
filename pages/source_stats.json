@@ -1,68 +1,78 @@
 {
   "sources": [
     {
+      "source": "jobhive",
+      "discovered": 0,
+      "valid": 38443,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "note": "60d README window / 90d listings window, age is its only liveness signal",
+      "new": 1043,
+      "new_per_second": null
+    },
+    {
+      "source": "md",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 24,
+      "new_per_second": null
+    },
+    {
       "source": "ats",
       "discovered": 0,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 26,
-      "new_per_second": null
-    },
-    {
-      "source": "jobhive",
-      "discovered": 0,
-      "valid": 38091,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 11,
+      "new": 10,
       "new_per_second": null
     },
     {
       "source": "jobhive-closure",
-      "discovered": 153181,
-      "valid": 152665,
+      "discovered": 148143,
+      "valid": 147760,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "dropped": 516,
-      "boards_voted": 575,
-      "live_ids": 74719,
+      "dropped": 383,
+      "boards_voted": 490,
+      "live_ids": 18028,
       "new": 0,
       "new_per_second": null
     },
     {
       "source": "ats-probe",
-      "discovered": 156409,
-      "valid": 8558,
-      "seconds": 365.622,
+      "discovered": 31242,
+      "valid": 3412,
+      "seconds": 712.056,
       "calls": 1,
       "status": "ok",
       "boards_ok": 1042,
       "boards_tried": 1200,
-      "boards_skipped": 2887,
-      "truncated_boards": 26,
-      "note": "4087 boards in registry; 2057 postings beyond caps",
+      "boards_skipped": 2893,
+      "truncated_boards": 175,
+      "note": "4093 boards in registry; 3849 postings beyond caps",
       "new": 0,
       "new_per_second": 0.0
     }
   ],
   "totals": {
-    "sources": 4,
-    "discovered": 309590,
-    "valid": 199314,
-    "new": 37,
-    "seconds": 365.622,
+    "sources": 5,
+    "discovered": 179385,
+    "valid": 189615,
+    "new": 1077,
+    "seconds": 712.056,
     "failed": 0,
-    "closed": 305,
-    "dead_links": 36
+    "closed": 1458,
+    "dead_links": 3
   },
   "notes": [],
-  "generated_at": "2026-12-05T11:23:45Z",
-  "elapsed_seconds": 503.3,
+  "generated_at": "2026-12-05T21:12:37Z",
+  "elapsed_seconds": 871.6,
   "run": {
     "tier": "heavy",
     "workers": 12,
@@ -70,11 +80,11 @@
       "heavy"
     ],
     "published": {
-      "listings": 31981,
-      "searchtern": 98940
+      "listings": 31581,
+      "searchtern": 97995
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261205T112517Z-e7419e661a90",
+    "generation": "20261205T211420Z-27dee4ffafb8",
     "publication_status": "published"
   }
 }

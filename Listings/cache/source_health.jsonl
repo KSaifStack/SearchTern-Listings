@@ -1,8 +1,3 @@
-{"ts": 1795179627.021042, "source": "wfn:North Wind", "discovered": 54, "valid": 54, "new": 0, "seconds": 1.125, "status": "ok"}
-{"ts": 1795179627.021042, "source": "wfn:Community Care Plan", "discovered": 43, "valid": 43, "new": 0, "seconds": 0.895, "status": "ok"}
-{"ts": 1795179627.021042, "source": "wfn:Veterinary United", "discovered": 40, "valid": 40, "new": 0, "seconds": 0.981, "status": "ok"}
-{"ts": 1795179627.021042, "source": "wfn:Drt Holdings", "discovered": 40, "valid": 40, "new": 0, "seconds": 1.037, "status": "ok"}
-{"ts": 1795179627.021042, "source": "wfn:The Bernard Group", "discovered": 32, "valid": 32, "new": 0, "seconds": 0.537, "status": "ok"}
 {"ts": 1795179627.021042, "source": "wfn:Pathstone", "discovered": 31, "valid": 31, "new": 0, "seconds": 0.728, "status": "ok"}
 {"ts": 1795179627.021042, "source": "eightfold:Starbucks", "discovered": 29, "valid": 29, "new": 0, "seconds": 5.936, "status": "ok"}
 {"ts": 1795179627.021042, "source": "wfn:Avalon", "discovered": 26, "valid": 26, "new": 0, "seconds": 0.557, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1796469825.44687, "source": "jobhive", "discovered": 0, "valid": 38091, "new": 11, "seconds": 0.0, "status": "ok"}
 {"ts": 1796469825.44687, "source": "jobhive-closure", "discovered": 153181, "valid": 152665, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796469825.44687, "source": "ats-probe", "discovered": 156409, "valid": 8558, "new": 0, "seconds": 365.622, "status": "ok"}
+{"ts": 1796505157.3478303, "source": "jobhive", "discovered": 0, "valid": 38443, "new": 1043, "seconds": 0.0, "status": "ok"}
+{"ts": 1796505157.3478303, "source": "md", "discovered": 0, "valid": 0, "new": 24, "seconds": 0.0, "status": "ok"}
+{"ts": 1796505157.3478303, "source": "ats", "discovered": 0, "valid": 0, "new": 10, "seconds": 0.0, "status": "ok"}
+{"ts": 1796505157.3478303, "source": "jobhive-closure", "discovered": 148143, "valid": 147760, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796505157.3478303, "source": "ats-probe", "discovered": 31242, "valid": 3412, "new": 0, "seconds": 712.056, "status": "ok"}
