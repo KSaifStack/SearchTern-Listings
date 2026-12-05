@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-04T07:02:35Z",
+ "built_at": "2026-12-05T01:37:04Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -24813,6 +24813,112 @@
     }
    ]
   },
+  "granite": {
+   "fetched_at": "2026-12-05T01:37:01Z",
+   "label": "Granite",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 63739,
+     "title": "ELEMENTARY DUAL LANGUAGE IMMERSION TEACHER CHINESE"
+    },
+    {
+     "count": 2,
+     "median_salary": 82500,
+     "title": "ENGINEER II"
+    },
+    {
+     "count": 2,
+     "median_salary": 110000,
+     "title": "PORTFOLIO MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 122000,
+     "title": "CONSTRUCTION QUALITY MANAGER I"
+    },
+    {
+     "count": 1,
+     "median_salary": 71600,
+     "title": "DATA ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 96786,
+     "title": "DUAL IMMERSION TEACHER"
+    },
+    {
+     "count": 1,
+     "median_salary": 70000,
+     "title": "ENGINEER I"
+    },
+    {
+     "count": 1,
+     "median_salary": 130000,
+     "title": "ENGINEER IV"
+    },
+    {
+     "count": 1,
+     "median_salary": 180000,
+     "title": "ENTERPRISE CLOUD ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 130000,
+     "title": "ESTIMATOR III"
+    },
+    {
+     "count": 1,
+     "median_salary": 92133,
+     "title": "JUNIOR HIGH DUAL LANGUAGE IMMERSION TEACHER CHINESE"
+    },
+    {
+     "count": 1,
+     "median_salary": 86216,
+     "title": "JUNIOR HIGH DUAL LANGUAGE IMMERSION TEACHER SPANISH"
+    },
+    {
+     "count": 1,
+     "median_salary": 140000,
+     "title": "NETWORK SECURITY ENGINEER IV"
+    },
+    {
+     "count": 1,
+     "median_salary": 80765,
+     "title": "PROJECT CONTROLS SPECIALIST III"
+    },
+    {
+     "count": 1,
+     "median_salary": 160000,
+     "title": "PROJECT CONTROLS SPECIALIST IV"
+    },
+    {
+     "count": 1,
+     "median_salary": 81000,
+     "title": "QUALITY CONTROL ENGINEER I"
+    },
+    {
+     "count": 1,
+     "median_salary": 118208,
+     "title": "QUALITY CONTROL MANAGER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 136800,
+     "title": "SALESFORCE DEVOPS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 79026,
+     "title": "SECONDARY DUAL IMMERSION TEACHER SPANISH"
+    },
+    {
+     "count": 1,
+     "median_salary": 152144,
+     "title": "SENIOR SALESFORCE DEVELOPER"
+    }
+   ]
+  },
   "graphcore": {
    "fetched_at": "2026-10-25T09:18:16Z",
    "label": "Graphcore",
@@ -37842,6 +37948,11 @@
     }
    ]
   },
+  "ngc": {
+   "fetched_at": "2026-12-05T01:37:02Z",
+   "label": "Ngc",
+   "titles": []
+  },
   "niagara bottling": {
    "fetched_at": "2026-11-15T17:16:50Z",
    "label": "Niagara Bottling",
@@ -44297,6 +44408,37 @@
    "fetched_at": "2026-10-25T19:01:45Z",
    "label": "rocketlab",
    "titles": []
+  },
+  "rockland trust": {
+   "fetched_at": "2026-12-05T01:37:02Z",
+   "label": "Rockland Trust",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 100936,
+     "title": "DATA ANALYST II"
+    },
+    {
+     "count": 1,
+     "median_salary": 80000,
+     "title": "MODEL RISK VALIDATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "QUANTITATIVE RISK ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 109725,
+     "title": "SALESFORCE DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "SENIOR DATA ENGINEER"
+    }
+   ]
   },
   "rockland trust career site": {
    "fetched_at": "2026-11-08T00:16:02Z",
@@ -53227,6 +53369,112 @@
      "count": 1,
      "median_salary": 540000,
      "title": "PHYSICIAN - GENERAL SURGERY"
+    }
+   ]
+  },
+  "trinity property consultants": {
+   "fetched_at": "2026-12-05T01:37:03Z",
+   "label": "Trinity Property Consultants",
+   "titles": [
+    {
+     "count": 8,
+     "median_salary": 67740,
+     "title": "MEDICAL LABORATORY SCIENTIST"
+    },
+    {
+     "count": 7,
+     "median_salary": 82264,
+     "title": "ASSOCIATE ENVIRONMENTAL CONSULTANT"
+    },
+    {
+     "count": 7,
+     "median_salary": 129000,
+     "title": "SENIOR CONSULTANT"
+    },
+    {
+     "count": 6,
+     "median_salary": 97450,
+     "title": "CONSULTING SAFETY OFFICER II"
+    },
+    {
+     "count": 6,
+     "median_salary": 113978,
+     "title": "SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 5,
+     "median_salary": 95000,
+     "title": "ENVIRONMENTAL CONSULTANT"
+    },
+    {
+     "count": 5,
+     "median_salary": 240000,
+     "title": "HOSPITALIST"
+    },
+    {
+     "count": 4,
+     "median_salary": 160000,
+     "title": "ENGAGEMENT MANAGER"
+    },
+    {
+     "count": 4,
+     "median_salary": 240000,
+     "title": "HOSPITALIST PHYSICIAN"
+    },
+    {
+     "count": 4,
+     "median_salary": 125000,
+     "title": "SENIOR VALIDATION ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 133000,
+     "title": "ASSISTANT PROFESSOR OF MARKETING"
+    },
+    {
+     "count": 3,
+     "median_salary": 80000,
+     "title": "ASSISTANT PROFESSOR, COMPUTER SCIENCE"
+    },
+    {
+     "count": 3,
+     "median_salary": 93516,
+     "title": "ASSOCIATE CONSULTANT, STRATEGIC ADVISORY"
+    },
+    {
+     "count": 3,
+     "median_salary": 70920,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 137112,
+     "title": "DATABASE ARCHITECT"
+    },
+    {
+     "count": 3,
+     "median_salary": 150000,
+     "title": "MANAGER, COMMERCIAL ANALYTICS"
+    },
+    {
+     "count": 3,
+     "median_salary": 64040,
+     "title": "MEDICAL TECHNOLOGIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 121460,
+     "title": "PHARMACIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 95000,
+     "title": "PSM CONSULTANT, RELIEF SYSTEMS"
+    },
+    {
+     "count": 3,
+     "median_salary": 114000,
+     "title": "SENIOR SYSTEMS ANALYST"
     }
    ]
   },
