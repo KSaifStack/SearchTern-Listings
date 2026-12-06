@@ -1,7 +1,3 @@
-{"ts": 1795195634.9635959, "source": "md:speedyapply AI New Grad USA", "discovered": 582, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795195634.9635959, "source": "md:speedyapply AI New Grad Intl", "discovered": 565, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795195634.9635959, "source": "md:zshah101 Automated List", "discovered": 558, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795195634.9635959, "source": "md:zapplyjobs New Grad SWE 2027", "discovered": 496, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795195634.9635959, "source": "md:zapplyjobs New Grad Data Science 2027", "discovered": 357, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795195634.9635959, "source": "breadth:Arbeitnow", "discovered": 300, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795195634.9635959, "source": "md:ApplyGuy New Grad", "discovered": 270, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1796551366.0937493, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796551366.0937493, "source": "md:zapplyjobs Canada 2027", "discovered": 48, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796551366.0937493, "source": "jobspy (linkedin)", "discovered": 20, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796567233.0708196, "source": "ats", "discovered": 0, "valid": 0, "new": 1, "seconds": 0.0, "status": "ok"}
+{"ts": 1796567233.0708196, "source": "jobhive-closure", "discovered": 147296, "valid": 146986, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796567233.0708196, "source": "jobhive", "discovered": 0, "valid": 38007, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796567233.0708196, "source": "ats-probe", "discovered": 28508, "valid": 3203, "new": 0, "seconds": 719.307, "status": "ok"}
