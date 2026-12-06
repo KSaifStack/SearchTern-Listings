@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-05T21:12:00Z",
+ "built_at": "2026-12-06T18:37:39Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -47553,6 +47553,32 @@
    "fetched_at": "2026-11-05T17:49:11Z",
    "label": "Sherwin-Williams",
    "titles": []
+  },
+  "shield": {
+   "fetched_at": "2026-12-06T18:37:39Z",
+   "label": "Shield",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 170000,
+     "title": "ASSOCIATE VETERINARIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 87714,
+     "title": "INDUSTRIAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 131156,
+     "title": "SENIOR ENGINEER, INTEGRATION AND SOFTWARE"
+    },
+    {
+     "count": 1,
+     "median_salary": 177154,
+     "title": "STAFF SOFTWARE ENGINEER -AUTONOMY TASK PLANNING GROUP"
+    }
+   ]
   },
   "shield ai": {
    "fetched_at": "2026-10-25T20:25:06Z",
