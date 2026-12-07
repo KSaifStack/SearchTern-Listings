@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-07T16:34:39Z",
+ "built_at": "2026-12-07T23:42:33Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -41732,6 +41732,112 @@
      "count": 1,
      "median_salary": 140000,
      "title": "TECHNICAL LEAD, LEASING DOC GEN &AMP; ADMIN"
+    }
+   ]
+  },
+  "proofpoint": {
+   "fetched_at": "2026-12-07T23:42:32Z",
+   "label": "Proofpoint",
+   "titles": [
+    {
+     "count": 6,
+     "median_salary": 137328,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 172744,
+     "title": "SR. SOFTWARE ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 142937,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 198584,
+     "title": "STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 117291,
+     "title": "BUSINESS ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 282880,
+     "title": "DIRECTOR, ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 177736,
+     "title": "MANAGER, ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 177154,
+     "title": "PRINCIPAL ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 120910,
+     "title": "PROFESSIONAL SERVICES CONSULTANT"
+    },
+    {
+     "count": 1,
+     "median_salary": 132101,
+     "title": "SENIOR ANALYST, BUSINESS ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 207038,
+     "title": "SENIOR SOFTWARE DEVELOPMENT ENGINEER IN TEST"
+    },
+    {
+     "count": 1,
+     "median_salary": 155709,
+     "title": "SENIOR UI ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 161637,
+     "title": "SERVICE RELIABILITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 128877,
+     "title": "SOFTWARE ENGINEER - SALESFORCE"
+    },
+    {
+     "count": 1,
+     "median_salary": 187741,
+     "title": "SOFTWARE PERFORMANCE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 138112,
+     "title": "SR. DATA ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 169950,
+     "title": "SR. ENGINEERING PROGRAM MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 205370,
+     "title": "SR. MANAGER, BUSINESS SYSTEMS AND APPLICATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 205026,
+     "title": "SR. MANAGER, ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 203025,
+     "title": "SR. SERVICE RELIABILITY ENGINEER"
     }
    ]
   },
