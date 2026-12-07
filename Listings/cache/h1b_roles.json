@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-06T18:37:39Z",
+ "built_at": "2026-12-07T10:26:52Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -15715,6 +15715,112 @@
    "fetched_at": "2026-11-01T10:55:45Z",
    "label": "Cr\u00e9dit Agricole CIB",
    "titles": []
+  },
+  "crane": {
+   "fetched_at": "2026-12-07T10:26:51Z",
+   "label": "Crane Co.",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 93571,
+     "title": "BUSINESS INTELLIGENCE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 90000,
+     "title": "DEVOPS ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 182083,
+     "title": "DIRECTOR OF PROCUREMENT"
+    },
+    {
+     "count": 2,
+     "median_salary": 51010,
+     "title": "MEDICAL TECHNOLOGIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 52216,
+     "title": "SR. GLOBAL TENDER PRICING SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 85427,
+     "title": "APPLICATION SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 280000,
+     "title": "CHIEF FINANCIAL OFFICER"
+    },
+    {
+     "count": 1,
+     "median_salary": 173000,
+     "title": "DIRECTOR REGIONAL PROJECTS"
+    },
+    {
+     "count": 1,
+     "median_salary": 240000,
+     "title": "DIRECTOR, BUSINESS DEVELOPMENT, MARKETING AND STRATEGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 108769,
+     "title": "GLOBAL BUSINESS ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 132000,
+     "title": "INTEGRATED MARKETING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 141136,
+     "title": "IT PROJECT MANAGER - BUSINESS SOLUTIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 120120,
+     "title": "MANUFACTURING ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 128000,
+     "title": "MANUFACTURING ENGINEERING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 130000,
+     "title": "MARKET ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 123000,
+     "title": "QUALITY MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 130000,
+     "title": "SENIOR INTEGRATION DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 75000,
+     "title": "SENIOR PROGRAMMER SYSTEMS ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 105000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 150000,
+     "title": "SYSTEMS ENGINEER IV"
+    }
+   ]
   },
   "crb": {
    "fetched_at": "2026-10-25T04:07:12Z",
