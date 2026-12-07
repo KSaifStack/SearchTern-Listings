@@ -1,7 +1,3 @@
-{"ts": 1795211728.825654, "source": "icims:Dewberry", "discovered": 20, "valid": 20, "new": 0, "seconds": 13.599, "status": "ok"}
-{"ts": 1795211728.825654, "source": "icims:Sargent & Lundy", "discovered": 20, "valid": 20, "new": 0, "seconds": 13.981, "status": "ok"}
-{"ts": 1795211728.825654, "source": "wfn:Drt Holdings", "discovered": 20, "valid": 20, "new": 0, "seconds": 0.558, "status": "ok"}
-{"ts": 1795211728.825654, "source": "wfn:Steinberg Diagnostic Medical Imaging", "discovered": 15, "valid": 15, "new": 0, "seconds": 0.138, "status": "ok"}
 {"ts": 1795211728.825654, "source": "wfn:Arcadia", "discovered": 12, "valid": 12, "new": 0, "seconds": 0.105, "status": "ok"}
 {"ts": 1795211728.825654, "source": "bamboohr:Lunar Outpost", "discovered": 10, "valid": 10, "new": 0, "seconds": 7.372, "status": "ok"}
 {"ts": 1795211728.825654, "source": "wfn:Meazure Learning", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.1, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1796605470.7174757, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796605470.7174757, "source": "md:zapplyjobs Canada 2027", "discovered": 71, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796605470.7174757, "source": "jobspy (linkedin)", "discovered": 20, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796617449.6201813, "source": "ats", "discovered": 0, "valid": 0, "new": 1, "seconds": 0.0, "status": "ok"}
+{"ts": 1796617449.6201813, "source": "jobhive-closure", "discovered": 147491, "valid": 147198, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796617449.6201813, "source": "jobhive", "discovered": 0, "valid": 37914, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796617449.6201813, "source": "ats-probe", "discovered": 29525, "valid": 3226, "new": 0, "seconds": 523.312, "status": "ok"}
