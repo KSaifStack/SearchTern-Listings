@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-07T23:42:33Z",
+ "built_at": "2026-12-08T05:56:29Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -46150,6 +46150,47 @@
   "sambanova": {
    "fetched_at": "2026-11-26T21:11:54Z",
    "label": "SambaNova",
+   "titles": [
+    {
+     "count": 7,
+     "median_salary": 224682,
+     "title": "SENIOR PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 201323,
+     "title": "PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 171372,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 159650,
+     "title": "HARDWARE ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 160000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 154672,
+     "title": "SENIOR HARDWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 254100,
+     "title": "ARCHITECT"
+    }
+   ]
+  },
+  "sambanova systems": {
+   "fetched_at": "2026-12-08T05:56:29Z",
+   "label": "SambaNova Systems",
    "titles": [
     {
      "count": 7,

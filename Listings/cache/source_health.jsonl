@@ -1,8 +1,3 @@
-{"ts": 1795226058.9308732, "source": "icims:Dewberry", "discovered": 20, "valid": 20, "new": 0, "seconds": 12.848, "status": "ok"}
-{"ts": 1795226058.9308732, "source": "icims:Sargent & Lundy", "discovered": 20, "valid": 20, "new": 0, "seconds": 13.762, "status": "ok"}
-{"ts": 1795226058.9308732, "source": "wfn:Drt Holdings", "discovered": 20, "valid": 20, "new": 0, "seconds": 0.555, "status": "ok"}
-{"ts": 1795226058.9308732, "source": "wfn:Steinberg Diagnostic Medical Imaging", "discovered": 14, "valid": 14, "new": 0, "seconds": 0.145, "status": "ok"}
-{"ts": 1795226058.9308732, "source": "wfn:Arcadia", "discovered": 12, "valid": 12, "new": 0, "seconds": 0.105, "status": "ok"}
 {"ts": 1795226058.9308732, "source": "bamboohr:Lunar Outpost", "discovered": 10, "valid": 10, "new": 0, "seconds": 7.347, "status": "ok"}
 {"ts": 1795226058.9308732, "source": "wfn:Meazure Learning", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.104, "status": "ok"}
 {"ts": 1795226058.9308732, "source": "wfn:Curious Plot", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.102, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1796686982.122763, "source": "jobspy (linkedin)", "discovered": 94, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796686982.122763, "source": "jobspy (indeed)", "discovered": 86, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796686982.122763, "source": "md:zapplyjobs Canada 2027", "discovered": 81, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796709419.2729278, "source": "ats", "discovered": 0, "valid": 0, "new": 57, "seconds": 0.0, "status": "ok"}
+{"ts": 1796709419.2729278, "source": "md", "discovered": 0, "valid": 0, "new": 8, "seconds": 0.0, "status": "ok"}
+{"ts": 1796709419.2729278, "source": "jobhive-closure", "discovered": 153279, "valid": 152609, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796709419.2729278, "source": "jobhive", "discovered": 0, "valid": 37405, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796709419.2729278, "source": "ats-probe", "discovered": 158241, "valid": 9292, "new": 0, "seconds": 589.234, "status": "ok"}
