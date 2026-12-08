@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-08T19:22:12Z",
+ "built_at": "2026-12-08T21:56:57Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -38,12 +38,12 @@
    "titles": []
   },
   "abb": {
-   "fetched_at": "2026-10-24T20:11:01Z",
+   "fetched_at": "2026-12-08T21:56:50Z",
    "label": "ABB",
    "titles": []
   },
   "abbvie": {
-   "fetched_at": "2026-10-24T20:11:02Z",
+   "fetched_at": "2026-12-08T21:56:51Z",
    "label": "AbbVie",
    "titles": [
     {
@@ -260,7 +260,7 @@
    ]
   },
   "accorhotel": {
-   "fetched_at": "2026-10-24T20:11:03Z",
+   "fetched_at": "2026-12-08T21:56:52Z",
    "label": "AccorHotel",
    "titles": []
   },
@@ -569,108 +569,108 @@
    "titles": []
   },
   "adobe": {
-   "fetched_at": "2026-10-24T20:11:06Z",
+   "fetched_at": "2026-12-08T21:56:52Z",
    "label": "Adobe",
    "titles": [
     {
-     "count": 500,
-     "median_salary": 178000,
+     "count": 445,
+     "median_salary": 185000,
      "title": "SOFTWARE DEVELOPMENT ENGINEER"
     },
     {
-     "count": 108,
-     "median_salary": 194000,
+     "count": 146,
+     "median_salary": 190548,
      "title": "MACHINE LEARNING ENGINEER"
     },
     {
-     "count": 81,
-     "median_salary": 184000,
+     "count": 58,
+     "median_salary": 167795,
      "title": "PRODUCT MANAGER"
     },
     {
-     "count": 68,
-     "median_salary": 200852,
+     "count": 47,
+     "median_salary": 195000,
      "title": "RESEARCH SCIENTIST ENGINEER"
     },
     {
-     "count": 48,
-     "median_salary": 165500,
+     "count": 38,
+     "median_salary": 180000,
      "title": "DATA SCIENCE ENGINEER"
     },
     {
-     "count": 31,
-     "median_salary": 241000,
+     "count": 27,
+     "median_salary": 239200,
      "title": "MGR, SOFTWARE DEVELOPMENT"
     },
     {
-     "count": 28,
-     "median_salary": 155000,
-     "title": "BUSINESS INTELLIGENCE ANALYST"
-    },
-    {
-     "count": 28,
-     "median_salary": 126500,
-     "title": "TECHNICAL SUPPORT ENGINEER"
-    },
-    {
-     "count": 25,
-     "median_salary": 165000,
-     "title": "PROFESSIONAL SERVICES CONSULTANT"
-    },
-    {
-     "count": 25,
-     "median_salary": 168480,
+     "count": 24,
+     "median_salary": 166740,
      "title": "USER EXPERIENCE DESIGNER"
     },
     {
-     "count": 18,
-     "median_salary": 179750,
+     "count": 15,
+     "median_salary": 185000,
      "title": "ENGINEERING PROGRAM MANAGER"
     },
     {
      "count": 15,
-     "median_salary": 180000,
+     "median_salary": 157427,
      "title": "PRODUCT MARKETING SPECIALIST MGR"
     },
     {
-     "count": 15,
+     "count": 14,
+     "median_salary": 156000,
+     "title": "ADVANCED ANALYTICS &AMP; REPORTING ANALYST"
+    },
+    {
+     "count": 14,
+     "median_salary": 114404,
+     "title": "TECHNICAL SUPPORT ENGINEER"
+    },
+    {
+     "count": 12,
+     "median_salary": 163000,
+     "title": "PROFESSIONAL SERVICES CONSULTANT"
+    },
+    {
+     "count": 11,
+     "median_salary": 177000,
+     "title": "SOFTWARE QUALITY ENGINEER"
+    },
+    {
+     "count": 11,
+     "median_salary": 140000,
+     "title": "TECHNICAL ACCOUNT MANAGER"
+    },
+    {
+     "count": 10,
+     "median_salary": 180961,
+     "title": "PRODUCT SECURITY ENGINEER"
+    },
+    {
+     "count": 10,
+     "median_salary": 187735,
+     "title": "STRATEGIC BUSINESS DEVELOPER"
+    },
+    {
+     "count": 9,
+     "median_salary": 145769,
+     "title": "SALES OPERATIONS ANALYST"
+    },
+    {
+     "count": 9,
      "median_salary": 152250,
      "title": "SOFTWARE ENGINEER"
     },
     {
-     "count": 11,
-     "median_salary": 175000,
-     "title": "MULTI-SOLUTIONS ARCHITECT"
-    },
-    {
-     "count": 10,
-     "median_salary": 188312,
-     "title": "SOLUTIONS CONSULTANT"
-    },
-    {
-     "count": 9,
-     "median_salary": 115000,
-     "title": "TECHNICAL ACCOUNT MANAGER"
-    },
-    {
      "count": 8,
-     "median_salary": 151000,
-     "title": "SALES OPERATIONS ANALYST"
-    },
-    {
-     "count": 8,
-     "median_salary": 167500,
-     "title": "SOFTWARE QUALITY ENGINEER"
+     "median_salary": 147278,
+     "title": "FINANCIAL ANALYST"
     },
     {
      "count": 7,
-     "median_salary": 200000,
-     "title": "MACHINE LEARNING ENGINEER 4"
-    },
-    {
-     "count": 7,
-     "median_salary": 189000,
-     "title": "PRODUCT SECURITY ENGINEER"
+     "median_salary": 130000,
+     "title": "INFORMATION SECURITY GRC ANALYST"
     }
    ]
   },
@@ -939,8 +939,8 @@
    ]
   },
   "aerotek": {
-   "fetched_at": "2026-10-24T20:11:08Z",
-   "label": "aerotek",
+   "fetched_at": "2026-12-08T21:56:53Z",
+   "label": "Aerotek",
    "titles": []
   },
   "aerovironment": {
@@ -949,7 +949,7 @@
    "titles": []
   },
   "affirm": {
-   "fetched_at": "2026-10-24T20:11:09Z",
+   "fetched_at": "2026-12-08T21:56:54Z",
    "label": "Affirm",
    "titles": [
     {
@@ -2007,7 +2007,7 @@
    "titles": []
   },
   "amazon": {
-   "fetched_at": "2026-10-24T20:11:14Z",
+   "fetched_at": "2026-12-08T21:56:55Z",
    "label": "Amazon",
    "titles": [
     {
@@ -2708,7 +2708,7 @@
    ]
   },
   "american express": {
-   "fetched_at": "2026-10-24T20:11:16Z",
+   "fetched_at": "2026-12-08T21:56:55Z",
    "label": "American Express",
    "titles": [
     {
@@ -3214,7 +3214,7 @@
    ]
   },
   "amgen": {
-   "fetched_at": "2026-10-24T20:11:17Z",
+   "fetched_at": "2026-12-08T21:56:56Z",
    "label": "Amgen",
    "titles": [
     {
