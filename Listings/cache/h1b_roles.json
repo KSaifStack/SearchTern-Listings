@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-08T05:56:29Z",
+ "built_at": "2026-12-08T19:22:12Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -37910,6 +37910,11 @@
    "label": "nbcuniversal3",
    "titles": []
   },
+  "nc": {
+   "fetched_at": "2026-12-08T19:22:10Z",
+   "label": "Nc",
+   "titles": []
+  },
   "ncs": {
    "fetched_at": "2026-11-22T00:50:47Z",
    "label": "NCS",
@@ -39545,6 +39550,11 @@
   "onsemi": {
    "fetched_at": "2026-10-26T23:46:15Z",
    "label": "onsemi",
+   "titles": []
+  },
+  "oosmanagementcorp": {
+   "fetched_at": "2026-12-08T19:22:11Z",
+   "label": "oosmanagementcorp",
    "titles": []
   },
   "openings at salesdraft recruiting": {

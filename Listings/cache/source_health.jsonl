@@ -1,8 +1,3 @@
-{"ts": 1795226058.9308732, "source": "md:sndsh404 Summer 2027", "discovered": 124, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795226058.9308732, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795226058.9308732, "source": "breadth:RemoteOK", "discovered": 98, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795226058.9308732, "source": "jobspy (linkedin)", "discovered": 98, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795226058.9308732, "source": "breadth:Jobicy", "discovered": 50, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795226058.9308732, "source": "breadth:HN who-is-hiring", "discovered": 36, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795226058.9308732, "source": "breadth:Working Nomads", "discovered": 35, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795226058.9308732, "source": "breadth:WeWorkRemotely", "discovered": 25, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1796724496.9545906, "source": "md:zapplyjobs Canada 2027", "discovered": 84, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796724496.9545906, "source": "jobspy (indeed)", "discovered": 83, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796724496.9545906, "source": "jobspy (linkedin)", "discovered": 50, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796757768.9183383, "source": "jobhive", "discovered": 0, "valid": 37981, "new": 874, "seconds": 0.0, "status": "ok"}
+{"ts": 1796757768.9183383, "source": "ats", "discovered": 0, "valid": 0, "new": 95, "seconds": 0.0, "status": "ok"}
+{"ts": 1796757768.9183383, "source": "md", "discovered": 0, "valid": 0, "new": 23, "seconds": 0.0, "status": "ok"}
+{"ts": 1796757768.9183383, "source": "jobhive-closure", "discovered": 153966, "valid": 153402, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796757768.9183383, "source": "ats-probe", "discovered": 163795, "valid": 9357, "new": 0, "seconds": 505.125, "status": "ok"}
