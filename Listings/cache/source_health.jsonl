@@ -1,8 +1,3 @@
-{"ts": 1795248418.8602421, "source": "md:zapplyjobs Canada 2027", "discovered": 128, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795248418.8602421, "source": "md:sndsh404 Summer 2027", "discovered": 124, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795248418.8602421, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795248418.8602421, "source": "jobspy (linkedin)", "discovered": 80, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795265227.3853018, "source": "freehire", "discovered": 8809, "valid": 5800, "new": 225, "seconds": 0.0, "status": "ok"}
 {"ts": 1795265227.3853018, "source": "ecr", "discovered": 10193, "valid": 5668, "new": 8, "seconds": 0.0, "status": "ok"}
 {"ts": 1795265227.3853018, "source": "breadth", "discovered": 0, "valid": 0, "new": 4, "seconds": 0.0, "status": "ok"}
 {"ts": 1795265227.3853018, "source": "jobhive", "discovered": 0, "valid": 23876, "new": 2, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1796798042.897332, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796798042.897332, "source": "md:zapplyjobs Canada 2027", "discovered": 82, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1796798042.897332, "source": "jobspy (linkedin)", "discovered": 20, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796853621.7123492, "source": "jobhive", "discovered": 0, "valid": 38318, "new": 1039, "seconds": 0.0, "status": "ok"}
+{"ts": 1796853621.7123492, "source": "ats", "discovered": 0, "valid": 0, "new": 77, "seconds": 0.0, "status": "ok"}
+{"ts": 1796853621.7123492, "source": "md", "discovered": 0, "valid": 0, "new": 30, "seconds": 0.0, "status": "ok"}
+{"ts": 1796853621.7123492, "source": "jobhive-closure", "discovered": 154340, "valid": 153663, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1796853621.7123492, "source": "ats-probe", "discovered": 168400, "valid": 9731, "new": 0, "seconds": 356.919, "status": "ok"}

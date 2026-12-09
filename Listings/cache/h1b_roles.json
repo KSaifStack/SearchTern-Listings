@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09T06:33:28Z",
+ "built_at": "2026-12-09T21:59:25Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -3396,7 +3396,7 @@
    ]
   },
   "amplify": {
-   "fetched_at": "2026-10-25T09:13:31Z",
+   "fetched_at": "2026-12-09T21:59:04Z",
    "label": "Amplify",
    "titles": [
     {
@@ -3628,7 +3628,7 @@
    "titles": []
   },
   "anduril": {
-   "fetched_at": "2026-10-24T22:23:12Z",
+   "fetched_at": "2026-12-09T21:59:05Z",
    "label": "Anduril",
    "titles": [
     {
@@ -4211,7 +4211,7 @@
    ]
   },
   "arco a family of construction companies": {
-   "fetched_at": "2026-10-25T16:10:56Z",
+   "fetched_at": "2026-12-09T21:59:07Z",
    "label": "ARCO a Family of Construction Companies",
    "titles": [
     {
@@ -7668,6 +7668,11 @@
     }
    ]
   },
+  "barrywehmiller": {
+   "fetched_at": "2026-12-09T21:59:08Z",
+   "label": "Barrywehmiller",
+   "titles": []
+  },
   "base power": {
    "fetched_at": "2026-10-24T22:23:29Z",
    "label": "base-power",
@@ -9108,7 +9113,7 @@
    "titles": []
   },
   "bose": {
-   "fetched_at": "2026-10-25T16:11:00Z",
+   "fetched_at": "2026-12-09T21:59:08Z",
    "label": "Bose",
    "titles": [
     {
@@ -14649,7 +14654,7 @@
    ]
   },
   "coinbase": {
-   "fetched_at": "2026-10-25T04:07:09Z",
+   "fetched_at": "2026-12-09T21:59:09Z",
    "label": "Coinbase",
    "titles": [
     {
@@ -15398,7 +15403,7 @@
    ]
   },
   "copart": {
-   "fetched_at": "2026-10-25T20:24:53Z",
+   "fetched_at": "2026-12-09T21:59:10Z",
    "label": "Copart",
    "titles": [
     {
@@ -18590,7 +18595,7 @@
    ]
   },
   "ebfr": {
-   "fetched_at": "2026-10-25T05:37:57Z",
+   "fetched_at": "2026-12-09T21:59:11Z",
    "label": "Ebfr",
    "titles": []
   },
@@ -19508,7 +19513,7 @@
    ]
   },
   "emerson electric": {
-   "fetched_at": "2026-10-25T05:38:10Z",
+   "fetched_at": "2026-12-09T21:59:12Z",
    "label": "Emerson Electric",
    "titles": [
     {
@@ -20521,7 +20526,7 @@
    ]
   },
   "ericsson": {
-   "fetched_at": "2026-10-25T08:51:15Z",
+   "fetched_at": "2026-12-09T21:59:13Z",
    "label": "Ericsson",
    "titles": [
     {
@@ -20632,8 +20637,8 @@
    "titles": []
   },
   "eurofins": {
-   "fetched_at": "2026-10-25T08:51:17Z",
-   "label": "eurofins",
+   "fetched_at": "2026-12-09T21:59:14Z",
+   "label": "Eurofins",
    "titles": [
     {
      "count": 5,
@@ -21083,7 +21088,7 @@
    "titles": []
   },
   "fa elxu saasfaprod1 cx 1001": {
-   "fetched_at": "2026-10-25T08:51:20Z",
+   "fetched_at": "2026-12-09T21:59:15Z",
    "label": "Fa Elxu Saasfaprod1 (CX_1001)",
    "titles": []
   },
@@ -21108,7 +21113,7 @@
    "titles": []
   },
   "fa esfc saasfaprod1": {
-   "fetched_at": "2026-10-25T08:51:21Z",
+   "fetched_at": "2026-12-09T21:59:16Z",
    "label": "Fa Esfc Saasfaprod1",
    "titles": []
   },
@@ -21128,7 +21133,7 @@
    "titles": []
   },
   "fa euyk saasfaprod1": {
-   "fetched_at": "2026-10-25T08:51:24Z",
+   "fetched_at": "2026-12-09T21:59:18Z",
    "label": "Fa Euyk Saasfaprod1",
    "titles": []
   },
@@ -22510,7 +22515,7 @@
    ]
   },
   "formlabs": {
-   "fetched_at": "2026-10-25T09:13:40Z",
+   "fetched_at": "2026-12-09T21:59:19Z",
    "label": "Formlabs",
    "titles": [
     {
@@ -22952,7 +22957,7 @@
    "titles": []
   },
   "ge aerospace": {
-   "fetched_at": "2026-10-25T10:28:11Z",
+   "fetched_at": "2026-12-09T21:59:20Z",
    "label": "GE Aerospace",
    "titles": []
   },
@@ -23619,8 +23624,8 @@
    ]
   },
   "general dynamics mission systems": {
-   "fetched_at": "2026-10-25T09:18:08Z",
-   "label": "General Dynamics Mission Systems",
+   "fetched_at": "2026-12-09T21:59:22Z",
+   "label": "General Dynamics Mission Systems, Inc",
    "titles": [
     {
      "count": 112,
@@ -23831,7 +23836,7 @@
    ]
   },
   "general motors": {
-   "fetched_at": "2026-10-25T09:18:09Z",
+   "fetched_at": "2026-12-09T21:59:23Z",
    "label": "General Motors",
    "titles": [
     {
@@ -24474,7 +24479,7 @@
    "titles": []
   },
   "globalfoundries": {
-   "fetched_at": "2026-10-25T09:18:12Z",
+   "fetched_at": "2026-12-09T21:59:24Z",
    "label": "GlobalFoundries",
    "titles": [
     {
@@ -26250,7 +26255,7 @@
    ]
   },
   "henkel": {
-   "fetched_at": "2026-10-25T10:28:14Z",
+   "fetched_at": "2026-12-09T21:59:24Z",
    "label": "Henkel",
    "titles": [
     {
