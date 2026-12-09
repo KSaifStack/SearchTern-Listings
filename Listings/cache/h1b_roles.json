@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09T21:59:25Z",
+ "built_at": "2026-12-09T22:13:20Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -23078,7 +23078,7 @@
    "titles": []
   },
   "ge vernova": {
-   "fetched_at": "2026-10-25T09:18:06Z",
+   "fetched_at": "2026-12-09T22:13:01Z",
    "label": "GE Vernova",
    "titles": [
     {
@@ -26563,7 +26563,7 @@
    ]
   },
   "hewlett packard enterprise": {
-   "fetched_at": "2026-10-25T10:28:16Z",
+   "fetched_at": "2026-12-09T22:13:02Z",
    "label": "Hewlett Packard Enterprise",
    "titles": [
     {
@@ -26928,7 +26928,7 @@
    ]
   },
   "hitachi": {
-   "fetched_at": "2026-10-25T10:28:17Z",
+   "fetched_at": "2026-12-09T22:13:03Z",
    "label": "Hitachi",
    "titles": [
     {
@@ -27034,8 +27034,8 @@
    ]
   },
   "hntb": {
-   "fetched_at": "2026-10-25T18:06:10Z",
-   "label": "HNTB",
+   "fetched_at": "2026-12-09T22:13:04Z",
+   "label": "Hntb",
    "titles": [
     {
      "count": 9,
@@ -27105,7 +27105,7 @@
    ]
   },
   "home genius exteriors": {
-   "fetched_at": "2026-10-25T10:28:19Z",
+   "fetched_at": "2026-12-09T22:13:05Z",
    "label": "Home Genius Exteriors",
    "titles": [
     {
@@ -27216,7 +27216,7 @@
    "titles": []
   },
   "honeywell": {
-   "fetched_at": "2026-10-25T10:28:22Z",
+   "fetched_at": "2026-12-09T22:13:06Z",
    "label": "Honeywell",
    "titles": [
     {
@@ -27322,7 +27322,7 @@
    ]
   },
   "honeywell aerospace": {
-   "fetched_at": "2026-10-25T10:28:23Z",
+   "fetched_at": "2026-12-09T22:13:07Z",
    "label": "Honeywell Aerospace",
    "titles": [
     {
@@ -27731,7 +27731,7 @@
    "titles": []
   },
   "icf": {
-   "fetched_at": "2026-10-25T10:28:29Z",
+   "fetched_at": "2026-12-09T22:13:08Z",
    "label": "ICF",
    "titles": []
   },
@@ -28791,7 +28791,7 @@
    ]
   },
   "intel": {
-   "fetched_at": "2026-10-25T10:28:31Z",
+   "fetched_at": "2026-12-09T22:13:09Z",
    "label": "Intel",
    "titles": [
     {
@@ -30816,6 +30816,11 @@
     }
    ]
   },
+  "jpmorganchase": {
+   "fetched_at": "2026-12-09T22:13:10Z",
+   "label": "JPMorganChase",
+   "titles": []
+  },
   "juniper networks": {
    "fetched_at": "2026-11-06T12:26:28Z",
    "label": "Juniper Networks",
@@ -31042,7 +31047,7 @@
    ]
   },
   "keysight technologies": {
-   "fetched_at": "2026-10-25T14:02:26Z",
+   "fetched_at": "2026-12-09T22:13:11Z",
    "label": "Keysight Technologies",
    "titles": [
     {
@@ -31231,7 +31236,7 @@
    ]
   },
   "kla": {
-   "fetched_at": "2026-10-25T14:02:29Z",
+   "fetched_at": "2026-12-09T22:13:12Z",
    "label": "KLA",
    "titles": []
   },
@@ -31754,7 +31759,7 @@
    ]
   },
   "langan engineering and environmental services": {
-   "fetched_at": "2026-10-25T18:06:12Z",
+   "fetched_at": "2026-12-09T22:13:12Z",
    "label": "Langan Engineering and Environmental Services",
    "titles": [
     {
@@ -32063,7 +32068,7 @@
    "titles": []
   },
   "leidos": {
-   "fetched_at": "2026-10-25T14:02:34Z",
+   "fetched_at": "2026-12-09T22:13:13Z",
    "label": "Leidos",
    "titles": [
     {
@@ -32920,8 +32925,8 @@
    "titles": []
   },
   "llnl": {
-   "fetched_at": "2026-10-25T14:02:37Z",
-   "label": "llnl",
+   "fetched_at": "2026-12-09T22:13:14Z",
+   "label": "LLNL",
    "titles": []
   },
   "lockheed martin": {
@@ -34146,9 +34151,110 @@
    ]
   },
   "marvell": {
-   "fetched_at": "2026-10-25T14:47:20Z",
+   "fetched_at": "2026-12-09T22:13:15Z",
    "label": "Marvell",
-   "titles": []
+   "titles": [
+    {
+     "count": 10,
+     "median_salary": 135000,
+     "title": "ANALOG IC DESIGN STAFF ENGINEER"
+    },
+    {
+     "count": 10,
+     "median_salary": 194000,
+     "title": "SOFTWARE FIRMWARE ENGINEERING PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 104500,
+     "title": "PHYSICAL DESIGN STAFF ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 205000,
+     "title": "DESIGN VERIFICATION PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 186472,
+     "title": "DESIGN VERIFICATION SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 116800,
+     "title": "DIGITAL IC DESIGN SENIOR ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 179000,
+     "title": "PHYSICAL DESIGN SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 179000,
+     "title": "SENIOR STAFF ENGINEER, DESIGN VERIFICATION"
+    },
+    {
+     "count": 6,
+     "median_salary": 175968,
+     "title": "ANALOG IC DESIGN SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 179000,
+     "title": "HARDWARE &AMP; SILICON VALIDATION PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 179000,
+     "title": "ADVANCED PACKAGING SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 96000,
+     "title": "DESIGN VERIFICATION SENIOR ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 130000,
+     "title": "DESIGN VERIFICATION STAFF ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 118000,
+     "title": "HARDWARE &AMP; SILICON VALIDATION SENIOR ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 145205,
+     "title": "HARDWARE &AMP; SILICON VALIDATION SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 167000,
+     "title": "ANALOG IC DESIGN PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 113000,
+     "title": "DIGITAL IC DESIGN STAFF ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 124000,
+     "title": "HARDWARE &AMP; SILICON VALIDATION STAFF ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 150000,
+     "title": "PHYSICAL DESIGN PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 208781,
+     "title": "PRINCIPAL ENGINEER, DESIGN VERIFICATION"
+    }
+   ]
   },
   "marvell technology": {
    "fetched_at": "2026-11-12T08:07:13Z",
@@ -34262,7 +34368,7 @@
    "titles": []
   },
   "mas": {
-   "fetched_at": "2026-10-25T14:47:21Z",
+   "fetched_at": "2026-12-09T22:13:16Z",
    "label": "MAS Holdings",
    "titles": []
   },
@@ -35596,7 +35702,7 @@
    ]
   },
   "meta": {
-   "fetched_at": "2026-10-25T14:47:24Z",
+   "fetched_at": "2026-12-09T22:13:17Z",
    "label": "Meta",
    "titles": [
     {
@@ -35931,7 +36037,7 @@
    ]
   },
   "micron technology": {
-   "fetched_at": "2026-10-25T14:47:25Z",
+   "fetched_at": "2026-12-09T22:13:18Z",
    "label": "Micron Technology",
    "titles": [
     {
@@ -36037,7 +36143,7 @@
    ]
   },
   "microsoft": {
-   "fetched_at": "2026-10-25T14:47:27Z",
+   "fetched_at": "2026-12-09T22:13:20Z",
    "label": "Microsoft",
    "titles": [
     {
