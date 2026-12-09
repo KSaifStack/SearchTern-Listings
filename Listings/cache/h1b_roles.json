@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-08T21:56:57Z",
+ "built_at": "2026-12-09T05:43:21Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -297,6 +297,82 @@
      "count": 1,
      "median_salary": 80000,
      "title": "PROGRAM SUPERVISOR"
+    }
+   ]
+  },
+  "aci worldwide": {
+   "fetched_at": "2026-12-09T05:43:06Z",
+   "label": "ACI Worldwide",
+   "titles": [
+    {
+     "count": 4,
+     "median_salary": 151782,
+     "title": "PRINCIPAL SOFTWARE ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 128992,
+     "title": "SR. SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 166112,
+     "title": "ARCHITECT"
+    },
+    {
+     "count": 2,
+     "median_salary": 116090,
+     "title": "SR. APPLICATION ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 111300,
+     "title": "SR. QUALITY ASSURANCE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 176228,
+     "title": "MANAGER SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 157000,
+     "title": "PRINCIPAL PRODUCT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 131056,
+     "title": "PRINCIPAL SYSTEMS ADMINISTRATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 146300,
+     "title": "PRINCIPAL SYSTEMS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 150276,
+     "title": "PRINCIPAL TECHNICAL CONSULTANT"
+    },
+    {
+     "count": 1,
+     "median_salary": 99840,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 131915,
+     "title": "SR. DATABASE ADMINISTRATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 176400,
+     "title": "SR. MANAGER SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 130743,
+     "title": "SR. TECHNICAL CONSULTANT"
     }
    ]
   },
@@ -2296,7 +2372,7 @@
    "titles": []
   },
   "amentum": {
-   "fetched_at": "2026-10-24T22:23:09Z",
+   "fetched_at": "2026-12-09T05:43:07Z",
    "label": "Amentum",
    "titles": [
     {
@@ -3563,7 +3639,7 @@
    ]
   },
   "anduril industries": {
-   "fetched_at": "2026-10-25T00:48:27Z",
+   "fetched_at": "2026-12-09T05:43:08Z",
    "label": "Anduril Industries",
    "titles": [
     {
@@ -3635,7 +3711,7 @@
    "titles": []
   },
   "apple": {
-   "fetched_at": "2026-10-24T22:23:18Z",
+   "fetched_at": "2026-12-09T05:43:09Z",
    "label": "Apple",
    "titles": [
     {
@@ -3741,7 +3817,7 @@
    ]
   },
   "applied materials": {
-   "fetched_at": "2026-10-24T22:23:19Z",
+   "fetched_at": "2026-12-09T05:43:10Z",
    "label": "Applied Materials",
    "titles": [
     {
@@ -3847,7 +3923,7 @@
    ]
   },
   "aptiv": {
-   "fetched_at": "2026-10-24T22:23:20Z",
+   "fetched_at": "2026-12-09T05:43:10Z",
    "label": "Aptiv",
    "titles": [
     {
@@ -3953,7 +4029,7 @@
    ]
   },
   "arcadis": {
-   "fetched_at": "2026-10-24T22:23:21Z",
+   "fetched_at": "2026-12-09T05:43:11Z",
    "label": "Arcadis",
    "titles": [
     {
@@ -8560,7 +8636,7 @@
    "titles": []
   },
   "boeing": {
-   "fetched_at": "2026-10-25T00:48:31Z",
+   "fetched_at": "2026-12-09T05:43:12Z",
    "label": "Boeing",
    "titles": [
     {
@@ -8966,8 +9042,8 @@
    ]
   },
   "bosch": {
-   "fetched_at": "2026-10-25T00:48:33Z",
-   "label": "Bosch",
+   "fetched_at": "2026-12-09T05:43:12Z",
+   "label": "Bosch Group",
    "titles": [
     {
      "count": 1,
@@ -9138,7 +9214,7 @@
    ]
   },
   "boston scientific": {
-   "fetched_at": "2026-10-25T00:48:34Z",
+   "fetched_at": "2026-12-09T05:43:13Z",
    "label": "Boston Scientific",
    "titles": [
     {
@@ -10368,7 +10444,7 @@
    "titles": []
   },
   "caci": {
-   "fetched_at": "2026-10-25T00:48:37Z",
+   "fetched_at": "2026-12-09T05:43:14Z",
    "label": "CACI",
    "titles": [
     {
@@ -10689,7 +10765,7 @@
    "titles": []
   },
   "capital one": {
-   "fetched_at": "2026-10-25T00:48:39Z",
+   "fetched_at": "2026-12-09T05:43:14Z",
    "label": "Capital One",
    "titles": [
     {
@@ -11776,8 +11852,8 @@
    ]
   },
   "carvana": {
-   "fetched_at": "2026-10-25T02:20:28Z",
-   "label": "carvana",
+   "fetched_at": "2026-12-09T05:43:15Z",
+   "label": "Carvana",
    "titles": [
     {
      "count": 4,
@@ -12193,7 +12269,7 @@
    "titles": []
   },
   "charter manufacturing": {
-   "fetched_at": "2026-10-25T02:20:30Z",
+   "fetched_at": "2026-12-09T05:43:16Z",
    "label": "Charter Manufacturing",
    "titles": [
     {
@@ -13042,7 +13118,7 @@
    ]
   },
   "ciena": {
-   "fetched_at": "2026-10-25T02:20:32Z",
+   "fetched_at": "2026-12-09T05:43:17Z",
    "label": "Ciena",
    "titles": [
     {
@@ -13259,7 +13335,7 @@
    "titles": []
   },
   "cisco": {
-   "fetched_at": "2026-10-25T04:07:07Z",
+   "fetched_at": "2026-12-09T05:43:17Z",
    "label": "Cisco",
    "titles": [
     {
@@ -16394,7 +16470,7 @@
    "titles": []
   },
   "cvs health": {
-   "fetched_at": "2026-10-25T04:07:14Z",
+   "fetched_at": "2026-12-09T05:43:18Z",
    "label": "CVS Health",
    "titles": []
   },
@@ -17430,8 +17506,8 @@
    "titles": []
   },
   "dewberry": {
-   "fetched_at": "2026-10-25T04:07:16Z",
-   "label": "dewberry",
+   "fetched_at": "2026-12-09T05:43:19Z",
+   "label": "Dewberry",
    "titles": [
     {
      "count": 1,
@@ -18641,7 +18717,7 @@
    ]
   },
   "edbz": {
-   "fetched_at": "2026-10-25T05:37:59Z",
+   "fetched_at": "2026-12-09T05:43:20Z",
    "label": "Edbz",
    "titles": []
   },
@@ -18770,7 +18846,7 @@
    "titles": []
   },
   "ejwl": {
-   "fetched_at": "2026-10-25T05:38:05Z",
+   "fetched_at": "2026-12-09T05:43:20Z",
    "label": "Ejwl",
    "titles": []
   },
