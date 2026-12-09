@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09T05:43:21Z",
+ "built_at": "2026-12-09T06:33:28Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -3517,7 +3517,7 @@
    "titles": []
   },
   "analog devices": {
-   "fetched_at": "2026-10-24T22:23:11Z",
+   "fetched_at": "2026-12-09T06:33:24Z",
    "label": "Analog Devices",
    "titles": [
     {
@@ -5799,7 +5799,7 @@
    ]
   },
   "astranis": {
-   "fetched_at": "2026-10-24T22:23:24Z",
+   "fetched_at": "2026-12-09T06:33:24Z",
    "label": "Astranis",
    "titles": []
   },
@@ -8688,7 +8688,7 @@
    ]
   },
   "booz allen": {
-   "fetched_at": "2026-10-25T00:48:32Z",
+   "fetched_at": "2026-12-09T06:33:25Z",
    "label": "Booz Allen",
    "titles": [
     {
@@ -8759,7 +8759,7 @@
    ]
   },
   "booz allen hamilton": {
-   "fetched_at": "2026-10-25T02:20:11Z",
+   "fetched_at": "2026-12-09T06:33:26Z",
    "label": "Booz Allen Hamilton",
    "titles": [
     {
@@ -19175,7 +19175,7 @@
    ]
   },
   "eluq": {
-   "fetched_at": "2026-10-25T05:38:08Z",
+   "fetched_at": "2026-12-09T06:33:26Z",
    "label": "Eluq",
    "titles": []
   },
@@ -19782,7 +19782,7 @@
    "titles": []
   },
   "emit": {
-   "fetched_at": "2026-10-25T05:38:10Z",
+   "fetched_at": "2026-12-09T06:33:27Z",
    "label": "Emit",
    "titles": [
     {
@@ -52140,6 +52140,17 @@
      "count": 1,
      "median_salary": 185000,
      "title": "VP BUSINESS INTELLIGENCE GOVERNANCE &AMP; REPORTING"
+    }
+   ]
+  },
+  "the hilb": {
+   "fetched_at": "2026-12-09T06:33:27Z",
+   "label": "The Hilb Group",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 131000,
+     "title": "DIRECTOR, BENEFIT ANALYTICS"
     }
    ]
   },
