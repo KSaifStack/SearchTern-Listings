@@ -1,46 +1,56 @@
 {
-  "generated_at": "2026-12-09T22:14:05Z",
+  "generated_at": "2026-12-10T11:14:08Z",
   "totals": {
     "sources": 44,
-    "discovered": 64056,
-    "valid": 38318,
-    "new": 243,
+    "discovered": 64247,
+    "valid": 38258,
+    "new": 364,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 262,
-    "dead_links": 5
+    "closed": 590,
+    "dead_links": 6
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 32098,
-      "searchtern": 99809
+      "listings": 32384,
+      "searchtern": 99412
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261209T221632Z-1b5e99c1e1d3",
+    "generation": "20261210T111527Z-574f7f34a91f",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 240,
-      "share_of_new_pct": 98.77,
+      "new": 360,
+      "share_of_new_pct": 98.9,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3639
+      "new_7d": 3969
     },
     {
       "source": "jobhive",
-      "rows": 38318,
-      "new": 3,
-      "share_of_new_pct": 1.23,
+      "rows": 38258,
+      "new": 2,
+      "share_of_new_pct": 0.55,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 7134
+      "new_7d": 5756
+    },
+    {
+      "source": "ats",
+      "rows": 0,
+      "new": 2,
+      "share_of_new_pct": 0.55,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 585
     },
     {
       "source": "md:lilguy Live Feed",
@@ -83,7 +93,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 Summer 2026",
+      "source": "md:vanshb03 Summer 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -93,7 +103,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 Summer 2027",
+      "source": "md:vanshb03 Summer 2026",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,16 +393,6 @@
       "new_7d": 0
     },
     {
-      "source": "md:SuryaHarikrishnan Quant",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -404,6 +404,16 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 70,
-    "dead": 14,
+    "checked": 65,
+    "dead": 13,
     "days": 14
   },
-  "linkless": 17839,
+  "linkless": 17809,
   "alerts": [
     {
       "kind": "failing",
@@ -493,232 +493,232 @@
     {
       "kind": "quiet",
       "source": "adp:Carolina Power",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "adp:Pennoni",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "bamboohr:Lunar Outpost",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "312.6h since last data"
+      "detail": "325.6h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "148.2h since last data"
+      "detail": "161.2h since last data"
     },
     {
       "kind": "quiet",
       "source": "eightfold:Applied Materials",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "eightfold:Arcadis",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "eightfold:CACI",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "eightfold:Qualcomm",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "eightfold:Starbucks",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "freehire",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "freehire-pages",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "icims:Dewberry",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "icims:General Dynamics Mission Systems",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "icims:Kimley-Horn",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "icims:Novelis",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "icims:Peraton",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "icims:Sargent & Lundy",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "oracle:Stantec",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "oracle:WSP",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "329.5h since last data"
+      "detail": "342.5h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority-probe",
-      "detail": "229.1h since last data"
+      "detail": "242.1h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Arcadia",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Avalon",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Canaccord Genuity",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Carlos Rosario Public Charter School",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Community Care Plan",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Curious Plot",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Drt Holdings",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Intuitive Machines",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Meazure Learning",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:North Wind",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Pathstone",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Patriot Group International",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Steinberg Diagnostic Medical Imaging",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:The Bernard Group",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "wfn:Veterinary United",
-      "detail": "214.7h since last data"
+      "detail": "227.7h since last data"
     }
   ],
   "healthy": false

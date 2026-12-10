@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09T22:13:20Z",
+ "built_at": "2026-12-10T11:13:37Z",
  "companies": {
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
@@ -4940,8 +4940,8 @@
    ]
   },
   "astera labs": {
-   "fetched_at": "2026-10-25T22:41:17Z",
-   "label": "Astera Labs",
+   "fetched_at": "2026-12-10T11:13:18Z",
+   "label": "Astera Labs \u2713",
    "titles": [
     {
      "count": 3,
@@ -4975,16 +4975,6 @@
     },
     {
      "count": 2,
-     "median_salary": 90000,
-     "title": "RESEARCH SCIENTIST"
-    },
-    {
-     "count": 2,
-     "median_salary": 90000,
-     "title": "SCIENTIST"
-    },
-    {
-     "count": 2,
      "median_salary": 145406,
      "title": "SENIOR PHYSICAL DESIGN ENGINEER"
     },
@@ -4997,11 +4987,6 @@
      "count": 2,
      "median_salary": 146307,
      "title": "SOFTWARE ENGINEER"
-    },
-    {
-     "count": 1,
-     "median_salary": 80000,
-     "title": "BUSINESS ANALYST"
     },
     {
      "count": 1,
@@ -5035,13 +5020,28 @@
     },
     {
      "count": 1,
-     "median_salary": 300000,
-     "title": "MACHINE LEARNING SOFTWARE ENGINEER"
+     "median_salary": 128149,
+     "title": "PHYSICAL DESIGN ENGINEER"
     },
     {
      "count": 1,
-     "median_salary": 120000,
-     "title": "MISSION DESIGN ENGINEER"
+     "median_salary": 157123,
+     "title": "PRINCIPAL ANALOG DESIGN ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 260000,
+     "title": "PRINCIPAL DESIGN VERIFICATION ENGINEERS"
+    },
+    {
+     "count": 1,
+     "median_salary": 213595,
+     "title": "PRINCIPAL ELECTRICAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 213595,
+     "title": "PRINCIPAL HARDWARE ELECTRICAL ENGINEER"
     }
    ]
   },
@@ -9651,7 +9651,7 @@
    "titles": []
   },
   "bristol myers squibb": {
-   "fetched_at": "2026-10-26T10:06:58Z",
+   "fetched_at": "2026-12-10T11:13:20Z",
    "label": "Bristol Myers Squibb",
    "titles": [
     {
@@ -22821,7 +22821,7 @@
    "titles": []
   },
   "garmin": {
-   "fetched_at": "2026-10-25T09:18:03Z",
+   "fetched_at": "2026-12-10T11:13:20Z",
    "label": "Garmin",
    "titles": [
     {
@@ -26361,7 +26361,7 @@
    ]
   },
   "herm s": {
-   "fetched_at": "2026-10-26T10:07:04Z",
+   "fetched_at": "2026-12-10T11:13:22Z",
    "label": "Herm\u00e8s",
    "titles": [
     {
@@ -33690,7 +33690,7 @@
    "titles": []
   },
   "marcus millichap": {
-   "fetched_at": "2026-10-26T04:10:28Z",
+   "fetched_at": "2026-12-10T11:13:23Z",
    "label": "Marcus & Millichap",
    "titles": [
     {
@@ -36820,7 +36820,7 @@
    ]
   },
   "motorola solutions": {
-   "fetched_at": "2026-10-25T14:47:29Z",
+   "fetched_at": "2026-12-10T11:13:24Z",
    "label": "Motorola Solutions",
    "titles": [
     {
@@ -38647,7 +38647,7 @@
    "titles": []
   },
   "nissan": {
-   "fetched_at": "2026-10-25T18:06:19Z",
+   "fetched_at": "2026-12-10T11:13:24Z",
    "label": "Nissan",
    "titles": [
     {
@@ -38859,7 +38859,7 @@
    ]
   },
   "nokia": {
-   "fetched_at": "2026-10-25T18:39:13Z",
+   "fetched_at": "2026-12-10T11:13:25Z",
    "label": "Nokia",
    "titles": [
     {
@@ -39182,7 +39182,7 @@
    ]
   },
   "northrop grumman": {
-   "fetched_at": "2026-10-25T18:39:15Z",
+   "fetched_at": "2026-12-10T11:13:27Z",
    "label": "Northrop Grumman",
    "titles": []
   },
@@ -39419,7 +39419,7 @@
    "titles": []
   },
   "nvidia": {
-   "fetched_at": "2026-10-25T18:39:17Z",
+   "fetched_at": "2026-12-10T11:13:28Z",
    "label": "NVIDIA",
    "titles": [
     {
@@ -39667,7 +39667,7 @@
    ]
   },
   "olsson": {
-   "fetched_at": "2026-10-25T18:39:19Z",
+   "fetched_at": "2026-12-10T11:13:29Z",
    "label": "Olsson",
    "titles": [
     {
@@ -39750,8 +39750,8 @@
    "titles": []
   },
   "oshkosh": {
-   "fetched_at": "2026-10-25T18:39:20Z",
-   "label": "Oshkosh",
+   "fetched_at": "2026-12-10T11:13:29Z",
+   "label": "Oshkosh Corporation",
    "titles": [
     {
      "count": 1,
@@ -41138,7 +41138,7 @@
    "titles": []
   },
   "philips": {
-   "fetched_at": "2026-10-25T18:39:20Z",
+   "fetched_at": "2026-12-10T11:13:30Z",
    "label": "Philips",
    "titles": [
     {
@@ -41287,7 +41287,7 @@
    ]
   },
   "pinterest": {
-   "fetched_at": "2026-10-25T18:39:22Z",
+   "fetched_at": "2026-12-10T11:13:31Z",
    "label": "Pinterest",
    "titles": [
     {
@@ -41440,7 +41440,7 @@
    ]
   },
   "point72": {
-   "fetched_at": "2026-10-26T04:10:33Z",
+   "fetched_at": "2026-12-10T11:13:32Z",
    "label": "Point72",
    "titles": [
     {
@@ -42065,8 +42065,8 @@
    "titles": []
   },
   "pwc": {
-   "fetched_at": "2026-10-26T04:10:36Z",
-   "label": "PwC",
+   "fetched_at": "2026-12-10T11:13:33Z",
+   "label": "Pwc",
    "titles": []
   },
   "pwc uk": {
@@ -42258,7 +42258,7 @@
    "titles": []
   },
   "qualcomm": {
-   "fetched_at": "2026-10-25T18:39:25Z",
+   "fetched_at": "2026-12-10T11:13:34Z",
    "label": "Qualcomm",
    "titles": [
     {
@@ -44375,7 +44375,7 @@
    ]
   },
   "rivian and volkswagen group technologies": {
-   "fetched_at": "2026-10-25T19:01:43Z",
+   "fetched_at": "2026-12-10T11:13:35Z",
    "label": "Rivian and Volkswagen Group Technologies",
    "titles": [
     {
@@ -44910,7 +44910,7 @@
    ]
   },
   "rocket lab": {
-   "fetched_at": "2026-10-25T18:39:28Z",
+   "fetched_at": "2026-12-10T11:13:35Z",
    "label": "Rocket Lab",
    "titles": [
     {
@@ -45003,7 +45003,7 @@
    ]
   },
   "rockwell automation": {
-   "fetched_at": "2026-10-25T19:01:46Z",
+   "fetched_at": "2026-12-10T11:13:36Z",
    "label": "Rockwell Automation",
    "titles": [
     {
