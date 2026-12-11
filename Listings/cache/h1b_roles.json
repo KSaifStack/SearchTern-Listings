@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-11T05:30:03Z",
+ "built_at": "2026-12-11T06:39:43Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -1025,7 +1025,7 @@
    "titles": []
   },
   "aerovironment": {
-   "fetched_at": "2026-10-24T20:11:09Z",
+   "fetched_at": "2026-12-11T06:39:29Z",
    "label": "AeroVironment",
    "titles": []
   },
@@ -1430,7 +1430,7 @@
    ]
   },
   "allegion": {
-   "fetched_at": "2026-10-25T16:10:50Z",
+   "fetched_at": "2026-12-11T06:39:30Z",
    "label": "Allegion",
    "titles": [
     {
@@ -6062,8 +6062,8 @@
    "titles": []
   },
   "aumovio": {
-   "fetched_at": "2026-10-24T22:23:26Z",
-   "label": "aumovio",
+   "fetched_at": "2026-12-11T06:39:30Z",
+   "label": "Aumovio",
    "titles": [
     {
      "count": 1,
@@ -16142,108 +16142,108 @@
    ]
   },
   "crowe": {
-   "fetched_at": "2026-10-25T09:13:34Z",
+   "fetched_at": "2026-12-11T06:39:31Z",
    "label": "Crowe",
    "titles": [
     {
-     "count": 20,
-     "median_salary": 83017,
+     "count": 18,
+     "median_salary": 75587,
      "title": "AUDIT ASSOCIATE"
     },
     {
+     "count": 7,
+     "median_salary": 75000,
+     "title": "LEAD TAX SERVICES ASSOCIATE"
+    },
+    {
      "count": 5,
-     "median_salary": 100000,
-     "title": "AUDIT SENIOR ASSOCIATE"
+     "median_salary": 175000,
+     "title": "FINANCIAL CRIME TESTING MANAGER"
     },
     {
      "count": 4,
-     "median_salary": 72000,
-     "title": "FEDERAL TAX SERVICES ASSOCIATE"
-    },
-    {
-     "count": 4,
-     "median_salary": 85000,
+     "median_salary": 82500,
      "title": "STATE AND LOCAL TAX ASSOCIATE"
     },
     {
      "count": 3,
-     "median_salary": 115250,
-     "title": "VALUATION SERVICES COMPLEX ANALYTICS SR CONSULTANT"
+     "median_salary": 75675,
+     "title": "TRANSACTION SERVICES ASSOCIATE"
     },
     {
      "count": 2,
-     "median_salary": 186285,
-     "title": "ASSOCIATE ATTORNEY - PATENT PRACTICE"
+     "median_salary": 178924,
+     "title": "ASSOCIATE"
     },
     {
      "count": 2,
-     "median_salary": 144708,
-     "title": "AUDIT MANAGER"
-    },
-    {
-     "count": 2,
-     "median_salary": 66000,
-     "title": "AUDIT STAFF"
-    },
-    {
-     "count": 2,
-     "median_salary": 170625,
-     "title": "D365 ERP SENIOR SOFTWARE SPECIALIST"
-    },
-    {
-     "count": 2,
-     "median_salary": 133900,
-     "title": "D365 ERP SYSTEMS ENGINEERING SPECIALIST"
-    },
-    {
-     "count": 2,
-     "median_salary": 178730,
-     "title": "FINANCIAL CRIME TECHNOLOGY MANAGER"
-    },
-    {
-     "count": 2,
-     "median_salary": 85250,
-     "title": "IT ADVISORY CONSULTANT"
-    },
-    {
-     "count": 2,
-     "median_salary": 90000,
-     "title": "IT ADVISORY SENIOR CONSULTANT"
-    },
-    {
-     "count": 2,
-     "median_salary": 110770,
-     "title": "IT ASSURANCE SENIOR ASSOCIATE"
+     "median_salary": 94374,
+     "title": "FINANCIAL CRIME TECHNOLOGY SENIOR CONSULTANT"
     },
     {
      "count": 2,
      "median_salary": 130000,
-     "title": "MODEL RISK SENIOR CONSULTANT"
+     "title": "IT ASSURANCE MANAGER"
     },
     {
      "count": 2,
-     "median_salary": 135000,
-     "title": "PRIVATE EQUITY TAX SERVICES MANAGER"
+     "median_salary": 103500,
+     "title": "TECHNOLOGY ADVISORY SENIOR CONSULTANT"
     },
     {
      "count": 2,
-     "median_salary": 135000,
-     "title": "TAX MANAGER"
-    },
-    {
-     "count": 2,
-     "median_salary": 139500,
-     "title": "TRANSACTION SERVICES MANAGER"
-    },
-    {
-     "count": 2,
-     "median_salary": 73346,
-     "title": "TRANSFER PRICING SERVICES ASSOCIATE"
+     "median_salary": 83000,
+     "title": "VALUATION SERVICES CONSULTANT"
     },
     {
      "count": 1,
-     "median_salary": 113500,
-     "title": "ACCOUNTING ADVISORY SENIOR CONSULTANT"
+     "median_salary": 44949,
+     "title": "ASSOCIATE LAW CLERK"
+    },
+    {
+     "count": 1,
+     "median_salary": 75000,
+     "title": "AUDIT ASSOOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 113900,
+     "title": "AUDIT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 98600,
+     "title": "AUDIT SENIOR ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 107500,
+     "title": "AUDIT SENIOR STAFF"
+    },
+    {
+     "count": 1,
+     "median_salary": 103000,
+     "title": "BUSINESS PROCESS, RISK AND CONTROLS SENIOR CONSULT"
+    },
+    {
+     "count": 1,
+     "median_salary": 220530,
+     "title": "BUSINESS PROCESS, RISK AND CONTROLS SENIOR MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 190320,
+     "title": "DIRECTOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 75000,
+     "title": "EXPERIENCED TAX ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 89000,
+     "title": "FEDERAL TAX SERVICES SENIOR ASSOCIATE"
     }
    ]
   },
@@ -17039,6 +17039,37 @@
    "fetched_at": "2026-11-29T20:04:39Z",
    "label": "Dealertire",
    "titles": []
+  },
+  "delivery hero": {
+   "fetched_at": "2026-12-11T06:39:32Z",
+   "label": "Delivery Hero",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 100000,
+     "title": "DELIVERY LEADER"
+    },
+    {
+     "count": 2,
+     "median_salary": 154841,
+     "title": "PROJECT LEADER"
+    },
+    {
+     "count": 1,
+     "median_salary": 126693,
+     "title": "BUSINESS MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 272005,
+     "title": "CHIEF GROWTH AND IMPACT OFFICER"
+    },
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "PRODUCT OPERATIONS MANAGER"
+    }
+   ]
   },
   "dell technologies": {
    "fetched_at": "2026-11-03T18:17:50Z",
@@ -41962,7 +41993,7 @@
    "titles": []
   },
   "prologis": {
-   "fetched_at": "2026-10-26T04:10:34Z",
+   "fetched_at": "2026-12-11T06:39:33Z",
    "label": "Prologis",
    "titles": [
     {
@@ -42712,6 +42743,11 @@
      "title": "SOFTWARE DEVELOPER"
     }
    ]
+  },
+  "racetrac": {
+   "fetched_at": "2026-12-11T06:39:34Z",
+   "label": "Racetrac",
+   "titles": []
   },
   "ralliant": {
    "fetched_at": "2026-11-08T00:16:01Z",
@@ -50421,6 +50457,77 @@
     }
    ]
   },
+  "stmicroelectronics": {
+   "fetched_at": "2026-12-11T06:39:34Z",
+   "label": "STMicroelectronics",
+   "titles": [
+    {
+     "count": 5,
+     "median_salary": 141700,
+     "title": "APPLICATIONS ENGINEER IV"
+    },
+    {
+     "count": 3,
+     "median_salary": 207552,
+     "title": "ALGORITHM DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 136250,
+     "title": "APPLICATION ENGINEER III"
+    },
+    {
+     "count": 2,
+     "median_salary": 187384,
+     "title": "CUSTOMER QUALITY STAFF ENGINEER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 167078,
+     "title": "ACCOUNT EXECUTIVE III"
+    },
+    {
+     "count": 1,
+     "median_salary": 96945,
+     "title": "BUSINESS INTELLIGENCE ANALYST III"
+    },
+    {
+     "count": 1,
+     "median_salary": 114000,
+     "title": "FA RELIABILITY ENGINEER IV"
+    },
+    {
+     "count": 1,
+     "median_salary": 155550,
+     "title": "PRODUCT MARKETING ENGINEER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 136874,
+     "title": "PRODUCT MARKETING ENGINEER IV"
+    },
+    {
+     "count": 1,
+     "median_salary": 166420,
+     "title": "SOLUTION DOMAIN MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 148418,
+     "title": "SUPPLY CHAIN COORDINATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 112479,
+     "title": "SUPPLY CHAIN COORDINATOR II"
+    },
+    {
+     "count": 1,
+     "median_salary": 140500,
+     "title": "TEST STAFF ENGINEER I"
+    }
+   ]
+  },
   "storage scholars": {
    "fetched_at": "2026-11-14T01:19:42Z",
    "label": "Storage Scholars",
@@ -51279,6 +51386,112 @@
    "label": "tandh",
    "titles": []
   },
+  "tapestry": {
+   "fetched_at": "2026-12-11T06:39:35Z",
+   "label": "Tapestry",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 142530,
+     "title": "CONFIGURATION MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 130504,
+     "title": "SENIOR MANAGER, SALESFORCE MARKETING CLOUD ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 102940,
+     "title": "SR. ANALYST, FP&AMP;A CORPORATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 92412,
+     "title": "ANALYST, DATA SCIENCE ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 94682,
+     "title": "ANALYST, ESG BUSINESS SOLUTIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 79789,
+     "title": "ASSOCIATE MANAGER, SITE MERCHANDISING"
+    },
+    {
+     "count": 1,
+     "median_salary": 111966,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 77730,
+     "title": "DESIGN, ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 179982,
+     "title": "DIRECTOR, BUSINESS SOLUTIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 118248,
+     "title": "FINANCIAL ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 145510,
+     "title": "IT MANAGER INTERNAL AUDIT"
+    },
+    {
+     "count": 1,
+     "median_salary": 79269,
+     "title": "IT WMS SENIOR ANALYST, BUSINESS SOLUTIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 153046,
+     "title": "LEAD ENGINEER - SALESFORCE COMMERCE CLOUD"
+    },
+    {
+     "count": 1,
+     "median_salary": 162840,
+     "title": "LEAD SITE RELIABILITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 155542,
+     "title": "MANAGER, BUSINESS SOLUTIONS, SAP FINANCE SYSTEMS"
+    },
+    {
+     "count": 1,
+     "median_salary": 126281,
+     "title": "MANAGER, DATA SCIENCE ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 105000,
+     "title": "MANAGER, DIGITAL PROJECT MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 61797,
+     "title": "MANAGER, MARKETING ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 136136,
+     "title": "MANAGER, OMS OPERATIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 99424,
+     "title": "MANAGER, PAID SEARCH SEM &AMP; AFFILIATE"
+    }
+   ]
+  },
   "target": {
    "fetched_at": "2026-11-06T12:26:35Z",
    "label": "Target",
@@ -52078,7 +52291,7 @@
    "titles": []
   },
   "texas instruments": {
-   "fetched_at": "2026-10-25T22:12:21Z",
+   "fetched_at": "2026-12-11T06:39:36Z",
    "label": "Texas Instruments",
    "titles": [
     {
@@ -52184,7 +52397,7 @@
    ]
   },
   "thales": {
-   "fetched_at": "2026-10-25T22:12:22Z",
+   "fetched_at": "2026-12-11T06:39:37Z",
    "label": "Thales",
    "titles": [
     {
@@ -53375,7 +53588,7 @@
    ]
   },
   "tiktok": {
-   "fetched_at": "2026-10-25T22:12:24Z",
+   "fetched_at": "2026-12-11T06:39:37Z",
    "label": "TikTok",
    "titles": [
     {
@@ -54063,7 +54276,7 @@
    "titles": []
   },
   "trimble": {
-   "fetched_at": "2026-10-26T15:03:53Z",
+   "fetched_at": "2026-12-11T06:39:38Z",
    "label": "Trimble",
    "titles": [
     {
@@ -57298,8 +57511,8 @@
    ]
   },
   "visa": {
-   "fetched_at": "2026-10-25T22:41:37Z",
-   "label": "VISA",
+   "fetched_at": "2026-12-11T06:39:39Z",
+   "label": "Visa",
    "titles": [
     {
      "count": 117,
@@ -58033,8 +58246,13 @@
     }
    ]
   },
+  "wattswater": {
+   "fetched_at": "2026-12-11T06:39:40Z",
+   "label": "Wattswater",
+   "titles": []
+  },
   "waymo": {
-   "fetched_at": "2026-10-25T23:03:04Z",
+   "fetched_at": "2026-12-11T06:39:41Z",
    "label": "Waymo",
    "titles": [
     {
@@ -59290,7 +59508,7 @@
    "titles": []
   },
   "wsp": {
-   "fetched_at": "2026-10-25T23:03:07Z",
+   "fetched_at": "2026-12-11T06:39:42Z",
    "label": "WSP",
    "titles": []
   },
@@ -59902,7 +60120,7 @@
    ]
   },
   "zekelman industries": {
-   "fetched_at": "2026-10-26T00:59:02Z",
+   "fetched_at": "2026-12-11T06:39:43Z",
    "label": "Zekelman Industries",
    "titles": [
     {
