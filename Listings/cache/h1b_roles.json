@@ -1,6 +1,11 @@
 {
- "built_at": "2026-12-10T11:13:37Z",
+ "built_at": "2026-12-11T05:30:03Z",
  "companies": {
+  "00002 martin marietta materials": {
+   "fetched_at": "2026-12-11T05:29:45Z",
+   "label": "00002 Martin Marietta Materials, Inc.",
+   "titles": []
+  },
   "1password": {
    "fetched_at": "2026-10-24T20:11:00Z",
    "label": "1Password",
@@ -13446,7 +13451,7 @@
    ]
   },
   "citi": {
-   "fetched_at": "2026-10-26T22:05:06Z",
+   "fetched_at": "2026-12-11T05:29:47Z",
    "label": "Citi",
    "titles": [
     {
@@ -17552,6 +17557,112 @@
    "label": "dhpace",
    "titles": []
   },
+  "diamond baseball": {
+   "fetched_at": "2026-12-11T05:29:48Z",
+   "label": "DIAMOND BASEBALL HOLDINGS LLC",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 100000,
+     "title": "ENGINEERING &AMP; WHOLESALE PROJECT MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 76378,
+     "title": "DATABASE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 95366,
+     "title": "NETSUITE IT SPECIALIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 150827,
+     "title": "SR. MECHANICAL SYSTEMS ENGINEER- AUTOMATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 71400,
+     "title": "ACCOUNTANT"
+    },
+    {
+     "count": 1,
+     "median_salary": 70620,
+     "title": "ART DIRECTOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 147360,
+     "title": "ASSOCIATE CORPORATE AND SECURITIES ATTORNEY"
+    },
+    {
+     "count": 1,
+     "median_salary": 69202,
+     "title": "BUSINESS INTELLIGENCE ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 180000,
+     "title": "DIRECTOR OF OPERATIONS, DIAMOND"
+    },
+    {
+     "count": 1,
+     "median_salary": 95930,
+     "title": "ELECTRONICS DESIGN ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 45000,
+     "title": "GRAPHIC DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 166525,
+     "title": "HARDWARE DESIGN ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 82000,
+     "title": "HR DIRECTOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 92976,
+     "title": "INDUSTRIAL PRODUCTION PLANNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 200000,
+     "title": "INFORMATION SYSTEMS DIRECTOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 63000,
+     "title": "MANAGEMENT ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 61818,
+     "title": "MANUFACTURING SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 165000,
+     "title": "PRINCIPAL PROCESS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 66394,
+     "title": "PROJECT MANAGEMENT SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 62046,
+     "title": "QUALITY CONTROL SPECIALIST"
+    }
+   ]
+  },
   "didi global": {
    "fetched_at": "2026-11-12T17:25:37Z",
    "label": "DiDi Global",
@@ -18789,7 +18900,7 @@
    "titles": []
   },
   "efet": {
-   "fetched_at": "2026-10-25T05:38:01Z",
+   "fetched_at": "2026-12-11T05:29:49Z",
    "label": "Efet",
    "titles": []
   },
@@ -19509,6 +19620,17 @@
      "count": 1,
      "median_salary": 145000,
      "title": "STRATEGIC OPERATIONS ANALYST"
+    }
+   ]
+  },
+  "emerson collective": {
+   "fetched_at": "2026-12-11T05:29:49Z",
+   "label": "Emerson Collective",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 100000,
+     "title": "SENIOR ANALYST, GLOBAL HEALTH EQUITY PORTFOLIO"
     }
    ]
   },
@@ -26780,7 +26902,7 @@
    "titles": []
   },
   "highmark health": {
-   "fetched_at": "2026-10-26T18:40:09Z",
+   "fetched_at": "2026-12-11T05:29:50Z",
    "label": "Highmark Health",
    "titles": [
     {
@@ -34786,6 +34908,11 @@
    "label": "mci",
    "titles": []
   },
+  "mci careers": {
+   "fetched_at": "2026-12-11T05:29:51Z",
+   "label": "MCI Careers",
+   "titles": []
+  },
   "medpace": {
    "fetched_at": "2026-11-12T10:35:54Z",
    "label": "Medpace",
@@ -38968,6 +39095,112 @@
    "fetched_at": "2026-11-08T00:15:59Z",
    "label": "nominal",
    "titles": []
+  },
+  "north carolina department of public instruction": {
+   "fetched_at": "2026-12-11T05:29:53Z",
+   "label": "North Carolina Department of Public Instruction",
+   "titles": [
+    {
+     "count": 128,
+     "median_salary": 111760,
+     "title": "ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 86,
+     "median_salary": 64356,
+     "title": "POSTDOCTORAL SCHOLAR"
+    },
+    {
+     "count": 82,
+     "median_salary": 109054,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 71,
+     "median_salary": 89775,
+     "title": "RESIDENT FELLOW"
+    },
+    {
+     "count": 62,
+     "median_salary": 70000,
+     "title": "RESEARCH ASSOCIATE"
+    },
+    {
+     "count": 39,
+     "median_salary": 90000,
+     "title": "RESEARCH ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 36,
+     "median_salary": 62868,
+     "title": "POSTDOCTORAL RESEARCH SCHOLAR"
+    },
+    {
+     "count": 33,
+     "median_salary": 250000,
+     "title": "PHYSICIAN"
+    },
+    {
+     "count": 33,
+     "median_salary": 135960,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 25,
+     "median_salary": 74256,
+     "title": "MEDICAL LABORATORY SCIENTIST"
+    },
+    {
+     "count": 19,
+     "median_salary": 52487,
+     "title": "TEACHER"
+    },
+    {
+     "count": 17,
+     "median_salary": 270276,
+     "title": "HOSPITALIST"
+    },
+    {
+     "count": 16,
+     "median_salary": 74750,
+     "title": "ASSISTANT PROFESSOR OF INSTRUCTION"
+    },
+    {
+     "count": 14,
+     "median_salary": 89950,
+     "title": "ASSISTANT TEACHING PROFESSOR"
+    },
+    {
+     "count": 13,
+     "median_salary": 90667,
+     "title": "PHYSICAL THERAPIST"
+    },
+    {
+     "count": 13,
+     "median_salary": 78686,
+     "title": "POSTDOCTORAL RESEARCH ASSOCIATE"
+    },
+    {
+     "count": 13,
+     "median_salary": 74160,
+     "title": "RESEARCH SCHOLAR"
+    },
+    {
+     "count": 12,
+     "median_salary": 51828,
+     "title": "RESEARCH SPECIALIST"
+    },
+    {
+     "count": 11,
+     "median_salary": 147510,
+     "title": "ASSOCIATE PROFESSOR"
+    },
+    {
+     "count": 9,
+     "median_salary": 490000,
+     "title": "ANESTHESIOLOGIST"
+    }
+   ]
   },
   "northeastern": {
    "fetched_at": "2026-11-12T08:07:13Z",
@@ -45272,7 +45505,7 @@
    ]
   },
   "royal bank of canada": {
-   "fetched_at": "2026-10-25T20:24:55Z",
+   "fetched_at": "2026-12-11T05:29:54Z",
    "label": "Royal Bank of Canada",
    "titles": [
     {
@@ -45328,7 +45561,7 @@
    ]
   },
   "rtx": {
-   "fetched_at": "2026-10-25T20:24:56Z",
+   "fetched_at": "2026-12-11T05:29:55Z",
    "label": "RTX",
    "titles": []
   },
@@ -46133,108 +46366,108 @@
    "titles": []
   },
   "salesforce": {
-   "fetched_at": "2026-10-25T20:24:58Z",
+   "fetched_at": "2026-12-11T05:29:56Z",
    "label": "Salesforce",
    "titles": [
     {
-     "count": 354,
-     "median_salary": 194855,
+     "count": 332,
+     "median_salary": 205188,
      "title": "SOFTWARE ENGINEERING SMTS"
     },
     {
-     "count": 211,
-     "median_salary": 231208,
+     "count": 227,
+     "median_salary": 240000,
      "title": "SOFTWARE ENGINEERING LMTS"
     },
     {
-     "count": 188,
-     "median_salary": 160637,
+     "count": 174,
+     "median_salary": 166309,
      "title": "SOFTWARE ENGINEERING MTS"
     },
     {
-     "count": 79,
-     "median_salary": 181471,
-     "title": "TECHNICAL ARCHITECT"
-    },
-    {
-     "count": 66,
-     "median_salary": 284658,
+     "count": 76,
+     "median_salary": 282305,
      "title": "SOFTWARE ENGINEERING PMTS"
     },
     {
-     "count": 51,
-     "median_salary": 210398,
+     "count": 56,
+     "median_salary": 214786,
      "title": "SENIOR TECHNICAL ARCHITECT"
     },
     {
-     "count": 43,
-     "median_salary": 141000,
-     "title": "SOFTWARE ENGINEERING AMTS"
+     "count": 39,
+     "median_salary": 189000,
+     "title": "TECHNICAL ARCHITECT"
     },
     {
-     "count": 40,
-     "median_salary": 91360,
-     "title": "TECHNICAL SUPPORT ENGINEER"
-    },
-    {
-     "count": 37,
-     "median_salary": 161000,
-     "title": "MTS SOFTWARE ENGINEER"
-    },
-    {
-     "count": 27,
-     "median_salary": 240456,
-     "title": "SENIOR MANAGER SOFTWARE ENGINEERING"
-    },
-    {
-     "count": 27,
-     "median_salary": 151225,
-     "title": "SENIOR TECHNICAL CONSULTANT"
-    },
-    {
-     "count": 26,
-     "median_salary": 161000,
-     "title": "SOFTWARE ENGINEER"
-    },
-    {
-     "count": 25,
-     "median_salary": 112500,
+     "count": 28,
+     "median_salary": 114190,
      "title": "SENIOR TECHNICAL SUPPORT ENGINEER"
     },
     {
+     "count": 28,
+     "median_salary": 194800,
+     "title": "SOFTWARE ENGINEER SMTS"
+    },
+    {
+     "count": 23,
+     "median_salary": 174974,
+     "title": "MTS SOFTWARE ENGINEER"
+    },
+    {
      "count": 22,
-     "median_salary": 153525,
-     "title": "CUSTOMER SUCCESS MANAGER"
-    },
-    {
-     "count": 20,
-     "median_salary": 214735,
-     "title": "SENIOR SOFTWARE ENGINEER"
-    },
-    {
-     "count": 20,
-     "median_salary": 168896,
-     "title": "SOLUTION ARCHITECT"
-    },
-    {
-     "count": 18,
-     "median_salary": 141000,
-     "title": "AMTS SOFTWARE ENGINEER"
-    },
-    {
-     "count": 17,
-     "median_salary": 160272,
+     "median_salary": 162318,
      "title": "SOFTWARE ENGINEER MTS"
     },
     {
-     "count": 15,
-     "median_salary": 286619,
+     "count": 22,
+     "median_salary": 93240,
+     "title": "TECHNICAL SUPPORT ENGINEER"
+    },
+    {
+     "count": 20,
+     "median_salary": 151712,
+     "title": "CUSTOMER SUCCESS MANAGER"
+    },
+    {
+     "count": 18,
+     "median_salary": 221532,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 17,
+     "median_salary": 155340,
+     "title": "PRINCIPAL TECHNICAL SUPPORT ENGINEER"
+    },
+    {
+     "count": 16,
+     "median_salary": 138040,
+     "title": "SOFTWARE ENGINEER AMTS"
+    },
+    {
+     "count": 13,
+     "median_salary": 164682,
+     "title": "FORWARD DEPLOYED ENGINEER"
+    },
+    {
+     "count": 13,
+     "median_salary": 145236,
+     "title": "SOFTWARE ENGINEERING AMTS"
+    },
+    {
+     "count": 12,
+     "median_salary": 297192,
      "title": "DIRECTOR SOFTWARE ENGINEERING"
     },
     {
-     "count": 14,
-     "median_salary": 239194,
-     "title": "SENIOR PRODUCT MANAGER"
+     "count": 11,
+     "median_salary": 187574,
+     "title": "SOFTWARE ENGINEER LMTS"
+    },
+    {
+     "count": 11,
+     "median_salary": 324300,
+     "title": "SOFTWARE ENGINEERING ARCHITECT"
     }
    ]
   },
@@ -47944,8 +48177,8 @@
    ]
   },
   "sezzle": {
-   "fetched_at": "2026-10-25T20:25:04Z",
-   "label": "sezzle",
+   "fetched_at": "2026-12-11T05:29:56Z",
+   "label": "Sezzle",
    "titles": [
     {
      "count": 4,
@@ -47995,7 +48228,7 @@
    "titles": []
   },
   "sharkninja": {
-   "fetched_at": "2026-10-26T18:40:16Z",
+   "fetched_at": "2026-12-11T05:29:57Z",
    "label": "SharkNinja",
    "titles": [
     {
@@ -48651,7 +48884,7 @@
    ]
   },
   "skydio": {
-   "fetched_at": "2026-10-25T22:12:09Z",
+   "fetched_at": "2026-12-11T05:29:58Z",
    "label": "Skydio",
    "titles": [
     {
@@ -49294,7 +49527,7 @@
    "titles": []
   },
   "spacex": {
-   "fetched_at": "2026-10-25T22:12:11Z",
+   "fetched_at": "2026-12-11T05:29:59Z",
    "label": "SpaceX",
    "titles": []
   },
@@ -49916,7 +50149,7 @@
    "titles": []
   },
   "stantec": {
-   "fetched_at": "2026-10-25T22:12:14Z",
+   "fetched_at": "2026-12-11T05:29:59Z",
    "label": "Stantec",
    "titles": [
     {
@@ -50210,7 +50443,7 @@
    "titles": []
   },
   "stripe": {
-   "fetched_at": "2026-10-25T22:12:15Z",
+   "fetched_at": "2026-12-11T05:30:00Z",
    "label": "Stripe",
    "titles": [
     {
@@ -50682,7 +50915,7 @@
    ]
   },
   "symbotic": {
-   "fetched_at": "2026-10-26T18:40:20Z",
+   "fetched_at": "2026-12-11T05:30:01Z",
    "label": "Symbotic",
    "titles": [
     {
@@ -51416,7 +51649,7 @@
    ]
   },
   "tencent": {
-   "fetched_at": "2026-10-26T18:40:23Z",
+   "fetched_at": "2026-12-11T05:30:02Z",
    "label": "Tencent",
    "titles": [
     {
@@ -51729,7 +51962,7 @@
    ]
   },
   "tesla": {
-   "fetched_at": "2026-10-25T22:12:21Z",
+   "fetched_at": "2026-12-11T05:30:03Z",
    "label": "\ud83d\udd25 Tesla",
    "titles": [
     {
