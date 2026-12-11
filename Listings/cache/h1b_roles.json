@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-11T06:39:43Z",
+ "built_at": "2026-12-11T23:01:35Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -29984,9 +29984,110 @@
    "titles": []
   },
   "jabil": {
-   "fetched_at": "2026-10-27T20:47:13Z",
+   "fetched_at": "2026-12-11T23:01:30Z",
    "label": "Jabil",
-   "titles": []
+   "titles": [
+    {
+     "count": 5,
+     "median_salary": 104978,
+     "title": "INDUSTRIAL ENGINEER III"
+    },
+    {
+     "count": 4,
+     "median_salary": 130249,
+     "title": "INFORMATION TECHNOLOGY TECHNICAL LEAD"
+    },
+    {
+     "count": 3,
+     "median_salary": 163363,
+     "title": "PRINCIPAL ENGINEERING SERVICES ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 92851,
+     "title": "QUALITY ENGINEER II"
+    },
+    {
+     "count": 2,
+     "median_salary": 89502,
+     "title": "INDUSTRIAL ENGINEER II"
+    },
+    {
+     "count": 2,
+     "median_salary": 124621,
+     "title": "QUALITY ENGINEER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 134000,
+     "title": "ASSISTANT PLANNING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 92976,
+     "title": "ASSOCIATE ENGINEERING SERVICES ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 82514,
+     "title": "BUSINESS DEVELOPMENT ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 217568,
+     "title": "BUSINESS UNIT DIRECTOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 188169,
+     "title": "BUSINESS UNIT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 88703,
+     "title": "DESIGN ENGINEER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 80000,
+     "title": "GLOBAL COMPLIANCE SPECIALIST III"
+    },
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "GLOBAL QUALITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 133560,
+     "title": "INDUSTRIAL ENGINEERING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 127999,
+     "title": "INFORMATION TECHNOLOGY ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 139940,
+     "title": "IT SECURITY ENGINEER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 109033,
+     "title": "LEAD SW TEST DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 171362,
+     "title": "MECHANICAL ENGINEERING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 90584,
+     "title": "MES DIGITAL FACTORY ENGINEER"
+    }
+   ]
   },
   "jci": {
    "fetched_at": "2026-11-30T16:32:46Z",
@@ -33805,6 +33906,22 @@
     }
    ]
   },
+  "manulife and john hancock": {
+   "fetched_at": "2026-12-11T23:01:31Z",
+   "label": "Manulife and John Hancock",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 102760,
+     "title": "PROPERTY PORTFOLIO MANAGEMENT ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 67074,
+     "title": "RESOURCE ANALYST"
+    }
+   ]
+  },
   "manulife financial": {
    "fetched_at": "2026-10-25T14:47:19Z",
    "label": "Manulife Financial",
@@ -34519,6 +34636,112 @@
    "fetched_at": "2026-11-07T09:13:28Z",
    "label": "MARVESTING",
    "titles": []
+  },
+  "mary free bed rehabilitation hospital": {
+   "fetched_at": "2026-12-11T23:01:32Z",
+   "label": "Mary Free Bed Rehabilitation Hospital",
+   "titles": [
+    {
+     "count": 7,
+     "median_salary": 45580,
+     "title": "CLINICAL LABORATORY SCIENTIST III"
+    },
+    {
+     "count": 4,
+     "median_salary": 215000,
+     "title": "INTERNAL MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 3,
+     "median_salary": 275000,
+     "title": "FAMILY MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 2,
+     "median_salary": 115000,
+     "title": "ASSISTANT PROFESSOR OF BUSINESS"
+    },
+    {
+     "count": 2,
+     "median_salary": 157250,
+     "title": "DENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 62566,
+     "title": "FELLOW, GME ENDOCRINOLOGY"
+    },
+    {
+     "count": 2,
+     "median_salary": 60620,
+     "title": "MEDICAL LABORATORY SCIENTIST ASCP"
+    },
+    {
+     "count": 2,
+     "median_salary": 74860,
+     "title": "PHARMACY APPLICATIONS ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 67371,
+     "title": "RESIDENT, GME OPHTHALMOLOGY"
+    },
+    {
+     "count": 2,
+     "median_salary": 60000,
+     "title": "SURGICAL ASSISTANT"
+    },
+    {
+     "count": 1,
+     "median_salary": 101691,
+     "title": "ACCOUNTS PAYABLE MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 70264,
+     "title": "ASSISTANT PROFESSOR OF ARCHITECTURE"
+    },
+    {
+     "count": 1,
+     "median_salary": 91000,
+     "title": "ASSISTANT PROFESSOR OF ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 105000,
+     "title": "ASSISTANT PROFESSOR OF MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 57000,
+     "title": "ASSISTANT PROFESSOR OF WRITING COMMUNICATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 65000,
+     "title": "BILT ASSESSMENT AND ACCREDITATION ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 62130,
+     "title": "CLINICAL DIETITIAN - LEVEL 1"
+    },
+    {
+     "count": 1,
+     "median_salary": 49920,
+     "title": "CLINICAL LABORATORY SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 53200,
+     "title": "COMMUNICATIONS ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 85654,
+     "title": "DATABASE DEVELOPER"
+    }
+   ]
   },
   "mas": {
    "fetched_at": "2026-12-09T22:13:16Z",
@@ -35326,6 +35549,22 @@
      "count": 1,
      "median_salary": 118414,
      "title": "PRINCIPAL ENGINEER"
+    }
+   ]
+  },
+  "menasha": {
+   "fetched_at": "2026-12-11T23:01:32Z",
+   "label": "Menasha Corporation",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 49500,
+     "title": "BILINGUAL TEACHER"
+    },
+    {
+     "count": 1,
+     "median_salary": 125760,
+     "title": "SAP PROGRAMMER - ABAP"
     }
    ]
   },
@@ -40290,6 +40529,11 @@
   "paconsulting": {
    "fetched_at": "2026-11-03T10:23:53Z",
    "label": "paconsulting",
+   "titles": []
+  },
+  "pae": {
+   "fetched_at": "2026-12-11T23:01:33Z",
+   "label": "Pae",
    "titles": []
   },
   "palantir": {
@@ -46039,6 +46283,11 @@
   "s me": {
    "fetched_at": "2026-11-04T19:08:03Z",
    "label": "S&ME",
+   "titles": []
+  },
+  "s p global": {
+   "fetched_at": "2026-12-11T23:01:34Z",
+   "label": "S&P Global",
    "titles": []
   },
   "safelite": {
@@ -52878,6 +53127,11 @@
      "title": "POLICY ANALYST"
     }
    ]
+  },
+  "the port authority of ny nj": {
+   "fetched_at": "2026-12-11T23:01:35Z",
+   "label": "The Port Authority of NY & NJ",
+   "titles": []
   },
   "the social hub": {
    "fetched_at": "2026-11-05T17:49:16Z",
