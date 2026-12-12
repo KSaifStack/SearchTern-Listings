@@ -1,8 +1,3 @@
-{"ts": 1795297052.0539417, "source": "md:SimplifyJobs Off-Season 2027", "discovered": 5224, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795297052.0539417, "source": "md:GodlyDonuts keryx Internships", "discovered": 5201, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795297052.0539417, "source": "md:aprameyak Summer 2027", "discovered": 4487, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795297052.0539417, "source": "md:vanshb03 Summer 2027", "discovered": 3195, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795297052.0539417, "source": "md:vanshb03 Summer 2026", "discovered": 3195, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795297052.0539417, "source": "md:SimplifyJobs New Grad", "discovered": 2588, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795297052.0539417, "source": "md:vanshb03 New Grad 2027", "discovered": 2147, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795297052.0539417, "source": "md:cvrve New Grad", "discovered": 2147, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1797077777.0149372, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797077777.0149372, "source": "md:zapplyjobs Canada 2027", "discovered": 88, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797077777.0149372, "source": "jobspy (linkedin)", "discovered": 30, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797090291.6208103, "source": "ats", "discovered": 0, "valid": 0, "new": 23, "seconds": 0.0, "status": "ok"}
+{"ts": 1797090291.6208103, "source": "md", "discovered": 0, "valid": 0, "new": 3, "seconds": 0.0, "status": "ok"}
+{"ts": 1797090291.6208103, "source": "jobhive", "discovered": 0, "valid": 37334, "new": 1, "seconds": 0.0, "status": "ok"}
+{"ts": 1797090291.6208103, "source": "jobhive-closure", "discovered": 145595, "valid": 145334, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797090291.6208103, "source": "ats-probe", "discovered": 53475, "valid": 3649, "new": 0, "seconds": 639.099, "status": "ok"}

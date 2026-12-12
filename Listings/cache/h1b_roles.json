@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-12T12:15:21Z",
+ "built_at": "2026-12-12T15:44:21Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -4767,7 +4767,7 @@
    "titles": []
   },
   "asml": {
-   "fetched_at": "2026-10-28T14:49:44Z",
+   "fetched_at": "2026-12-12T15:44:19Z",
    "label": "ASML",
    "titles": [
     {
@@ -33995,6 +33995,22 @@
     }
    ]
   },
+  "mariner finance": {
+   "fetched_at": "2026-12-12T15:44:20Z",
+   "label": "Mariner Finance",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "QUALITY ASSURANCE ANALYST TEAM LEAD, AUTOMATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 175000,
+     "title": "VICE PRESIDENT - HEAD OF PRODUCT CUSTOMER SUCCESS"
+    }
+   ]
+  },
   "marmon": {
    "fetched_at": "2026-12-05T21:11:59Z",
    "label": "Marmon",
@@ -37434,6 +37450,17 @@
   "nana akima": {
    "fetched_at": "2026-11-12T18:25:10Z",
    "label": "NANA - Akima",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 51542,
+     "title": "QA SUPERVISOR"
+    }
+   ]
+  },
+  "nana management services": {
+   "fetched_at": "2026-12-12T15:44:21Z",
+   "label": "NANA Management Services",
    "titles": [
     {
      "count": 3,
