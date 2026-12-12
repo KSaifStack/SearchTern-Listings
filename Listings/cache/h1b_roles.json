@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-12T00:27:05Z",
+ "built_at": "2026-12-12T12:15:21Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -17957,6 +17957,11 @@
    "label": "dlrgroup",
    "titles": []
   },
+  "dmc engineering": {
+   "fetched_at": "2026-12-12T12:15:19Z",
+   "label": "DMC Engineering",
+   "titles": []
+  },
   "dnllc": {
    "fetched_at": "2026-11-09T00:12:57Z",
    "label": "dnllc",
@@ -23100,7 +23105,7 @@
    "titles": []
   },
   "gdit": {
-   "fetched_at": "2026-10-25T09:18:04Z",
+   "fetched_at": "2026-12-12T12:15:20Z",
    "label": "GDIT",
    "titles": []
   },
@@ -34971,8 +34976,8 @@
    "titles": []
   },
   "mayo clinic": {
-   "fetched_at": "2026-10-28T02:03:04Z",
-   "label": "Mayo Clinic",
+   "fetched_at": "2026-12-12T12:15:21Z",
+   "label": "Mayo Clinic \u2713",
    "titles": [
     {
      "count": 156,
