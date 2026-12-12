@@ -1,8 +1,3 @@
-{"ts": 1795293500.382678, "source": "breadth", "discovered": 0, "valid": 0, "new": 2, "seconds": 0.0, "status": "ok"}
-{"ts": 1795293500.382678, "source": "jobhive", "discovered": 0, "valid": 23438, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795293500.382678, "source": "freehire-pages", "discovered": 8900, "valid": 8855, "new": 0, "seconds": 37.931, "status": "ok"}
-{"ts": 1795293500.382678, "source": "oracle:WSP", "discovered": 2000, "valid": 2000, "new": 0, "seconds": 29.909, "status": "truncated"}
-{"ts": 1795293500.382678, "source": "oracle:Stantec", "discovered": 1642, "valid": 1642, "new": 0, "seconds": 22.116, "status": "ok"}
 {"ts": 1795293500.382678, "source": "adp:Carolina Power", "discovered": 326, "valid": 326, "new": 0, "seconds": 7.463, "status": "ok"}
 {"ts": 1795293500.382678, "source": "adp:Pennoni", "discovered": 235, "valid": 235, "new": 0, "seconds": 3.543, "status": "ok"}
 {"ts": 1795293500.382678, "source": "eightfold:Applied Materials", "discovered": 220, "valid": 220, "new": 0, "seconds": 33.894, "status": "ok"}
@@ -4998,3 +4993,8 @@
 {"ts": 1797030133.4421656, "source": "md:sndsh404 Summer 2027", "discovered": 124, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797030133.4421656, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797030133.4421656, "source": "md:zapplyjobs Canada 2027", "discovered": 85, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797035275.22731, "source": "ats", "discovered": 0, "valid": 0, "new": 126, "seconds": 0.0, "status": "ok"}
+{"ts": 1797035275.22731, "source": "jobhive", "discovered": 0, "valid": 37334, "new": 9, "seconds": 0.0, "status": "ok"}
+{"ts": 1797035275.22731, "source": "md", "discovered": 0, "valid": 0, "new": 3, "seconds": 0.0, "status": "ok"}
+{"ts": 1797035275.22731, "source": "jobhive-closure", "discovered": 150003, "valid": 149055, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797035275.22731, "source": "ats-probe", "discovered": 158357, "valid": 9204, "new": 0, "seconds": 556.143, "status": "ok"}

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-11T23:01:35Z",
+ "built_at": "2026-12-12T00:27:05Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -6050,6 +6050,11 @@
      "title": "ONCOLOGIST"
     }
    ]
+  },
+  "atoms": {
+   "fetched_at": "2026-12-12T00:27:02Z",
+   "label": "Atoms",
+   "titles": []
   },
   "attainsports": {
    "fetched_at": "2026-11-07T23:32:30Z",
@@ -31880,6 +31885,11 @@
     }
    ]
   },
+  "kroger": {
+   "fetched_at": "2026-12-12T00:27:03Z",
+   "label": "Kroger",
+   "titles": []
+  },
   "l3harris technologies": {
    "fetched_at": "2026-10-25T14:02:31Z",
    "label": "L3Harris Technologies",
@@ -50539,6 +50549,112 @@
     }
    ]
   },
+  "state of north carolina": {
+   "fetched_at": "2026-12-12T00:27:04Z",
+   "label": "State of North Carolina",
+   "titles": [
+    {
+     "count": 99,
+     "median_salary": 105000,
+     "title": "ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 83,
+     "median_salary": 133724,
+     "title": "SOFTWARE ENGINEERING &AMP; DEVELOPMENT"
+    },
+    {
+     "count": 38,
+     "median_salary": 59899,
+     "title": "CLINICAL ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 25,
+     "median_salary": 118200,
+     "title": "LEAD SOFTWARE ENGINEER"
+    },
+    {
+     "count": 20,
+     "median_salary": 105000,
+     "title": "QUANTITATIVE RISK"
+    },
+    {
+     "count": 18,
+     "median_salary": 70800,
+     "title": "LECTURER"
+    },
+    {
+     "count": 13,
+     "median_salary": 133724,
+     "title": "APPLICATION, INFRASTRUCTURE &AMP; SERVICE MANAGEMENT"
+    },
+    {
+     "count": 9,
+     "median_salary": 63400,
+     "title": "POSTDOCTORAL ASSOCIATE"
+    },
+    {
+     "count": 9,
+     "median_salary": 122149,
+     "title": "QUALITY ASSURANCE"
+    },
+    {
+     "count": 9,
+     "median_salary": 119750,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 133724,
+     "title": "ARTIFICIAL INTELLIGENCE &AMP; MACHINE LEARNING"
+    },
+    {
+     "count": 7,
+     "median_salary": 84240,
+     "title": "BUSINESS OPERATIONAL AUDIT"
+    },
+    {
+     "count": 7,
+     "median_salary": 88837,
+     "title": "CLINICAL ASSISTANT INSTRUCTOR"
+    },
+    {
+     "count": 7,
+     "median_salary": 90000,
+     "title": "RESEARCH ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 6,
+     "median_salary": 96616,
+     "title": "CONSULTANT"
+    },
+    {
+     "count": 6,
+     "median_salary": 118912,
+     "title": "INFRASTRUCTURE ENGINEERING"
+    },
+    {
+     "count": 6,
+     "median_salary": 74327,
+     "title": "LEAD PROGRAMMER ANALYST"
+    },
+    {
+     "count": 6,
+     "median_salary": 126514,
+     "title": "SENIOR PROGRAMMER ANALYST"
+    },
+    {
+     "count": 5,
+     "median_salary": 140525,
+     "title": "BUSINESS ANALYSIS"
+    },
+    {
+     "count": 5,
+     "median_salary": 53027,
+     "title": "CLINICAL INSTRUCTOR"
+    }
+   ]
+  },
   "state street": {
    "fetched_at": "2026-11-04T03:51:50Z",
    "label": "State Street",
@@ -57658,7 +57774,7 @@
    ]
   },
   "vertiv": {
-   "fetched_at": "2026-10-25T22:41:36Z",
+   "fetched_at": "2026-12-12T00:27:05Z",
    "label": "Vertiv",
    "titles": [
     {
