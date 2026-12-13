@@ -1,7 +1,3 @@
-{"ts": 1795298296.2280238, "source": "adp:Pennoni", "discovered": 235, "valid": 235, "new": 0, "seconds": 3.856, "status": "ok"}
-{"ts": 1795298296.2280238, "source": "eightfold:Applied Materials", "discovered": 220, "valid": 220, "new": 0, "seconds": 32.959, "status": "ok"}
-{"ts": 1795298296.2280238, "source": "eightfold:CACI", "discovered": 113, "valid": 113, "new": 0, "seconds": 19.272, "status": "ok"}
-{"ts": 1795298296.2280238, "source": "wfn:Intuitive Machines", "discovered": 100, "valid": 100, "new": 0, "seconds": 2.562, "status": "truncated"}
 {"ts": 1795298296.2280238, "source": "ats-probe", "discovered": 384, "valid": 86, "new": 0, "seconds": 65.882, "status": "ok"}
 {"ts": 1795298296.2280238, "source": "eightfold:Arcadis", "discovered": 86, "valid": 86, "new": 0, "seconds": 13.066, "status": "ok"}
 {"ts": 1795298296.2280238, "source": "wfn:Patriot Group International", "discovered": 57, "valid": 57, "new": 0, "seconds": 1.123, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1797138564.2208495, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797138564.2208495, "source": "md:zapplyjobs Canada 2027", "discovered": 86, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797138564.2208495, "source": "jobspy (linkedin)", "discovered": 79, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797146099.0487196, "source": "ats", "discovered": 0, "valid": 0, "new": 30, "seconds": 0.0, "status": "ok"}
+{"ts": 1797146099.0487196, "source": "jobhive", "discovered": 0, "valid": 37500, "new": 8, "seconds": 0.0, "status": "ok"}
+{"ts": 1797146099.0487196, "source": "jobhive-closure", "discovered": 152090, "valid": 151297, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797146099.0487196, "source": "ats-probe", "discovered": 151150, "valid": 8930, "new": 0, "seconds": 310.426, "status": "ok"}
