@@ -156,7 +156,7 @@ def parse_args(argv=None):
     parser.add_argument(
         "--ecr",
         action="store_true",
-        help="Include Early Career Radar postings in the light tier (the medium tier always includes them)",
+        help="Also crawl Early Career Radar (light/medium/all); other tiers reuse the cache",
     )
     parser.add_argument(
         "--ecr-limit",
@@ -888,7 +888,12 @@ def main(argv=None):
     # filtered for geography by ecr_source._country_backstop, which matters here:
     # ~43% of their pages omit addressCountry, so the usual ISO check would wave
     # them through.
-    if ARGS.ecr or TIER_MEDIUM in RUN_TIERS:
+    # Only --ecr pays the Early Career Radar crawl (~30 minutes). This used to
+    # be `ARGS.ecr or TIER_MEDIUM in RUN_TIERS`, so every 2-hourly medium run and
+    # the 4-hourly all run crawled it too: medium was cancelled at its 40-minute
+    # timeout in every run after 2026-11-30, and all at its 90-minute timeout.
+    # The committed cache is what every other tier reuses.
+    if ARGS.ecr and ARGS.tier in (TIER_LIGHT, TIER_MEDIUM, TIER_ALL):
         print("Fetching Early Career Radar...")
         ecr_raw = ecr_source.harvest_listing(limit=ARGS.ecr_limit or None)
         if ecr_raw.empty:

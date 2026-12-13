@@ -5,24 +5,23 @@ name: Update listings (priority fast lane)
 # full listings.json/searchtern.json are ~60MB and stay on the 4-hourly cadence.
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '4,19,34,49 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
-# Deliberately its own group. Sharing `job-listings` with the tier runs made
-# every priority tick queue behind a 3-10 minute medium/heavy/all run, and
-# GitHub cancels the older *pending* run in a group, so most 15-minute ticks
-# never executed (measured: 9 of 185 feed-change gaps were <= 15 min).
-concurrency:
-  group: job-listings-priority
-  cancel-in-progress: false
-
 jobs:
   priority:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # Its own generation group, never the full-feed one: a priority tick must
+    # not wait behind a 3-10 minute medium/heavy/all build, and GitHub drops an
+    # older pending run in a shared group. Offsets avoid :00, when the GitHub
+    # scheduler is most delayed.
+    concurrency:
+      group: feed-gen-priority
+      cancel-in-progress: false
     steps:
       - name: Check out repository
         uses: actions/checkout@v4

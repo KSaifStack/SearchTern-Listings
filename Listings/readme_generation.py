@@ -368,15 +368,17 @@ def prepare_listings_json(dataframe, output_dir=".", mirror_dataframe=None,
                 "rows": len(clean_records),
                 "bytes": len(listing_text.encode("utf-8")),
                 "sha256": hashlib.sha256(listing_text.encode("utf-8")).hexdigest(),
-                "url": (feed_manifest.asset_url("listings.json")
-                        if release else None),
+                "url": (feed_manifest.asset_url(
+                    "listings.json",
+                    hashlib.sha256(listing_text.encode("utf-8")).hexdigest())
+                    if release else None),
             },
             "searchtern": {
                 "path": "pages/searchtern.json",
                 "rows": len(mirror_records),
                 "bytes": len(mirror_text.encode("utf-8")),
                 "sha256": mirror_digest,
-                "url": (feed_manifest.asset_url("searchtern.json")
+                "url": (feed_manifest.asset_url("searchtern.json", mirror_digest)
                         if release else None),
             },
         },
@@ -448,7 +450,7 @@ def write_listings_json(dataframe, output_dir=".", mirror_dataframe=None,
     return prepared["counts"]
 
 
-def render_readme_pages(dataframe, output_dir=".", generation=None):
+def render_readme_pages(dataframe, output_dir=".", generation=None, feed_digest=None):
     """Render every README page without touching disk.
 
     Returns ``(pending, stale, stats)``: `pending` is ``[(path, content)]``,
@@ -553,7 +555,8 @@ def render_readme_pages(dataframe, output_dir=".", generation=None):
             else os.path.join(pages_dir, f"README-{page_num}.md")
         )
 
-        nav = build_header(page_num, total_pages, total_rows, dataframe if page_num == 1 else None)
+        nav = build_header(page_num, total_pages, total_rows,
+                           dataframe if page_num == 1 else None, feed_digest=feed_digest)
         content = (nav + build_table(page_rows)
                    + f"\n\n{__import__('readme_rendering').build_nav(page_num, total_pages)}\n"
                    + marker + "\n")
@@ -575,13 +578,13 @@ def render_readme_pages(dataframe, output_dir=".", generation=None):
     return pending, stale, stats
 
 
-def generate_readme(dataframe, output_dir=".", generation=None):
+def generate_readme(dataframe, output_dir=".", generation=None, feed_digest=None):
     """
     Writes job listings into README files split by GitHub's render limit.
     Page 1 → README.md (root)
     Page 2+ → pages/README-2.md, pages/README-3.md, etc.
     """
-    pending, stale, stats = render_readme_pages(dataframe, output_dir, generation)
+    pending, stale, stats = render_readme_pages(dataframe, output_dir, generation, feed_digest)
 
     # Replace every README page together so a failure cannot leave a mix of old
     # and new tables. Only after the new pages are live do stale pages vanish.
@@ -624,8 +627,11 @@ def publish_generation(listings_frame, mirror_frame=None, readme_frame=None,
     generation = prepared["manifest"]["run_id"]
     readme_source = readme_frame if readme_frame is not None else listings_frame
 
+    # The README links this generation's immutable feed asset, so the link a
+    # reader copies names the exact bytes its table was built from.
+    feed_digest = (prepared["manifest"]["published"]["searchtern"].get("sha256"))
     readme_pairs, readme_stale, readme_stats = render_readme_pages(
-        readme_source, output_dir, generation)
+        readme_source, output_dir, generation, feed_digest)
     country_pairs, country_stale, _country_written = readme_rendering.render_country_pages(
         readme_source, output_dir, generation)
 

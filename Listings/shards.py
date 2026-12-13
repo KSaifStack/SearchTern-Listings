@@ -16,6 +16,8 @@ import json
 import os
 import time
 
+import feed_manifest
+
 DEFAULT_SHARD_ROWS = 20000
 COVERAGE_FIELDS = (
     "company", "role", "location", "date", "link", "description",
@@ -56,10 +58,12 @@ def coverage(rows: list[dict]) -> list[dict]:
 
 def publish(frame_or_rows, pages_dir, name="listings",
             shard_rows=DEFAULT_SHARD_ROWS) -> dict | None:
-    """Write ``{name}-NNNNN.json.gz`` parts and ``manifest.json``.
+    """Write content-addressed ``{name}-NNNNN-<digest>.json.gz`` parts + manifest.
 
-    Stale parts beyond the new count are removed, so a shrinking feed cannot
-    leave orphan shards behind. Returns the manifest, or None on failure.
+    Each part is named after the digest of its own compressed bytes, so a new
+    generation writes new names rather than replacing bytes a published
+    manifest still points at. Stale local parts are removed; the release keeps
+    the old ones. Returns the manifest, or None on failure.
     """
     try:
         rows = (rows_from_frame(frame_or_rows)
@@ -70,19 +74,23 @@ def publish(frame_or_rows, pages_dir, name="listings",
         shards = []
         for index in range(0, len(rows), shard_rows):
             chunk = rows[index:index + shard_rows]
-            relative = f"shards/{name}-{index // shard_rows:05d}.json.gz"
-            path = os.path.join(pages_dir, relative)
+            base = f"{name}-{index // shard_rows:05d}.json.gz"
             payload = "\n".join(json.dumps(row, ensure_ascii=False, sort_keys=True,
                                            separators=(",", ":"))
                                 for row in chunk) + "\n"
-            tmp = path + ".tmp"
+            tmp = os.path.join(shard_dir, f".{base}.tmp")
             with gzip.open(tmp, "wt", encoding="utf-8", compresslevel=9) as handle:
                 handle.write(payload)
+            with open(tmp, "rb") as handle:
+                compressed = hashlib.file_digest(handle, "sha256").hexdigest()
+            filename = feed_manifest.content_name(base, compressed)
+            path = os.path.join(shard_dir, filename)
             os.replace(tmp, path)
+            relative = f"shards/{filename}"
             digest = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
             shards.append({"path": relative, "rows": len(chunk),
                            "bytes": os.path.getsize(path), "sha256_16": digest})
-            keep.append(os.path.basename(path))
+            keep.append(filename)
         for existing in os.listdir(shard_dir):
             if existing.startswith(f"{name}-") and existing not in keep:
                 os.unlink(os.path.join(shard_dir, existing))

@@ -1,0 +1,56 @@
+name: Lint
+
+# Actionlint validates the workflows themselves: a bad expression, an invalid
+# `needs`/concurrency shape, or a typo in a permission is otherwise discovered
+# only when a production run fails. Pinned so a new actionlint release cannot
+# turn an unrelated pull request red without a deliberate bump.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Ruff and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r Listings/requirements-dev.txt
+      - name: Ruff (publication modules)
+        # Scoped to the files this pipeline owns. A repo-wide `ruff check`
+        # currently reports pre-existing issues in unrelated collectors; a gate
+        # that is red before this branch lands teaches people to ignore it.
+        # Widen the list as that debt is cleared.
+        run: |
+          ruff check \
+            Listings/release_assets.py Listings/candidates.py Listings/retention.py \
+            Listings/feed_manifest.py Listings/shards.py \
+            Listings/readme_generation.py Listings/readme_rendering.py \
+            Listings/generate_listings.py Listings/test_release_assets.py \
+            Listings/test_candidates.py Listings/test_asset_retention.py \
+            Listings/test_release_delivery.py Listings/test_workflows.py
+      - name: Pytest
+        run: cd Listings && python -m pytest -q
+
+  actionlint:
+    name: Actionlint 1.7.12
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download actionlint 1.7.12
+        run: |
+          bash <(curl -fsSL https://raw.githubusercontent.com/rhysd/actionlint/main/scripts/download-actionlint.bash) 1.7.12
+      - name: Lint workflows
+        run: ./actionlint -no-color

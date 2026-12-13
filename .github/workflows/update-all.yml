@@ -1,21 +1,26 @@
 name: Update listings (all tiers)
 
+# Minute offsets are deliberately away from :00: GitHub delays or drops
+# scheduled runs at the top of the hour, which is when most projects fire.
 on:
   schedule:
-    - cron: '35 */4 * * *'
+    - cron: '11 */4 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency:
-  group: job-listings
-  cancel-in-progress: false
-
 jobs:
-  refresh:
+  generate:
+    name: Generate all feed
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 75
+    # Generation is isolated per tier: an hourly light run no longer waits
+    # behind a 30-minute medium build, and a pending run of the same tier is
+    # coalesced by GitHub instead of queueing a backlog of obsolete feeds.
+    concurrency:
+      group: feed-gen-all
+      cancel-in-progress: false
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -33,53 +38,42 @@ jobs:
       - name: Run tests
         run: cd Listings && python -m pytest -q
 
-      # --ecr crawls ~6.4k ECR URLs (~30min). Only this 4-hourly run pays that
-      # cost and refreshes Listings/cache/tier_ecr.parquet; the hourly light and
-      # 2/4-hourly medium+heavy runs reuse that cache via _load_cached('ecr'),
-      # because the ECR merge is unconditional and they would otherwise drop
-      # these rows from pages/listings.json when they rewrite it.
-      - name: Run scraper (all tiers)
-        # Shards ship beside the monolithic feed as release assets. They are
-        # no longer committed, so the extra ~14.5 MB costs the repo nothing.
+      - name: Generate all feed
+        # ECR is refreshed by update-ecr.yml and read from the committed cache
+        # here. Crawling it inline pushed this job past 90 minutes in 21
+        # consecutive runs; without it the tier build fits comfortably in 75.
         env:
           SEARCHTERN_SHARDS: "1"
           SEARCHTERN_FEED_DELIVERY: "release"
           SEARCHTERN_RELEASE_TAG: "feed-latest"
           SEARCHTERN_REPO: ${{ github.repository }}
-        run: cd Listings && python generate_listings.py --tier all --ecr
+        run: cd Listings && python generate_listings.py --tier all
 
-      - name: Publish feed assets
+      - name: Upload changed release assets (digest-aware)
+        # Compares the local SHA-256 with the asset digest the Releases API
+        # returns. Unchanged assets are neither uploaded nor downloaded; the
+        # old workflow uploaded 1.7 GB with --clobber and downloaded it back.
         env:
           GH_TOKEN: ${{ github.token }}
           SEARCHTERN_RELEASE_TAG: "feed-latest"
-        run: |
-          set -euo pipefail
-          tag="$SEARCHTERN_RELEASE_TAG"
-          if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" --title "SearchTern feed" \
-              --notes "Rolling latest generated feed assets." --target "$GITHUB_SHA"
-          fi
-          assets=(pages/searchtern.json pages/listings.json)
-          if [ -f pages/manifest.json ]; then
-            assets+=(pages/manifest.json pages/shards/*.json.gz)
-          fi
-          gh release upload "$tag" "${assets[@]}" --clobber
-          rm -rf /tmp/searchtern-assets && mkdir -p /tmp/searchtern-assets
-          gh release download "$tag" --pattern searchtern.json --dir /tmp/searchtern-assets --clobber
-          gh release download "$tag" --pattern listings.json --dir /tmp/searchtern-assets --clobber
-          python - <<'PY'
-          import hashlib, json, pathlib
-          manifest = json.load(open("pages/feed-manifest.json", encoding="utf-8"))
-          for name in ("searchtern", "listings"):
-              entry = manifest["published"][name]
-              raw = (pathlib.Path("/tmp/searchtern-assets") / f"{name}.json").read_bytes()
-              if len(raw) != int(entry["bytes"]):
-                  raise SystemExit(f"{name}: downloaded {len(raw)} bytes != manifest {entry['bytes']}")
-              if hashlib.sha256(raw).hexdigest() != entry["sha256"]:
-                  raise SystemExit(f"{name}: downloaded sha256 does not match manifest")
-          print("release assets verified against manifest")
-          PY
-          # The feed is a release asset only; the checkout no longer carries it.
+        run: cd Listings && python release_assets.py --tag "$SEARCHTERN_RELEASE_TAG" upload
+
+      - name: Record publication candidate
+        # The record is an immutable release asset, not just a workflow
+        # artifact: a replaced pending run or a cancelled publish job must not
+        # make a fully uploaded generation undiscoverable.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SEARCHTERN_RELEASE_TAG: "feed-latest"
+        run: cd Listings && python release_assets.py --tag "$SEARCHTERN_RELEASE_TAG" \
+          candidate --tier all --out ../candidate --record
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: feed-candidate-${{ github.run_id }}
+          path: candidate/
+          retention-days: 1
+          if-no-files-found: error
 
       - name: Commit and push updates
         run: |
@@ -119,3 +113,44 @@ jobs:
             echo "Push failed after 5 attempts."
             exit 1
           fi
+
+  publish:
+    name: Promote all candidate (serialized)
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Only one publisher may move the public manifest at a time. Promotion is
+    # seconds long because the large assets were uploaded and verified by the
+    # generation job; this job only writes the two small manifests, last.
+    # Never cancel in progress: a half-written manifest set is worse than a
+    # skipped promotion.
+    concurrency:
+      group: feed-publish
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: feed-candidate-${{ github.run_id }}
+          path: candidate
+
+      - name: Recover recorded candidates
+        # Runs before this run's own promotion so a generation whose publish
+        # job was cancelled or replaced still reaches the pointer.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SEARCHTERN_RELEASE_TAG: "feed-latest"
+        run: python Listings/release_assets.py --tag "$SEARCHTERN_RELEASE_TAG" recover
+
+      - name: Promote manifests (manifest.json last)
+        # Refuses a candidate whose generated_at is not newer than what is
+        # published, and refuses one whose shards/pair are missing or have a
+        # different digest. So a late-finishing older run can never overwrite
+        # a newer feed.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SEARCHTERN_RELEASE_TAG: "feed-latest"
+        run: |
+          python Listings/release_assets.py --tag "$SEARCHTERN_RELEASE_TAG" \
+            promote --candidate candidate/publish-candidate.json --pages candidate

@@ -1,0 +1,153 @@
+# Feed contract, version 1
+
+Status: implemented by SearchTern-Listings and consumed by SearchTern. This is
+the public baseline contract. A future private producer must emit the same
+manifest and shard shape; `docs/private-feed-api.md` in SearchTern wraps it in
+an authenticated API envelope.
+
+Nothing in this document changes the digest semantics or the shard layout that
+the current release already uses.
+
+## 1. Generation
+
+A **generation** is one immutable set of shards plus the manifest that names
+them. Its identity is `generated_at`, an ISO-8601 timestamp with a UTC offset
+(`2026-12-13T07:16:50Z` is the canonical form the producer writes).
+
+- Two different generations must not share `generated_at`.
+- A consumer compares generations by parsed time, never by asset name order.
+- `generated_at` more than one hour in the future is rejected: that is a corrupt
+  timestamp, not clock skew.
+- The manifest is authoritative. Consumers must take shard names from it and
+  must not construct them, list the release, or infer them from a previous
+  generation.
+
+## 2. Manifest
+
+```json
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-13T07:16:50Z",
+  "rows": 145917,
+  "shards": [
+    {
+      "path": "shards/searchtern-00000-4f2a9c1d8b7e6a50.json.gz",
+      "rows": 20000,
+      "bytes": 16334521,
+      "sha256_16": "4f2a9c1d8b7e6a50"
+    }
+  ]
+}
+```
+
+| Field | Required | Meaning |
+| --- | --- | --- |
+| `schema_version` | no | Contract version. Absence means `1`, which is what the current public release predates. |
+| `generated_at` | yes | Generation identity, ISO-8601 with offset. |
+| `rows` | yes | Positive integer; must equal the sum of `shards[].rows`. |
+| `shards` | yes | Non-empty array. Order is not significant. |
+| `shards[].path` | yes | `shards/<asset-name>`. Release assets are flat, so only the basename is fetched. |
+| `shards[].rows` | yes | Integer row count in that shard. |
+| `shards[].bytes` | no | Compressed byte size. Checked when present and non-zero. |
+| `shards[].sha256_16` | yes | Lowercase hex, first 16 characters of the SHA-256 of the **uncompressed** payload. |
+
+Unknown manifest fields are ignored so additive fields do not break consumers.
+A change to digest semantics, encoding, or the required job fields is a breaking
+change and increments `schema_version`; a producer must not switch versions
+until consumers support the new one.
+
+## 3. Shards
+
+- Encoding: gzip (RFC 1952), one UTF-8 JSON object per line, newline separated.
+  A trailing newline is optional; blank lines are skipped.
+- `sha256_16` is computed over the **inflated** bytes exactly as produced.
+  Hashing the `.gz` bytes is wrong and every consumer rejects it.
+- `bytes` is the **compressed** size. The two checks use different inputs.
+- Content addressing: the shard asset name contains the first 16 hex characters
+  of the SHA-256 of the compressed bytes. Names never change for unchanged
+  bytes, and a changed shard is published under a new name. The manifest's
+  `sha256_16` still covers the inflated payload.
+- Shard rows are streamed. A consumer must not require the whole feed in memory.
+
+## 4. Job rows
+
+Required after normalization:
+
+| Field | Rule |
+| --- | --- |
+| `company` | Non-empty string. |
+| `role` | Non-empty string. |
+| `link` | `http://` or `https://` absolute URL. |
+| `location` | String; the consumer applies its own geography filter. |
+| `date` | Plain day count (`"3"`) or an ISO date/timestamp; the consumer normalizes it. |
+
+Optional: `job_type` (`internship`, `new_grad`; anything else is treated as
+`internship`), `visa_sponsor` (`"true"`/`"false"`), `ats_type`, `description`.
+
+A row failing the required rules is rejected and counted by the consumer; it
+must not abort the shard. A shard whose row count disagrees with the manifest is
+a failed generation, not a partial success.
+
+## 5. Completion
+
+A generation is complete only when all of these hold:
+
+1. The manifest parses and validates as above.
+2. Every shard named by the manifest is fetchable.
+3. Each shard's compressed size matches `bytes` when declared.
+4. Each shard's inflated digest matches `sha256_16`.
+5. Each shard's decoded row count matches its manifest `rows`.
+
+A consumer must never publish or activate a feed that failed any step. It must
+not substitute the previous generation's shard for a missing one.
+
+## 6. Failure behaviour
+
+| Condition | Consumer behaviour |
+| --- | --- |
+| Manifest 404 | Potentially a publication in progress: retry with bounded backoff. GitHub replaces a release asset by deleting it first. |
+| Persistent manifest 404 | Fail with the URL and attempt count. |
+| Shard 404 | Permanent: the manifest names an asset that does not exist. |
+| Timeout, reset, 5xx, 429 | Bounded retry with capped exponential backoff. |
+| Checksum or size mismatch | Fail immediately; never retry a mismatch as a timeout. |
+| Truncated body | Fail the attempt (declared `Content-Length` disagrees). |
+| Row count mismatch | Fail the generation. |
+| `generated_at` missing, unparseable, or future | Fail before any shard is downloaded. |
+
+## 7. Release layout (public producer)
+
+- Tag: `feed-latest`.
+- Mutable pointers: `manifest.json` (shard manifest, written **last**) and
+  `feed-manifest.json` (publication surface, written first).
+- Immutable: `searchtern-<digest>.json`, `listings-<digest>.json`,
+  `searchtern-NNNNN-<digest>.json.gz`, and durable
+  `candidate-<tier>-<timestamp>-<digest>.json` records.
+- Legacy stable-name assets (`searchtern.json`, `listings.json`,
+  `searchtern-NNNNN.json.gz`) remain readable but are frozen at the generation
+  before content addressing. Consumers must use the manifest, so they are not a
+  fallback path.
+
+## 8. Private production (additive, optional)
+
+A private producer (searchtern-api) may emit the same manifest shape with three
+additive fields. They are optional for this public contract and are ignored by
+consumers that do not know them; the public release is unchanged and still uses
+`generated_at` as its identity.
+
+| Field | Meaning |
+| --- | --- |
+| `generation_id` | `gen1-` + full SHA-256 of the canonical descriptor. Immutable content identity, not a timestamp. |
+| `shards[].sha256` | Full SHA-256 over the inflated payload; must agree with `sha256_16`. |
+| `downloads[path].generation_id` | In the private API envelope, every signed download names its generation. |
+
+A consumer of the private protocol must recompute the identity rather than
+trust the envelope; a timestamp match is not sufficient. The normative
+algorithm is in `searchtern-api/docs/generation-identity.md`. The public
+producer does not need to emit these fields, and emitting them does not change
+this contract's digest semantics or shard layout.
+
+## 9. Version history
+
+| Version | Change |
+| --- | --- |
+| 1 | Manifest + gzip JSONL shards; `sha256_16` over inflated bytes; `bytes` compressed; content-addressed shard names and durable candidates. |

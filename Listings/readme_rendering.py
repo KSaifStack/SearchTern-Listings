@@ -173,13 +173,16 @@ def build_nav(current_page: int, total_pages: int) -> str:
     return " | ".join(links)
 
 
-def _full_feed_url():
+def _full_feed_url(digest=None):
     if feed_manifest.delivery_mode() == "release":
-        return feed_manifest.asset_url("searchtern.json")
+        # With the generation's digest the link names immutable bytes; without
+        # one it falls back to the legacy stable name (an older, frozen asset).
+        return feed_manifest.asset_url("searchtern.json", digest)
     return "https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/searchtern.json"
 
 
-def build_header(current_page: int, total_pages: int, total_rows: int, dataframe=None) -> str:
+def build_header(current_page: int, total_pages: int, total_rows: int, dataframe=None,
+                 feed_digest=None) -> str:
     today = datetime.now(UTC).strftime("%B %d, %Y")
     nav = build_nav(current_page, total_pages)
 
@@ -231,7 +234,7 @@ labor-condition applications for this job title, `company` means it sponsors H-1
 this exact title, and blank means no signal. Full employer and job-title data lives in
 [pages/h1b.json](https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/h1b.json).
 
-**Machine-readable feeds:** [full feed]({_full_feed_url()}) ·
+**Machine-readable feeds:** [full feed]({_full_feed_url(feed_digest)}) ·
 [15-minute fast lane](https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/priority.json) ·
 [H-1B sponsorship data](https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/h1b.json) ·
 [RSS (newest 200)](https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/feed.xml).

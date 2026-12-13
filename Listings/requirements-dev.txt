@@ -14,4 +14,5 @@ requests-cache>=1.1
 # Test tooling and lint. Without these the suite cannot run outside CI
 # (2026-11-13: `import pandas` failed and ruff/pytest were absent locally).
 pytest>=8.0
+pyyaml>=6.0
 ruff>=0.5
