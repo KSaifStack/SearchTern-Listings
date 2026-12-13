@@ -151,3 +151,30 @@ this contract's digest semantics or shard layout.
 | Version | Change |
 | --- | --- |
 | 1 | Manifest + gzip JSONL shards; `sha256_16` over inflated bytes; `bytes` compressed; content-addressed shard names and durable candidates. |
+
+## Private feed (searchtern-api) — contract v1
+
+The private destination reuses the same row contract; only the packaging and
+lifecycle differ. Target contract, as implemented in `searchtern-api`:
+
+| Item | Value |
+| --- | --- |
+| Generation id | `gen1-` + SHA-256 of the canonical descriptor (generated_at, rows, schema_version, sorted shards) |
+| Layout | `generations/<generation_id>/manifest.json` and `generations/<generation_id>/shards/<name>.json.gz` |
+| Manifest | `schema_version`, `generated_at`, `rows`, `shards[{path, rows, bytes, sha256, sha256_16}]`, `generation_id` |
+| Lifecycle | `candidate` → lock (owner token + monotonic fence) → upload with `ifAbsent` → read-back verify → `published` → pointer move → previous `superseded` |
+| Pointer | one row; a candidate or collected generation can never be current |
+| Retention | operator-run GC; current, pinned, and leased generations are never collected; collected ids are tombstones |
+
+Producer obligations for an adapter:
+
+1. Emit exactly the manifest fields above; shard `sha256` is over inflated bytes.
+2. Name artifacts by content so a retry is idempotent and never replaces bytes a
+   published manifest still points at.
+3. Never promote an incomplete or older generation; keep the previous one live.
+4. Preserve stable row ids and provenance so the API can reconcile updates and
+   removals.
+
+Precondition: this contract is final on both sides before an adapter is written.
+The public `manifest.json` remains authoritative for the public destination and
+is unchanged by the private path.
