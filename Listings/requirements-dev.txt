@@ -10,6 +10,9 @@ requests>=2.31
 python-jobspy>=1.1
 protego>=0.3
 requests-cache>=1.1
+# test_workflows.py parses the workflows with yaml.safe_load; without this the
+# suite fails at collection on a clean install.
+pyyaml>=6.0
 
 # Test tooling and lint. Without these the suite cannot run outside CI
 # (2026-11-13: `import pandas` failed and ruff/pytest were absent locally).

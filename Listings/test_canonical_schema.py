@@ -12,9 +12,8 @@ import math
 import os
 import tempfile
 
-import pandas as pd
-
 import canonical
+import pandas as pd
 
 
 def _frame(rows):

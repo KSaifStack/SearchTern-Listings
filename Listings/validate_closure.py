@@ -19,7 +19,6 @@ import argparse
 import json
 import os
 import sys
-import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -157,11 +156,14 @@ def main():
     report["filter"] = {"rows": len(df), "dropped": dropped,
                         "unverified": unverified, "kept": len(kept)}
 
-    dropped_roles = set(kept["role"]) if len(kept) else set()
+    # Only the synthetic closed probe may be dropped. The previous predicate
+    # read `r == "closed-probe" or r.startswith("live-") is False`, which Python
+    # parses as ... or (not r.startswith("live-")) -- so any unexpected role
+    # passed the check it is named for.
+    dropped_roles = list(df[~df.index.isin(kept.index)]["role"])
     check("only-closed-probes-dropped",
-          all(r == "closed-probe" or r.startswith("live-") is False
-              for r in df[~df.index.isin(kept.index)]["role"]),
-          f"dropped={dropped}")
+          all(r == "closed-probe" for r in dropped_roles),
+          f"dropped={dropped} roles={dropped_roles}")
     check("uncrawled-board-survives",
           "uncrawled-must-survive" in set(kept["role"]), "")
     check("unverifiable-ats-survives",

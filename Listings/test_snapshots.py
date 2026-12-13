@@ -4,7 +4,6 @@ property that a run can never erase another source's listings by not fetching it
 Phase 2 of docs/reverse-engineering/snapshot-audit.md.
 """
 import os
-import time
 
 import pandas as pd
 import pytest
