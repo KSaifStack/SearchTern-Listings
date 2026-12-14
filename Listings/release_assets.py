@@ -544,7 +544,7 @@ def _release_payload(repo: str, tag: str) -> dict:
     return json.loads(result.stdout or "{}")
 
 
-def release_uploader(repo: str, tag: str, run=None):
+def release_uploader(repo: str, tag: str, run=None, clobber=MANIFESTS):
     """An ``upload(name, path)`` that publishes ``path`` *as* ``name``.
 
     ``gh release upload`` takes the asset name from the file's basename and has
@@ -570,14 +570,23 @@ def release_uploader(repo: str, tag: str, run=None):
             if not _already_exists(exc):
                 raise
 
+    def command_for(name: str, path: str) -> list[str]:
+        command = ["gh", "release", "upload", tag, path]
+        # The manifests are the only mutable names: they are the pointer, and a
+        # promotion must replace them. Everything else is content-addressed, so
+        # replacing it would delete bytes that are already correct.
+        if name in clobber:
+            command.append("--clobber")
+        return command + ["--repo", repo]
+
     def _send(name: str, path: str) -> None:
         if os.path.basename(path) == name:
-            runner(["gh", "release", "upload", tag, path, "--repo", repo])
+            runner(command_for(name, path))
             return
         with tempfile.TemporaryDirectory(prefix="searchtern-upload-") as directory:
             staged = os.path.join(directory, name)
             shutil.copyfile(path, staged)
-            runner(["gh", "release", "upload", tag, staged, "--repo", repo])
+            runner(command_for(name, staged))
 
     return upload
 
