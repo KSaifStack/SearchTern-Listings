@@ -43,6 +43,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from datetime import UTC, datetime
 
 import candidates
@@ -61,6 +62,11 @@ SHARD_PATTERN = "shards/*.json.gz"
 MANIFESTS = ("feed-manifest.json", "manifest.json")
 
 CHUNK = 4 * 1024 * 1024
+
+# Seconds to wait between re-reads of the release asset list after an upload.
+# The list lags a successful upload, and four tier workflows write the same
+# release concurrently, so one immediate read is not evidence of a failure.
+VERIFY_DELAYS = (2, 5, 15)
 
 
 class ReleaseError(RuntimeError):
@@ -239,6 +245,7 @@ def upload_assets(
     fetch_remote=None,
     download_and_hash=None,
     log=print,
+    sleep=time.sleep,
 ) -> dict:
     """Skip identical assets, upload changed ones, then verify what landed.
 
@@ -274,13 +281,39 @@ def upload_assets(
         log(f"  {name}: uploaded ({item['reason']})")
 
     if fetch_remote is not None:
-        published = fetch_remote()
+        # The asset list is eventually consistent and other tier workflows are
+        # writing the same release at the same time, so a single immediate read
+        # reports a just-uploaded asset as missing. Re-read with backoff before
+        # declaring a publication broken: a false miss here skips the commit
+        # step, which is how the README and country pages silently stopped
+        # updating while generation itself kept succeeding.
+        pending = list(summary["uploaded"])
+        published: dict = {}
+        for attempt in range(len(VERIFY_DELAYS) + 1):
+            published = fetch_remote()
+            pending = [name for name in pending
+                       if not _matches(assets[name], published.get(name))]
+            if not pending:
+                break
+            if attempt < len(VERIFY_DELAYS):
+                sleep(VERIFY_DELAYS[attempt])
         # Only uploaded bytes need the API to prove them. A verified asset was
         # already hashed from a fresh download; the API may still have no
         # digest for it, and demanding one would fail a correct skip.
-        for name in summary["uploaded"]:
+        for name in pending:
             _require_match(name, assets[name], published.get(name))
     return summary
+
+
+def _matches(local: dict, published: dict | None) -> bool:
+    """Whether the release already holds exactly these bytes."""
+    if published is None:
+        return False
+    digest = published.get("digest")
+    if digest is None or digest != local["sha256"]:
+        return False
+    return (published.get("bytes") is None
+            or int(published["bytes"]) == int(local["bytes"]))
 
 
 def _require_match(name: str, local: dict, published: dict | None) -> None:
@@ -525,15 +558,36 @@ def release_uploader(repo: str, tag: str, run=None):
     runner = run or _run
 
     def upload(name: str, path: str) -> None:
+        try:
+            _send(name, path)
+        except subprocess.CalledProcessError as exc:
+            # Never clobber a content-addressed name. The name is a function of
+            # the bytes, so an asset that already exists is already the right
+            # content, and `--clobber` deletes it out from under whichever
+            # other tier workflow is uploading the same generation. That race
+            # is what makes a run report "missing from the release after
+            # upload" for bytes it just wrote.
+            if not _already_exists(exc):
+                raise
+
+    def _send(name: str, path: str) -> None:
         if os.path.basename(path) == name:
-            runner(["gh", "release", "upload", tag, path, "--clobber", "--repo", repo])
+            runner(["gh", "release", "upload", tag, path, "--repo", repo])
             return
         with tempfile.TemporaryDirectory(prefix="searchtern-upload-") as directory:
             staged = os.path.join(directory, name)
             shutil.copyfile(path, staged)
-            runner(["gh", "release", "upload", tag, staged, "--clobber", "--repo", repo])
+            runner(["gh", "release", "upload", tag, staged, "--repo", repo])
 
     return upload
+
+
+def _already_exists(exc: subprocess.CalledProcessError) -> bool:
+    """Whether an upload failed only because the asset is already published."""
+    text = " ".join(str(part or "") for part in (
+        getattr(exc, "stderr", ""), getattr(exc, "stdout", ""), exc,
+    )).lower()
+    return "already_exists" in text or "already exists" in text
 
 
 def _cli_upload(repo: str, tag: str, pages_dir: str) -> int:

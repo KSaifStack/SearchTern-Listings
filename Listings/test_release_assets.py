@@ -740,8 +740,10 @@ def test_upload_uses_the_original_path_when_names_already_match(tmp_path):
     commands = []
     upload = release_assets.release_uploader("o/r", "t", run=commands.append)
     upload("manifest.json", str(source))
+    # No --clobber: deleting a published asset to rewrite it is how one tier
+    # workflow destroyed a name another tier was still publishing.
     assert commands == [["gh", "release", "upload", "t", str(source),
-                         "--clobber", "--repo", "o/r"]]
+                         "--repo", "o/r"]]
 
 
 def test_content_addressed_publication_publishes_the_names_its_manifests_use(tmp_path):
@@ -763,3 +765,59 @@ def test_content_addressed_publication_publishes_the_names_its_manifests_use(tmp
     assert set(release.assets) == set(published) | {"manifest.json", "feed-manifest.json"}
     consume_manifest(release, release.assets["manifest.json"])
     consume_feed_manifest(release, release.assets["feed-manifest.json"])
+
+
+# ── publication must survive a lagging asset list and a concurrent uploader ───
+
+def test_verification_rereads_the_release_before_failing(tmp_path):
+    """One immediate read after upload is not evidence of a failed publication.
+
+    The assets endpoint is eventually consistent and four tier workflows write
+    the same release, so a run that read once would fail on bytes it had just
+    uploaded and skip the commit step that refreshes the README.
+    """
+    import release_assets
+
+    pages = make_pages(tmp_path)
+    remote = remote_from(published_for(pages))
+    reads = []
+
+    def fetch():
+        reads.append(1)
+        return {} if len(reads) == 1 else dict(remote)
+
+    slept = []
+    summary = release_assets.upload_assets(
+        str(pages), {}, lambda name, path: None,
+        fetch_remote=fetch, sleep=slept.append,
+    )
+    assert len(reads) == 2, "verification must re-read rather than trust one miss"
+    assert slept and slept[0] > 0
+    assert summary["uploaded"], summary
+
+
+def test_upload_never_clobbers_a_content_addressed_asset(tmp_path):
+    """`--clobber` deletes bytes another tier workflow is publishing.
+
+    An existing content-addressed asset is already the correct content, so the
+    upload must not ask GitHub to replace it, and the 422 that results is a
+    success rather than a failed publication.
+    """
+    import subprocess
+
+    import release_assets
+
+    commands = []
+
+    def runner(command):
+        commands.append(command)
+        raise subprocess.CalledProcessError(1, command, stderr="HTTP 422 already_exists")
+
+    upload = release_assets.release_uploader("owner/repo", "feed-latest", run=runner)
+    source = tmp_path / "listings.json"
+    source.write_bytes(b"rows")
+    upload("listings-0123456789abcdef.json", str(source))
+
+    assert commands, "expected an upload attempt"
+    assert all("--clobber" not in " ".join(command) for command in commands)
+    assert commands[0][-3:] == ["--repo", "owner/repo"] or "--repo" in commands[0]
