@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T22:47:08Z",
+ "built_at": "2026-12-14T22:59:38Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -55162,7 +55162,7 @@
    ]
   },
   "toyota research institute": {
-   "fetched_at": "2026-10-30T02:24:07Z",
+   "fetched_at": "2026-12-14T22:59:37Z",
    "label": "Toyota Research Institute",
    "titles": [
     {
@@ -56197,6 +56197,47 @@
    "fetched_at": "2026-11-05T17:49:19Z",
    "label": "UNAVAILABLE",
    "titles": []
+  },
+  "united rentals": {
+   "fetched_at": "2026-12-14T22:59:38Z",
+   "label": "United Rentals",
+   "titles": [
+    {
+     "count": 5,
+     "median_salary": 145000,
+     "title": "MANAGER, INFORMATION TECHNOLOGY"
+    },
+    {
+     "count": 4,
+     "median_salary": 90346,
+     "title": "ANALYST, DATA &AMP; PERFORMANCE ANALYTICS"
+    },
+    {
+     "count": 2,
+     "median_salary": 118500,
+     "title": "PROGRAMMER ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 103325,
+     "title": "ANALYST, PERFORMANCE ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 95000,
+     "title": "DATA SCIENTIST, OPERATIONAL EXCELLENCE"
+    },
+    {
+     "count": 1,
+     "median_salary": 117603,
+     "title": "SENIOR ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "SHAREPOINT ADMINISTRATOR"
+    }
+   ]
   },
   "univera healthcare": {
    "fetched_at": "2026-10-26T18:40:27Z",
