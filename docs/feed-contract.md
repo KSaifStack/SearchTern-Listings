@@ -216,10 +216,13 @@ byte-identical.
 7 shards, 0 duplicate identities, 75,040 rows surviving the renderer's own filters, 153 README
 pages, 30 country pages, and no `listings.json`/`feed-manifest.json` written.
 
-**Decided 2026-12-14: keep the 37-page surface.** The showcase applies the same lookback the
-collector uses for the README — `SEARCHTERN_SHOWCASE_WINDOW_DAYS`, default 60 — so it cannot
-silently publish the wider feed. Measured against `gen1-b351757b…` with that window:
-29,297 rows fall outside it and 103,906 render into 151 README
-pages and 30 country pages, with no `listings.json` or `feed-manifest.json`
-written. The published README stays collector-owned; this stage is implemented, tested and
-measured, and is deliberately not wired into publication.
+**Decision 2026-12-14: the 37-page surface stays with the collector, and this stage stays
+unactivated.** A README lookback was implemented (`SEARCHTERN_SHOWCASE_WINDOW_DAYS`, default 60)
+and measured against `gen1-b351757b…`: it removes 29,297 of 133,203 rows and still renders **151**
+README pages (30 country pages, no feed artifacts written), versus 153 pages with no window. The
+published 37 pages are not a date-window artifact — they come from the collector's narrower README
+query and source mix, which the API dataset does not carry. A lookback therefore cannot reproduce
+that surface, so the API dataset is not a drop-in replacement for the collector's README, and this
+stage is not wired into publication. The window stays in place as a guard: it prevents the stage
+from ever publishing more than the feed holds behind the lookback, and the row floor still fails
+closed.
