@@ -39,8 +39,10 @@ import glob
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
+import tempfile
 from datetime import UTC, datetime
 
 import candidates
@@ -509,9 +511,33 @@ def _release_payload(repo: str, tag: str) -> dict:
     return json.loads(result.stdout or "{}")
 
 
-def _cli_upload(repo: str, tag: str, pages_dir: str) -> int:
+def release_uploader(repo: str, tag: str, run=None):
+    """An ``upload(name, path)`` that publishes ``path`` *as* ``name``.
+
+    ``gh release upload`` takes the asset name from the file's basename and has
+    no ``--name`` flag, so uploading the generator's path published
+    ``searchtern.json`` while every manifest referenced
+    ``searchtern-<digest>.json``. The upload succeeded and the verification then
+    failed against a name nobody had written. Stage a copy that carries the
+    requested name instead; identical bytes are what the digest covers, so the
+    content-addressed name stays truthful.
+    """
+    runner = run or _run
+
     def upload(name: str, path: str) -> None:
-        _run(["gh", "release", "upload", tag, path, "--clobber", "--repo", repo])
+        if os.path.basename(path) == name:
+            runner(["gh", "release", "upload", tag, path, "--clobber", "--repo", repo])
+            return
+        with tempfile.TemporaryDirectory(prefix="searchtern-upload-") as directory:
+            staged = os.path.join(directory, name)
+            shutil.copyfile(path, staged)
+            runner(["gh", "release", "upload", tag, staged, "--clobber", "--repo", repo])
+
+    return upload
+
+
+def _cli_upload(repo: str, tag: str, pages_dir: str) -> int:
+    upload = release_uploader(repo, tag)
 
     def download_and_hash(name: str) -> str:
         import tempfile
@@ -559,8 +585,7 @@ def _cli_promote(repo: str, tag: str, candidate_path: str, pages_dir: str) -> in
     with open(candidate_path, encoding="utf-8") as handle:
         candidate = json.load(handle)
 
-    def upload(name: str, path: str) -> None:
-        _run(["gh", "release", "upload", tag, path, "--clobber", "--repo", repo])
+    upload = release_uploader(repo, tag)
 
     summary = promote(
         candidate,
@@ -607,8 +632,7 @@ def _cli_recover(repo: str, tag: str, log=print) -> int:
         print(json.dumps({"promoted": False, "reason": "no candidate records"}))
         return 0
 
-    def upload(name: str, path: str) -> None:
-        _run(["gh", "release", "upload", tag, path, "--clobber", "--repo", repo])
+    upload = release_uploader(repo, tag)
 
     with tempfile.TemporaryDirectory(prefix="searchtern-recovery-") as directory:
         records = []

@@ -706,3 +706,60 @@ def test_candidate_refuses_a_manifest_pointing_at_absent_artifacts(tmp_path):
     (pages / "listings.json").unlink()
     with pytest.raises(release_assets.ReleaseError, match="both feed artifacts"):
         release_assets.write_candidate(str(pages), str(pages.parent / "candidate"), tier="light")
+
+
+# ── the published name is the one the manifest references ────────────────────
+
+def test_upload_publishes_the_requested_name_not_the_local_basename(tmp_path):
+    """`gh release upload` takes an asset name from the file's basename and has
+    no --name flag, so uploading the local path published `searchtern.json`
+    while every manifest referenced `searchtern-<digest>.json`."""
+    source = tmp_path / "searchtern.json"
+    source.write_bytes(b'["rows"]')
+    commands = []
+
+    def run(command):
+        commands.append(command)
+        staged = Path(command[4])
+        # The uploaded file carries the requested name and the exact bytes.
+        assert staged.name == "searchtern-deadbeefdeadbeef.json"
+        assert staged.read_bytes() == b'["rows"]'
+        assert staged != source
+
+    upload = release_assets.release_uploader("o/r", "feed-latest", run=run)
+    upload("searchtern-deadbeefdeadbeef.json", str(source))
+
+    assert len(commands) == 1
+    assert commands[0][:4] == ["gh", "release", "upload", "feed-latest"]
+    assert commands[0][-2:] == ["--repo", "o/r"]
+
+
+def test_upload_uses_the_original_path_when_names_already_match(tmp_path):
+    source = tmp_path / "manifest.json"
+    source.write_bytes(b"{}")
+    commands = []
+    upload = release_assets.release_uploader("o/r", "t", run=commands.append)
+    upload("manifest.json", str(source))
+    assert commands == [["gh", "release", "upload", "t", str(source),
+                         "--clobber", "--repo", "o/r"]]
+
+
+def test_content_addressed_publication_publishes_the_names_its_manifests_use(tmp_path):
+    """The regression: every asset name in the release is the content-addressed
+    name the promoted manifests reference, so a consumer resolves each one."""
+    pages = make_pages(tmp_path)
+    release = FakeRelease()
+
+    release_assets.upload_assets(
+        str(pages), release.remote(), release.upload, fetch_remote=release.remote)
+    candidate = release_assets.write_candidate(str(pages), str(pages / "c"), "light")
+    result = release_assets.promote(
+        candidate, str(pages), release.remote(), release.upload,
+        current={}, fetch_remote=release.remote, log=lambda *a: None)
+
+    assert result["promoted"] is True
+    published = release_assets.collect_published(str(pages))
+    # No asset landed under a local basename the manifests never reference.
+    assert set(release.assets) == set(published) | {"manifest.json", "feed-manifest.json"}
+    consume_manifest(release, release.assets["manifest.json"])
+    consume_feed_manifest(release, release.assets["feed-manifest.json"])
