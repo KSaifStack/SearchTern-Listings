@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-13T07:14:39Z",
+ "built_at": "2026-12-14T22:47:08Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -4427,6 +4427,22 @@
     }
    ]
   },
+  "arconic": {
+   "fetched_at": "2026-12-14T22:46:50Z",
+   "label": "Arconic",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 91042,
+     "title": "MANAGER, DATA ANALYTICS AND AUTOMATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 121221,
+     "title": "SENIOR CENTER MANAGER"
+    }
+   ]
+  },
   "ardian": {
    "fetched_at": "2026-11-14T06:30:41Z",
    "label": "Ardian",
@@ -7678,6 +7694,87 @@
     }
    ]
   },
+  "barry wehmiller": {
+   "fetched_at": "2026-12-14T22:46:51Z",
+   "label": "Barry-Wehmiller",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 63000,
+     "title": "ASSISTANT PROFESSOR OF ORGANIC CHEMISTRY"
+    },
+    {
+     "count": 2,
+     "median_salary": 78144,
+     "title": "AUTOMATION CONTROL TECHNICIAN"
+    },
+    {
+     "count": 2,
+     "median_salary": 70000,
+     "title": "COMMERCIAL ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 400000,
+     "title": "SENIOR VP OPERATIONS"
+    },
+    {
+     "count": 2,
+     "median_salary": 140000,
+     "title": "SR. VALIDATION ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 62566,
+     "title": "1ST YEAR PODIATRIC MEDICINE AND SURGICAL RESIDENCY"
+    },
+    {
+     "count": 1,
+     "median_salary": 56105,
+     "title": "ASSISTANT PROFESSOR OF COUNSELING"
+    },
+    {
+     "count": 1,
+     "median_salary": 127000,
+     "title": "DIRECTOR, GLOBAL CORPORATE ACCOUNTS"
+    },
+    {
+     "count": 1,
+     "median_salary": 99517,
+     "title": "ELECTRICAL ENGINEER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 170000,
+     "title": "PRECONSTRUCTION MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 93500,
+     "title": "PRODUCT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 96000,
+     "title": "PROJECT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 112650,
+     "title": "SCIENTIFIC TECHNICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 134000,
+     "title": "SENIOR AUTOMATION CONTROLS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 62500,
+     "title": "VISITING CLINICAL FACULTY IN SPORT MANAGEMENT"
+    }
+   ]
+  },
   "barrywehmiller": {
    "fetched_at": "2026-12-09T21:59:08Z",
    "label": "Barrywehmiller",
@@ -8308,6 +8405,11 @@
   "bgeinccampus": {
    "fetched_at": "2026-10-25T16:10:59Z",
    "label": "bgeinccampus",
+   "titles": []
+  },
+  "bhe": {
+   "fetched_at": "2026-12-14T22:46:52Z",
+   "label": "BHE",
    "titles": []
   },
   "bimbo bakeries usa": {
@@ -17040,6 +17142,17 @@
     }
    ]
   },
+  "dealer tire": {
+   "fetched_at": "2026-12-14T22:46:53Z",
+   "label": "Dealer Tire",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 132136,
+     "title": "SENIOR BUSINESS SYSTEMS ANALYST"
+    }
+   ]
+  },
   "dealertire": {
    "fetched_at": "2026-11-29T20:04:39Z",
    "label": "Dealertire",
@@ -22968,6 +23081,17 @@
    "label": "freeformfuturecorp",
    "titles": []
   },
+  "fresenius medical care": {
+   "fetched_at": "2026-12-14T22:46:53Z",
+   "label": "Fresenius Medical Care",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 84720,
+     "title": "REGISTERED NURSE"
+    }
+   ]
+  },
   "freseniusmedicalcare": {
    "fetched_at": "2026-11-29T20:04:40Z",
    "label": "Freseniusmedicalcare",
@@ -27095,6 +27219,112 @@
     }
    ]
   },
+  "hilton": {
+   "fetched_at": "2026-12-14T22:46:54Z",
+   "label": "Hilton",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 126446,
+     "title": "LEAD SOFTWARE ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 176213,
+     "title": "SENIOR LEAD SOFTWARE ENGINEER ORACLEHCM"
+    },
+    {
+     "count": 2,
+     "median_salary": 149350,
+     "title": "SENIOR MANAGER, QUALITY ENGINEER SDET"
+    },
+    {
+     "count": 2,
+     "median_salary": 125558,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 122780,
+     "title": "SR. INFRASTRUCTURE PLATFORM ENGR. CONFIGURATION MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 81223,
+     "title": "UAT ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 138252,
+     "title": "DEVOPS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 193994,
+     "title": "DIRECTOR PLATFORM ENGINEERING, CONNECTED ROOM"
+    },
+    {
+     "count": 1,
+     "median_salary": 175000,
+     "title": "DIRECTOR, GLOBAL MARKETING OPERATIONS &AMP; PROGRAM MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 84250,
+     "title": "FINANCIAL ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 151060,
+     "title": "LEAD CLOUD ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 165000,
+     "title": "LEAD DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 136042,
+     "title": "LEAD INFRASTRUCTURE PLATFORM ENGINEER, O365"
+    },
+    {
+     "count": 1,
+     "median_salary": 151731,
+     "title": "LEAD MASTER DATA MGMT"
+    },
+    {
+     "count": 1,
+     "median_salary": 144752,
+     "title": "LEAD PLATFORM ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 126672,
+     "title": "LEAD QUALITY ENGINEER SDET"
+    },
+    {
+     "count": 1,
+     "median_salary": 139282,
+     "title": "LEAD SITE RELIABILITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 149781,
+     "title": "LEAD SOFTWARE ENGINEER HCM ERP"
+    },
+    {
+     "count": 1,
+     "median_salary": 142170,
+     "title": "LEAD SOLUTION ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 151913,
+     "title": "MANAGER QUALITY ENGINEERING"
+    }
+   ]
+  },
   "hitachi": {
    "fetched_at": "2026-12-09T22:13:03Z",
    "label": "Hitachi",
@@ -27807,8 +28037,24 @@
     }
    ]
   },
+  "howmet aerospace": {
+   "fetched_at": "2026-12-14T22:46:55Z",
+   "label": "Howmet Aerospace",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 186659,
+     "title": "ASSOCIATE VICE PRESIDENT, FINANCE"
+    },
+    {
+     "count": 1,
+     "median_salary": 114650,
+     "title": "PROJECT LEAD - CORPORATE APPLICATIONS"
+    }
+   ]
+  },
   "hp": {
-   "fetched_at": "2026-10-30T15:20:39Z",
+   "fetched_at": "2026-12-14T22:46:56Z",
    "label": "HP",
    "titles": []
   },
@@ -30128,6 +30374,11 @@
   "jeffersonhealth": {
    "fetched_at": "2026-11-30T16:32:47Z",
    "label": "Jeffersonhealth",
+   "titles": []
+  },
+  "jll": {
+   "fetched_at": "2026-12-14T22:46:57Z",
+   "label": "JLL",
    "titles": []
   },
   "jm family enterprises": {
@@ -32976,6 +33227,112 @@
     }
    ]
   },
+  "live nation": {
+   "fetched_at": "2026-12-14T22:46:58Z",
+   "label": "Live Nation",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 165000,
+     "title": "ORACLE SENIOR ANALYST LEAD, FINANCE TECHNOLOGY"
+    },
+    {
+     "count": 3,
+     "median_salary": 135000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 191380,
+     "title": "SOFTWARE ENGINEERING - SENIOR ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 145000,
+     "title": "BI DATA ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 232313,
+     "title": "LEAD ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 168000,
+     "title": "ORACLE CLOUD ARCHITECT"
+    },
+    {
+     "count": 2,
+     "median_salary": 130000,
+     "title": "SENIOR ORACLE TECHNICAL ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 63440,
+     "title": "TOURING SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 165000,
+     "title": "BI PRODUCT LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 125000,
+     "title": "DATA GOVERNANCE ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "DATA PLATFORM ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 174708,
+     "title": "DIRECTOR OF ACCOUNTING"
+    },
+    {
+     "count": 1,
+     "median_salary": 190000,
+     "title": "DIRECTOR, FINANCE TECHNOLOGY ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 115000,
+     "title": "ENGINEER, SOFTWARE"
+    },
+    {
+     "count": 1,
+     "median_salary": 195000,
+     "title": "LEAD DATA ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 205606,
+     "title": "LEAD ENGINEER - SOFTWARE"
+    },
+    {
+     "count": 1,
+     "median_salary": 180000,
+     "title": "LEAD SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 142000,
+     "title": "MANAGER STRATEGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 190000,
+     "title": "MANAGER, BUSINESS INTELLIGENCE"
+    },
+    {
+     "count": 1,
+     "median_salary": 160000,
+     "title": "MANAGER, GLOBAL BUSINESS SYSTEMS"
+    }
+   ]
+  },
   "live nation entertainment": {
    "fetched_at": "2026-11-14T06:30:42Z",
    "label": "Live Nation Entertainment",
@@ -33805,7 +34162,7 @@
    ]
   },
   "magna": {
-   "fetched_at": "2026-10-30T15:05:47Z",
+   "fetched_at": "2026-12-14T22:46:58Z",
    "label": "Magna",
    "titles": [
     {
@@ -33860,6 +34217,11 @@
     },
     {
      "count": 3,
+     "median_salary": 100000,
+     "title": "RESEARCH ENGINEER - COMPUTER VISION"
+    },
+    {
+     "count": 3,
      "median_salary": 81000,
      "title": "SAP ANALYST"
     },
@@ -33890,8 +34252,8 @@
     },
     {
      "count": 2,
-     "median_salary": 104810,
-     "title": "RESEARCH ENGINEER - COMPUTER VISION"
+     "median_salary": 88234,
+     "title": "PROGRAM QUALITY ENGINEER"
     },
     {
      "count": 2,
@@ -33902,11 +34264,6 @@
      "count": 2,
      "median_salary": 85134,
      "title": "SENIOR ENGINEER, RESEARCH &AMP; DEVELOPMENT"
-    },
-    {
-     "count": 2,
-     "median_salary": 126079,
-     "title": "SENIOR MECHANICAL ENGINEER"
     }
    ]
   },
@@ -36385,7 +36742,7 @@
    ]
   },
   "micron": {
-   "fetched_at": "2026-10-29T17:20:33Z",
+   "fetched_at": "2026-12-14T22:46:59Z",
    "label": "Micron",
    "titles": [
     {
@@ -40237,6 +40594,82 @@
     }
    ]
   },
+  "oclc": {
+   "fetched_at": "2026-12-14T22:47:00Z",
+   "label": "OCLC",
+   "titles": [
+    {
+     "count": 7,
+     "median_salary": 122004,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 100920,
+     "title": "SENIOR TEST ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 152404,
+     "title": "MANAGER, EXPERIENCE DESIGN"
+    },
+    {
+     "count": 1,
+     "median_salary": 138218,
+     "title": "DATA SCIENCE TECHNICAL MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 108150,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 174559,
+     "title": "DIRECTOR OF METADATA APPLICATIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "LEAD BUSINESS SYSTEMS ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 125000,
+     "title": "LEAD SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 118693,
+     "title": "LEAD SOFTWARE SEARCH ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 132817,
+     "title": "LEAD SYSTEMS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 112897,
+     "title": "SENIOR DATA PLATFORM ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 96358,
+     "title": "SYSTEMS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 128305,
+     "title": "TECHNICAL MANAGER, INFRASTRUCTURE"
+    },
+    {
+     "count": 1,
+     "median_salary": 128783,
+     "title": "TECHNICAL MANAGER, SOFTWARE DEVELOPMENT"
+    }
+   ]
+  },
   "olsson": {
    "fetched_at": "2026-12-10T11:13:29Z",
    "label": "Olsson",
@@ -41555,6 +41988,112 @@
     }
    ]
   },
+  "penske": {
+   "fetched_at": "2026-12-14T22:47:01Z",
+   "label": "Penske",
+   "titles": [
+    {
+     "count": 14,
+     "median_salary": 135000,
+     "title": "SOFTWARE ENGINEER II"
+    },
+    {
+     "count": 12,
+     "median_salary": 119525,
+     "title": "SOFTWARE ENGINEER I"
+    },
+    {
+     "count": 5,
+     "median_salary": 101950,
+     "title": "ASSOCIATE SOFTWARE ENGINEER III"
+    },
+    {
+     "count": 5,
+     "median_salary": 100000,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 83200,
+     "title": "INDUSTRIAL ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 168700,
+     "title": "LOGISTICS ENGINEERING MANAGER"
+    },
+    {
+     "count": 3,
+     "median_salary": 200000,
+     "title": "MARKETING DIRECTOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 104047,
+     "title": "ASSOCIATE SOFTWARE ENGINEER II"
+    },
+    {
+     "count": 2,
+     "median_salary": 123171,
+     "title": "BI SOFTWARE ENGINEER I"
+    },
+    {
+     "count": 2,
+     "median_salary": 169000,
+     "title": "BIG DATA SOLUTIONS ARCHITECT"
+    },
+    {
+     "count": 2,
+     "median_salary": 176367,
+     "title": "GENERAL MANAGER FREIGHT MANAGEMENT"
+    },
+    {
+     "count": 2,
+     "median_salary": 93316,
+     "title": "LOGISTICS ENGINEER I"
+    },
+    {
+     "count": 2,
+     "median_salary": 121633,
+     "title": "MANAGER - DIGITAL PRODUCT"
+    },
+    {
+     "count": 2,
+     "median_salary": 122580,
+     "title": "PRINCIPAL ENGINEER - LOGISTICS"
+    },
+    {
+     "count": 2,
+     "median_salary": 120554,
+     "title": "SENIOR INDUSTRIAL ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 179502,
+     "title": "SENIOR MANAGER-CUSTOMER DIGITAL ENGINEERING"
+    },
+    {
+     "count": 2,
+     "median_salary": 153966,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 115663,
+     "title": "TEST ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "ASSOCIATE DATA ENGINEER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 130000,
+     "title": "DATA PLATFORM ENGINEER I"
+    }
+   ]
+  },
   "pepsico": {
    "fetched_at": "2026-11-12T10:35:56Z",
    "label": "PepsiCo",
@@ -42295,8 +42834,8 @@
    "titles": []
   },
   "procter gamble": {
-   "fetched_at": "2026-10-29T15:20:06Z",
-   "label": "Procter Gamble",
+   "fetched_at": "2026-12-14T22:47:02Z",
+   "label": "Procter & Gamble",
    "titles": []
   },
   "profoundresearch": {
@@ -43081,6 +43620,11 @@
      "title": "PRINCIPAL SYSTEMS ENGINEER"
     }
    ]
+  },
+  "rbc": {
+   "fetched_at": "2026-12-14T22:47:03Z",
+   "label": "RBC",
+   "titles": []
   },
   "rdo equipment": {
    "fetched_at": "2026-11-15T17:16:52Z",
@@ -48871,7 +49415,7 @@
    ]
   },
   "sierra nevada": {
-   "fetched_at": "2026-10-25T20:25:08Z",
+   "fetched_at": "2026-12-14T22:47:04Z",
    "label": "Sierra Nevada Corporation",
    "titles": [
     {
@@ -49118,6 +49662,22 @@
    "fetched_at": "2026-10-25T20:25:09Z",
    "label": "simpsongumpertzheger",
    "titles": []
+  },
+  "sinclair broadcast": {
+   "fetched_at": "2026-12-14T22:47:05Z",
+   "label": "Sinclair Broadcast Group",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 113755,
+     "title": "DRILLING FLUIDS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 122100,
+     "title": "ORACLE TECHNICAL ANALYST"
+    }
+   ]
   },
   "singlestore": {
    "fetched_at": "2026-10-26T15:03:52Z",
@@ -51676,6 +52236,11 @@
    "label": "T-Mobile",
    "titles": []
   },
+  "tactile medical": {
+   "fetched_at": "2026-12-14T22:47:06Z",
+   "label": "Tactile Medical",
+   "titles": []
+  },
   "takeda": {
    "fetched_at": "2026-11-29T20:04:44Z",
    "label": "Takeda",
@@ -53138,6 +53703,107 @@
    "fetched_at": "2026-11-14T09:39:20Z",
    "label": "The Kendall Group",
    "titles": []
+  },
+  "the kroger": {
+   "fetched_at": "2026-12-14T22:47:07Z",
+   "label": "The Kroger Co.",
+   "titles": [
+    {
+     "count": 22,
+     "median_salary": 132824,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 14,
+     "median_salary": 155253,
+     "title": "ADVANCED SOFTWARE ENGINEER"
+    },
+    {
+     "count": 13,
+     "median_salary": 121088,
+     "title": "SENIOR QUALITY ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 130000,
+     "title": "SR. SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 149035,
+     "title": "ADVANCED DATA ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 138852,
+     "title": "ADVANCED QUALITY ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 127014,
+     "title": "LOGISTICS BUSINESS ANALYST MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 140511,
+     "title": "SENIOR DATA ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 144012,
+     "title": "ADVANCED INFRASTRUCTURE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 141110,
+     "title": "ADVANCED SECURITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 158181,
+     "title": "ADVANCED SOFTWARE ENGINEERING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 87000,
+     "title": "LOGISTICS CONTINUOUS IMPROVEMENT LEADER"
+    },
+    {
+     "count": 1,
+     "median_salary": 96848,
+     "title": "LOGISTICS INDUSTRIAL ENGINEER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 126000,
+     "title": "PHARMACIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 86542,
+     "title": "SECURITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 117777,
+     "title": "SR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 162955,
+     "title": "SR. ADVANCED QUALITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 128679,
+     "title": "SR. DATA ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 123660,
+     "title": "STAFF PHARMACIST"
+    }
+   ]
   },
   "the new school": {
    "fetched_at": "2026-11-05T17:49:15Z",

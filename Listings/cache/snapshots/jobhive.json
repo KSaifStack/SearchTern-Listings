@@ -1,10 +1,10 @@
 {
  "class": "jobhive",
  "etag": "",
- "fetched_at": "2026-12-13T07:08:43.463078+00:00",
+ "fetched_at": "2026-12-14T22:45:02.140374+00:00",
  "provenance": "fetch",
  "rejections": 0,
- "rows": 105668,
+ "rows": 104538,
  "source": "jobhive",
  "status": "ok",
  "ttl_hours": 24
