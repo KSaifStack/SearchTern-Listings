@@ -178,3 +178,46 @@ Producer obligations for an adapter:
 Precondition: this contract is final on both sides before an adapter is written.
 The public `manifest.json` remains authoritative for the public destination and
 is unchanged by the private path.
+
+## Showcase from the private API (2026-12-14)
+
+`Listings/api_showcase.py` renders the README and country pages from the private API's
+*current* generation instead of the collector's run. It is a separate stage on purpose:
+
+| Artifact | Produced by |
+| --- | --- |
+| `README.md`, `pages/README-N.md`, `countries/*.md` | `api_showcase` (API dataset) |
+| `pages/listings.json`, `pages/searchtern.json`, `pages/feed-manifest.json` | the collector's `publish_generation` (unchanged) |
+
+That split is the circular-ingestion guard: the API never reads anything this stage
+writes, and this stage never writes a feed the API imports.
+
+**Run it**
+
+```bash
+SEARCHTERN_PRIVATE_FEED_URL=https://searchtern-api.ksaifeldawlla.workers.dev \
+SEARCHTERN_PRIVATE_FEED_TOKEN=... \
+python api_showcase.py --output-dir .          # --dry-run to validate only
+```
+
+Optional: `SEARCHTERN_PRIVATE_FEED_GENERATION` pins a retained generation, and
+`SEARCHTERN_SHOWCASE_MIN_ROWS` (default 1000) is the floor below which the run is refused
+rather than shrinking the showcase.
+
+**What is validated before a single file is written:** `schema_version=1`, `complete=true`,
+the requested generation id matches the served one, every download record names the same
+generation, every download URL is https, every shard's `sha256` matches its **uncompressed**
+payload, every shard's row count matches the manifest, the total matches, each row has
+`id`/`company`/`role`/`location`/`date`/`link`, and every link is http(s). Duplicate identities
+are counted and dropped. A failure raises before rendering, so the previous showcase stays
+byte-identical.
+
+**Measured against production (2026-12-14), generation `gen1-b351757b…`:** 133,203 rows,
+7 shards, 0 duplicate identities, 75,040 rows surviving the renderer's own filters, 153 README
+pages, 30 country pages, and no `listings.json`/`feed-manifest.json` written.
+
+**Open decision before activation:** the published README currently has 37 pages because the
+collector renders a 60-day window; the API feed carries the wider set, so an API-driven
+showcase renders 153 pages from 75,040 rows. That is a product-visible change to the showcase
+surface, not a bug in this stage, and it needs a decision (apply the README window to API rows,
+or publish the wider set) before this stage replaces the collector's README.
