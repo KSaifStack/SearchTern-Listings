@@ -740,10 +740,10 @@ def test_upload_uses_the_original_path_when_names_already_match(tmp_path):
     commands = []
     upload = release_assets.release_uploader("o/r", "t", run=commands.append)
     upload("manifest.json", str(source))
-    # No --clobber: deleting a published asset to rewrite it is how one tier
-    # workflow destroyed a name another tier was still publishing.
+    # The manifests are the pointer, so promotion must replace them. Content-
+    # addressed names are never clobbered, or one tier deletes another's bytes.
     assert commands == [["gh", "release", "upload", "t", str(source),
-                         "--repo", "o/r"]]
+                         "--clobber", "--repo", "o/r"]]
 
 
 def test_content_addressed_publication_publishes_the_names_its_manifests_use(tmp_path):
