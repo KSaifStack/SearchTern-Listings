@@ -2,7 +2,7 @@
 import gzip
 import hashlib
 import json
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import api_showcase
@@ -58,12 +58,14 @@ def _fetch_factory(envelope, shard_bytes):
     return fetch
 
 
-def _run(rows, tmp_path, **kwargs):
+def _run(rows, tmp_path, run_kwargs=None, **kwargs):
     envelope, shard = _payload(rows, **kwargs)
     fetch = _fetch_factory(envelope, shard)
-    return api_showcase.run(output_dir=str(tmp_path), api_url="https://api.example",
-                            token="t0ken", fetch=fetch, minimum_rows=1,
-                            infer_country=lambda location: "US"), fetch
+    options = {"output_dir": str(tmp_path), "api_url": "https://api.example",
+               "token": "t0ken", "fetch": fetch, "minimum_rows": 1,
+               "infer_country": lambda location: "US"}
+    options.update(run_kwargs or {})
+    return api_showcase.run(**options), fetch
 
 
 def test_renders_readme_and_country_pages_only(tmp_path):
@@ -149,3 +151,27 @@ def test_dry_run_writes_nothing(tmp_path):
                               minimum_rows=1, dry_run=True)
     assert report["status"] == "dry_run"
     assert list(Path(tmp_path).iterdir()) == []
+
+
+def test_readme_window_drops_rows_outside_the_lookback(tmp_path):
+    old = _row("old")
+    old["date"] = (datetime.now(UTC) - timedelta(days=90)).isoformat()
+    report, _ = _run([old, _row("fresh")], tmp_path, run_kwargs={"window_days": 60})
+    assert report["rows"] == 1
+    assert report["outside_window"] == 1
+    assert report["window_days"] == 60
+
+
+def test_unparseable_dates_are_kept_rather_than_guessed_away(tmp_path):
+    odd = _row("odd")
+    odd["date"] = "not-a-date"
+    report, _ = _run([odd], tmp_path, run_kwargs={"window_days": 60})
+    assert report["rows"] == 1
+    assert report["outside_window"] == 0
+
+
+def test_window_is_applied_before_the_floor(tmp_path):
+    old = _row("old")
+    old["date"] = (datetime.now(UTC) - timedelta(days=120)).isoformat()
+    with pytest.raises(api_showcase.ShowcaseError, match="below the"):
+        _run([old], tmp_path, run_kwargs={"window_days": 60, "minimum_rows": 1})

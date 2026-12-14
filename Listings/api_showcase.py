@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+from datetime import UTC, datetime, timedelta
 from urllib.parse import quote
 
 import pandas as pd
@@ -31,6 +32,11 @@ TOKEN_VAR = "SEARCHTERN_PRIVATE_FEED_TOKEN"
 GENERATION_VAR = "SEARCHTERN_PRIVATE_FEED_GENERATION"
 MIN_ROWS_VAR = "SEARCHTERN_SHOWCASE_MIN_ROWS"
 DEFAULT_MIN_ROWS = 1000
+WINDOW_VAR = "SEARCHTERN_SHOWCASE_WINDOW_DAYS"
+# The collector renders the README from a 60-day window, so the showcase uses the
+# same lookback. Without it the wider feed renders ~153 pages instead of the
+# published 37, which is a product surface change nobody asked for.
+DEFAULT_WINDOW_DAYS = 60
 REQUIRED_ROW_FIELDS = ("id", "company", "role", "location", "link", "date")
 _HEX64 = re.compile(r"^[0-9a-f]{64}$")
 
@@ -145,8 +151,30 @@ def load_generation(api_url, token, generation=None, *, fetch=None, timeout=120,
     }
 
 
-def build_frame(rows, infer_country=None):
-    """Map API rows onto the columns the README and country renderers read."""
+def build_frame(rows, infer_country=None, window_days=None, now=None):
+    """Map API rows onto the columns the README and country renderers read.
+
+    ``window_days`` applies the same lookback the collector's README uses, so the
+    showcase describes the published surface instead of the whole feed. A row
+    whose date cannot be parsed is kept, because guessing would drop a real
+    posting for a formatting reason.
+    """
+    if window_days is not None:
+        cutoff = (now or datetime.now(UTC)) - timedelta(days=int(window_days))
+        kept = []
+        for row in rows:
+            try:
+                posted = datetime.fromisoformat(str(row["date"]).replace("Z", "+00:00"))
+                if posted.tzinfo is None:
+                    posted = posted.replace(tzinfo=UTC)
+            except ValueError:
+                kept.append(row)
+                continue
+            if posted >= cutoff:
+                kept.append(row)
+        rows = kept
+    if not rows:
+        return pd.DataFrame(columns=["company", "role", "location", "date", "link"])
     frame = pd.DataFrame(rows)
     for column in ("company", "role", "location", "date", "link"):
         frame[column] = frame[column].astype(str)
@@ -167,20 +195,24 @@ def render_showcase(frame, generation, output_dir=".", *, feed_digest=None, dry_
 
 
 def run(*, output_dir=".", api_url=None, token=None, generation=None, fetch=None,
-        infer_country=None, dry_run=False, max_shards=None, minimum_rows=None):
+        infer_country=None, dry_run=False, max_shards=None, minimum_rows=None,
+        window_days=None):
     """Validate a generation and render the showcase from it, or raise."""
     api_url = api_url or os.environ.get(API_URL_VAR)
     token = token or os.environ.get(TOKEN_VAR)
     generation = generation or os.environ.get(GENERATION_VAR) or None
     if minimum_rows is None:
         minimum_rows = int(os.environ.get(MIN_ROWS_VAR) or DEFAULT_MIN_ROWS)
+    if window_days is None:
+        window_days = int(os.environ.get(WINDOW_VAR) or DEFAULT_WINDOW_DAYS)
     if not api_url or not token:
         raise ShowcaseError(
             f"both {API_URL_VAR} and {TOKEN_VAR} are required for a showcase run")
 
     loaded = load_generation(api_url, token, generation, fetch=fetch,
                              max_shards=max_shards)
-    frame = build_frame(loaded["rows"], infer_country=infer_country)
+    frame = build_frame(loaded["rows"], infer_country=infer_country,
+                        window_days=window_days)
     report = {
         "status": "dry_run" if dry_run else "rendered",
         "generation_id": loaded["generation_id"],
@@ -189,6 +221,8 @@ def run(*, output_dir=".", api_url=None, token=None, generation=None, fetch=None
         "duplicate_identities": loaded["duplicate_identities"],
         "shards": loaded["shards"],
         "minimum_rows": minimum_rows,
+        "window_days": window_days,
+        "outside_window": len(loaded["rows"]) - len(frame),
         "written": [],
     }
     if len(frame) < minimum_rows:
@@ -208,6 +242,8 @@ def main(argv=None):
     parser.add_argument("--generation", default=None,
                         help="pin a retained generation instead of the current one")
     parser.add_argument("--minimum-rows", type=int, default=None)
+    parser.add_argument("--window-days", type=int, default=None,
+                        help="README lookback window (default 60, matching the collector)")
     parser.add_argument("--dry-run", action="store_true",
                         help="fetch and validate, write nothing")
     args = parser.parse_args(argv)
@@ -221,7 +257,7 @@ def main(argv=None):
     try:
         report = run(output_dir=args.output_dir, generation=args.generation,
                      infer_country=infer_country, dry_run=args.dry_run,
-                     minimum_rows=args.minimum_rows)
+                     minimum_rows=args.minimum_rows, window_days=args.window_days)
     except ShowcaseError as exc:
         print(json.dumps({"status": "failed", "reason": str(exc)}))
         return 1

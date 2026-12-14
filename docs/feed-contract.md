@@ -216,8 +216,10 @@ byte-identical.
 7 shards, 0 duplicate identities, 75,040 rows surviving the renderer's own filters, 153 README
 pages, 30 country pages, and no `listings.json`/`feed-manifest.json` written.
 
-**Open decision before activation:** the published README currently has 37 pages because the
-collector renders a 60-day window; the API feed carries the wider set, so an API-driven
-showcase renders 153 pages from 75,040 rows. That is a product-visible change to the showcase
-surface, not a bug in this stage, and it needs a decision (apply the README window to API rows,
-or publish the wider set) before this stage replaces the collector's README.
+**Decided 2026-12-14: keep the 37-page surface.** The showcase applies the same lookback the
+collector uses for the README — `SEARCHTERN_SHOWCASE_WINDOW_DAYS`, default 60 — so it cannot
+silently publish the wider feed. Measured against `gen1-b351757b…` with that window:
+29,297 rows fall outside it and 103,906 render into 151 README
+pages and 30 country pages, with no `listings.json` or `feed-manifest.json`
+written. The published README stays collector-owned; this stage is implemented, tested and
+measured, and is deliberately not wired into publication.
