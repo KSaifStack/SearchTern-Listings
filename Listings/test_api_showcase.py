@@ -133,7 +133,7 @@ def test_below_floor_refuses_to_shrink_the_showcase(tmp_path):
     with pytest.raises(api_showcase.ShowcaseError, match="below the"):
         api_showcase.run(output_dir=str(tmp_path), api_url="https://api.example",
                          token="t0ken", fetch=_fetch_factory(envelope, shard),
-                         minimum_rows=100)
+                         minimum_rows=100, allow_missing_countries=True)
     assert not (tmp_path / "README.md").exists()
 
 
@@ -148,7 +148,7 @@ def test_dry_run_writes_nothing(tmp_path):
     envelope, shard = _payload([_row("1")])
     report = api_showcase.run(output_dir=str(tmp_path), api_url="https://api.example",
                               token="t0ken", fetch=_fetch_factory(envelope, shard),
-                              minimum_rows=1, dry_run=True)
+                              minimum_rows=1, dry_run=True, allow_missing_countries=True)
     assert report["status"] == "dry_run"
     assert list(Path(tmp_path).iterdir()) == []
 
@@ -175,3 +175,63 @@ def test_window_is_applied_before_the_floor(tmp_path):
     old["date"] = (datetime.now(UTC) - timedelta(days=120)).isoformat()
     with pytest.raises(api_showcase.ShowcaseError, match="below the"):
         _run([old], tmp_path, run_kwargs={"window_days": 60, "minimum_rows": 1})
+
+
+def test_country_inference_is_required_unless_explicitly_skipped(tmp_path):
+    envelope, shard = _payload([_row("1")])
+    with pytest.raises(api_showcase.ShowcaseError, match="country inference"):
+        api_showcase.run(output_dir=str(tmp_path), api_url="https://api.example",
+                         token="t0ken", fetch=_fetch_factory(envelope, shard),
+                         minimum_rows=1)
+    report = api_showcase.run(output_dir=str(tmp_path), api_url="https://api.example",
+                              token="t0ken", fetch=_fetch_factory(envelope, shard),
+                              minimum_rows=1, allow_missing_countries=True)
+    assert report["country_coverage"]["countries_with_pages"] == 0
+
+
+def test_country_coverage_is_reported_not_assumed(tmp_path):
+    report, _ = _run([_row("1"), _row("2")], tmp_path)
+    assert report["country_coverage"]["classified"] == 2
+    assert report["country_coverage"]["unclassified"] == 0
+    assert report["country_coverage"]["countries_with_pages"] == 1
+
+
+def test_pagination_stays_within_the_github_page_limit(tmp_path):
+    rows = [_row(f"{i:05d}", location="Remote, United States, North America, Worldwide")
+            for i in range(1200)]
+    _run(rows, tmp_path)
+    pages = sorted((tmp_path / "pages").glob("README-*.md"))
+    assert pages, "expected more than one page"
+    assert (tmp_path / "README.md").is_file()
+    assert max(page.stat().st_size for page in pages) <= 450000
+
+
+def test_pages_from_a_larger_previous_run_are_removed(tmp_path):
+    (tmp_path / "pages").mkdir()
+    (tmp_path / "pages" / "README-9.md").write_text("stale page")
+    (tmp_path / "countries").mkdir()
+    (tmp_path / "countries" / "ZZ.md").write_text("stale country")
+    _run([_row("1")], tmp_path)
+    assert not (tmp_path / "pages" / "README-9.md").exists()
+    assert not (tmp_path / "countries" / "ZZ.md").exists()
+
+
+def test_comparison_reports_both_surfaces_without_parity_claims(tmp_path):
+    collector = tmp_path / "collector"
+    (collector / "pages").mkdir(parents=True)
+    (collector / "countries").mkdir()
+    (collector / "README.md").write_text("page 1")
+    (collector / "pages" / "README-2.md").write_text("page 2")
+    (collector / "countries" / "US.md").write_text("us")
+    (collector / "pages" / "feed-manifest.json").write_text(json.dumps({
+        "generated_at": "2026-12-13T07:16:50Z",
+        "published": {"searchtern": {"rows": 133194}, "listings": {"rows": 120000}},
+    }))
+    api_dir = tmp_path / "api"
+    report, _ = _run([_row("1")], api_dir)
+    comparison = api_showcase.compare_coverage(str(collector), str(api_dir), report)
+    assert comparison["collector"]["readme_pages"] == 2
+    assert comparison["collector"]["feed_rows"] == 133194
+    assert comparison["api"]["readme_pages"] == 1
+    assert comparison["differences"]["readme_pages"] == -1
+    assert "Not a parity target" in comparison["note"]

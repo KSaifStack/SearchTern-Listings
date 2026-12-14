@@ -226,3 +226,30 @@ that surface, so the API dataset is not a drop-in replacement for the collector'
 stage is not wired into publication. The window stays in place as a guard: it prevents the stage
 from ever publishing more than the feed holds behind the lookback, and the row floor still fails
 closed.
+
+### Comparison report (2026-12-14)
+
+`python api_showcase.py --compare` adds a `comparison` block, so the two surfaces can be looked at
+side by side without being conflated. Measured against the published collector surface and API
+generation `gen1-b351757bc39…`:
+
+| | Collector publication | API dataset |
+| --- | --- | --- |
+| feed rows | 99,490 | 133,203 |
+| rows inside the 60-day window | — | 103,906 |
+| README pages | 37 | 151 |
+| country pages | 11 | 30 |
+
+That is +114 README pages, +19 country pages and
++33,713 feed rows — the API is the superset, not a copy of the published surface.
+
+**Country classification is now measured, not assumed.** Of 103,906 windowed rows,
+93,837 carry a recognised country code and **10,069** do not, which is
+why the API showcase reaches 30 country pages while the collector publishes 11.
+Rows without a recognisable country still render in the README; they are simply not attributed to a
+country page.
+
+**Country rendering no longer fails silently.** If country inference cannot be imported, the stage
+refuses to run (exit 2) instead of producing a showcase that quietly has no country pages;
+`--allow-missing-countries` is the explicit opt-in. Every run reports `country_coverage`
+(`classified`, `unclassified`, `countries_with_pages`).

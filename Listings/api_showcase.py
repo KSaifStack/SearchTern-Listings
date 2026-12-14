@@ -17,12 +17,14 @@ import gzip
 import hashlib
 import json
 import os
+import pathlib
 import re
 import sys
 from datetime import UTC, datetime, timedelta
 from urllib.parse import quote
 
 import pandas as pd
+from readme_utils import COUNTRY_NAMES
 
 SCHEMA_VERSION = 1
 CURRENT_PATH = "/v1/feed/current"
@@ -194,9 +196,67 @@ def render_showcase(frame, generation, output_dir=".", *, feed_digest=None, dry_
         frame, output_dir=output_dir, generation=generation, feed_digest=feed_digest)
 
 
+def _read_json(path):
+    try:
+        return json.loads(pathlib.Path(path).read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def _page_count(root):
+    root = pathlib.Path(root)
+    return ((1 if (root / "README.md").is_file() else 0)
+            + len(list((root / "pages").glob("README-*.md"))))
+
+
+def compare_coverage(collector_dir=".", api_dir=None, api_report=None):
+    """Collector publication against the API dataset, side by side.
+
+    These two surfaces are deliberately not the same size: the collector README is
+    a filtered 60-day surface, while the feed behind it is the superset. The report
+    states the difference so nobody "fixes" it by discarding rows.
+    """
+    collector = pathlib.Path(collector_dir)
+    manifest = _read_json(collector / "pages" / "feed-manifest.json")
+    published = manifest.get("published") if isinstance(manifest.get("published"), dict) else {}
+    searchtern = published.get("searchtern") if isinstance(published.get("searchtern"), dict) else {}
+    listings = published.get("listings") if isinstance(published.get("listings"), dict) else {}
+    collector_side = {
+        "feed_rows": searchtern.get("rows") or manifest.get("rows"),
+        "listings_rows": listings.get("rows"),
+        "readme_pages": _page_count(collector),
+        "country_pages": len(list((collector / "countries").glob("*.md"))),
+        "generated_at": manifest.get("generated_at"),
+    }
+    api_side = {}
+    if api_report:
+        api_side = {
+            "generation_id": api_report.get("generation_id"),
+            "feed_rows": api_report.get("declared_rows"),
+            "rows_in_window": api_report.get("rows"),
+            "readme_pages": _page_count(api_dir) if api_dir else None,
+            "country_pages": (len(list((pathlib.Path(api_dir) / "countries").glob("*.md")))
+                              if api_dir else None),
+        }
+    return {
+        "collector": collector_side,
+        "api": api_side,
+        "differences": {
+            "readme_pages": (api_side.get("readme_pages") or 0)
+                            - (collector_side["readme_pages"] or 0),
+            "country_pages": (api_side.get("country_pages") or 0)
+                             - (collector_side["country_pages"] or 0),
+            "feed_rows": (api_side.get("feed_rows") or 0) - (collector_side["feed_rows"] or 0),
+        },
+        "note": ("Not a parity target: the collector README is a filtered 60-day surface and "
+                 "the API feed is the superset behind it."),
+    }
+
+
 def run(*, output_dir=".", api_url=None, token=None, generation=None, fetch=None,
         infer_country=None, dry_run=False, max_shards=None, minimum_rows=None,
-        window_days=None):
+        window_days=None, allow_missing_countries=False, compare=False,
+        collector_dir="."):
     """Validate a generation and render the showcase from it, or raise."""
     api_url = api_url or os.environ.get(API_URL_VAR)
     token = token or os.environ.get(TOKEN_VAR)
@@ -208,21 +268,38 @@ def run(*, output_dir=".", api_url=None, token=None, generation=None, fetch=None
     if not api_url or not token:
         raise ShowcaseError(
             f"both {API_URL_VAR} and {TOKEN_VAR} are required for a showcase run")
+    if infer_country is None and not allow_missing_countries:
+        # Country pages used to be skipped silently when the inference import
+        # failed, which made a partial showcase look like a complete one.
+        raise ShowcaseError(
+            "country inference is unavailable; refusing to render a showcase without "
+            "country pages (pass allow_missing_countries=True to skip them deliberately)")
 
     loaded = load_generation(api_url, token, generation, fetch=fetch,
                              max_shards=max_shards)
     frame = build_frame(loaded["rows"], infer_country=infer_country,
                         window_days=window_days)
+    if "country_iso" in frame.columns:
+        codes = [str(value).upper() for value in frame["country_iso"]]
+        classified = sum(1 for code in codes if code in COUNTRY_NAMES)
+    else:
+        classified = 0
     report = {
         "status": "dry_run" if dry_run else "rendered",
         "generation_id": loaded["generation_id"],
         "generated_at": loaded["generated_at"],
         "rows": len(frame),
+        "declared_rows": loaded["declared_rows"],
         "duplicate_identities": loaded["duplicate_identities"],
         "shards": loaded["shards"],
         "minimum_rows": minimum_rows,
         "window_days": window_days,
         "outside_window": len(loaded["rows"]) - len(frame),
+        "country_coverage": {
+            "classified": classified,
+            "unclassified": len(frame) - classified,
+            "countries_with_pages": 0,
+        },
         "written": [],
     }
     if len(frame) < minimum_rows:
@@ -232,6 +309,11 @@ def run(*, output_dir=".", api_url=None, token=None, generation=None, fetch=None
     report["written"] = render_showcase(
         frame, loaded["generation_id"], output_dir,
         feed_digest=None, dry_run=dry_run)
+    if not dry_run:
+        report["country_coverage"]["countries_with_pages"] = len(
+            list((pathlib.Path(output_dir) / "countries").glob("*.md")))
+        if compare:
+            report["comparison"] = compare_coverage(collector_dir, output_dir, report)
     return report
 
 
@@ -244,20 +326,34 @@ def main(argv=None):
     parser.add_argument("--minimum-rows", type=int, default=None)
     parser.add_argument("--window-days", type=int, default=None,
                         help="README lookback window (default 60, matching the collector)")
+    parser.add_argument("--compare", action="store_true",
+                        help="also report collector coverage next to the API dataset")
+    parser.add_argument("--collector-dir", default=".",
+                        help="root of the published collector surface for --compare")
+    parser.add_argument("--allow-missing-countries", action="store_true",
+                        help="render without country pages instead of refusing")
     parser.add_argument("--dry-run", action="store_true",
                         help="fetch and validate, write nothing")
     args = parser.parse_args(argv)
 
-    infer_country = None
     try:
         from generate_listings import _infer_country as infer_country  # noqa: PLC0415
-    except Exception:  # noqa: BLE001 - geography is optional, not required to render
+    except Exception as exc:  # noqa: BLE001 - report it, never hide it
         infer_country = None
+        if not args.allow_missing_countries:
+            print(json.dumps({
+                "status": "failed",
+                "reason": (f"country inference unavailable ({type(exc).__name__}: {exc}); "
+                           "pass --allow-missing-countries to skip country pages"),
+            }))
+            return 2
 
     try:
         report = run(output_dir=args.output_dir, generation=args.generation,
                      infer_country=infer_country, dry_run=args.dry_run,
-                     minimum_rows=args.minimum_rows, window_days=args.window_days)
+                     minimum_rows=args.minimum_rows, window_days=args.window_days,
+                     compare=args.compare, collector_dir=args.collector_dir,
+                     allow_missing_countries=args.allow_missing_countries)
     except ShowcaseError as exc:
         print(json.dumps({"status": "failed", "reason": str(exc)}))
         return 1
