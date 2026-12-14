@@ -192,11 +192,29 @@ is unchanged by the private path.
 That split is the circular-ingestion guard: the API never reads anything this stage
 writes, and this stage never writes a feed the API imports.
 
+**Public eligibility (fail-closed, 2026-12-14)**
+
+The feed is broader than the public baseline, so this stage may only render rows it
+can prove are already public. `Listings/public_eligibility.py` is a positive
+allowlist: a row is eligible when its `id` **or** its canonical apply URL appears in
+the published baseline (`pages/searchtern.json`, override with
+`SEARCHTERN_PUBLIC_BASELINE`). A lookback window is a product filter, not a
+provenance boundary, and an API token proves access, not publicness.
+
+- A missing, unreadable, empty, or identity-less baseline raises
+  `PublicBoundaryError`; the run refuses rather than rendering unproven rows.
+- A row with neither an identity nor a usable apply URL is excluded and counted as
+  `excluded_unproven`; a row absent from the baseline is counted as
+  `excluded_private_only`.
+- `Listings/test_public_boundary.py` plants a private-only sentinel and asserts it is
+  absent from the README, from country pages, and from every file the stage writes.
+
 **Run it**
 
 ```bash
 SEARCHTERN_PRIVATE_FEED_URL=https://searchtern-api.ksaifeldawlla.workers.dev \
 SEARCHTERN_PRIVATE_FEED_TOKEN=... \
+SEARCHTERN_PUBLIC_BASELINE=pages/searchtern.json \
 python api_showcase.py --output-dir .          # --dry-run to validate only
 ```
 
