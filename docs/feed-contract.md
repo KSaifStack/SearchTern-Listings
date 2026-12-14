@@ -146,6 +146,24 @@ algorithm is in `searchtern-api/docs/generation-identity.md`. The public
 producer does not need to emit these fields, and emitting them does not change
 this contract's digest semantics or shard layout.
 
+## 8a. How the API consumes this contract (2026-12-14)
+
+`searchtern-api` used to read this release directly on every publication. It now **captures** the
+baseline into its own object store and publishes from its own copy, so this release is a capture
+input rather than a runtime dependency.
+
+Two consequences the producer should know:
+
+- A release that is deleted, retagged, or temporarily unreadable does not change what the API
+  serves; only a capture reads the release.
+- A release that is smaller than a previously accepted capture is **refused**, not adopted
+  (95% of the recorded `high_water_rows`, unless the operator explicitly allows the shrink).
+  A genuine upstream shrink therefore needs a deliberate decision, not a silent one.
+
+Measured 2026-12-14 against `feed-latest` (`2026-12-13T07:16:50Z`, 145,917 rows): the capture
+contains exactly the rows a direct import produces (135,590 on both sides, 0 rows only in either,
+identical identity digest).
+
 ## 9. Version history
 
 | Version | Change |
