@@ -196,17 +196,17 @@ def build_header(current_page: int, total_pages: int, total_rows: int, dataframe
 
 ### The all-in-one internship platform for college students
 
-[![Website](https://img.shields.io/badge/Visit-SearchTern.com-1D9E75?style=for-the-badge)](https://searchtern.ksaif.dev/)
-[![Listings](https://img.shields.io/badge/Internships-{total_rows:,}-blue?style=for-the-badge)](https://github.com/KSaifStack/jobscraper)
-[![Updated](https://img.shields.io/badge/Updated-{today.replace(' ', '%20')}-orange?style=for-the-badge)](https://github.com/KSaifStack/jobscraper)
+[![Website](https://img.shields.io/badge/Visit-SearchTern.com-1D9E75?style=for-the-badge)](https://searchtern.net/)
+[![Listings](https://img.shields.io/badge/Internships-{total_rows:,}-blue?style=for-the-badge)](https://github.com/KSaifStack/SearchTern-Listings)
+[![Updated](https://img.shields.io/badge/Updated-{today.replace(' ', '%20')}-orange?style=for-the-badge)](https://github.com/KSaifStack/SearchTern-Listings)
 
 </div>
 
 ---
 
-> 🎓 **{total_rows:,} internships & new grad roles** refreshed every 4 hours from 45 ATS platforms and community job boards worldwide.
+> 🎓 **{total_rows:,} internships & new grad roles** refreshed on a schedule from public ATS job boards and community sources.
 > Finding an internship has never been harder — students are sending 500–1000+ applications just to land one.
-> SearchTern breaks that cycle. [**Start your search →**](https://searchtern.ksaif.dev/)
+> SearchTern breaks that cycle. [**Start your search →**](https://searchtern.net/)
 
 ---
 
@@ -255,6 +255,6 @@ search over descriptions, structured filters, and paginated results).
     return (
         f"#  SearchTern Internship Listings — Page {current_page}\n\n"
         f"**Page {current_page} of {total_pages} — {total_rows:,} total listings** | "
-        f"[← Back to main listing](https://github.com/KSaifStack/jobscraper/blob/main/README.md)\n\n"
+        f"[← Back to main listing](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)\n\n"
         f"{nav}\n\n"
     )

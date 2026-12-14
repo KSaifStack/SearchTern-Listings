@@ -143,7 +143,7 @@ def http_post(url, payload=None, timeout=15, headers=None):
 INACTIVE_THRESHOLD_DAYS = 60
 
 # Base GitHub URL for nav links
-BASE_URL = "https://github.com/KSaifStack/jobscraper/blob/main/"
+BASE_URL = "https://github.com/KSaifStack/SearchTern-Listings/blob/main/"
 
 APPLY_BUTTON = "https://i.imgur.com/fbjwDvo.png"
 
