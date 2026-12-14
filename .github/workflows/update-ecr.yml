@@ -65,8 +65,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           SEARCHTERN_RELEASE_TAG: "feed-latest"
-        run: cd Listings && python release_assets.py --tag "$SEARCHTERN_RELEASE_TAG" \
-          candidate --tier ecr --out ../candidate --record
+        run: cd Listings && python release_assets.py --tag "$SEARCHTERN_RELEASE_TAG" candidate --tier ecr --out ../candidate --record
 
       - uses: actions/upload-artifact@v4
         with:
