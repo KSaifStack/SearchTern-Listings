@@ -58,11 +58,19 @@ def _fetch_factory(envelope, shard_bytes):
     return fetch
 
 
+def _baseline(tmp_path, rows):
+    """A public baseline beside the output dir, so a dry run still writes nothing."""
+    path = Path(tmp_path).parent / f"{Path(tmp_path).name}-public-baseline.json"
+    path.write_text(json.dumps([{"id": row["id"], "link": row["link"]} for row in rows]))
+    return str(path)
+
+
 def _run(rows, tmp_path, run_kwargs=None, **kwargs):
     envelope, shard = _payload(rows, **kwargs)
     fetch = _fetch_factory(envelope, shard)
     options = {"output_dir": str(tmp_path), "api_url": "https://api.example",
                "token": "t0ken", "fetch": fetch, "minimum_rows": 1,
+               "public_baseline": _baseline(tmp_path, rows),
                "infer_country": lambda location: "US"}
     options.update(run_kwargs or {})
     return api_showcase.run(**options), fetch
@@ -133,7 +141,8 @@ def test_below_floor_refuses_to_shrink_the_showcase(tmp_path):
     with pytest.raises(api_showcase.ShowcaseError, match="below the"):
         api_showcase.run(output_dir=str(tmp_path), api_url="https://api.example",
                          token="t0ken", fetch=_fetch_factory(envelope, shard),
-                         minimum_rows=100, allow_missing_countries=True)
+                         minimum_rows=100, allow_missing_countries=True,
+                         public_baseline=_baseline(tmp_path, [_row("1")]))
     assert not (tmp_path / "README.md").exists()
 
 
@@ -148,7 +157,8 @@ def test_dry_run_writes_nothing(tmp_path):
     envelope, shard = _payload([_row("1")])
     report = api_showcase.run(output_dir=str(tmp_path), api_url="https://api.example",
                               token="t0ken", fetch=_fetch_factory(envelope, shard),
-                              minimum_rows=1, dry_run=True, allow_missing_countries=True)
+                              minimum_rows=1, dry_run=True, allow_missing_countries=True,
+                              public_baseline=_baseline(tmp_path, [_row("1")]))
     assert report["status"] == "dry_run"
     assert list(Path(tmp_path).iterdir()) == []
 
@@ -185,7 +195,8 @@ def test_country_inference_is_required_unless_explicitly_skipped(tmp_path):
                          minimum_rows=1)
     report = api_showcase.run(output_dir=str(tmp_path), api_url="https://api.example",
                               token="t0ken", fetch=_fetch_factory(envelope, shard),
-                              minimum_rows=1, allow_missing_countries=True)
+                              minimum_rows=1, allow_missing_countries=True,
+                              public_baseline=_baseline(tmp_path, [_row("1")]))
     assert report["country_coverage"]["countries_with_pages"] == 0
 
 

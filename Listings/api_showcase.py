@@ -9,6 +9,12 @@ Validation is fail-closed. The generation is checked in full — schema, identit
 completeness, every shard digest over its uncompressed payload, row counts and
 URL/identity invariants — before a single file is staged, so a bad or partial
 generation leaves the previous showcase byte-identical.
+
+Privacy is fail-closed too. The feed is broader than the public baseline, so a
+row is rendered only when `public_eligibility` can prove it is already public:
+its identity or canonical apply URL must appear in the published baseline. A
+lookback window is a product filter, not a provenance boundary, and an absent or
+unreadable baseline refuses the run instead of rendering unproven rows.
 """
 from __future__ import annotations
 
@@ -24,6 +30,7 @@ from datetime import UTC, datetime, timedelta
 from urllib.parse import quote
 
 import pandas as pd
+import public_eligibility
 from readme_utils import COUNTRY_NAMES
 
 SCHEMA_VERSION = 1
@@ -39,6 +46,9 @@ WINDOW_VAR = "SEARCHTERN_SHOWCASE_WINDOW_DAYS"
 # same lookback. Without it the wider feed renders ~153 pages instead of the
 # published 37, which is a product surface change nobody asked for.
 DEFAULT_WINDOW_DAYS = 60
+# Public artifacts may only carry rows that are provably in the public baseline.
+BASELINE_VAR = public_eligibility.BASELINE_VAR
+DEFAULT_BASELINE = public_eligibility.DEFAULT_BASELINE
 REQUIRED_ROW_FIELDS = ("id", "company", "role", "location", "link", "date")
 _HEX64 = re.compile(r"^[0-9a-f]{64}$")
 
@@ -255,8 +265,8 @@ def compare_coverage(collector_dir=".", api_dir=None, api_report=None):
 
 def run(*, output_dir=".", api_url=None, token=None, generation=None, fetch=None,
         infer_country=None, dry_run=False, max_shards=None, minimum_rows=None,
-        window_days=None, allow_missing_countries=False, compare=False,
-        collector_dir="."):
+        window_days=None, allow_missing_countries=False, public_baseline=None,
+        compare=False, collector_dir="."):
     """Validate a generation and render the showcase from it, or raise."""
     api_url = api_url or os.environ.get(API_URL_VAR)
     token = token or os.environ.get(TOKEN_VAR)
@@ -275,9 +285,15 @@ def run(*, output_dir=".", api_url=None, token=None, generation=None, fetch=None
             "country inference is unavailable; refusing to render a showcase without "
             "country pages (pass allow_missing_countries=True to skip them deliberately)")
 
+    # The allowlist is loaded before the feed is fetched: a run that cannot
+    # prove public eligibility must not even download the private generation.
+    baseline = public_eligibility.load(
+        public_baseline or os.environ.get(BASELINE_VAR) or DEFAULT_BASELINE)
+
     loaded = load_generation(api_url, token, generation, fetch=fetch,
                              max_shards=max_shards)
-    frame = build_frame(loaded["rows"], infer_country=infer_country,
+    rows, boundary = public_eligibility.filter_rows(loaded["rows"], baseline)
+    frame = build_frame(rows, infer_country=infer_country,
                         window_days=window_days)
     if "country_iso" in frame.columns:
         codes = [str(value).upper() for value in frame["country_iso"]]
@@ -294,7 +310,8 @@ def run(*, output_dir=".", api_url=None, token=None, generation=None, fetch=None
         "shards": loaded["shards"],
         "minimum_rows": minimum_rows,
         "window_days": window_days,
-        "outside_window": len(loaded["rows"]) - len(frame),
+        "public_boundary": boundary,
+        "outside_window": len(rows) - len(frame),
         "country_coverage": {
             "classified": classified,
             "unclassified": len(frame) - classified,
@@ -330,6 +347,9 @@ def main(argv=None):
                         help="also report collector coverage next to the API dataset")
     parser.add_argument("--collector-dir", default=".",
                         help="root of the published collector surface for --compare")
+    parser.add_argument("--public-baseline", default=None,
+                        help="published feed whose rows are the only ones allowed "
+                             f"in public artifacts (default {DEFAULT_BASELINE})")
     parser.add_argument("--allow-missing-countries", action="store_true",
                         help="render without country pages instead of refusing")
     parser.add_argument("--dry-run", action="store_true",
@@ -352,9 +372,10 @@ def main(argv=None):
         report = run(output_dir=args.output_dir, generation=args.generation,
                      infer_country=infer_country, dry_run=args.dry_run,
                      minimum_rows=args.minimum_rows, window_days=args.window_days,
+                     public_baseline=args.public_baseline,
                      compare=args.compare, collector_dir=args.collector_dir,
                      allow_missing_countries=args.allow_missing_countries)
-    except ShowcaseError as exc:
+    except (ShowcaseError, public_eligibility.PublicBoundaryError) as exc:
         print(json.dumps({"status": "failed", "reason": str(exc)}))
         return 1
     print(json.dumps(report))
