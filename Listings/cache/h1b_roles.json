@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T17:12:16Z",
+ "built_at": "2026-12-15T23:12:50Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -48395,7 +48395,7 @@
    ]
   },
   "sanofi": {
-   "fetched_at": "2026-10-31T22:57:46Z",
+   "fetched_at": "2026-12-15T23:12:49Z",
    "label": "Sanofi",
    "titles": [
     {
