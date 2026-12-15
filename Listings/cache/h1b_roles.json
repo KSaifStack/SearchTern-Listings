@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T10:10:53Z",
+ "built_at": "2026-12-15T16:12:22Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -5825,7 +5825,7 @@
    "titles": []
   },
   "astrazeneca": {
-   "fetched_at": "2026-10-31T14:40:09Z",
+   "fetched_at": "2026-12-15T16:12:09Z",
    "label": "AstraZeneca",
    "titles": [
     {
@@ -21953,6 +21953,32 @@
     }
    ]
   },
+  "federated co operatives": {
+   "fetched_at": "2026-12-15T16:12:10Z",
+   "label": "Federated Co-operatives Limited",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 127500,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 189263,
+     "title": "DIRECTOR, NETWORK OPERATIONS CENTER NOC"
+    },
+    {
+     "count": 1,
+     "median_salary": 185400,
+     "title": "PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 196560,
+     "title": "PRINCIPAL SOFTWARE ENGINEER"
+    }
+   ]
+  },
   "federatedinsurance": {
    "fetched_at": "2026-11-07T23:41:47Z",
    "label": "federatedinsurance",
@@ -23339,6 +23365,17 @@
    "fetched_at": "2026-11-29T20:04:40Z",
    "label": "Freseniusmedicalcare",
    "titles": []
+  },
+  "fuku": {
+   "fetched_at": "2026-12-15T16:12:11Z",
+   "label": "Fuku",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 60000,
+     "title": "STAFF ARCHITECT"
+    }
+   ]
   },
   "gaf https gafsgi wd5 myworkdayjobs com gaf careers job parsippany nj data management intern 26425": {
    "fetched_at": "2026-10-27T14:22:01Z",
@@ -26514,6 +26551,42 @@
     }
    ]
   },
+  "haleon": {
+   "fetched_at": "2026-12-15T16:12:12Z",
+   "label": "Haleon",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 76648,
+     "title": "LABEL CHANGE COORDINATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 180586,
+     "title": "FINANCE DIRECTOR, ORAL HEALTH"
+    },
+    {
+     "count": 1,
+     "median_salary": 107453,
+     "title": "PRINCIPAL OT SECURITY ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 139632,
+     "title": "PRINCIPAL SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 169609,
+     "title": "PROCESS, STANDARDS AND DOCUMENTATION DIRECTOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 153046,
+     "title": "TECH PRODUCT MANAGER - MARTECH"
+    }
+   ]
+  },
   "hantz": {
    "fetched_at": "2026-11-12T18:44:30Z",
    "label": "Hantz Group",
@@ -28428,7 +28501,7 @@
    "titles": []
   },
   "ibm": {
-   "fetched_at": "2026-10-25T10:28:26Z",
+   "fetched_at": "2026-12-15T16:12:12Z",
    "label": "IBM",
    "titles": []
   },
@@ -29954,6 +30027,72 @@
      "count": 1,
      "median_salary": 113134,
      "title": "SUPPLIER QA CONSULTANT"
+    }
+   ]
+  },
+  "international rescue committee": {
+   "fetched_at": "2026-12-15T16:12:13Z",
+   "label": "International Rescue Committee",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 81000,
+     "title": "EDUCATION TECHNOLOGY ADVISOR GLOBAL"
+    },
+    {
+     "count": 1,
+     "median_salary": 135000,
+     "title": "ASSOCIATE DIRECTOR, MAJOR GIVING WEST"
+    },
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "DIRECTOR, DUTY OF CARE"
+    },
+    {
+     "count": 1,
+     "median_salary": 160000,
+     "title": "DIRECTOR, EDUCATION RESEARCH"
+    },
+    {
+     "count": 1,
+     "median_salary": 80000,
+     "title": "FINANCE MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 110000,
+     "title": "HUMAN RESOURCES PARTNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 70000,
+     "title": "MULTIMEDIA DESIGNER, HIGH-VALUE FUNDRAISING"
+    },
+    {
+     "count": 1,
+     "median_salary": 122000,
+     "title": "PEOPLE &AMP; CULTURE DIRECTOR, CRRD HQ &AMP; TECHNICAL EXCELLENCE"
+    },
+    {
+     "count": 1,
+     "median_salary": 135000,
+     "title": "PROGRAM TECHNOLOGY AT SCALE LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 90000,
+     "title": "REGIONAL SUPPLY CHAIN DIRECTOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 64000,
+     "title": "SPECIALIST, MAJOR GIVING EAST"
+    },
+    {
+     "count": 1,
+     "median_salary": 103000,
+     "title": "TECHNICAL ADVISOR PROTECTION &AMP; RULE OF LAW"
     }
    ]
   },
@@ -38329,6 +38468,11 @@
     }
    ]
   },
+  "nanyang technological university": {
+   "fetched_at": "2026-12-15T16:12:14Z",
+   "label": "Nanyang Technological University",
+   "titles": []
+  },
   "national information solutions cooperative": {
    "fetched_at": "2026-10-25T19:01:37Z",
    "label": "National Information Solutions Cooperative",
@@ -43654,6 +43798,11 @@
   "ptc": {
    "fetched_at": "2026-11-15T07:31:54Z",
    "label": "PTC",
+   "titles": []
+  },
+  "pultegroup": {
+   "fetched_at": "2026-12-15T16:12:15Z",
+   "label": "PulteGroup",
    "titles": []
   },
   "pwc": {
@@ -48993,6 +49142,112 @@
     }
    ]
   },
+  "schweitzer engineering laboratories": {
+   "fetched_at": "2026-12-15T16:12:16Z",
+   "label": "Schweitzer Engineering Laboratories",
+   "titles": [
+    {
+     "count": 11,
+     "median_salary": 88546,
+     "title": "ASSOCIATE SOFTWARE ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 147243,
+     "title": "APPLICATION ENGINEER--PROTECTION"
+    },
+    {
+     "count": 6,
+     "median_salary": 114920,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 138354,
+     "title": "DEVELOPMENT LEAD ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 132579,
+     "title": "LEAD SOFTWARE ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 91670,
+     "title": "ASSOCIATE APPLICATION ENGINEER--AUTOMATION"
+    },
+    {
+     "count": 3,
+     "median_salary": 89250,
+     "title": "ASSOCIATE POWER ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 152693,
+     "title": "ENGINEERING MANAGER I"
+    },
+    {
+     "count": 3,
+     "median_salary": 103854,
+     "title": "HARDWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 124125,
+     "title": "APPLICATION ENGINEER--AUTOMATION"
+    },
+    {
+     "count": 2,
+     "median_salary": 94342,
+     "title": "ASSOCIATE APPLICATION ENGINEER--PROTECTION"
+    },
+    {
+     "count": 2,
+     "median_salary": 85625,
+     "title": "ASSOCIATE COMPLIANCE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 88618,
+     "title": "ASSOCIATE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 87697,
+     "title": "ASSOCIATE HARDWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 87497,
+     "title": "ASSOCIATE SALES ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 126349,
+     "title": "LEAD HARDWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 105530,
+     "title": "TEST ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 86100,
+     "title": "ASSOCIATE EH&AMP;S PROFESSIONAL"
+    },
+    {
+     "count": 1,
+     "median_salary": 98112,
+     "title": "ASSOCIATE INTEGRATION &AMP; AUTOMATION ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 78000,
+     "title": "ASSOCIATE MANUFACTURING ENGINEER"
+    }
+   ]
+  },
   "schweitzer engineering laboratories https selinc wd1 myworkdayjobs com sel job washington pullman engineering intern 2025 18137": {
    "fetched_at": "2026-11-05T17:49:09Z",
    "label": "[Schweitzer Engineering Laboratories](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2025-18137)",
@@ -51008,6 +51263,11 @@
    "label": "spieldennerfinancialgroup",
    "titles": []
   },
+  "st luke s university health network sluhn": {
+   "fetched_at": "2026-12-15T16:12:17Z",
+   "label": "St. Luke's University Health Network (SLUHN)",
+   "titles": []
+  },
   "stand together": {
    "fetched_at": "2026-11-12T18:25:13Z",
    "label": "Stand Together",
@@ -52740,7 +53000,7 @@
    "titles": []
   },
   "t mobile": {
-   "fetched_at": "2026-10-31T14:40:14Z",
+   "fetched_at": "2026-12-15T16:12:19Z",
    "label": "T-Mobile",
    "titles": []
   },
@@ -54473,6 +54733,112 @@
      "count": 3,
      "median_salary": 80000,
      "title": "POLICY ANALYST"
+    }
+   ]
+  },
+  "the ohio state university": {
+   "fetched_at": "2026-12-15T16:12:19Z",
+   "label": "The Ohio State University",
+   "titles": [
+    {
+     "count": 54,
+     "median_salary": 61218,
+     "title": "POST DOCTORAL SCHOLAR"
+    },
+    {
+     "count": 52,
+     "median_salary": 119500,
+     "title": "ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 20,
+     "median_salary": 84070,
+     "title": "RESEARCH SCIENTIST"
+    },
+    {
+     "count": 14,
+     "median_salary": 62997,
+     "title": "RESEARCHER 2"
+    },
+    {
+     "count": 11,
+     "median_salary": 155000,
+     "title": "ASSISTANT PROFESSOR - CLINICAL"
+    },
+    {
+     "count": 10,
+     "median_salary": 105000,
+     "title": "RESEARCH ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 7,
+     "median_salary": 125488,
+     "title": "ASSISTANT PROFESSOR 9M"
+    },
+    {
+     "count": 7,
+     "median_salary": 76091,
+     "title": "RESEARCHER 3"
+    },
+    {
+     "count": 7,
+     "median_salary": 71820,
+     "title": "VISITING ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 6,
+     "median_salary": 67815,
+     "title": "LECTURER"
+    },
+    {
+     "count": 5,
+     "median_salary": 294434,
+     "title": "ASSISTANT PROFESSOR - CLINICAL PHYSICIAN"
+    },
+    {
+     "count": 4,
+     "median_salary": 76707,
+     "title": "APPLIED RESEARCH ENGINEER 2"
+    },
+    {
+     "count": 4,
+     "median_salary": 340522,
+     "title": "ASSISTANT PROFESSOR-CLINICAL PHYSICIAN"
+    },
+    {
+     "count": 4,
+     "median_salary": 57644,
+     "title": "RESEARCHER 1"
+    },
+    {
+     "count": 3,
+     "median_salary": 244027,
+     "title": "ASSISTANT PROFESSOR-CLINICAL"
+    },
+    {
+     "count": 3,
+     "median_salary": 140000,
+     "title": "ASSOCIATE PROFESSOR"
+    },
+    {
+     "count": 3,
+     "median_salary": 103750,
+     "title": "INSTRUCTOR"
+    },
+    {
+     "count": 3,
+     "median_salary": 210000,
+     "title": "PROFESSOR 9M"
+    },
+    {
+     "count": 3,
+     "median_salary": 43763,
+     "title": "RESEARCH TECHNICIAN 3"
+    },
+    {
+     "count": 3,
+     "median_salary": 52800,
+     "title": "SENIOR LECTURER"
     }
    ]
   },
@@ -56693,6 +57059,17 @@
      "count": 1,
      "median_salary": 133000,
      "title": "SENIOR SOFTWARE DEVELOPER - WEB"
+    }
+   ]
+  },
+  "umass memorial health": {
+   "fetched_at": "2026-12-15T16:12:20Z",
+   "label": "UMass Memorial Health",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 61000,
+     "title": "MEDICAL AND CLINICAL LABORATORY TECHNOLOGIST"
     }
    ]
   },
@@ -60332,7 +60709,7 @@
    ]
   },
   "western digital": {
-   "fetched_at": "2026-10-31T14:40:15Z",
+   "fetched_at": "2026-12-15T16:12:21Z",
    "label": "Western Digital",
    "titles": [
     {
