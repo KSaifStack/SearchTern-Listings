@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T07:50:27Z",
+ "built_at": "2026-12-15T10:10:53Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -25351,6 +25351,87 @@
    "label": "gmeaservices",
    "titles": []
   },
+  "gofundme": {
+   "fetched_at": "2026-12-15T10:10:52Z",
+   "label": "GoFundMe",
+   "titles": [
+    {
+     "count": 4,
+     "median_salary": 229250,
+     "title": "STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 279000,
+     "title": "MANAGER, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 2,
+     "median_salary": 285000,
+     "title": "PRINCIPAL PRODUCT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 310000,
+     "title": "DIRECTOR, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 205000,
+     "title": "FINANCE MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 227000,
+     "title": "MANAGER, MOBILE ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 170000,
+     "title": "SENIOR CLOUD OPS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 136000,
+     "title": "SENIOR DATA ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 294301,
+     "title": "SENIOR DIRECTOR, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 238265,
+     "title": "SENIOR MANAGER, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 216000,
+     "title": "SENIOR PRODUCT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 165000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 220000,
+     "title": "STAFF DATA ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 235000,
+     "title": "STAFF PRODUCT DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 235000,
+     "title": "STAFF PRODUCT MANAGER"
+    }
+   ]
+  },
   "google": {
    "fetched_at": "2026-10-25T09:18:14Z",
    "label": "Google",
@@ -42597,8 +42678,8 @@
    ]
   },
   "peraton": {
-   "fetched_at": "2026-10-25T19:01:40Z",
-   "label": "peraton",
+   "fetched_at": "2026-12-15T10:10:53Z",
+   "label": "Peraton",
    "titles": [
     {
      "count": 1,
