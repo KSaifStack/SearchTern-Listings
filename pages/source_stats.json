@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 29,
+      "new": 108,
       "new_per_second": null
     },
     {
@@ -15,10 +15,10 @@
       "discovered": 0,
       "valid": 37538,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 1,
       "status": "ok",
       "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 1,
+      "new": 0,
       "new_per_second": null
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2560,
+      "discovered": 2566,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -93,7 +93,7 @@
     },
     {
       "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2340,
+      "discovered": 2341,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -103,7 +103,7 @@
     },
     {
       "source": "md:cvrve New Grad",
-      "discovered": 2340,
+      "discovered": 2341,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -143,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1366,
+      "discovered": 1379,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 590,
+      "discovered": 591,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 469,
+      "discovered": 472,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,10 +343,20 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 337,
+      "discovered": 335,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 269,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -363,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 186,
+      "discovered": 185,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -392,8 +402,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:sndsh404 Summer 2027",
-      "discovered": 124,
+      "source": "jobspy (indeed)",
+      "discovered": 126,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -402,8 +412,8 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (indeed)",
-      "discovered": 120,
+      "source": "md:sndsh404 Summer 2027",
+      "discovered": 124,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,20 +433,10 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 94,
+      "discovered": 95,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 50,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65115,
+    "discovered": 65363,
     "valid": 37538,
-    "new": 30,
+    "new": 108,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 77,
+    "closed": 59,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-15T19:12:28Z",
-  "elapsed_seconds": 219.7,
+  "generated_at": "2026-12-15T20:14:41Z",
+  "elapsed_seconds": 350.8,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 32356,
-      "searchtern": 99525
+      "listings": 32501,
+      "searchtern": 99675
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261215T191414Z-696c0666ea95",
+    "generation": "20261215T201614Z-ed93ada085de",
     "publication_status": "published"
   }
 }

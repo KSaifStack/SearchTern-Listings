@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-15T19:12:28Z",
+  "generated_at": "2026-12-15T20:14:41Z",
   "totals": {
     "sources": 44,
-    "discovered": 65115,
+    "discovered": 65363,
     "valid": 37538,
-    "new": 30,
+    "new": 108,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 77,
+    "closed": 59,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 32356,
-      "searchtern": 99525
+      "listings": 32501,
+      "searchtern": 99675
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261215T191414Z-696c0666ea95",
+    "generation": "20261215T201614Z-ed93ada085de",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 29,
-      "share_of_new_pct": 96.67,
+      "new": 108,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3377
+      "new_7d": 3462
     },
     {
       "source": "jobhive",
       "rows": 37538,
-      "new": 1,
-      "share_of_new_pct": 3.33,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 7163
+      "new_7d": 6289
     },
     {
       "source": "md:lilguy Live Feed",
@@ -373,6 +373,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:SuryaHarikrishnan Product",
       "rows": 0,
       "new": 0,
@@ -413,7 +423,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:sndsh404 Summer 2027",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -423,7 +433,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 31,
+    "checked": 83,
     "dead": 17,
     "days": 14
   },
-  "linkless": 18072,
+  "linkless": 18098,
   "alerts": [
     {
       "kind": "failing",
@@ -488,57 +488,57 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "355.7h since last data"
+      "detail": "356.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "355.7h since last data"
+      "detail": "356.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "355.7h since last data"
+      "detail": "356.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "355.7h since last data"
+      "detail": "356.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "355.7h since last data"
+      "detail": "356.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "355.7h since last data"
+      "detail": "356.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "355.7h since last data"
+      "detail": "356.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "453.5h since last data"
+      "detail": "454.6h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "355.7h since last data"
+      "detail": "356.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "355.7h since last data"
+      "detail": "356.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "289.2h since last data"
+      "detail": "290.2h since last data"
     }
   ],
   "healthy": false
