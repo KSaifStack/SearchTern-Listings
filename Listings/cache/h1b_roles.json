@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T22:59:38Z",
+ "built_at": "2026-12-15T06:35:25Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -32592,6 +32592,32 @@
    "label": "ledcor",
    "titles": []
   },
+  "legrand": {
+   "fetched_at": "2026-12-15T06:35:24Z",
+   "label": "Legrand Group",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "CONTINUOUS IMPROVEMENT LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 98895,
+     "title": "MANUFACTURING ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 80990,
+     "title": "OPERATIONS DEVELOPMENT ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 123000,
+     "title": "SR. SITECORE WEB DEVELOPER"
+    }
+   ]
+  },
   "leidos": {
    "fetched_at": "2026-12-09T22:13:13Z",
    "label": "Leidos",
@@ -45394,7 +45420,7 @@
    "titles": []
   },
   "rivian": {
-   "fetched_at": "2026-10-25T18:39:26Z",
+   "fetched_at": "2026-12-15T06:35:25Z",
    "label": "Rivian",
    "titles": [
     {
@@ -45403,14 +45429,19 @@
      "title": "SR. PROCESS ENGINEER"
     },
     {
+     "count": 11,
+     "median_salary": 220000,
+     "title": "SR. SOFTWARE ENGINEER, PERCEPTION, AUTONOMY"
+    },
+    {
      "count": 10,
      "median_salary": 124940,
      "title": "SR. AUTOMATION CONTROLS ENGINEER"
     },
     {
-     "count": 10,
-     "median_salary": 225000,
-     "title": "SR. SOFTWARE ENGINEER, PERCEPTION, AUTONOMY"
+     "count": 7,
+     "median_salary": 105292,
+     "title": "SR. MATERIAL FLOW ENGINEER"
     },
     {
      "count": 7,
@@ -45424,13 +45455,13 @@
     },
     {
      "count": 6,
-     "median_salary": 129219,
-     "title": "SR. ENGINEER, MANUFACTURING ENGINEERING"
+     "median_salary": 159075,
+     "title": "LEAD PURCHASING MANAGER"
     },
     {
      "count": 6,
-     "median_salary": 105292,
-     "title": "SR. MATERIAL FLOW ENGINEER"
+     "median_salary": 129219,
+     "title": "SR. ENGINEER, MANUFACTURING ENGINEERING"
     },
     {
      "count": 6,
@@ -45444,13 +45475,13 @@
     },
     {
      "count": 5,
-     "median_salary": 150000,
-     "title": "LEAD ENGINEER SUPPLIER DEVELOPMENT"
+     "median_salary": 145000,
+     "title": "EMBEDDED SOFTWARE ENGINEER II"
     },
     {
      "count": 5,
-     "median_salary": 171000,
-     "title": "LEAD PURCHASING MANAGER"
+     "median_salary": 150000,
+     "title": "LEAD ENGINEER SUPPLIER DEVELOPMENT"
     },
     {
      "count": 5,
@@ -45464,8 +45495,8 @@
     },
     {
      "count": 4,
-     "median_salary": 147500,
-     "title": "EMBEDDED SOFTWARE ENGINEER II"
+     "median_salary": 157466,
+     "title": "MANAGER, MANUFACTURING ENGINEERING"
     },
     {
      "count": 4,
@@ -45491,11 +45522,6 @@
      "count": 4,
      "median_salary": 153665,
      "title": "STAFF FIELD QUALITY &AMP; RELIABILITY ENGINEER"
-    },
-    {
-     "count": 4,
-     "median_salary": 179793,
-     "title": "STAFF NVH ENGINEER"
     }
    ]
   },
