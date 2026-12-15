@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T06:35:25Z",
+ "built_at": "2026-12-15T07:50:27Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -12628,6 +12628,11 @@
    "label": "Christianacare",
    "titles": []
   },
+  "chs": {
+   "fetched_at": "2026-12-15T07:50:20Z",
+   "label": "CHS",
+   "titles": []
+  },
   "church": {
    "fetched_at": "2026-11-07T23:32:35Z",
    "label": "Church",
@@ -16581,6 +16586,112 @@
    "label": "CTI",
    "titles": []
   },
+  "cummins": {
+   "fetched_at": "2026-12-15T07:50:21Z",
+   "label": "Cummins",
+   "titles": [
+    {
+     "count": 30,
+     "median_salary": 106434,
+     "title": "ELECTRONIC SYSTEMS TECHNICAL SPECIALIST"
+    },
+    {
+     "count": 26,
+     "median_salary": 104562,
+     "title": "ELECTRONIC SYSTEMS PRODUCT SPECIALIST"
+    },
+    {
+     "count": 24,
+     "median_salary": 95847,
+     "title": "THERMAL AND FLUID SYSTEMS TECHNICAL SPECIALIST"
+    },
+    {
+     "count": 21,
+     "median_salary": 116938,
+     "title": "ES PRODUCT SPECIALIST"
+    },
+    {
+     "count": 21,
+     "median_salary": 92230,
+     "title": "PRODUCT ENGINEERING SPECIALIST"
+    },
+    {
+     "count": 18,
+     "median_salary": 104458,
+     "title": "IT ANALYST - SENIOR"
+    },
+    {
+     "count": 16,
+     "median_salary": 81493,
+     "title": "MANUFACTURING ENGINEER"
+    },
+    {
+     "count": 16,
+     "median_salary": 125621,
+     "title": "SOFTWARE ENGINEER III"
+    },
+    {
+     "count": 14,
+     "median_salary": 92230,
+     "title": "COMBUSTION AND EMISSIONS SYSTEMS TECHNICAL SPECIALIST"
+    },
+    {
+     "count": 14,
+     "median_salary": 92230,
+     "title": "ELECTRONIC SYSTEMS PRODUCT ENGINEER"
+    },
+    {
+     "count": 14,
+     "median_salary": 69867,
+     "title": "FINANCIAL ANALYST"
+    },
+    {
+     "count": 14,
+     "median_salary": 95634,
+     "title": "PRODUCT SYSTEMS VALIDATION TECHNICAL SPECIALIST"
+    },
+    {
+     "count": 13,
+     "median_salary": 108680,
+     "title": "ES TECHNICAL SPECIALIST"
+    },
+    {
+     "count": 12,
+     "median_salary": 85394,
+     "title": "SOFTWARE ENGINEER I"
+    },
+    {
+     "count": 12,
+     "median_salary": 83428,
+     "title": "THERMAL AND FLUID SYSTEMS ENGINEER"
+    },
+    {
+     "count": 11,
+     "median_salary": 81493,
+     "title": "COMBUSTION AND EMISSIONS SYSTEMS ENGINEER"
+    },
+    {
+     "count": 11,
+     "median_salary": 115253,
+     "title": "CORPORATE STRATEGY MANAGER"
+    },
+    {
+     "count": 11,
+     "median_salary": 81867,
+     "title": "PRODUCT ENGINEER"
+    },
+    {
+     "count": 11,
+     "median_salary": 81493,
+     "title": "PRODUCT SYSTEMS VALIDATION ENGINEER"
+    },
+    {
+     "count": 10,
+     "median_salary": 92353,
+     "title": "CE PRODUCT SPECIALIST"
+    }
+   ]
+  },
   "cva": {
    "fetched_at": "2026-10-25T04:07:13Z",
    "label": "Cva",
@@ -17674,6 +17785,11 @@
      "title": "GIS TECHNICAL LEAD"
     }
    ]
+  },
+  "dexterra": {
+   "fetched_at": "2026-12-15T07:50:21Z",
+   "label": "Dexterra",
+   "titles": []
   },
   "dfw international airport": {
    "fetched_at": "2026-11-13T16:55:39Z",
@@ -22293,6 +22409,27 @@
     }
    ]
   },
+  "first quality": {
+   "fetched_at": "2026-12-15T07:50:22Z",
+   "label": "First Quality",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 150000,
+     "title": "HOMECARE SENIOR PACKAGING ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 169400,
+     "title": "SAP EXTENDED WAREHOUSE MANAGEMENT SOLUTION ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 116750,
+     "title": "SENIOR CONTROLS ENGINEER"
+    }
+   ]
+  },
   "flagship pioneering": {
    "fetched_at": "2026-11-12T10:35:52Z",
    "label": "Flagship Pioneering",
@@ -22667,6 +22804,112 @@
    "fetched_at": "2026-10-25T08:51:28Z",
    "label": "flyzipline",
    "titles": []
+  },
+  "focus on the family": {
+   "fetched_at": "2026-12-15T07:50:23Z",
+   "label": "Focus on the Family",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 86000,
+     "title": "COMPUTER PROGRAMMER"
+    },
+    {
+     "count": 3,
+     "median_salary": 81702,
+     "title": "COMPUTER SYSTEMS ANALYST"
+    },
+    {
+     "count": 3,
+     "median_salary": 130000,
+     "title": "PROGRAM MANAGER"
+    },
+    {
+     "count": 3,
+     "median_salary": 101962,
+     "title": "SAP CONSULTANT"
+    },
+    {
+     "count": 3,
+     "median_salary": 108077,
+     "title": "SR. PROGRAMMER ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 57600,
+     "title": "BUSINESS DEVELOPMENT SPECIALIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 80700,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 79500,
+     "title": "DESIGNER 4"
+    },
+    {
+     "count": 2,
+     "median_salary": 82763,
+     "title": "JUNIOR DATA SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 95000,
+     "title": "LICENSED PROFESSIONAL COUNSELOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 119933,
+     "title": "SOFTWARE DEVELOPER-EDI"
+    },
+    {
+     "count": 2,
+     "median_salary": 102731,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 47520,
+     "title": "TEACHER"
+    },
+    {
+     "count": 1,
+     "median_salary": 59000,
+     "title": "ACCOUNTANT"
+    },
+    {
+     "count": 1,
+     "median_salary": 62000,
+     "title": "ASSOCIATE LIGHTING DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 88234,
+     "title": "ASSOCIATE WEALTH ADVISOR 1"
+    },
+    {
+     "count": 1,
+     "median_salary": 86000,
+     "title": "COMPUTER SYSTEMS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 83000,
+     "title": "DATA AND ANALYTICS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 52000,
+     "title": "DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 97386,
+     "title": "EDI SPECIALIST"
+    }
+   ]
   },
   "follett": {
    "fetched_at": "2026-10-25T08:51:29Z",
@@ -23474,6 +23717,11 @@
      "title": "LEAD RESEARCH ENGINEER"
     }
    ]
+  },
+  "ge vernova only confidential executive recruiting": {
+   "fetched_at": "2026-12-15T07:50:24Z",
+   "label": "GE Vernova (Only Confidential Executive Recruiting)",
+   "titles": []
   },
   "genentech": {
    "fetched_at": "2026-11-12T03:45:45Z",
@@ -29522,6 +29770,112 @@
     }
    ]
   },
+  "international motors": {
+   "fetched_at": "2026-12-15T07:50:24Z",
+   "label": "International Motors, LLC",
+   "titles": [
+    {
+     "count": 5,
+     "median_salary": 132912,
+     "title": "PRODUCT ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 132912,
+     "title": "PROJECT ENGINEER SR."
+    },
+    {
+     "count": 2,
+     "median_salary": 127946,
+     "title": "INFO SYS ENGINEER LEAD"
+    },
+    {
+     "count": 2,
+     "median_salary": 122221,
+     "title": "PROJECT ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 120505,
+     "title": "PROJECT ENGINEER SR"
+    },
+    {
+     "count": 2,
+     "median_salary": 140462,
+     "title": "SOFTWARE ENGINEER LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 76773,
+     "title": "BUSINESS ANALYST SR."
+    },
+    {
+     "count": 1,
+     "median_salary": 119517,
+     "title": "BUSINESS TEAM LEADER SR"
+    },
+    {
+     "count": 1,
+     "median_salary": 132912,
+     "title": "CONTROLS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 71594,
+     "title": "DATA SCIENTIST SR"
+    },
+    {
+     "count": 1,
+     "median_salary": 132629,
+     "title": "ERP ANALYST LEAD SENIOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 148450,
+     "title": "ERP ANALYST LEAD SR"
+    },
+    {
+     "count": 1,
+     "median_salary": 144789,
+     "title": "INFO SECURITY ENGINEER LEAD SR."
+    },
+    {
+     "count": 1,
+     "median_salary": 148949,
+     "title": "INFO SYSTEMS ENGINEER LEAD SR."
+    },
+    {
+     "count": 1,
+     "median_salary": 117853,
+     "title": "OP SAFETY SECURITY ENG PCPL SR"
+    },
+    {
+     "count": 1,
+     "median_salary": 119517,
+     "title": "PROGRAM MANAGER-TECH"
+    },
+    {
+     "count": 1,
+     "median_salary": 122221,
+     "title": "PROJECT ENGINEER - CHASSIS DURABILITY CAE"
+    },
+    {
+     "count": 1,
+     "median_salary": 148949,
+     "title": "PROJECT ENGINEER SENIOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 140461,
+     "title": "SOFTWARE ENGINEER LEAD SR."
+    },
+    {
+     "count": 1,
+     "median_salary": 113134,
+     "title": "SUPPLIER QA CONSULTANT"
+    }
+   ]
+  },
   "internship wginc": {
    "fetched_at": "2026-11-03T10:23:46Z",
    "label": "internship-wginc",
@@ -34140,6 +34494,22 @@
    "fetched_at": "2026-11-07T23:41:53Z",
    "label": "mackaysposito",
    "titles": []
+  },
+  "mackenzie financial": {
+   "fetched_at": "2026-12-15T07:50:25Z",
+   "label": "Mackenzie Financial Corporation",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 125000,
+     "title": "SENIOR INVESTMENT ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 89253,
+     "title": "STRUCTURAL DESIGNER II"
+    }
+   ]
   },
   "macom technology solutions": {
    "fetched_at": "2026-10-25T14:47:18Z",
@@ -46484,7 +46854,7 @@
    "titles": []
   },
   "ryan": {
-   "fetched_at": "2026-10-26T18:40:13Z",
+   "fetched_at": "2026-12-15T07:50:26Z",
    "label": "Ryan",
    "titles": [
     {
@@ -48840,6 +49210,37 @@
    "fetched_at": "2026-10-25T20:25:01Z",
    "label": "secretariatadvisorsllc",
    "titles": []
+  },
+  "securitas security services": {
+   "fetched_at": "2026-12-15T07:50:26Z",
+   "label": "Securitas Security Services",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 123656,
+     "title": "APPLICATION ADMINISTRATOR SECURITY LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 65000,
+     "title": "CLIENT EXECUTIVE"
+    },
+    {
+     "count": 1,
+     "median_salary": 106662,
+     "title": "CLIENT OPERATIONS TECHNICAL LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 139443,
+     "title": "SECURITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 139443,
+     "title": "SYSTEM ENGINEER"
+    }
+   ]
   },
   "securitycareers aus": {
    "fetched_at": "2026-10-25T20:25:02Z",
