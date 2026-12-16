@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 8,
+      "new": 7,
       "new_per_second": null
     },
     {
@@ -15,10 +15,10 @@
       "discovered": 0,
       "valid": 37200,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 1,
       "status": "ok",
       "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 2,
+      "new": 0,
       "new_per_second": null
     },
     {
@@ -92,8 +92,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2346,
+      "source": "md:cvrve New Grad",
+      "discovered": 2347,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -102,8 +102,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
-      "discovered": 2346,
+      "source": "md:vanshb03 New Grad 2027",
+      "discovered": 2347,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 587,
+      "discovered": 586,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 471,
+      "discovered": 472,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 332,
+      "discovered": 331,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 193,
+      "discovered": 191,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +373,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 171,
+      "discovered": 172,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,17 +423,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 93,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 20,
+      "discovered": 95,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -443,18 +433,18 @@
     }
   ],
   "totals": {
-    "sources": 44,
-    "discovered": 65278,
+    "sources": 43,
+    "discovered": 65260,
     "valid": 37200,
-    "new": 10,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 99,
+    "closed": 50,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-16T04:12:46Z",
-  "elapsed_seconds": 245.0,
+  "generated_at": "2026-12-16T05:12:27Z",
+  "elapsed_seconds": 228.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +452,11 @@
       "light"
     ],
     "published": {
-      "listings": 32287,
-      "searchtern": 99062
+      "listings": 32300,
+      "searchtern": 99086
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261216T041513Z-be09a9c1a218",
+    "generation": "20261216T051453Z-be44b8545501",
     "publication_status": "published"
   }
 }
