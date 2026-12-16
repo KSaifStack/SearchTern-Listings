@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T06:03:54Z",
+ "built_at": "2026-12-16T08:10:49Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -56511,6 +56511,11 @@
     }
    ]
   },
+  "trinzic": {
+   "fetched_at": "2026-12-16T08:10:48Z",
+   "label": "Trinzic",
+   "titles": []
+  },
   "true anomaly": {
    "fetched_at": "2026-10-25T23:03:02Z",
    "label": "True Anomaly",
@@ -61649,7 +61654,7 @@
    "titles": []
   },
   "wsp in the u s": {
-   "fetched_at": "2026-10-25T23:03:09Z",
+   "fetched_at": "2026-12-16T08:10:49Z",
    "label": "WSP in the U.S.",
    "titles": []
   },
