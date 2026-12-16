@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T00:13:22Z",
+ "built_at": "2026-12-16T06:03:54Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -40,6 +40,11 @@
   "7 eleven https my7elevenhr wd12 myworkdayjobs com careers job ssc irving tx development analyst intern r26 6319": {
    "fetched_at": "2026-11-05T10:41:11Z",
    "label": "[7-Eleven](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Development-Analyst-Intern_R26_6319)",
+   "titles": []
+  },
+  "7 eleven https my7elevenhr wd12 myworkdayjobs com careers job ssc irving tx fuel pricing data scientist intern r26 6022": {
+   "fetched_at": "2026-12-16T06:03:52Z",
+   "label": "[7-Eleven](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Fuel-Pricing-Data-Scientist-Intern_R26_6022)",
    "titles": []
   },
   "abb": {
@@ -39693,7 +39698,7 @@
    ]
   },
   "neuralink": {
-   "fetched_at": "2026-10-25T18:06:18Z",
+   "fetched_at": "2026-12-16T06:03:53Z",
    "label": "Neuralink",
    "titles": [
     {
@@ -44346,12 +44351,12 @@
    ]
   },
   "red hat": {
-   "fetched_at": "2026-10-25T19:01:42Z",
+   "fetched_at": "2026-12-16T06:03:54Z",
    "label": "Red Hat",
    "titles": [
     {
-     "count": 21,
-     "median_salary": 153868,
+     "count": 22,
+     "median_salary": 150857,
      "title": "SENIOR SOFTWARE ENGINEER"
     },
     {
