@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T23:12:50Z",
+ "built_at": "2026-12-16T00:13:22Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -46343,7 +46343,7 @@
    ]
   },
   "roblox": {
-   "fetched_at": "2026-10-25T18:39:27Z",
+   "fetched_at": "2026-12-16T00:13:21Z",
    "label": "Roblox",
    "titles": [
     {
@@ -50030,7 +50030,7 @@
    ]
   },
   "shield ai": {
-   "fetched_at": "2026-10-25T20:25:06Z",
+   "fetched_at": "2026-12-16T00:13:21Z",
    "label": "Shield AI",
    "titles": [
     {

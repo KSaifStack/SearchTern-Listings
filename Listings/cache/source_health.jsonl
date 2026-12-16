@@ -1,47 +1,3 @@
-{"ts": 1795390939.6502812, "source": "breadth:Arbeitnow", "discovered": 300, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795390939.6502812, "source": "breadth:RemoteOK", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795390939.6502812, "source": "breadth:Jobicy", "discovered": 50, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795390939.6502812, "source": "breadth:HN who-is-hiring", "discovered": 36, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795390939.6502812, "source": "breadth:Working Nomads", "discovered": 35, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795390939.6502812, "source": "breadth:WeWorkRemotely", "discovered": 25, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795390939.6502812, "source": "breadth:Himalayas", "discovered": 20, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795390939.6502812, "source": "breadth:Remotive", "discovered": 16, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795390939.6502812, "source": "icims:Kimley-Horn", "discovered": 0, "valid": 0, "new": 0, "seconds": 0.288, "status": "ok"}
-{"ts": 1795396651.815191, "source": "md", "discovered": 0, "valid": 0, "new": 18, "seconds": 0.0, "status": "ok"}
-{"ts": 1795396651.815191, "source": "freehire", "discovered": 8937, "valid": 6045, "new": 14, "seconds": 0.0, "status": "ok"}
-{"ts": 1795396651.815191, "source": "jobhive", "discovered": 0, "valid": 22520, "new": 1, "seconds": 0.0, "status": "ok"}
-{"ts": 1795396651.815191, "source": "ats", "discovered": 0, "valid": 0, "new": 1, "seconds": 0.0, "status": "ok"}
-{"ts": 1795396651.815191, "source": "jobhive-closure", "discovered": 104978, "valid": 104875, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795396651.815191, "source": "freehire-pages", "discovered": 9000, "valid": 8937, "new": 0, "seconds": 22.586, "status": "ok"}
-{"ts": 1795396651.815191, "source": "ecr", "discovered": 9908, "valid": 5494, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795396651.815191, "source": "oracle:WSP", "discovered": 2000, "valid": 2000, "new": 0, "seconds": 31.653, "status": "truncated"}
-{"ts": 1795396651.815191, "source": "oracle:Stantec", "discovered": 1625, "valid": 1625, "new": 0, "seconds": 21.73, "status": "ok"}
-{"ts": 1795396651.815191, "source": "ats-probe", "discovered": 2741, "valid": 375, "new": 0, "seconds": 98.742, "status": "ok"}
-{"ts": 1795396651.815191, "source": "priority-probe", "discovered": 10556, "valid": 343, "new": 0, "seconds": 8.243, "status": "ok"}
-{"ts": 1795396651.815191, "source": "adp:Carolina Power", "discovered": 326, "valid": 326, "new": 0, "seconds": 5.9, "status": "ok"}
-{"ts": 1795396651.815191, "source": "adp:Pennoni", "discovered": 235, "valid": 235, "new": 0, "seconds": 3.019, "status": "ok"}
-{"ts": 1795396651.815191, "source": "eightfold:Applied Materials", "discovered": 221, "valid": 221, "new": 0, "seconds": 31.512, "status": "ok"}
-{"ts": 1795396651.815191, "source": "eightfold:Qualcomm", "discovered": 133, "valid": 133, "new": 0, "seconds": 20.39, "status": "ok"}
-{"ts": 1795396651.815191, "source": "eightfold:CACI", "discovered": 111, "valid": 111, "new": 0, "seconds": 17.874, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:Intuitive Machines", "discovered": 100, "valid": 100, "new": 0, "seconds": 2.432, "status": "truncated"}
-{"ts": 1795396651.815191, "source": "eightfold:Arcadis", "discovered": 77, "valid": 77, "new": 0, "seconds": 12.697, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:Patriot Group International", "discovered": 57, "valid": 57, "new": 0, "seconds": 0.971, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:North Wind", "discovered": 54, "valid": 54, "new": 0, "seconds": 1.173, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:Veterinary United", "discovered": 42, "valid": 42, "new": 0, "seconds": 0.995, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:Community Care Plan", "discovered": 39, "valid": 39, "new": 0, "seconds": 0.54, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:The Bernard Group", "discovered": 35, "valid": 35, "new": 0, "seconds": 0.563, "status": "ok"}
-{"ts": 1795396651.815191, "source": "eightfold:Starbucks", "discovered": 28, "valid": 28, "new": 0, "seconds": 5.316, "status": "ok"}
-{"ts": 1795396651.815191, "source": "icims:Peraton", "discovered": 25, "valid": 25, "new": 0, "seconds": 15.344, "status": "truncated"}
-{"ts": 1795396651.815191, "source": "icims:Novelis", "discovered": 25, "valid": 25, "new": 0, "seconds": 15.447, "status": "truncated"}
-{"ts": 1795396651.815191, "source": "wfn:Avalon", "discovered": 24, "valid": 24, "new": 0, "seconds": 0.676, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:Pathstone", "discovered": 21, "valid": 21, "new": 0, "seconds": 0.54, "status": "ok"}
-{"ts": 1795396651.815191, "source": "icims:General Dynamics Mission Systems", "discovered": 20, "valid": 20, "new": 0, "seconds": 12.075, "status": "ok"}
-{"ts": 1795396651.815191, "source": "icims:Dewberry", "discovered": 20, "valid": 20, "new": 0, "seconds": 12.145, "status": "ok"}
-{"ts": 1795396651.815191, "source": "icims:Sargent & Lundy", "discovered": 20, "valid": 20, "new": 0, "seconds": 13.51, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:Drt Holdings", "discovered": 20, "valid": 20, "new": 0, "seconds": 0.575, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:Steinberg Diagnostic Medical Imaging", "discovered": 14, "valid": 14, "new": 0, "seconds": 0.146, "status": "ok"}
-{"ts": 1795396651.815191, "source": "wfn:Arcadia", "discovered": 12, "valid": 12, "new": 0, "seconds": 0.088, "status": "ok"}
-{"ts": 1795396651.815191, "source": "bamboohr:Lunar Outpost", "discovered": 10, "valid": 10, "new": 0, "seconds": 6.981, "status": "ok"}
 {"ts": 1795396651.815191, "source": "wfn:Meazure Learning", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.111, "status": "ok"}
 {"ts": 1795396651.815191, "source": "wfn:Curious Plot", "discovered": 8, "valid": 8, "new": 0, "seconds": 0.096, "status": "ok"}
 {"ts": 1795396651.815191, "source": "wfn:Carlos Rosario Public Charter School", "discovered": 6, "valid": 6, "new": 0, "seconds": 0.093, "status": "ok"}
@@ -4998,3 +4954,47 @@
 {"ts": 1797376414.599251, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797376414.599251, "source": "md:zapplyjobs Canada 2027", "discovered": 99, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797376414.599251, "source": "jobspy (linkedin)", "discovered": 99, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md", "discovered": 0, "valid": 0, "new": 69, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "jobhive", "discovered": 0, "valid": 37200, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:lilguy Live Feed", "discovered": 8398, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:aprameyak Summer 2027", "discovered": 6310, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:GodlyDonuts keryx Internships", "discovered": 5316, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:SimplifyJobs Off-Season 2027", "discovered": 5244, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:vanshb03 Summer 2027", "discovered": 4165, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:vanshb03 Summer 2026", "discovered": 4165, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:SimplifyJobs New Grad", "discovered": 2577, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:vanshb03 New Grad 2027", "discovered": 2345, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:cvrve New Grad", "discovered": 2345, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:aprameyak New Grad 2027", "discovered": 2095, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:SuryaHarikrishnan Other 2027", "discovered": 2031, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:SuryaHarikrishnan DS/AI", "discovered": 1825, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:SimplifyJobs Summer 2027", "discovered": 1371, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:aprameyak Off-Cycle/Co-op", "discovered": 1356, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:SuryaHarikrishnan SWE Track", "discovered": 1290, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:GodlyDonuts keryx New Grad", "discovered": 1210, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:zshah101 Summer 2027 US", "discovered": 1167, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:vanshb03 Off-Season", "discovered": 1078, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:negarprh Canada 2027", "discovered": 903, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:SuryaHarikrishnan Hardware", "discovered": 870, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:speedyapply SWE New Grad USA", "discovered": 852, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:speedyapply AI 2027", "discovered": 811, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:speedyapply SWE New Grad Intl", "discovered": 810, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:speedyapply SWE 2027", "discovered": 751, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:zapplyjobs Internships 2027", "discovered": 598, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:zapplyjobs New Grad 2027", "discovered": 591, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:speedyapply SWE 2027 Intern Intl", "discovered": 552, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:speedyapply AI Intern Intl", "discovered": 550, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:speedyapply AI New Grad USA", "discovered": 510, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:zshah101 Automated List", "discovered": 501, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:speedyapply AI New Grad Intl", "discovered": 497, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:zapplyjobs New Grad SWE 2027", "discovered": 472, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:zapplyjobs New Grad Data Science 2027", "discovered": 334, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:SuryaHarikrishnan Product", "discovered": 266, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "jobspy (linkedin)", "discovered": 233, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:ApplyGuy New Grad", "discovered": 193, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:SuryaHarikrishnan Quant", "discovered": 177, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:LorenzoLaCorte EU Internships 2026", "discovered": 168, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "jobspy (indeed)", "discovered": 161, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:sndsh404 Summer 2027", "discovered": 124, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797380038.452548, "source": "md:zapplyjobs Canada 2027", "discovered": 97, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
