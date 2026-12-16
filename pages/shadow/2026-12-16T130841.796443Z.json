@@ -4,7 +4,7 @@
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 17533,
+   "count": 17530,
    "kind": "ats_identity_split"
   },
   {
@@ -1710,9 +1710,9 @@
   }
  ],
  "base": {
-  "identities": 98408,
+  "identities": 98412,
   "path": "pages/searchtern.json",
-  "rows": 98408
+  "rows": 98412
  },
  "dropped_at_write": {
   "by_reason": {
@@ -1741,7 +1741,7 @@
  },
  "expired": [
   {
-   "age_hours": 369.67,
+   "age_hours": 373.67,
    "rows": 28,
    "source": "breadth",
    "status": "ok",
@@ -1755,7 +1755,7 @@
    "ttl_hours": 168
   },
   {
-   "age_hours": 369.68,
+   "age_hours": 373.68,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
@@ -1770,21 +1770,21 @@
   },
   {
    "age_hours": -0.04,
-   "rows": 62,
+   "rows": 51,
    "source": "jobspy",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.02,
-   "rows": 47032,
+   "age_hours": -0.03,
+   "rows": 47046,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48
   },
   {
-   "age_hours": -0.03,
-   "rows": 14,
+   "age_hours": -0.04,
+   "rows": 12,
    "source": "skill",
    "status": "ok",
    "ttl_hours": 168
@@ -1794,8 +1794,8 @@
   "additions": {
    "attributed": 0,
    "reason": "the source that first supplied the identity key",
-   "total": -119,
-   "unattributed": -119
+   "total": -116,
+   "unattributed": -116
   },
   "removals": {
    "all": [],
@@ -1805,7 +1805,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2026-12-16T09:08:43.344643+00:00",
+ "generated_at": "2026-12-16T13:08:41.796443+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -1833,7 +1833,7 @@
  "source_contributions": [
   {
    "added": 0,
-   "age_hours": 3.19,
+   "age_hours": 7.19,
    "class": "direct_ats",
    "duplicates": 424,
    "rows": 681,
@@ -1844,7 +1844,7 @@
   },
   {
    "added": 0,
-   "age_hours": 3.12,
+   "age_hours": 7.12,
    "class": "direct_ats",
    "duplicates": 4293,
    "rows": 6631,
@@ -1855,7 +1855,7 @@
   },
   {
    "added": 0,
-   "age_hours": 3.12,
+   "age_hours": 7.12,
    "class": "priority_ats",
    "duplicates": 52,
    "rows": 325,
@@ -1866,7 +1866,7 @@
   },
   {
    "added": 0,
-   "age_hours": 3.21,
+   "age_hours": 7.21,
    "class": "aggregators",
    "duplicates": 0,
    "rows": 108,
@@ -1877,15 +1877,15 @@
   }
  ],
  "summary": {
-  "added": -119,
+  "added": -116,
   "ats_conflicts": 190,
   "dropped_at_write": 1763,
   "duplicates": 4769,
   "expired_snapshots": 7,
-  "production_rows": 98408,
+  "production_rows": 98412,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 98289,
+  "shadow_rows": 98296,
   "unexplained_removed": 0
  }
 }
