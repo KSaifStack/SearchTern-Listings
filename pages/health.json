@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-16T00:13:58Z",
+  "generated_at": "2026-12-16T01:12:41Z",
   "totals": {
     "sources": 44,
-    "discovered": 65409,
+    "discovered": 65393,
     "valid": 37200,
-    "new": 69,
+    "new": 34,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 232,
+    "closed": 109,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 32371,
-      "searchtern": 99167
+      "listings": 32292,
+      "searchtern": 99140
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261216T001514Z-f49cc6e40a4c",
+    "generation": "20261216T011355Z-e8c3ad39aae0",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 69,
+      "new": 34,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3454
+      "new_7d": 3488
     },
     {
       "source": "jobhive",
@@ -383,7 +383,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,7 +393,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 87,
+    "checked": 57,
     "dead": 17,
     "days": 14
   },
-  "linkless": 18080,
+  "linkless": 18068,
   "alerts": [
     {
       "kind": "failing",
@@ -488,57 +488,57 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "360.7h since last data"
+      "detail": "361.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "360.7h since last data"
+      "detail": "361.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "360.7h since last data"
+      "detail": "361.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "360.7h since last data"
+      "detail": "361.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "360.7h since last data"
+      "detail": "361.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "360.7h since last data"
+      "detail": "361.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "360.7h since last data"
+      "detail": "361.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "458.6h since last data"
+      "detail": "459.6h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "360.7h since last data"
+      "detail": "361.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "360.7h since last data"
+      "detail": "361.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "294.2h since last data"
+      "detail": "295.2h since last data"
     }
   ],
   "healthy": false
