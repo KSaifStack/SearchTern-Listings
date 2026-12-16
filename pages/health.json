@@ -1,46 +1,56 @@
 {
-  "generated_at": "2026-12-16T14:12:53Z",
+  "generated_at": "2026-12-16T15:14:29Z",
   "totals": {
-    "sources": 44,
-    "discovered": 65394,
-    "valid": 37200,
-    "new": 8,
+    "sources": 45,
+    "discovered": 65331,
+    "valid": 37938,
+    "new": 1191,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 55,
-    "dead_links": 12
+    "closed": 899,
+    "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 32298,
-      "searchtern": 98470
+      "listings": 32653,
+      "searchtern": 99722
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261216T141452Z-437870ae4fad",
+    "generation": "20261216T151657Z-7e688b6b381e",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
-      "rows": 0,
-      "new": 8,
-      "share_of_new_pct": 100.0,
+      "source": "jobhive",
+      "rows": 37938,
+      "new": 1135,
+      "share_of_new_pct": 95.3,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3464
+      "new_7d": 7424
     },
     {
-      "source": "jobhive",
-      "rows": 37200,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "source": "md",
+      "rows": 0,
+      "new": 48,
+      "share_of_new_pct": 4.03,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 6289
+      "new_7d": 3512
+    },
+    {
+      "source": "ats",
+      "rows": 0,
+      "new": 8,
+      "share_of_new_pct": 0.67,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 783
     },
     {
       "source": "md:lilguy Live Feed",
@@ -113,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +474,11 @@
     }
   ],
   "stale": {
-    "checked": 15,
-    "dead": 14,
+    "checked": 81,
+    "dead": 17,
     "days": 14
   },
-  "linkless": 18047,
+  "linkless": 18140,
   "alerts": [
     {
       "kind": "failing",
@@ -498,57 +508,57 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "374.7h since last data"
+      "detail": "375.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "374.7h since last data"
+      "detail": "375.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "374.7h since last data"
+      "detail": "375.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "374.7h since last data"
+      "detail": "375.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "374.7h since last data"
+      "detail": "375.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "374.7h since last data"
+      "detail": "375.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "374.7h since last data"
+      "detail": "375.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "472.6h since last data"
+      "detail": "473.6h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "374.7h since last data"
+      "detail": "375.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "374.7h since last data"
+      "detail": "375.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "308.2h since last data"
+      "detail": "309.2h since last data"
     }
   ],
   "healthy": false

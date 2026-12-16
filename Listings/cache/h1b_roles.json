@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T11:11:07Z",
+ "built_at": "2026-12-16T15:13:31Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -51303,6 +51303,112 @@
    "fetched_at": "2026-10-25T22:12:12Z",
    "label": "spieldennerfinancialgroup",
    "titles": []
+  },
+  "ssm health": {
+   "fetched_at": "2026-12-16T15:13:31Z",
+   "label": "SSM Health",
+   "titles": [
+    {
+     "count": 12,
+     "median_salary": 64604,
+     "title": "MEDICAL RESIDENT INTERNAL MEDICINE"
+    },
+    {
+     "count": 6,
+     "median_salary": 241539,
+     "title": "PHYSICIAN HOSPITALIST"
+    },
+    {
+     "count": 6,
+     "median_salary": 230868,
+     "title": "PHYSICIAN INTERNAL MEDICINE"
+    },
+    {
+     "count": 3,
+     "median_salary": 239200,
+     "title": "PHYSICIAN INFECTIOUS DISEASE"
+    },
+    {
+     "count": 2,
+     "median_salary": 69724,
+     "title": "MEDICAL FELLOW PULMONARY DISEASE AND CRITICAL CARE MEDICINE"
+    },
+    {
+     "count": 2,
+     "median_salary": 64653,
+     "title": "MEDICAL RESIDENT NEUROLOGY"
+    },
+    {
+     "count": 2,
+     "median_salary": 64604,
+     "title": "MEDICAL RESIDENT PLASTIC SURGERY"
+    },
+    {
+     "count": 2,
+     "median_salary": 65362,
+     "title": "MEDICAL RESIDENT PSYCHIATRY"
+    },
+    {
+     "count": 1,
+     "median_salary": 71901,
+     "title": "CLINICAL RESEARCH FELLOW GASTROENTEROLOGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 145000,
+     "title": "DIRECTOR OF FINANCE"
+    },
+    {
+     "count": 1,
+     "median_salary": 69724,
+     "title": "MEDICAL FELLOW ENDOCRINOLOGY, DIABETES AND METABOLISM"
+    },
+    {
+     "count": 1,
+     "median_salary": 69724,
+     "title": "MEDICAL FELLOW GASTROENTEROLOGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 69724,
+     "title": "MEDICAL FELLOW INFECTIOUS DISEASE"
+    },
+    {
+     "count": 1,
+     "median_salary": 72453,
+     "title": "MEDICAL FELLOW NEPHROLOGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 235400,
+     "title": "MEDICAL PHYSICIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 64027,
+     "title": "MEDICAL RESIDENT FAMILY MEDICINE"
+    },
+    {
+     "count": 1,
+     "median_salary": 69724,
+     "title": "MEDICAL RESIDENT FELLOW GERIATRIC MEDICINE"
+    },
+    {
+     "count": 1,
+     "median_salary": 64027,
+     "title": "MEDICAL RESIDENT GENERAL SURGERY"
+    },
+    {
+     "count": 1,
+     "median_salary": 64027,
+     "title": "MEDICAL RESIDENT PEDIATRICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 64604,
+     "title": "MEDICAL RESIDENTS INTERNAL MEDICINE"
+    }
+   ]
   },
   "st luke s university health network nursing recruiting": {
    "fetched_at": "2026-12-15T17:12:15Z",
