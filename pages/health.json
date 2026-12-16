@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-16T02:58:24Z",
+  "generated_at": "2026-12-16T03:12:07Z",
   "totals": {
     "sources": 44,
-    "discovered": 65266,
+    "discovered": 65376,
     "valid": 37200,
-    "new": 24,
+    "new": 4,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 111,
+    "closed": 36,
     "dead_links": 6
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 32423,
-      "searchtern": 99101
+      "listings": 32459,
+      "searchtern": 99123
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261216T025953Z-f579ee599131",
+    "generation": "20261216T031325Z-caadc94be8d8",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 24,
+      "new": 4,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3566
+      "new_7d": 3570
     },
     {
       "source": "jobhive",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -423,6 +423,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 29,
+    "checked": 20,
     "dead": 17,
     "days": 14
   },
-  "linkless": 18067,
+  "linkless": 18065,
   "alerts": [
     {
       "kind": "failing",
@@ -488,57 +488,57 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "363.5h since last data"
+      "detail": "363.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "363.5h since last data"
+      "detail": "363.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "363.5h since last data"
+      "detail": "363.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "363.5h since last data"
+      "detail": "363.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "363.5h since last data"
+      "detail": "363.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "363.5h since last data"
+      "detail": "363.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "363.5h since last data"
+      "detail": "363.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "461.3h since last data"
+      "detail": "461.5h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "363.5h since last data"
+      "detail": "363.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "363.5h since last data"
+      "detail": "363.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "297.0h since last data"
+      "detail": "297.2h since last data"
     }
   ],
   "healthy": false
