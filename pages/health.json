@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-16T09:12:16Z",
+  "generated_at": "2026-12-16T10:12:02Z",
   "totals": {
     "sources": 44,
-    "discovered": 65342,
+    "discovered": 65401,
     "valid": 37200,
-    "new": 3,
+    "new": 14,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 50,
+    "closed": 80,
     "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 32307,
-      "searchtern": 98408
+      "listings": 32280,
+      "searchtern": 98512
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261216T091415Z-bbde5832d7d7",
+    "generation": "20261216T101315Z-67105eb1ce20",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 3,
+      "new": 14,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3424
+      "new_7d": 3438
     },
     {
       "source": "jobhive",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -433,6 +433,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 17,
-    "dead": 15,
+    "checked": 31,
+    "dead": 14,
     "days": 14
   },
-  "linkless": 18057,
+  "linkless": 18048,
   "alerts": [
     {
       "kind": "failing",
@@ -498,57 +498,57 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "369.7h since last data"
+      "detail": "370.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "369.7h since last data"
+      "detail": "370.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "369.7h since last data"
+      "detail": "370.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "369.7h since last data"
+      "detail": "370.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "369.7h since last data"
+      "detail": "370.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "369.7h since last data"
+      "detail": "370.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "369.7h since last data"
+      "detail": "370.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "467.5h since last data"
+      "detail": "468.5h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "369.7h since last data"
+      "detail": "370.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "369.7h since last data"
+      "detail": "370.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "303.2h since last data"
+      "detail": "304.2h since last data"
     }
   ],
   "healthy": false
