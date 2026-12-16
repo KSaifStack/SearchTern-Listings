@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 6,
+      "new": 5,
       "new_per_second": null
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4201,
+      "discovered": 4202,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4201,
+      "discovered": 4202,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -83,7 +83,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2574,
+      "discovered": 2575,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -143,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1371,
+      "discovered": 1374,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 589,
+      "discovered": 587,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 471,
+      "discovered": 470,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +373,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 178,
+      "discovered": 182,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65317,
+    "discovered": 65324,
     "valid": 37200,
-    "new": 6,
+    "new": 5,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 73,
+    "closed": 34,
     "dead_links": 12
   },
   "notes": [],
-  "generated_at": "2026-12-16T11:11:30Z",
-  "elapsed_seconds": 171.1,
+  "generated_at": "2026-12-16T12:12:39Z",
+  "elapsed_seconds": 239.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 32288,
-      "searchtern": 98403
+      "listings": 32276,
+      "searchtern": 98393
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261216T111302Z-e2cb21190f47",
+    "generation": "20261216T121508Z-cb1dfa59c574",
     "publication_status": "published"
   }
 }
