@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 34,
+      "new": 54,
       "new_per_second": null
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4181,
+      "discovered": 4185,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4181,
+      "discovered": 4185,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -123,7 +123,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2031,
+      "discovered": 2041,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 1825,
+      "discovered": 1843,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -143,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1376,
+      "discovered": 1375,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -163,7 +163,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1290,
+      "discovered": 1280,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -213,7 +213,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 870,
+      "discovered": 875,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 584,
+      "discovered": 588,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 474,
+      "discovered": 470,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 335,
+      "discovered": 334,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +353,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Product",
-      "discovered": 266,
+      "discovered": 263,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -372,18 +372,18 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 180,
+      "source": "jobspy (indeed)",
+      "discovered": 172,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 4,
+      "calls": 1,
       "status": "ok",
       "new": 0,
       "new_per_second": null
     },
     {
       "source": "md:SuryaHarikrishnan Quant",
-      "discovered": 177,
+      "discovered": 170,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -402,11 +402,11 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (indeed)",
-      "discovered": 163,
+      "source": "jobspy (linkedin)",
+      "discovered": 126,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 4,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -433,7 +433,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 99,
+      "discovered": 94,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65393,
+    "discovered": 65362,
     "valid": 37200,
-    "new": 34,
+    "new": 54,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 109,
-    "dead_links": 4
+    "closed": 118,
+    "dead_links": 5
   },
   "notes": [],
-  "generated_at": "2026-12-16T01:12:41Z",
-  "elapsed_seconds": 254.1,
+  "generated_at": "2026-12-16T02:13:03Z",
+  "elapsed_seconds": 271.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 32292,
-      "searchtern": 99140
+      "listings": 32350,
+      "searchtern": 99163
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261216T011355Z-e8c3ad39aae0",
+    "generation": "20261216T021449Z-1691a178fcfa",
     "publication_status": "published"
   }
 }
