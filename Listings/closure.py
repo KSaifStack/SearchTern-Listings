@@ -38,8 +38,9 @@ VERIFIABLE_ATS = frozenset({
     "rippling", "pinpoint", "recruitee", "teamtailor", "breezy", "personio",
 })
 
-# Workday requisition ids: 1-4 alpha chars + 4+ digits (R2600885, JR2022276).
-_WORKDAY_REQ_RE = re.compile(r"^([A-Za-z]{1,4}\d{4,})$")
+# Workday requisition ids: 1-4 alpha chars, optional hyphen, 3+ digits, and an
+# optional numeric suffix (R2600885, JR2022276, R-0621868, R-0620261-1).
+_WORKDAY_REQ_RE = re.compile(r"^([A-Za-z]{1,4}-?\d{3,}(?:-\d+)?)$")
 
 # (ats_type, employer key) -> set of live ids from a completed crawl this run.
 _COMPLETE = {}
@@ -79,6 +80,28 @@ def workday_req_id(posting_or_link):
     if candidate and _WORKDAY_REQ_RE.match(candidate):
         return candidate
     return None
+
+
+def normalize_id(ats_type, value):
+    """Normalize a published id to the form a board snapshot records.
+
+    Workday writes the same requisition three ways: a full posting URL, a
+    tenant-scoped ``advanceauto/R-0621868``, and the bare ``R-0621868`` that
+    ``workday_req_id`` returns. Closure votes are per employer, so compare the
+    bare requisition.
+    """
+    ats = str(ats_type or "").strip().lower()
+    raw = str(value or "").strip()
+    if ats != "workday":
+        return raw
+    req = workday_req_id(raw)
+    if req:
+        return req
+    if "/" in raw:
+        tail = raw.rsplit("/", 1)[-1].strip()
+        if _WORKDAY_REQ_RE.match(tail):
+            return tail
+    return raw
 
 
 def req_ids_from_workday_postings(postings):
@@ -191,6 +214,7 @@ def filter_closed(df, columns=("ats_type", "ats_id")):
     voting = _voting_ats()
     ats = df[ats_col].astype(str).str.strip().str.lower()
     ids = df[id_col].astype(str).str.strip()
+    ids = ats.combine(ids, lambda a, i: normalize_id(a, i))
     companies = df["company"].map(employer_key)
 
     keyed = ats.map(lambda a: a in voting) & ids.ne("") & ids.ne("nan")
