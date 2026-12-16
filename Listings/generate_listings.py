@@ -1031,6 +1031,9 @@ def main(argv=None):
     # Workday slug is the CXS base path: {host}/wday/cxs/{tenant}/{site}
     EXTRA_BOARDS = [
         ("Ally", "Workday", "ally.wd1.myworkdayjobs.com/wday/cxs/ally/Ally"),
+        # Markdown sources carry direct Workday links for this board; crawling
+        # it lets closure drop rows the employer has already taken down.
+        ("Advance Auto Parts", "Workday", "advanceauto.wd5.myworkdayjobs.com/wday/cxs/advanceauto/advanceexternalcareers"),
         ("Open (Personio)", "Personio", "open"),
         ("Personio", "Personio", "personio"),
     ]
@@ -2856,6 +2859,20 @@ def main(argv=None):
     readme_result = identity.fill(readme_result)
     if not priority_df.empty:
         priority_df = identity.fill(priority_df)
+
+    # Markdown and supplementary rows join after the first closure pass, so
+    # their ATS identity is only available here. Run closure again now that
+    # every row carries ats_type/ats_id; otherwise a direct Workday link that
+    # the employer has taken down survives because its board voted before the
+    # row existed.
+    if closure.covered()["boards"]:
+        readme_result, _rd_post, _ = closure.filter_closed(readme_result)
+        listings_result, _ld_post, _ = closure.filter_closed(listings_result)
+        searchtern_result, _sd_post, _ = closure.filter_closed(searchtern_result)
+        _post_dropped = _rd_post + _ld_post + _sd_post
+        if _post_dropped:
+            print(f"  Closure after identity fill: dropped {_post_dropped:,} rows "
+                  f"({_rd_post:,} README + {_ld_post:,} listings + {_sd_post:,} searchtern)")
 
     # One dtype per column before anything is published — the JSON writer,
     # README tables and every downstream consumer get floats/strings, never a
