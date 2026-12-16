@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T08:10:49Z",
+ "built_at": "2026-12-16T11:11:07Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -21800,6 +21800,42 @@
    "fetched_at": "2026-11-07T23:41:46Z",
    "label": "Fda",
    "titles": []
+  },
+  "federal home loan bank of indianapolis": {
+   "fetched_at": "2026-12-16T11:11:06Z",
+   "label": "Federal Home Loan Bank of Indianapolis",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 126000,
+     "title": "SENIOR SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 217360,
+     "title": "DIRECTOR, MODEL RISK MANAGEMENT VALIDATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 93445,
+     "title": "ERM MARKET RISK ANALYST II"
+    },
+    {
+     "count": 1,
+     "median_salary": 169040,
+     "title": "SENIOR MANAGER, PRODUCT DELIVERY"
+    },
+    {
+     "count": 1,
+     "median_salary": 105048,
+     "title": "SENIOR MODEL RISK ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 105457,
+     "title": "SENIOR QUANTITATIVE MODELING AND RESEARCH ANALYST"
+    }
+   ]
   },
   "federal reserve": {
    "fetched_at": "2026-10-25T18:06:05Z",
