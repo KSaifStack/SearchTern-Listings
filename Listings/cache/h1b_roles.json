@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T01:32:23Z",
+ "built_at": "2026-12-17T06:48:30Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -23186,6 +23186,112 @@
     }
    ]
   },
+  "fortinet": {
+   "fetched_at": "2026-12-17T06:48:28Z",
+   "label": "Fortinet",
+   "titles": [
+    {
+     "count": 35,
+     "median_salary": 150000,
+     "title": "SOFTWARE DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 16,
+     "median_salary": 86965,
+     "title": "TECHNICAL SUPPORT ENGINEER"
+    },
+    {
+     "count": 14,
+     "median_salary": 194353,
+     "title": "STAFF SOFTWARE DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 10,
+     "median_salary": 122657,
+     "title": "TECHNICAL ACCOUNT MANAGER"
+    },
+    {
+     "count": 8,
+     "median_salary": 202326,
+     "title": "PRINCIPAL SOFTWARE DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 137500,
+     "title": "SOFTWARE DEVELOPMENT QA ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 123647,
+     "title": "SOFTWARE QA ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 162093,
+     "title": "BUSINESS SYSTEMS ANALYST"
+    },
+    {
+     "count": 4,
+     "median_salary": 147879,
+     "title": "DEV OPS ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 213273,
+     "title": "MANAGER, SOFTWARE DEVELOPMENT"
+    },
+    {
+     "count": 4,
+     "median_salary": 160109,
+     "title": "STAFF SOFTWARE DEVELOPMENT QA ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 185099,
+     "title": "CONSULTING SYSTEMS ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 106538,
+     "title": "INSIDE SYSTEMS ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 179785,
+     "title": "PRINCIPAL SOFTWARE DEVELOPMENT QA ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 194875,
+     "title": "PRINCIPAL SOFTWARE QA ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 140805,
+     "title": "APPLICATION SECURITY ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 150373,
+     "title": "ASIC DESIGN ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 122304,
+     "title": "EMBEDDED SW FIRMWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 256357,
+     "title": "PRINCIPAL MACHINE LEARNING ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 183601,
+     "title": "PRODUCT MARKETING DIRECTOR"
+    }
+   ]
+  },
   "fortive": {
    "fetched_at": "2026-12-03T08:27:38Z",
    "label": "Fortive",
@@ -41428,7 +41534,7 @@
    ]
   },
   "onsemi": {
-   "fetched_at": "2026-10-26T23:46:15Z",
+   "fetched_at": "2026-12-17T06:48:29Z",
    "label": "onsemi",
    "titles": []
   },
@@ -49547,6 +49653,11 @@
   "scoutmotors": {
    "fetched_at": "2026-11-10T20:24:05Z",
    "label": "scoutmotors",
+   "titles": []
+  },
+  "scs engineers": {
+   "fetched_at": "2026-12-17T06:48:29Z",
+   "label": "SCS Engineers",
    "titles": []
   },
   "seaspan": {

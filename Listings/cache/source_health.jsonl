@@ -1,8 +1,3 @@
-{"ts": 1795753305.5492969, "source": "eightfold:Arcadis", "discovered": 87, "valid": 87, "new": 0, "seconds": 14.529, "status": "ok"}
-{"ts": 1795753305.5492969, "source": "wfn:Patriot Group International", "discovered": 60, "valid": 60, "new": 0, "seconds": 1.586, "status": "ok"}
-{"ts": 1795753305.5492969, "source": "wfn:North Wind", "discovered": 57, "valid": 57, "new": 0, "seconds": 0.933, "status": "ok"}
-{"ts": 1795753305.5492969, "source": "wfn:Veterinary United", "discovered": 45, "valid": 45, "new": 0, "seconds": 0.963, "status": "ok"}
-{"ts": 1795753305.5492969, "source": "wfn:Community Care Plan", "discovered": 39, "valid": 39, "new": 0, "seconds": 0.513, "status": "ok"}
 {"ts": 1795753305.5492969, "source": "wfn:The Bernard Group", "discovered": 32, "valid": 32, "new": 0, "seconds": 0.569, "status": "ok"}
 {"ts": 1795753305.5492969, "source": "eightfold:Starbucks", "discovered": 27, "valid": 27, "new": 0, "seconds": 5.982, "status": "ok"}
 {"ts": 1795753305.5492969, "source": "icims:Peraton", "discovered": 25, "valid": 25, "new": 0, "seconds": 17.267, "status": "truncated"}
@@ -4998,3 +4993,8 @@
 {"ts": 1797487864.90736, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797487864.90736, "source": "md:zapplyjobs Canada 2027", "discovered": 92, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797487864.90736, "source": "jobspy (linkedin)", "discovered": 10, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797490151.1734977, "source": "ats", "discovered": 0, "valid": 0, "new": 60, "seconds": 0.0, "status": "ok"}
+{"ts": 1797490151.1734977, "source": "priority", "discovered": 0, "valid": 0, "new": 11, "seconds": 0.0, "status": "ok"}
+{"ts": 1797490151.1734977, "source": "jobhive", "discovered": 0, "valid": 36024, "new": 9, "seconds": 0.0, "status": "ok"}
+{"ts": 1797490151.1734977, "source": "md", "discovered": 0, "valid": 0, "new": 8, "seconds": 0.0, "status": "ok"}
+{"ts": 1797490151.1734977, "source": "ats-probe", "discovered": 68843, "valid": 5745, "new": 0, "seconds": 883.516, "status": "ok"}
