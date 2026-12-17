@@ -1,146 +1,1106 @@
 [
   {
-    "company": "Anduril",
-    "role": "2027 Early Career Electrical Engineer",
-    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
-    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007",
+    "company": "Applied Materials",
+    "role": "2027 Environmental, Health and Safety / Product Safety Intern (Bachelors/Masters - Multiple Locations)",
+    "location": "Santa Clara,CA",
+    "link": "https://appliedmaterials.eightfold.ai/careers/job/790320109923",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Astera Labs Early Career",
-    "role": "Mechanical Solutions Architect Intern",
-    "location": "Seattle, WA",
-    "link": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005",
+    "company": "Arcadis",
+    "role": "Internship Wind Turbine Noise & SCADA Data Analysis",
+    "location": "Arnhem, Gelderland, Netherlands",
+    "link": "https://arcadis.eightfold.ai/careers/job/563671533596769",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "[Castelion](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386047009)",
-    "role": "Junior Avionics Test Engineer",
-    "location": "Torrance, CA",
-    "link": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4557418009",
+    "company": "Qualcomm",
+    "role": "FY27 Intern - Product Security - 6 months, Germany",
+    "location": "Berlin, Germany",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446722784045",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "DoorDash",
-    "role": "Applied Scientist, Experimentation — New Graduate PhD",
-    "location": "California, CA; San Francisco, CA; Seattle, WA; New York,NY",
-    "link": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
+    "company": "Stantec",
+    "role": "Civil Engineering Intern (Summer 2027)",
+    "location": "Sturgeon Bay, WI, United States",
+    "link": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009316",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Ecosystem",
-    "role": "Junior Construction Project Engineer",
-    "location": "Toronto, Ontario",
-    "link": "https://jobs.lever.co/ecosystem/c22aae68-41f4-41e5-bdb7-4355e3b6a1d9",
+    "company": "WSP",
+    "role": "Civil Engineering Intern",
+    "location": "Arlington, TX, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26718",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Instacart",
-    "role": "Data Science PhD Intern",
-    "location": "United States - Remote",
-    "link": "https://instacart.careers/job/?gh_jid=8488275",
+    "company": "WSP",
+    "role": "Civil Engineering Intern",
+    "location": "Chicago, IL, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26866",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Jobgether",
-    "role": "Junior DevOps Engineer",
-    "location": "India",
-    "link": "https://jobs.lever.co/jobgether/9f788d2c-5b06-4f4f-96d2-116a9314ac43",
+    "company": "WSP",
+    "role": "Civil Engineering Intern",
+    "location": "Madison, WI, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26735",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Jobgether",
-    "role": "Junior Fullstack Engineer (Java and React)",
-    "location": "Poland",
-    "link": "https://jobs.lever.co/jobgether/356841e8-3297-4ed1-92d0-f02216ac02a9",
+    "company": "WSP",
+    "role": "Civil Engineering Intern",
+    "location": "Milwaukee, WI, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26751",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Lucid Motors",
-    "role": "Intern, Associate HR Systems Functional Analyst, Summer 2027",
-    "location": "Newark, CA",
-    "link": "https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007",
+    "company": "WSP",
+    "role": "Co-op Student, Structural Engineering - Summer 2027 - 4 Months",
+    "location": "Ottawa, ON, Canada",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100679",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Lucid Motors",
-    "role": "Intern, IT Strategy Analyst, Summer 2027",
-    "location": "Newark, CA",
-    "link": "https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007",
+    "company": "WSP",
+    "role": "Electrical Engineering Intern - Summer 2027",
+    "location": "Seattle, WA, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100815",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "mthree 🛂",
-    "role": "Junior Production Support/SRE Analyst",
-    "location": "Halifax, Nova Scotia, Canada",
-    "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4668827006",
+    "company": "WSP",
+    "role": "Intern, Geotechnical Engineering - Summer 2027 - 4 Months",
+    "location": "Ottawa, ON, Canada",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "mthree 🛂",
-    "role": "Junior Production Support/SRE Analyst",
-    "location": "Toronto, Ontario, Canada",
-    "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4595152006",
+    "company": "WSP",
+    "role": "Student, Civil Engineering - Summer 2027 - 4 to 8 Months",
+    "location": "Fredericton, NB, Canada",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100516",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "National Life Group - Interns",
-    "role": "Actuarial Systems Intern - Summer 2027",
-    "location": "Addison, TX; Montpelier, VT",
-    "link": "https://job-boards.greenhouse.io/nlginterns/jobs/4556490009",
+    "company": "WSP",
+    "role": "Substation Engineering Intern",
+    "location": "Lakewood, CO, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26837",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Schonfeld",
-    "role": "AI Engineer (Junior/Senior)",
-    "location": "New York, New York, United States",
-    "link": "https://job-boards.greenhouse.io/schonfeld/jobs/7843962",
+    "company": "WSP",
+    "role": "Transmission Line Engineering Intern",
+    "location": "Madison, WI, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26781",
     "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Veeam",
-    "role": "Junior Marketing Data Analyst",
-    "location": "Bucharest, Romania",
-    "link": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4902343101",
-    "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "company": "Dewberry",
+    "role": "Civil Engineering Intern",
+    "location": "Virginia Beach, VA, US",
+    "link": "https://careers-dewberry.icims.com/jobs/19738/civil-engineering-intern/job?in_iframe=1",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Veeam",
-    "role": "Policy Engineering Intern- Summer 2027",
-    "location": "San Jose, CA, USA",
-    "link": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101",
-    "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "company": "Dewberry",
+    "role": "Entry Level Civil Engineer - Electric Vehicle (EV) & Telecommunications",
+    "location": "Parsippany, NJ, US",
+    "link": "https://careers-dewberry.icims.com/jobs/19705/entry-level-civil-engineer---electric-vehicle-%28ev%29-%26-telecommunications/job?in_iframe=1",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "WPP Media",
-    "role": "Associate, Data Engineering, UK (Entry Level)",
+    "company": "General Dynamics Mission Systems, Inc",
+    "role": "AI Innovator – Entry Level",
+    "location": "Pittsfield, MA, US",
+    "link": "https://careers-gdms.icims.com/jobs/91570/ai-innovator-%e2%80%93-entry-level/job?in_iframe=1",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "General Dynamics Mission Systems, Inc",
+    "role": "Cybersecurity Intern Engineer",
+    "location": "Huntsville, AL, US",
+    "link": "https://careers-gdms.icims.com/jobs/91272/cybersecurity-intern-engineer/job?in_iframe=1",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "General Dynamics Mission Systems, Inc",
+    "role": "Electrical Engineer – Entry Level - Intern Conversion",
+    "location": "Scottsdale, AZ, US",
+    "link": "https://careers-gdms.icims.com/jobs/75676/electrical-engineer-%e2%80%93-entry-level---intern-conversion/job?in_iframe=1",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "General Dynamics Mission Systems, Inc",
+    "role": "Production & Installation Support Intern Engineer",
+    "location": "Pittsfield, MA, US",
+    "link": "https://careers-gdms.icims.com/jobs/90646/production-%26-installation-support-intern-engineer/job?in_iframe=1",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Peraton",
+    "role": "Junior Cloud Administrator",
+    "location": "JBPHH, HI, US",
+    "link": "https://careers-peraton.icims.com/jobs/184474/junior-cloud-administrator/job?in_iframe=1",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Peraton",
+    "role": "Junior Network Engineer",
+    "location": "JBPHH, HI, US",
+    "link": "https://careers-peraton.icims.com/jobs/184546/junior-network-engineer/job?in_iframe=1",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Peraton",
+    "role": "Junior Penetration Tester",
+    "location": "Arlington, VA, US",
+    "link": "https://careers-peraton.icims.com/jobs/184801/junior-penetration-tester/job?in_iframe=1",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "WSP",
+    "role": "Early Career Civil/Structural Engineer - Renewables",
+    "location": "Billings, MT, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96745",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "WSP",
+    "role": "Early Career Electrical Engineer - Renewables",
+    "location": "Billings, MT, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96744",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "WSP",
+    "role": "Electrical Engineering Intern (Substation) - Summer 2027",
+    "location": "Burnsville, MN, United States; Minneapolis, MN, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98467",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "WSP",
+    "role": "Water Resources Engineering Intern - Summer 2027",
+    "location": "Brentwood, TN, United States; Knoxville, TN, United States; Birmingham, AL, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98392",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "ABB",
+    "role": "AI Application Engineer",
+    "location": "Guangdong, China +1",
+    "link": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Xinhui-Guangdong-China/AI-Application-Engineer_JR00055965",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "ASML",
+    "role": "Internship - Researcher",
+    "location": "Wilton, CT, USA",
+    "link": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00361177?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Acclaim Technical Services",
+    "role": "Software Tester - 2026-0232",
+    "location": "Chantilly, VA",
+    "link": "https://acclaimtechnicalservices.applytojob.com/apply/dUJebcOTwM/Software-Tester-20260232",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Ace IT Careers",
+    "role": "QA Tester - Manual - Automation & AI-Assisted Testing",
+    "location": "Austin, TX +4",
+    "link": "https://apply.workable.com/ace-it-careers-1/j/9ECD954974/",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Adimab",
+    "role": "Antibody Machine Learning Graduate Student Internship",
+    "location": "Mountain View, CA",
+    "link": "https://adimab.applytojob.com/apply/26NGttInEX/Antibody-Machine-Learning-Graduate-Student-Internship",
+    "source": "speedyapply AI 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "AeroVironment",
+    "role": "Production Technician",
+    "location": "San Diego, CA",
+    "link": "https://zapply.jobs/l/d/workday-avav-avav-9654?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "ALTEN",
+    "role": "Ingeniero Jr de desarrollo de software embebido - 2221",
+    "location": "Santiago de Querétaro, Mexico",
+    "link": "https://apply.workable.com/alten-mexico-1/j/354202C34A/",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Amazon",
+    "role": "2027 Software Dev Engineer Intern - Cairo - Egypt",
+    "location": "Cairo, Egypt",
+    "link": "https://www.amazon.jobs/jobs/10631742/apply",
+    "source": "speedyapply SWE 2027 Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Amazon",
+    "role": "Data Scientist II - AMZ10618354",
+    "location": "Arlington, VA",
+    "link": "https://www.amazon.jobs/jobs/10631091/apply",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Amazon",
+    "role": "Global Artificial Intelligence Associate - MLD Operations",
+    "location": "Costa Rica",
+    "link": "https://www.amazon.jobs/jobs/10631246/apply",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Amazon",
+    "role": "NLP Engineer Intern - Summer 2027 - Artificial General Intelligence",
+    "location": "Boston, MA",
+    "link": "https://www.amazon.jobs/jobs/10631376/apply",
+    "source": "speedyapply AI 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Dev Engineer II - AMZ004768",
+    "location": "Minneapolis, MN",
+    "link": "https://www.amazon.jobs/jobs/10630783/apply",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Dev Engineer II - AMZ10563916",
+    "location": "Nashville, TN",
+    "link": "https://www.amazon.jobs/jobs/10631062/apply",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Analog Devices",
+    "role": "RF Design Engineering Intern",
+    "location": "US, MA, Wilmington",
+    "link": "https://zapply.jobs/l/d/workday-analogdevices-external-R267549?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Anrok",
+    "role": "Software Engineer",
+    "location": "Remote - San Francisco, CA +2",
+    "link": "https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Antunes",
+    "role": "Firmware Engineering Intern",
+    "location": "Carol Stream, IL",
+    "link": "https://go.vansh.nyc/23K?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Applied Materials",
+    "role": "2027 Environmental, Health and Safety / Product Safety Intern (Bachelors/Masters - Multiple...",
+    "location": "Santa Clara,CA",
+    "link": "https://zapply.jobs/l/d/workday-amat-external-R2635955?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "BlackRock",
+    "role": "Associate - Front-end Developer",
+    "location": "Mumbai, India",
+    "link": "https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/Mumbai-India/Associate--Full-Stack-Engineer_R260054",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Boeing",
+    "role": "Information Security & Governance Specialist (Info Sec & Governance)",
+    "location": "Arlington, VA",
+    "link": "https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026519824?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Booz Allen Hamilton",
+    "role": "AI Program Manager",
+    "location": "Arlington, VA",
+    "link": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0253845?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Booz Allen Hamilton",
+    "role": "IT Project Manager",
+    "location": "McLean, VA",
+    "link": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255553?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Carrier Global",
+    "role": "New Construction Sales Executive HVAC Controls NJ",
+    "location": "CAN79: Clifton, 100 Delawanna...",
+    "link": "https://zapply.jobs/l/d/workday-carrier-jobs-30221848?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Centrica",
+    "role": "Cloud Defence Associate Engineer",
     "location": "London, United Kingdom",
-    "link": "https://job-boards.greenhouse.io/wppmedia/jobs/5482994008",
-    "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "link": "https://centrica.wd3.myworkdayjobs.com/en-US/centrica/job/Reading/Cloud-Defence-Associate-Engineer_R0092949",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   },
   {
-    "company": "Zeeco",
-    "role": "Junior Sales & Applications Engineer - Incinerators",
-    "location": "Milan",
-    "link": "https://jobs.lever.co/zeeco/01bacab6-4dd8-4331-a53b-1c5ca1ab7ff7",
-    "source": "ats",
-    "observed_at": "2026-12-17T13:43:18.795245+00:00"
+    "company": "Cerved",
+    "role": "AI Software Developer Intern",
+    "location": "San Donato Milanese, Italy",
+    "link": "https://cerved.wd3.myworkdayjobs.com/en-US/cerved/job/San-Donato-Milanese-Italy/AI-Software-Developer-Intern_R-0000003702",
+    "source": "speedyapply SWE 2027 Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Chiesi Farmaceutici",
+    "role": "AI Analyst Intern",
+    "location": "Cary, NC",
+    "link": "https://go.vansh.nyc/23J?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "CLEAR",
+    "role": "Data Engineer 1",
+    "location": "NYC",
+    "link": "https://job-boards.greenhouse.io/clear/jobs/8486476?utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs New Grad",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "CLEAR",
+    "role": "Data Engineer I",
+    "location": "New York, NY, United States",
+    "link": "https://zapply.jobs/l/d/greenhouse-clear-8486476?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Continental AG",
+    "role": "Cloud Consultant - Azure/AWS",
+    "location": "San Luis Potosí, Mexico",
+    "link": "https://jobs.smartrecruiters.com/Continental/744000167529704-cloud-consultant-azure-aws-?oga=true",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Continental AG",
+    "role": "Cloud Engineer - Azure/AWS",
+    "location": "San Luis Potosí, Mexico",
+    "link": "https://jobs.smartrecruiters.com/Continental/744000167530489-cloud-engineer-azure-aws-?oga=true",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Corpay",
+    "role": "Java Assoicate Software Engineer",
+    "location": "Nagpur, India",
+    "link": "https://corpay.wd103.myworkdayjobs.com/en-US/ext_001/job/Nagpur---Payables/Java-Assoicate-Software-Engineer_R10399-2",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Crypto.com",
+    "role": "DevOps Engineer - Security",
+    "location": "Hong Kong",
+    "link": "https://jobs.lever.co/crypto/48c6cabf-8e58-4226-a89b-38176f61d7e5",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Dell",
+    "role": "AI Engineering Undergraduate Intern",
+    "location": "Singapore",
+    "link": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D11245",
+    "source": "speedyapply AI Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Dana-Farber Cancer Institute",
+    "role": "Compliance Data Analyst - Temporary",
+    "location": "Boston, MA",
+    "link": "https://danafarber.wd5.myworkdayjobs.com/en-US/dana-farber/job/Boston-Job-Posting-Location/Compliance-Data-Analyst--Temporary-_JR-9835-1",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Eaton",
+    "role": "Electrical Technician - Weekend Shift Arden, NC",
+    "location": "Arden, North Carolina, USA, 28704",
+    "link": "https://zapply.jobs/l/d/eightfold-eaton-687240918498?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Entegris",
+    "role": "Engineering Technician, Mon-Fri, 6 am to 2:30 pm",
+    "location": "Aurora, IL",
+    "link": "https://zapply.jobs/l/d/workday-entegris-entegriscareers-REQ-16028?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "FIS",
+    "role": "Analyst I - Production Support - Windows - Cloud- Azure/AWS- 24/7 - Rotational shift",
+    "location": "India",
+    "link": "https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/IND-PUNE-FL2/Analyst-I--Production-Support---Windows--Cloud-Azure-AWS---24-7---Rotational-shift_JR0311683",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "FanThreeSixty",
+    "role": "Data Scientist",
+    "location": "FanThreeSixty Leawood, KS",
+    "link": "https://osv-tifec.wd5.myworkdayjobs.com/en-US/fanthreesixty/job/FanThreeSixty-Leawood-KS-66211/Data-Scientist_REQ-5342",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "GSK",
+    "role": "AI/ML Engineer - Foundation Models of Medicine",
+    "location": "San Francisco, CA",
+    "link": "https://gsk.wd5.myworkdayjobs.com/en-US/gskcareers/job/USA---California---San-Francisco/AI-ML-Engineer----Foundation-Models-of-Medicine_453077",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "GE Aerospace",
+    "role": "GE Aerospace Research - Advanced Manufacturing Lab - Ultrasonic Inspection and Signal...",
+    "location": "Niskayuna",
+    "link": "https://zapply.jobs/l/d/workday-geaerospace-ge-externalsite-R5044766?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Clinical AI - AI for Biology & Translation - AIBT",
+    "location": "South San Francisco, CA",
+    "link": "https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156",
+    "source": "speedyapply AI 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "General Dynamics Information Technology",
+    "role": "Summer 2027 Cloud Services Internship",
+    "location": "Chantilly, VA",
+    "link": "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Goldman Sachs",
+    "role": "The Core Engineering, Dallas, Associate, SRE",
+    "location": "Dallas, TX, United States",
+    "link": "https://zapply.jobs/l/d/oracle-goldman-sachs-189785?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "HP",
+    "role": "Data Analytics & Automation Intern",
+    "location": "Sant Cugat del Vallès, Spain",
+    "link": "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-1",
+    "source": "speedyapply AI Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "HSBC",
+    "role": "Data Scientist",
+    "location": "Bengaluru, India +1",
+    "link": "https://portal.careers.hsbc.com/careers/job/563774612694307",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Halifax Health",
+    "role": "IT Intern",
+    "location": "Daytona Beach, FL",
+    "link": "https://halifaxhealth.wd12.myworkdayjobs.com/en-US/halifaxhealth/job/US-FL-Daytona-Beach/IT-Intern_JR106112?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Honeywell",
+    "role": "Embedded Engr I",
+    "location": "Nanjing, China",
+    "link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163357",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Honeywell",
+    "role": "Full Stack Software Engineer (Masters Co-op)",
+    "location": "Atlanta, GA, United States",
+    "link": "https://zapply.jobs/l/d/oracle-honeywell-159306?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Horace Mann",
+    "role": "Software Engineer I",
+    "location": "Remote - Springfield, IL",
+    "link": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "iCapital Network",
+    "role": "Pre-Investments Technology Intern",
+    "location": "New York, NY",
+    "link": "https://go.vansh.nyc/23C?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Independence Blue Cross",
+    "role": "Sales Analytics & Reporting Analyst Co-op",
+    "location": "Philadelphia, PA",
+    "link": "https://go.vansh.nyc/23G?s=z",
+    "source": "vanshb03 Off-Season",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Integrity",
+    "role": "Data Analyst - Remote",
+    "location": "Orange, CA",
+    "link": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/integrity/job/Orange-CA/Data-Analyst_JR5177",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Intel",
+    "role": "Software Asset Management Analyst",
+    "location": "San José, Costa Rica",
+    "link": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/Costa-Rica-San-Jose/Software-Asset-Management-Analyst_JR0289754",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Invesco",
+    "role": "Early Career Intern – Offensive Security",
+    "location": "Houston, TX",
+    "link": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZearlycareers/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "JEA",
+    "role": "Information Security Intern",
+    "location": "United States",
+    "link": "https://go.vansh.nyc/23F?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "JeffreyM Consulting",
+    "role": "Applied AI Engineer - Forward Deployed",
+    "location": "San Francisco, CA",
+    "link": "https://apply.workable.com/jeffreym-consulting/j/992F511F7E/",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Jump Trading",
+    "role": "Python Software Engineer - Core Development",
+    "location": "Hong Kong",
+    "link": "https://www.jumptrading.com/hr/job?gh_jid=8377367",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Lyft",
+    "role": "Data Scientist - Algorithms - Integrity & Identity",
+    "location": "San Francisco, CA",
+    "link": "https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Lockheed Martin",
+    "role": "Embedded Cyber Software Eng",
+    "location": "Grand Prairie, TX",
+    "link": "https://lockheedmartin.eightfold.ai/careers/job/996478460060",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Meta",
+    "role": "Research Scientist Intern - PhD — Meta Superintelligence Labs",
+    "location": "Menlo Park, CA +1",
+    "link": "https://www.metacareers.com/jobs/1510576574212840",
+    "source": "speedyapply AI 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Meta",
+    "role": "Research Scientist Intern - Robotics - Meta Reality Labs Research - PhD",
+    "location": "Menlo Park, CA",
+    "link": "https://www.metacareers.com/jobs/1019098644606906",
+    "source": "speedyapply AI 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Matrix Absence Management",
+    "role": "Software Engineering Co-op",
+    "location": "Philadelphia, PA",
+    "link": "https://go.vansh.nyc/23H?s=z",
+    "source": "vanshb03 Off-Season",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Mayo Clinic",
+    "role": "Intern - IT Supplier Management - Hybrid",
+    "location": "Rochester, MN",
+    "link": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398117?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Medtronic",
+    "role": "Software Development Engineer I in Test - SDET- Onsite",
+    "location": "Fridley, MN",
+    "link": "https://medtronic.wd1.myworkdayjobs.com/en-US/redeploymentmedtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-1",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Micron Technology",
+    "role": "New College Grad - AI Engineer",
+    "location": "Boise, ID - ID1",
+    "link": "https://zapply.jobs/l/d/workday-micron-external-JR108949?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Micron Technology",
+    "role": "New College Grad - Supply Management Analyst",
+    "location": "Boise, ID - North",
+    "link": "https://zapply.jobs/l/d/workday-micron-external-JR120702?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Software Engineering INTERN",
+    "location": "Barcelona, Spain",
+    "link": "https://apply.careers.microsoft.com/careers/job/1970393557138795",
+    "source": "speedyapply SWE 2027 Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Motorola Solutions",
+    "role": "Android Platform Software Engineering Intern - Summer 2027",
+    "location": "Plantation, FL, More...",
+    "link": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R68365?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "mthree",
+    "role": "Junior DevOps Engineer",
+    "location": "Athens, Greece",
+    "link": "https://mthree.com/careers/job/?gh_jid=4736805006",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Multiply Labs",
+    "role": "Software Engineer - Planning",
+    "location": "San Francisco, CA",
+    "link": "https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Natixis",
+    "role": "Data Scientist - AI & Audit Transformation - BMDT",
+    "location": "Lisbon, Portugal",
+    "link": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167661221-data-scientist-ai-audit-transformation-bmdt?oga=true",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "NCR Atleos",
+    "role": "Junior Software Engineer - Belgrade - Serbia",
+    "location": "Belgrade, Serbia",
+    "link": "https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_non_usalteos/job/BELGRADE-SRB/PS-SW-Engineer-I_R1153942",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Northrop Grumman",
+    "role": "Associate Simulation Software Engineer / Simulation Software Engineer",
+    "location": "Melbourne, FL +1",
+    "link": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Melbourne/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10238808",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Northrop Grumman",
+    "role": "SDS- Systems Engineering Department Manager 3 - 9321-1",
+    "location": "United States Utah Roy",
+    "link": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264716?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Northwestern Mutual",
+    "role": "Data Engineer",
+    "location": "Milwaukee, WI",
+    "link": "https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer_JR-46575-1",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Research Scientist - LLM and Foundation Model - PhD New College Grad 2027",
+    "location": "Santa Clara, CA +1",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Research Scientist - Robotics Research - PhD New College Grad 2027",
+    "location": "Seattle, WA",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Odyssey Systems",
+    "role": "Junior Systems Engineer",
+    "location": "Hanscom AFB, MA",
+    "link": "https://careers-odysseyconsult.icims.com/jobs/8072/junior-systems-engineer/job?utm_source=aprameyak",
+    "source": "aprameyak New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "PwC",
+    "role": "ETIC - Python Developer- Associate",
+    "location": "Cairo, Egypt",
+    "link": "https://pwc.wd3.myworkdayjobs.com/en-US/global_experienced_careers/job/Cairo---ETIC/ETIC--Python-Developer--Associate_734201WD",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Paccar",
+    "role": "Data Analyst Intern",
+    "location": "McKinney, TX",
+    "link": "https://go.vansh.nyc/23E?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "PayPal",
+    "role": "Data Scientist Intern - Summer 2027",
+    "location": "San Jose, California, United States of America",
+    "link": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
+    "source": "zshah101 Summer 2027 US",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "PayPal",
+    "role": "Machine Learning Engineer Intern - Summer 2027",
+    "location": "San Jose, California, United States of America",
+    "link": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
+    "source": "zshah101 Summer 2027 US",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Philips",
+    "role": "Intern - Data Science and AI Engineering",
+    "location": "Bengaluru, India",
+    "link": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Intern---Data-Science-and-AI-Engineering_590723",
+    "source": "speedyapply AI Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "FY27 Intern - Firmware Engineer Intern - 5G/6G Modem FW/RF - Hod Hasharon",
+    "location": "Hod HaSharon, Israel",
+    "link": "https://careers.qualcomm.com/careers/job/446722756792",
+    "source": "speedyapply SWE 2027 Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Quantexa",
+    "role": "Data Engineer",
+    "location": "Brussels, Belgium",
+    "link": "https://jobs.ashbyhq.com/quantexa/b58fe852-1839-42d5-9502-3fcceb7ffe73",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Red Arch Solutions",
+    "role": "Jr. Cloud Software Engineer",
+    "location": "Laurel, MD",
+    "link": "https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Red Hawk Technologies",
+    "role": "AI Engineer - Entry Level",
+    "location": "Columbus, OH",
+    "link": "https://jobs.redhawk-tech.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Robinhood",
+    "role": "Data Scientist Product - Corporate Strategy",
+    "location": "Menlo Park, CA",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Robinhood",
+    "role": "Software Engineer",
+    "location": "Bellevue, WA",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Robinhood",
+    "role": "Software Engineer",
+    "location": "Menlo Park, CA",
+    "link": "https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Roche",
+    "role": "Health Economist - AI & Digital Methods",
+    "location": "Burgess Hill, United Kingdom",
+    "link": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/United-Kingdom/Health-Economist--AI---Digital-Methods-_202612-132573",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Business Intelligence Developer/Engineer Intern - Cdo",
+    "location": "Toronto, ON, Canada",
+    "link": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089?utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "SMX",
+    "role": "Cloud Cybersecurity Information System Security Officer - ISSO - Junior - 5917",
+    "location": "USA",
+    "link": "https://www.smxtech.com/careers/?gh_jid=8236416003",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Sanofi",
+    "role": "internship 6 months biomarker data sciences",
+    "location": "Vitry-sur-Seine, France",
+    "link": "https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Vitry-sur-Seine/internship-6-months-biomarker-data-sciences-_R2883538",
+    "source": "speedyapply AI Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Santen",
+    "role": "Global Product Supply Finance & Data Analytics Intern",
+    "location": "Amsterdam, The Netherlands",
+    "link": "https://jobs.smartrecruiters.com/Santen/744000167702334-global-product-supply-finance-data-analytics-intern?oga=true",
+    "source": "speedyapply AI Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Sierra Nevada Corporation",
+    "role": "Security Specialist I",
+    "location": "Lone Tree, CO",
+    "link": "https://zapply.jobs/l/d/workday-snc-snc-external-career-site-R0031585?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Signet Jewelers",
+    "role": "Developer Intern",
+    "location": "Support Center, OH",
+    "link": "https://signetjewelers.wd1.myworkdayjobs.com/en-US/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Silicon Labs",
+    "role": "Software Engineering Intern",
+    "location": "Espoo, Finland",
+    "link": "https://silabs.wd1.myworkdayjobs.com/en-US/experiencedjobs/job/Espoo/Software-Engineering-Intern_21267",
+    "source": "speedyapply SWE 2027 Intern Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Smartodds",
+    "role": "Junior / Mid-level Quant Developer - Quant Research & Execution",
+    "location": "London, UK",
+    "link": "https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution?utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs New Grad",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Standard Aero",
+    "role": "Engineering Intern/Co-Op (Process Engineering)",
+    "location": "Dallas, TX, United States",
+    "link": "https://zapply.jobs/l/d/oracle-standard-aero-10378?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "State Street",
+    "role": "Product Intern - Data Intelligence",
+    "location": "Boston, MA",
+    "link": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496?utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Strive",
+    "role": "Data Analyst",
+    "location": "Denver, CO",
+    "link": "https://job-boards.greenhouse.io/strivehealth/jobs/4736662006",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Symbotic",
+    "role": "New Grad: Software Engineer, Integrated Testing",
+    "location": "Wilmington, MA",
+    "link": "https://go.vansh.nyc/23D?s=A",
+    "source": "vanshb03 New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Taleo Social Sourcing",
+    "role": "Software Development Intern",
+    "location": "Omaha, NE",
+    "link": "https://go.vansh.nyc/23L?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Thermo Fisher Scientific",
+    "role": "Associate Research Scientist - Immunoassay Development and Validation",
+    "location": "Richmond, VA",
+    "link": "https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Richmond-Virginia-USA/Associate-Research-Scientist---Immunoassay-Development-and-Validation_R-01375221-1",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Thermo Fisher Scientific",
+    "role": "Immunochemistry Method Development and Validation Associate Research Scientist",
+    "location": "Remote - Virginia, MN",
+    "link": "https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Remote-Virginia-USA/Immunochemistry-Method-Development-and-Validation-Associate-Research-Scientist_R-01377756",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "ThriveCart",
+    "role": "Software Engineer",
+    "location": "Remote - LATAM",
+    "link": "https://job-boards.greenhouse.io/thrivecart/jobs/5440832008",
+    "source": "speedyapply SWE New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Trinzic",
+    "role": "Security Specialist",
+    "location": "El Segundo, California",
+    "link": "https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002265?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Trucking People",
+    "role": "Robotics Pilot - AI Data Collection",
+    "location": "San Francisco, CA",
+    "link": "https://truckingpeople.applytojob.com/apply/6izfq5paIq/Robotics-Pilot-AI-Data-Collection",
+    "source": "speedyapply AI New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "V4C.ai",
+    "role": "Associate Data Engineer - Mexico",
+    "location": "Mexico",
+    "link": "https://apply.workable.com/v4c/j/4C3D2725F0/",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "vHive",
+    "role": "Operations AI Specialist",
+    "location": "Poland",
+    "link": "https://www.vhive.ai/careers/operations-ai-specialist-operations-poland",
+    "source": "speedyapply AI New Grad Intl",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
+  },
+  {
+    "company": "Wellmark",
+    "role": "Software Engineer",
+    "location": "Des Moines, IA",
+    "link": "https://jobs.smartrecruiters.com/WellmarkInc/744000167517149-software-engineer?oga=true",
+    "source": "speedyapply SWE New Grad USA",
+    "observed_at": "2026-12-17T17:56:08.789711+00:00"
   }
 ]

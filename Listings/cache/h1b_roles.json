@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T15:12:19Z",
+ "built_at": "2026-12-17T18:02:08Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -6417,7 +6417,7 @@
    ]
   },
   "autodesk": {
-   "fetched_at": "2026-10-29T15:20:03Z",
+   "fetched_at": "2026-12-17T18:02:06Z",
    "label": "Autodesk",
    "titles": [
     {
@@ -15638,6 +15638,32 @@
      "count": 1,
      "median_salary": 155625,
      "title": "IT PRODUCT MANAGER"
+    }
+   ]
+  },
+  "corcept therapeutics": {
+   "fetched_at": "2026-12-17T18:02:07Z",
+   "label": "Corcept Therapeutics",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 199867,
+     "title": "ASSOCIATE DIRECTOR, MANUFACTURING"
+    },
+    {
+     "count": 1,
+     "median_salary": 244837,
+     "title": "DIRECTOR, CLINICAL PATIENT SAFETY &AMP; PV OPS"
+    },
+    {
+     "count": 1,
+     "median_salary": 188885,
+     "title": "SENIOR DIRECTOR, COMMERCIAL ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 186500,
+     "title": "SENIOR MANAGER, ANALYTICAL DEVELOPMENT"
     }
    ]
   },
@@ -25624,6 +25650,112 @@
      "count": 1,
      "median_salary": 235000,
      "title": "STAFF PRODUCT MANAGER"
+    }
+   ]
+  },
+  "goldman sachs": {
+   "fetched_at": "2026-12-17T18:02:08Z",
+   "label": "Goldman Sachs",
+   "titles": [
+    {
+     "count": 275,
+     "median_salary": 179000,
+     "title": "VICE PRESIDENT, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 231,
+     "median_salary": 130000,
+     "title": "ASSOCIATE, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 115,
+     "median_salary": 98000,
+     "title": "ASSOCIATE"
+    },
+    {
+     "count": 104,
+     "median_salary": 69000,
+     "title": "ANALYST"
+    },
+    {
+     "count": 96,
+     "median_salary": 123250,
+     "title": "VICE PRESIDENT"
+    },
+    {
+     "count": 58,
+     "median_salary": 190000,
+     "title": "VICE PRESIDENT, QUANTITATIVE ENGINEERING"
+    },
+    {
+     "count": 56,
+     "median_salary": 146500,
+     "title": "ASSOCIATE, QUANTITATIVE ENGINEERING"
+    },
+    {
+     "count": 46,
+     "median_salary": 105000,
+     "title": "ANALYST, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 32,
+     "median_salary": 172500,
+     "title": "VICE PRESIDENT, SYSTEMS ENGINEERING"
+    },
+    {
+     "count": 25,
+     "median_salary": 125000,
+     "title": "ASSOCIATE, TECHNOLOGY AUDIT"
+    },
+    {
+     "count": 23,
+     "median_salary": 164000,
+     "title": "VICE PRESIDENT, PRODUCT MANAGEMENT"
+    },
+    {
+     "count": 22,
+     "median_salary": 111700,
+     "title": "ASSOCIATE, RISK GOVERNANCE"
+    },
+    {
+     "count": 19,
+     "median_salary": 72000,
+     "title": "ANALYST, SALES"
+    },
+    {
+     "count": 18,
+     "median_salary": 145000,
+     "title": "VICE PRESIDENT, PROJECT MANAGEMENT"
+    },
+    {
+     "count": 17,
+     "median_salary": 108000,
+     "title": "ASSOCIATE, FINANCIAL ACCOUNTING"
+    },
+    {
+     "count": 17,
+     "median_salary": 135000,
+     "title": "ASSOCIATE, SYSTEMS ENGINEERING"
+    },
+    {
+     "count": 17,
+     "median_salary": 69000,
+     "title": "SNR ANALYST, CLIENT ONBOARDING &AMP; CONFIGURATION"
+    },
+    {
+     "count": 16,
+     "median_salary": 72500,
+     "title": "SNR ANALYST, SETTLEMENTS"
+    },
+    {
+     "count": 16,
+     "median_salary": 102100,
+     "title": "SNR ANALYST, TECHNOLOGY AUDIT"
+    },
+    {
+     "count": 15,
+     "median_salary": 117100,
+     "title": "ASSOCIATE, DATA ANALYTICS"
     }
    ]
   },
