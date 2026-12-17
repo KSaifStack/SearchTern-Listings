@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 23,
+      "new": 12,
       "new_per_second": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 5143,
+      "discovered": 5173,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -173,7 +173,7 @@
     },
     {
       "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 1196,
+      "discovered": 1163,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -383,7 +383,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 170,
+      "discovered": 171,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -412,16 +412,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 109,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:summer2026internships",
       "discovered": 100,
       "valid": 0,
@@ -440,21 +430,31 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 28,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
     }
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65640,
+    "discovered": 65557,
     "valid": 36615,
-    "new": 23,
+    "new": 12,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 77,
+    "closed": 97,
     "dead_links": 3
   },
   "notes": [],
-  "generated_at": "2026-12-17T22:03:35Z",
-  "elapsed_seconds": 236.1,
+  "generated_at": "2026-12-17T22:12:39Z",
+  "elapsed_seconds": 237.8,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 26648,
-      "searchtern": 87312
+      "listings": 26608,
+      "searchtern": 87247
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261217T220457Z-c0fee25af79a",
+    "generation": "20261217T221450Z-73f6a1c10be4",
     "publication_status": "published"
   }
 }

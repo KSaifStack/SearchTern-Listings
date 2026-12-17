@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-17T22:03:35Z",
+  "generated_at": "2026-12-17T22:12:39Z",
   "totals": {
     "sources": 44,
-    "discovered": 65640,
+    "discovered": 65557,
     "valid": 36615,
-    "new": 23,
+    "new": 12,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 77,
+    "closed": 97,
     "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 26648,
-      "searchtern": 87312
+      "listings": 26608,
+      "searchtern": 87247
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261217T220457Z-c0fee25af79a",
+    "generation": "20261217T221450Z-73f6a1c10be4",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 23,
+      "new": 12,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3998
+      "new_7d": 4010
     },
     {
       "source": "jobhive",
@@ -433,16 +433,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -461,14 +451,24 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 18,
+    "checked": 17,
     "dead": 12,
     "days": 14
   },
-  "linkless": 23092,
+  "linkless": 23074,
   "alerts": [
     {
       "kind": "failing",
@@ -493,52 +493,52 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "406.5h since last data"
+      "detail": "406.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "406.5h since last data"
+      "detail": "406.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "406.5h since last data"
+      "detail": "406.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "406.5h since last data"
+      "detail": "406.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "406.5h since last data"
+      "detail": "406.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "406.5h since last data"
+      "detail": "406.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "406.5h since last data"
+      "detail": "406.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "406.5h since last data"
+      "detail": "406.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "406.5h since last data"
+      "detail": "406.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "340.1h since last data"
+      "detail": "340.2h since last data"
     }
   ],
   "healthy": false
