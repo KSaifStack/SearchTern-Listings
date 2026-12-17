@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 24,
+      "new": 18,
       "new_per_second": null
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 5270,
+      "discovered": 5277,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -183,7 +183,7 @@
     },
     {
       "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 1150,
+      "discovered": 1155,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 584,
+      "discovered": 588,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 474,
+      "discovered": 473,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 338,
+      "discovered": 339,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 193,
+      "discovered": 188,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 57,
+      "discovered": 50,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65578,
+    "discovered": 65582,
     "valid": 36024,
-    "new": 24,
+    "new": 18,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 68,
+    "closed": 71,
     "dead_links": 0
   },
   "notes": [],
-  "generated_at": "2026-12-17T12:11:41Z",
-  "elapsed_seconds": 188.9,
+  "generated_at": "2026-12-17T13:11:40Z",
+  "elapsed_seconds": 189.3,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 31496,
-      "searchtern": 95451
+      "listings": 26393,
+      "searchtern": 87171
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261217T121254Z-2c60e8f62ef7",
+    "generation": "20261217T131305Z-5c306d05c859",
     "publication_status": "published"
   }
 }
