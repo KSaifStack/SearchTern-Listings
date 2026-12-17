@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 9,
+      "new": 6,
       "new_per_second": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5222,
+      "discovered": 5221,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -83,17 +83,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2580,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2356,
+      "discovered": 2579,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -103,6 +93,16 @@
     },
     {
       "source": "md:cvrve New Grad",
+      "discovered": 2356,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2356,
       "valid": 0,
       "seconds": 0.0,
@@ -143,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1452,
+      "discovered": 1448,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -172,8 +172,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 1150,
+      "source": "md:zshah101 Summer 2027 US",
+      "discovered": 1157,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -182,7 +182,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:zshah101 Summer 2027 US",
+      "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 1150,
       "valid": 0,
       "seconds": 0.0,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 582,
+      "discovered": 583,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 472,
+      "discovered": 473,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 336,
+      "discovered": 340,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,7 +433,7 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 10,
+      "discovered": 50,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65476,
+    "discovered": 65523,
     "valid": 36024,
-    "new": 9,
+    "new": 6,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 60,
+    "closed": 76,
     "dead_links": 0
   },
   "notes": [],
-  "generated_at": "2026-12-17T09:12:04Z",
-  "elapsed_seconds": 183.6,
+  "generated_at": "2026-12-17T10:12:31Z",
+  "elapsed_seconds": 233.3,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 31589,
-      "searchtern": 95391
+      "listings": 31502,
+      "searchtern": 95433
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261217T091343Z-467690c34dcf",
+    "generation": "20261217T101449Z-6959fa6cc6c2",
     "publication_status": "published"
   }
 }
