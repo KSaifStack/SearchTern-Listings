@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-17T16:12:27Z",
+  "generated_at": "2026-12-17T17:11:47Z",
   "totals": {
     "sources": 44,
-    "discovered": 65560,
+    "discovered": 65539,
     "valid": 36615,
-    "new": 23,
+    "new": 26,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 77,
+    "closed": 71,
     "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27414,
-      "searchtern": 88035
+      "listings": 27307,
+      "searchtern": 88070
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261217T161350Z-a21564d020a5",
+    "generation": "20261217T171258Z-d31ae750d213",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 23,
+      "new": 26,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3711
+      "new_7d": 3737
     },
     {
       "source": "jobhive",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,7 +393,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -403,7 +403,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SuryaHarikrishnan Quant",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -468,7 +468,7 @@
     "dead": 14,
     "days": 14
   },
-  "linkless": 23048,
+  "linkless": 23030,
   "alerts": [
     {
       "kind": "failing",
@@ -493,52 +493,52 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "400.7h since last data"
+      "detail": "401.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "400.7h since last data"
+      "detail": "401.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "400.7h since last data"
+      "detail": "401.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "400.7h since last data"
+      "detail": "401.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "400.7h since last data"
+      "detail": "401.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "400.7h since last data"
+      "detail": "401.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "400.7h since last data"
+      "detail": "401.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "400.7h since last data"
+      "detail": "401.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "400.7h since last data"
+      "detail": "401.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "334.2h since last data"
+      "detail": "335.2h since last data"
     }
   ],
   "healthy": false

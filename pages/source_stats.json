@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 23,
+      "new": 26,
       "new_per_second": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5219,
+      "discovered": 5220,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4258,
+      "discovered": 4259,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4258,
+      "discovered": 4259,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -83,17 +83,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2583,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:cvrve New Grad",
-      "discovered": 2356,
+      "discovered": 2585,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -103,6 +93,16 @@
     },
     {
       "source": "md:vanshb03 New Grad 2027",
+      "discovered": 2356,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:cvrve New Grad",
       "discovered": 2356,
       "valid": 0,
       "seconds": 0.0,
@@ -143,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1447,
+      "discovered": 1449,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -173,7 +173,7 @@
     },
     {
       "source": "md:zshah101 Summer 2027 US",
-      "discovered": 1157,
+      "discovered": 1159,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -193,7 +193,7 @@
     },
     {
       "source": "md:vanshb03 Off-Season",
-      "discovered": 1084,
+      "discovered": 1085,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 587,
+      "discovered": 588,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 474,
+      "discovered": 473,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 342,
+      "discovered": 339,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -372,8 +372,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:ApplyGuy New Grad",
-      "discovered": 188,
+      "source": "md:SuryaHarikrishnan Quant",
+      "discovered": 176,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -382,8 +382,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:SuryaHarikrishnan Quant",
-      "discovered": 176,
+      "source": "md:ApplyGuy New Grad",
+      "discovered": 170,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,7 +433,7 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 30,
+      "discovered": 20,
       "valid": 0,
       "seconds": 0.0,
       "calls": 2,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65560,
+    "discovered": 65539,
     "valid": 36615,
-    "new": 23,
+    "new": 26,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 77,
+    "closed": 71,
     "dead_links": 1
   },
   "notes": [],
-  "generated_at": "2026-12-17T16:12:27Z",
-  "elapsed_seconds": 197.3,
+  "generated_at": "2026-12-17T17:11:47Z",
+  "elapsed_seconds": 187.5,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27414,
-      "searchtern": 88035
+      "listings": 27307,
+      "searchtern": 88070
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261217T161350Z-a21564d020a5",
+    "generation": "20261217T171258Z-d31ae750d213",
     "publication_status": "published"
   }
 }
