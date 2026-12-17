@@ -14,9 +14,17 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import time
 
 import feed_manifest
+
+_MARKDOWN_LINK_RE = re.compile(r"\[([^\]]+)\]\((?:https?://)[^)]+\)", re.IGNORECASE)
+
+
+def _display_company(value):
+    return _MARKDOWN_LINK_RE.sub(r"\1", str(value or "")).strip()
+
 
 DEFAULT_SHARD_ROWS = 20000
 COVERAGE_FIELDS = (
@@ -68,6 +76,9 @@ def publish(frame_or_rows, pages_dir, name="listings",
     try:
         rows = (rows_from_frame(frame_or_rows)
                 if hasattr(frame_or_rows, "columns") else list(frame_or_rows))
+        for row in rows:
+            if "company" in row:
+                row["company"] = _display_company(row.get("company"))
         shard_dir = os.path.join(pages_dir, "shards")
         os.makedirs(shard_dir, exist_ok=True)
         keep = []

@@ -96,6 +96,24 @@ def test_records_carry_canonical_identity_and_raw_value():
     assert record["role_raw"] == "SOFTWARE   ENGINEER INTERN"
 
 
+def test_shard_feed_unwraps_markdown_company_links(tmp_path):
+    import pandas as pd
+    import shards
+
+    frame = pd.DataFrame([
+        {"company": "[Calpion/Plutus Health](https://calpionplutus.bamboohr.com/careers/310/)",
+         "role": "AI Engineering Intern", "location": "Austin, TX", "date": "",
+         "link": "https://example.com/jobs/1", "ats_id": "1"},
+        {"company": "Dein Einstieg bei der ]init[ AG",
+         "role": "Intern", "location": "Berlin", "date": "",
+         "link": "https://example.com/jobs/2", "ats_id": "2"},
+    ])
+    manifest = shards.publish(frame, str(tmp_path), name="searchtern", shard_rows=2)
+    rows = shards.read_shard(str(tmp_path), manifest["shards"][0]["path"])
+    assert rows[0]["company"] == "Calpion/Plutus Health"
+    assert rows[1]["company"] == "Dein Einstieg bei der ]init[ AG"
+
+
 def test_title_whitespace_and_markup():
     assert clean_role("  SOFTWARE   ENGINEERING INTERN  ") == "Software Engineering Intern"
     assert clean_role("<b>Data</b> Intern &amp; Analyst") == "Data Intern & Analyst"
