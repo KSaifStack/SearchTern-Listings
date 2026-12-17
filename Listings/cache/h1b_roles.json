@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T19:03:45Z",
+ "built_at": "2026-12-17T01:32:23Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -25943,6 +25943,22 @@
     }
    ]
   },
+  "greenheck": {
+   "fetched_at": "2026-12-17T01:32:19Z",
+   "label": "Greenheck Group",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 139260,
+     "title": "CUSTOMER EXPERIENCE MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 113240,
+     "title": "PRODUCT DEVELOPMENT ENGINEER II"
+    }
+   ]
+  },
   "greystar worldwide": {
    "fetched_at": "2026-11-07T02:21:18Z",
    "label": "Greystar Worldwide",
@@ -29860,8 +29876,8 @@
    ]
   },
   "intercontinental exchange": {
-   "fetched_at": "2026-10-31T14:08:21Z",
-   "label": "Intercontinental Exchange",
+   "fetched_at": "2026-12-17T01:32:20Z",
+   "label": "Intercontinental Exchange Holdings, Inc.",
    "titles": [
     {
      "count": 13,
@@ -29962,6 +29978,17 @@
      "count": 3,
      "median_salary": 80400,
      "title": "ENGINEER, CYBERSECURITY DFIR"
+    }
+   ]
+  },
+  "international justice mission": {
+   "fetched_at": "2026-12-17T01:32:20Z",
+   "label": "International Justice Mission",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "DIRECTOR OF CHURCH &AMP; MINISTRY PARTNERS"
     }
    ]
   },
@@ -60117,6 +60144,112 @@
     }
    ]
   },
+  "voya financial": {
+   "fetched_at": "2026-12-17T01:32:22Z",
+   "label": "Voya Financial, Inc",
+   "titles": [
+    {
+     "count": 6,
+     "median_salary": 145250,
+     "title": "SOFTWARE DEVELOP CONSULTANT"
+    },
+    {
+     "count": 5,
+     "median_salary": 135500,
+     "title": "APPLICATION SUPPORT CONSULTANT"
+    },
+    {
+     "count": 5,
+     "median_salary": 192796,
+     "title": "AVP, IT FUNCTION"
+    },
+    {
+     "count": 4,
+     "median_salary": 136500,
+     "title": "BUSINESS SOLUTIONS CONSULTANT"
+    },
+    {
+     "count": 4,
+     "median_salary": 152500,
+     "title": "IT MANAGER"
+    },
+    {
+     "count": 4,
+     "median_salary": 160000,
+     "title": "PHOTONICS SYSTMES ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 125750,
+     "title": "SR. DATABASE SPECIALIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 135000,
+     "title": "SR. SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 2,
+     "median_salary": 94475,
+     "title": "ACTUARIAL ASSOCIATE"
+    },
+    {
+     "count": 2,
+     "median_salary": 74970,
+     "title": "ASSOCIATE BUSINESS ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 133673,
+     "title": "DATA SCIENTIST, AI &AMP; DATA SCIENCE"
+    },
+    {
+     "count": 2,
+     "median_salary": 138000,
+     "title": "PERCEPTION SYSTEM ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 115000,
+     "title": "SENIOR RESEARCH ASSOCIATE II, PAYLOAD ENGINEERING"
+    },
+    {
+     "count": 2,
+     "median_salary": 139874,
+     "title": "SENIOR SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 2,
+     "median_salary": 143060,
+     "title": "SENIOR TECHNICAL ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 160000,
+     "title": "SR. DATA SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 127521,
+     "title": "SR. SOFTWARE DEVELOPER, FINANCIAL RISK &AMP; AUTOMATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 122800,
+     "title": "ACCOUNTING MANAGER - FINANCE"
+    },
+    {
+     "count": 1,
+     "median_salary": 168000,
+     "title": "ACTUARY MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 143917,
+     "title": "APPLICATION SUPPORT CONSULTANT, DIGITAL - B2C"
+    }
+   ]
+  },
   "wabtec": {
    "fetched_at": "2026-11-10T20:24:07Z",
    "label": "wabtec",
@@ -62297,7 +62430,7 @@
    ]
   },
   "zebra technologies": {
-   "fetched_at": "2026-10-26T10:07:06Z",
+   "fetched_at": "2026-12-17T01:32:22Z",
    "label": "Zebra Technologies",
    "titles": [
     {

@@ -1,0 +1,402 @@
+[
+  {
+    "company": "Ace IT Careers",
+    "role": "Junior API & Database Tester",
+    "location": "Arlington, Virginia, United States",
+    "link": "https://apply.workable.com/j/467AAE3968",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Ace IT Careers",
+    "role": "Junior Salesforce Developer",
+    "location": "Dallas, Texas, United States",
+    "link": "https://apply.workable.com/j/6BD9358146",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Allegiant",
+    "role": "Intern, Safety and Security - Summer 2027",
+    "location": "Las Vegas, NV",
+    "link": "https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Amperesand",
+    "role": "Reliability Engineering Internship Spring 2027",
+    "location": "Reno, Nevada, United States",
+    "link": "https://job-boards.greenhouse.io/amperesand/jobs/4557421009",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "BGE",
+    "role": "FRISCO - Electrical Engineer-Power Systems, New Grad",
+    "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
+    "link": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5416949008",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "[Diamond Foundry](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply)",
+    "role": "Engineering Intern",
+    "location": "Bay Area, California",
+    "link": "https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "General Dynamics Mission Systems",
+    "role": "Cybersecurity Intern Engineer",
+    "location": "Huntsville, AL, US",
+    "link": "https://careers-gdms.icims.com/jobs/91272/cybersecurity-intern-engineer/job",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "LG AI Research",
+    "role": "AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor)",
+    "location": "Ann Arbor, Michigan, United States",
+    "link": "https://www.lgresearch.ai/careers?gh_jid=4130830005",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "LG AI Research",
+    "role": "AI for Chemistry Research Scientist Internship",
+    "location": "Gangseo-gu, Seoul, South Korea",
+    "link": "https://www.lgresearch.ai/careers?gh_jid=4738783005",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "LG AI Research",
+    "role": "Backend Engineer Internship",
+    "location": "Gangseo-gu, Seoul, South Korea",
+    "link": "https://www.lgresearch.ai/careers?gh_jid=4595851005",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "LG AI Research",
+    "role": "Protein Design Research Engineer Internship",
+    "location": "Gangseo-gu, Seoul, South Korea",
+    "link": "https://www.lgresearch.ai/careers?gh_jid=4603031005",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "LG AI Research",
+    "role": "Research Internship - Robot Foundation Model",
+    "location": "Gangseo-gu, Seoul, South Korea",
+    "link": "https://www.lgresearch.ai/careers?gh_jid=4693138005",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "LG AI Research",
+    "role": "Software Engineer Internship (Business Intelligence AI)",
+    "location": "Gangseo-gu, Seoul, South Korea",
+    "link": "https://www.lgresearch.ai/careers?gh_jid=4591478005",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "MacKay",
+    "role": "Civil Engineering Intern - Summer 2027",
+    "location": "Fort Collins, CO",
+    "link": "https://job-boards.greenhouse.io/mackaysposito/jobs/4408361009",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Toyota Research Institute",
+    "role": "Robotics Intern, Interactive Robot Policy Learning",
+    "location": "Cambridge, MA",
+    "link": "https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "WSP",
+    "role": "Early Career Mechanical Engineering",
+    "location": "Columbia, MD, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101425",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "WSP",
+    "role": "Intern, Construction Engineering - Summer 2027 - 8 Months",
+    "location": "Richmond Hill, ON, Canada",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100301",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "WSP",
+    "role": "Intern, Engineering Project Management - Summer 2027 - 4 Months",
+    "location": "Toronto, ON, Canada",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99809",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "WSP",
+    "role": "Mechanical Engineering Intern - Spring 2027",
+    "location": "Gainesville, FL, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101315",
+    "source": "ats",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Ace IT Careers",
+    "role": "Junior Salesforce Developer",
+    "location": "Raleigh, Wake County",
+    "link": "https://www.adzuna.com/details/6007099784?utm_medium=api&utm_source=aa2b179f",
+    "source": "freehire",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "CAF Deutschland GmbH",
+    "role": "Werkstudent (m/w/d) IT-Support",
+    "location": "Berlin, Deutschland",
+    "link": "https://www.adzuna.de/land/ad/6007113391?se=THH6O7D58RGnyNp6in2TQg&utm_medium=api&utm_source=aa2b179f&v=124828D00753BBE73D9CA2FA56E8CCEDBE511DD6",
+    "source": "freehire",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Epic Brands GmbH",
+    "role": "Praktikum AI Software Engineer im eCommerce (m/w/d)",
+    "location": "Deutschland",
+    "link": "https://www.adzuna.de/land/ad/6007188663?se=4jmJOrD58RGI_t-XUw15xg&utm_medium=api&utm_source=aa2b179f&v=78437ACA2C58CB23410EDBBEC547D9A642DA46C0",
+    "source": "freehire",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "QUANTUM TECHNOLOGIES LLC",
+    "role": "Artificial Intelligence / Machine Learning Engineer",
+    "location": "Lincoln, Lancaster County",
+    "link": "https://www.adzuna.com/land/ad/6007345911?se=kgBPOrD58RGdMLHS8Wu_gw&utm_medium=api&utm_source=aa2b179f&v=D93F1F575AF566C13AA9C14E6291680438D26501",
+    "source": "freehire",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Rohde & Schwarz GmbH & Co. KG",
+    "role": "Werkstudent Software Development Microwave Imaging Products (m/w/d)",
+    "location": "München, München (Kreis)",
+    "link": "https://www.adzuna.de/land/ad/6006266790?se=Glt8PrD58RGxeb6NjPJWTA&utm_medium=api&utm_source=aa2b179f&v=C9482B2580A55327DBD08C7C4A8FBD1174890A1C",
+    "source": "freehire",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Mixed Signal Mask Layout Engineering Intern",
+    "location": "Tijuana, B.C., MX",
+    "link": "https://qualcomm.eightfold.ai/careers/job/446722688335",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "WSP",
+    "role": "Mechanical Engineering Intern - Summer 2027",
+    "location": "Boise, ID, United States; Kansas City, MO, United States",
+    "link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98213",
+    "source": "jobhive",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Analog Devices",
+    "role": "Finance and Analytics AI Intern",
+    "location": "US, MA, Wilmington",
+    "link": "https://zapply.jobs/l/d/workday-analogdevices-external-R2610082?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Antares",
+    "role": "Systems Engineering Intern - Summer 2027",
+    "location": "Los Angeles",
+    "link": "https://zapply.jobs/l/d/ashby-antares-08f923d7-9989-4e4e-8e45-81dbfb95e483?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Brown Brothers Harriman",
+    "role": "2027 Technology Summer Internship – Infrastructure Engineering",
+    "location": "Boston, MA Jersey City, NJ",
+    "link": "https://bbh.wd5.myworkdayjobs.com/en-US/BBH/job/Boston/XMLNAME-2027-Technology-Summer-Internship---Infrastructure-Engineering_73878?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Figure AI",
+    "role": "Developer Productivity Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "link": "https://job-boards.greenhouse.io/figureai/jobs/4736955006?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "GlobalFoundries",
+    "role": "Systems Engineer (2027 New College Graduate)",
+    "location": "Richardson, TX",
+    "link": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084?utm_source=aprameyak",
+    "source": "aprameyak New Grad 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Handshake",
+    "role": "Software Engineer Intern",
+    "location": "San Francisco, CA",
+    "link": "https://zapply.jobs/l/d/ashby-handshake-6741d7db-47e5-4ccf-835c-0abb2d03d774?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Honeywell",
+    "role": "User Experience Design Intern (Bachelor's)",
+    "location": "Atlanta, GA",
+    "link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159357?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Interdigital",
+    "role": "Intern, WIFI - Wireless Researcher",
+    "location": "Melville, NY CAD_Montreal",
+    "link": "https://interdigital.wd5.myworkdayjobs.com/en-US/InterDigital_Intern/job/Melville-NY/Intern--WIFI---Wireless-Researcher_REQ26-1182?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Mackenzie Investments",
+    "role": "AI Program Intern",
+    "location": "Canada",
+    "link": "https://go.vansh.nyc/23o?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Security Research: Internship Opportunities, SPEAR Team",
+    "location": "Redmond, WA",
+    "link": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "AI Operations Technical Program Management Intern - Summer 2027",
+    "location": "Santa Clara, CA",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058",
+    "source": "speedyapply AI 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Deep Learning Algorithm Engineering Intern - 2027",
+    "location": "Remote - Warsaw, Poland",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1",
+    "source": "speedyapply AI Intern Intl",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Deep Learning Applied Research Intern - Summer 2027",
+    "location": "Toronto, Canada",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
+    "source": "speedyapply AI Intern Intl",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "PhD Research Intern - AI for Climate and Weather Simulation - 2027",
+    "location": "Remote - Reading, United Kingdom",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/UK-Remote/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2030004",
+    "source": "speedyapply AI Intern Intl",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "PTC",
+    "role": "Onshape Security Engineering Intern (Summer 2027)",
+    "location": "Boston, MA",
+    "link": "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Peraton",
+    "role": "Summer 2027 Business Information Technology Intern",
+    "location": "Reston, VA",
+    "link": "https://careers-peraton.icims.com/jobs/170088/summer-2027-business-information-technology-intern/job?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Rheem",
+    "role": "IT End User Services Intern",
+    "location": "Fort Smith, AR",
+    "link": "https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4662?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Schneider Electric",
+    "role": "AI/ML Engineer PhD Intern",
+    "location": "Lake Forest, CA",
+    "link": "https://se.jibeapply.com/jobs/159201?lang=en-us",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Schneider Electric",
+    "role": "Software Engineer Intern",
+    "location": "Lake Forest, CA",
+    "link": "https://se.jibeapply.com/jobs/149665?lang=en-us",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Slack",
+    "role": "Summer 2027 Intern - Slack Research, PhD",
+    "location": "San Francisco, CA",
+    "link": "https://salesforce.wd12.myworkdayjobs.com/en-US/Slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-3?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Superhuman",
+    "role": "Machine Learning Research Intern",
+    "location": "Toronto, ON",
+    "link": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?utm_source=aprameyak",
+    "source": "aprameyak Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Tapestry",
+    "role": "Data Analyst Intern",
+    "location": "Jacksonville, FL",
+    "link": "https://go.vansh.nyc/23q?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "University of Phoenix",
+    "role": "Data Engineer Intern",
+    "location": "Remote United States",
+    "link": "https://go.vansh.nyc/23p?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  },
+  {
+    "company": "Instacart",
+    "role": "Data Science PhD Intern",
+    "location": "United States - Remote",
+    "link": "https://instacart.careers/job/?gh_jid=8488275",
+    "source": "priority",
+    "observed_at": "2026-12-17T01:25:21.993872+00:00"
+  }
+]
