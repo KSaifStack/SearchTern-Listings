@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T08:12:05Z",
+ "built_at": "2026-12-17T15:12:19Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -15266,6 +15266,17 @@
      "count": 1,
      "median_salary": 56797,
      "title": "LIC. OUTREACH THERAPIST - MULTI-SYSTEMIC THERAPY"
+    }
+   ]
+  },
+  "community health systems": {
+   "fetched_at": "2026-12-17T15:12:16Z",
+   "label": "Community Health Systems",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 206720,
+     "title": "DENTIST"
     }
    ]
   },
@@ -36164,6 +36175,52 @@
    "label": "matchgroup",
    "titles": []
   },
+  "maxis": {
+   "fetched_at": "2026-12-17T15:12:17Z",
+   "label": "Maxis",
+   "titles": [
+    {
+     "count": 4,
+     "median_salary": 134950,
+     "title": "SENIOR STATISTICAL PROGRAMMER"
+    },
+    {
+     "count": 3,
+     "median_salary": 80000,
+     "title": "DATA ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 125861,
+     "title": "SENIOR BUSINESS INTELLIGENCE ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 95000,
+     "title": "CLINICAL DATA SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 112216,
+     "title": "SAS ANALYST PROGRAMMER"
+    },
+    {
+     "count": 1,
+     "median_salary": 135000,
+     "title": "SENIOR TECHNICAL PROJECT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "SOFTWARE TEST ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 150380,
+     "title": "SR. STATISTICAL PROGRAMMER"
+    }
+   ]
+  },
   "mayo clinic": {
    "fetched_at": "2026-12-12T12:15:21Z",
    "label": "Mayo Clinic \u2713",
@@ -48459,6 +48516,112 @@
      "count": 1,
      "median_salary": 92914,
      "title": "MARKETING ANALYTICS MANAGER"
+    }
+   ]
+  },
+  "samsung research america internship": {
+   "fetched_at": "2026-12-17T15:12:18Z",
+   "label": "Samsung Research America Internship",
+   "titles": [
+    {
+     "count": 77,
+     "median_salary": 135907,
+     "title": "SENIOR ENGINEER"
+    },
+    {
+     "count": 51,
+     "median_salary": 177154,
+     "title": "STAFF ENGINEER"
+    },
+    {
+     "count": 44,
+     "median_salary": 100724,
+     "title": "ENGINEER II"
+    },
+    {
+     "count": 21,
+     "median_salary": 197041,
+     "title": "SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 18,
+     "median_salary": 86473,
+     "title": "ENGINEER I"
+    },
+    {
+     "count": 15,
+     "median_salary": 115000,
+     "title": "SENIOR ENGINEER TR"
+    },
+    {
+     "count": 10,
+     "median_salary": 98818,
+     "title": "ENGINEER"
+    },
+    {
+     "count": 10,
+     "median_salary": 117436,
+     "title": "SENIOR ENGINEER, RESEARCH"
+    },
+    {
+     "count": 8,
+     "median_salary": 221376,
+     "title": "SENIOR STAFF ENGINEER, SOFTWARE"
+    },
+    {
+     "count": 7,
+     "median_salary": 167727,
+     "title": "ENGINEER III, SYSTEM STRUCTURE DESIGN"
+    },
+    {
+     "count": 6,
+     "median_salary": 139224,
+     "title": "ENGINEER II, SOFTWARE ANALYSIS ENGINEERING"
+    },
+    {
+     "count": 5,
+     "median_salary": 190000,
+     "title": "ENGINEER II, MACHINE LEARNING SOFTWARE"
+    },
+    {
+     "count": 5,
+     "median_salary": 222600,
+     "title": "ENGINEER III, MACHINE LEARNING SOFTWARE"
+    },
+    {
+     "count": 5,
+     "median_salary": 172931,
+     "title": "SENIOR ENGINEER, SOFTWARE"
+    },
+    {
+     "count": 5,
+     "median_salary": 215000,
+     "title": "SENIOR PROFESSIONAL I, PRODUCT MANAGEMENT"
+    },
+    {
+     "count": 5,
+     "median_salary": 190000,
+     "title": "STAFF ENGINEER I, SYSTEM STRUCTURE DESIGN"
+    },
+    {
+     "count": 4,
+     "median_salary": 54912,
+     "title": "CIVIL ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 187649,
+     "title": "ENGINEER III, DATA ENGINEERING"
+    },
+    {
+     "count": 4,
+     "median_salary": 161000,
+     "title": "ENGINEER III, SOFTWARE ANALYSIS ENGINEERING"
+    },
+    {
+     "count": 4,
+     "median_salary": 118830,
+     "title": "PROFESSIONAL I, SOFTWARE QUALITY ASSURANCE"
     }
    ]
   },
