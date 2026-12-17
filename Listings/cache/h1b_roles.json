@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T18:02:08Z",
+ "built_at": "2026-12-17T19:12:03Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -43495,6 +43495,112 @@
    "fetched_at": "2026-11-11T17:58:42Z",
    "label": "Placements24",
    "titles": []
+  },
+  "planet": {
+   "fetched_at": "2026-12-17T19:12:02Z",
+   "label": "Planet",
+   "titles": [
+    {
+     "count": 15,
+     "median_salary": 85000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 101960,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 103938,
+     "title": "JAVA DEVELOPER"
+    },
+    {
+     "count": 6,
+     "median_salary": 105998,
+     "title": "SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 4,
+     "median_salary": 91820,
+     "title": "DOTNET DEVELOPER"
+    },
+    {
+     "count": 3,
+     "median_salary": 145000,
+     "title": "AI ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 80020,
+     "title": "DATA ANALYST"
+    },
+    {
+     "count": 3,
+     "median_salary": 144800,
+     "title": "GEOSPATIAL SOFTWARE ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 93538,
+     "title": "INFORMATION TECHNOLOGY PROJECT MANAGER"
+    },
+    {
+     "count": 3,
+     "median_salary": 162400,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 89973,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 122293,
+     "title": "ENTERPRISE DATA PROGRAM MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 100000,
+     "title": "RESEARCH SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 84640,
+     "title": "SALESFORCE DEVELOPER"
+    },
+    {
+     "count": 2,
+     "median_salary": 122844,
+     "title": "SCIENTIFIC MACHINE LEARNING ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 99279,
+     "title": "SCRUM MASTER"
+    },
+    {
+     "count": 2,
+     "median_salary": 157680,
+     "title": "SENIOR MANAGER PROGRAM MANAGEMENT, PROFESSIONAL SERVICES"
+    },
+    {
+     "count": 1,
+     "median_salary": 88120,
+     "title": ".NET DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 67538,
+     "title": "ACCOUNTANT"
+    },
+    {
+     "count": 1,
+     "median_salary": 92914,
+     "title": "BUSINESS ANALYST"
+    }
+   ]
   },
   "plante moran": {
    "fetched_at": "2026-11-05T16:02:48Z",

@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-17T18:15:13Z",
+  "generated_at": "2026-12-17T19:12:28Z",
   "totals": {
     "sources": 44,
-    "discovered": 65470,
+    "discovered": 65510,
     "valid": 36615,
-    "new": 17,
+    "new": 31,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 173,
+    "closed": 56,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27331,
-      "searchtern": 88003
+      "listings": 27322,
+      "searchtern": 87988
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261217T181622Z-0dc1a24c813e",
+    "generation": "20261217T191403Z-1c3575a832c7",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 17,
+      "new": 31,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3865
+      "new_7d": 3896
     },
     {
       "source": "jobhive",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -403,7 +403,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "md:LorenzoLaCorte EU Internships 2026",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -413,7 +413,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:LorenzoLaCorte EU Internships 2026",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 27,
+    "checked": 15,
     "dead": 14,
     "days": 14
   },
-  "linkless": 23015,
+  "linkless": 23051,
   "alerts": [
     {
       "kind": "failing",
@@ -493,52 +493,52 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "402.7h since last data"
+      "detail": "403.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "402.7h since last data"
+      "detail": "403.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "402.7h since last data"
+      "detail": "403.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "402.7h since last data"
+      "detail": "403.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "402.7h since last data"
+      "detail": "403.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "402.7h since last data"
+      "detail": "403.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "402.7h since last data"
+      "detail": "403.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "402.7h since last data"
+      "detail": "403.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "402.7h since last data"
+      "detail": "403.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "336.2h since last data"
+      "detail": "337.2h since last data"
     }
   ],
   "healthy": false
