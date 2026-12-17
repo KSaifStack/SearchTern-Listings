@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 4,
+      "new": 1,
       "new_per_second": null
     },
     {
@@ -143,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1448,
+      "discovered": 1449,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 582,
+      "discovered": 584,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 343,
+      "discovered": 341,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 193,
+      "discovered": 188,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 30,
+      "discovered": 20,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65517,
+    "discovered": 65503,
     "valid": 36024,
-    "new": 4,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 62,
+    "closed": 44,
     "dead_links": 0
   },
   "notes": [],
-  "generated_at": "2026-12-17T10:59:23Z",
-  "elapsed_seconds": 240.5,
+  "generated_at": "2026-12-17T11:12:00Z",
+  "elapsed_seconds": 191.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 31634,
-      "searchtern": 95453
+      "listings": 31650,
+      "searchtern": 95471
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261217T110143Z-c8c336f0a1bf",
+    "generation": "20261217T111338Z-3fd49c60faaf",
     "publication_status": "published"
   }
 }
