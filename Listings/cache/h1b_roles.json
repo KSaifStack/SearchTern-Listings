@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T19:12:03Z",
+ "built_at": "2026-12-17T20:11:47Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -53098,7 +53098,7 @@
    ]
   },
   "stryker": {
-   "fetched_at": "2026-10-25T22:12:16Z",
+   "fetched_at": "2026-12-17T20:11:47Z",
    "label": "Stryker",
    "titles": [
     {
