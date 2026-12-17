@@ -1,7 +1,3 @@
-{"ts": 1795825420.1757607, "source": "breadth:Working Nomads", "discovered": 37, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795825420.1757607, "source": "breadth:HN who-is-hiring", "discovered": 35, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795825420.1757607, "source": "breadth:WeWorkRemotely", "discovered": 25, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1795825420.1757607, "source": "breadth:Himalayas", "discovered": 20, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795825420.1757607, "source": "breadth:Remotive", "discovered": 17, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1795825420.1757607, "source": "icims:Kimley-Horn", "discovered": 0, "valid": 0, "new": 0, "seconds": 0.502, "status": "ok"}
 {"ts": 1795835778.8151047, "source": "ats", "discovered": 0, "valid": 0, "new": 4, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1797514301.577573, "source": "wfn:Canaccord Genuity", "discovered": 1, "valid": 1, "new": 0, "seconds": 0.092, "status": "ok"}
 {"ts": 1797514301.577573, "source": "breadth:TheMuse", "discovered": 0, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797514301.577573, "source": "icims:Kimley-Horn", "discovered": 0, "valid": 0, "new": 0, "seconds": 0.272, "status": "ok"}
+{"ts": 1797515479.5175707, "source": "ats", "discovered": 0, "valid": 0, "new": 18, "seconds": 0.0, "status": "ok"}
+{"ts": 1797515479.5175707, "source": "jobhive-closure", "discovered": 134672, "valid": 133819, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797515479.5175707, "source": "jobhive", "discovered": 0, "valid": 36024, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797515479.5175707, "source": "ats-probe", "discovered": 122886, "valid": 6353, "new": 0, "seconds": 301.283, "status": "ok"}
