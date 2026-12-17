@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-16T23:11:53Z",
+  "generated_at": "2026-12-17T00:11:50Z",
   "totals": {
     "sources": 44,
-    "discovered": 65384,
-    "valid": 36057,
-    "new": 22,
+    "discovered": 65374,
+    "valid": 36024,
+    "new": 45,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 79,
+    "closed": 192,
     "dead_links": 8
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 32067,
-      "searchtern": 96129
+      "listings": 32064,
+      "searchtern": 95710
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261216T231320Z-d40cd75f165b",
+    "generation": "20261217T001328Z-025fbddd7ef7",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 22,
+      "new": 45,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3673
+      "new_7d": 3718
     },
     {
       "source": "jobhive",
-      "rows": 36057,
+      "rows": 36024,
       "new": 0,
       "share_of_new_pct": 0.0,
       "new_per_second": null,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 19,
-    "dead": 18,
+    "checked": 23,
+    "dead": 17,
     "days": 14
   },
-  "linkless": 16205,
+  "linkless": 16195,
   "alerts": [
     {
       "kind": "failing",
@@ -493,57 +493,57 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "383.7h since last data"
+      "detail": "384.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "383.7h since last data"
+      "detail": "384.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "383.7h since last data"
+      "detail": "384.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "383.7h since last data"
+      "detail": "384.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "383.7h since last data"
+      "detail": "384.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "383.7h since last data"
+      "detail": "384.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "383.7h since last data"
+      "detail": "384.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "481.5h since last data"
+      "detail": "482.5h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "383.7h since last data"
+      "detail": "384.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "383.7h since last data"
+      "detail": "384.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "317.2h since last data"
+      "detail": "318.2h since last data"
     }
   ],
   "healthy": false
