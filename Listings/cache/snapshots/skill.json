@@ -1,10 +1,10 @@
 {
  "class": "specialty",
  "etag": "",
- "fetched_at": "2026-12-17T01:31:15.681824+00:00",
+ "fetched_at": "2026-12-17T02:10:21.749027+00:00",
  "provenance": "fetch",
  "rejections": 0,
- "rows": 17,
+ "rows": 18,
  "source": "skill",
  "status": "ok",
  "ttl_hours": 168
