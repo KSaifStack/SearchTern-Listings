@@ -50,7 +50,6 @@ import rss_source
 import runway_source
 import seen_index
 import shadow_publish
-import shards
 import sitemap_sources
 import skillexchange
 import snapshots
@@ -90,6 +89,13 @@ WORKDAY_MAX_JOBS = int(os.environ.get("SEARCHTERN_WORKDAY_MAX_JOBS", "1000"))
 SMARTRECRUITERS_MAX_JOBS = int(os.environ.get("SEARCHTERN_SMARTRECRUITERS_MAX_JOBS", "1000"))
 GREENHOUSE_MAX_JOBS = int(os.environ.get("SEARCHTERN_GREENHOUSE_MAX_JOBS", "500"))
 TEAMTAILOR_MAX_PAGES = int(os.environ.get("SEARCHTERN_TEAMTAILOR_MAX_PAGES", "5"))
+JOBHIVE_MANIFEST_URL = "https://storage.stapply.ai/jobhive/v1/manifest.json"
+JOBHIVE_RETRY_ATTEMPTS = max(
+    1, int(os.environ.get("SEARCHTERN_JOBHIVE_RETRY_ATTEMPTS", "4"))
+)
+JOBHIVE_RETRY_SECS = max(
+    0.0, float(os.environ.get("SEARCHTERN_JOBHIVE_RETRY_SECS", "20"))
+)
 
 
 class _TextExtractor(HTMLParser):
@@ -462,6 +468,69 @@ def build_job_query(intern_cond, newgrad_cond, title_exclusions, lookback_days, 
 """
 
 
+def _is_transient_jobhive_error(exc):
+    """True when a jobhive read was interrupted by an upstream rewrite/5xx."""
+    message = f"{type(exc).__name__}: {exc}".lower()
+    if "etag" in message and ("changed" in message or "rejected" in message):
+        return True
+    markers = (
+        "http 408", "http 425", "http 429", "http 500", "http 502",
+        "http 503", "http 504", "unreachable", "timed out", "timeout",
+        "connection reset", "connection refused", "could not connect",
+    )
+    return any(marker in message for marker in markers)
+
+
+def load_jobhive_frames(readme_query, listings_query, *, attempts=None, sleep=None):
+    """Fetch jobhive manifest and both query frames, retrying upstream races.
+
+    Stapply overwrites `/jobs/v1/<ats>/jobs.parquet` in place, and DuckDB rejects
+    a query when an opened object's ETag changes mid-read (priority run
+    50083869207, 2026-12-17). Retry the whole manifest+query pair so both frames
+    come from one coherent upstream generation; only transient failures retry.
+    """
+    max_attempts = max(
+        1, int(JOBHIVE_RETRY_ATTEMPTS if attempts is None else attempts)
+    )
+    delay = JOBHIVE_RETRY_SECS
+    sleep_fn = _time.sleep if sleep is None else sleep
+    last_error = None
+    for attempt in range(1, max_attempts + 1):
+        try:
+            resp = http_get(JOBHIVE_MANIFEST_URL)
+            if resp is None or resp.status_code != 200:
+                status = getattr(resp, "status_code", "unreachable")
+                raise RuntimeError(f"could not fetch jobhive manifest (HTTP {status})")
+            manifest = resp.json()
+            parquet_urls = [
+                manifest["by_ats"][ats]["parquet"]
+                for ats in ALLOWED_ATS
+                if ats in manifest["by_ats"]
+            ]
+            if not parquet_urls:
+                raise RuntimeError("jobhive manifest has no allowed ATS parquet files")
+            manifest_hash = str(
+                manifest.get("parquet_sha256", manifest.get("sha256", ""))
+            )[:16]
+            readme_result = duckdb.execute(readme_query, [parquet_urls]).df()
+            readme_result = readme_result[readme_result["job_type"] != "other"]
+            listings_result = duckdb.execute(listings_query, [parquet_urls]).df()
+            listings_result = listings_result[listings_result["job_type"] != "other"]
+            return manifest, parquet_urls, manifest_hash, readme_result, listings_result
+        except Exception as exc:
+            last_error = exc
+            if attempt >= max_attempts or not _is_transient_jobhive_error(exc):
+                raise
+            print(
+                f"  jobhive read raced upstream (attempt {attempt}/{max_attempts}): "
+                f"{exc}; retrying in {delay:.0f}s..."
+            )
+            if delay > 0:
+                sleep_fn(delay)
+            delay *= 2
+    raise last_error  # pragma: no cover
+
+
 FREEHIRE_INTERN_API = "https://freehire.me/api/v1/jobs/search?employment_type=internship&is_tech=tech"
 FREEHIRE_NEWGRAD_API = "https://freehire.me/api/v1/jobs/search?employment_type=full_time&is_tech=tech&seniority=junior&q=new+grad+OR+entry+level+OR+early+career+OR+campus+OR+rotational"
 FREEHIRE_PAGE_DELAY_SECS = float(os.environ.get("SEARCHTERN_FREEHIRE_PAGE_DELAY", "0.05"))
@@ -755,20 +824,6 @@ def main(argv=None):
     print(f"Running tier(s): {', '.join(RUN_TIERS)}")
 
     print("Fetching jobhive manifest...")
-    manifest_resp = http_get("https://storage.stapply.ai/jobhive/v1/manifest.json")
-    if manifest_resp is None or manifest_resp.status_code != 200:
-        print("  FATAL: could not fetch jobhive manifest — aborting to avoid wiping listings")
-        sys.exit(1)
-    manifest = manifest_resp.json()
-    parquet_urls = [
-        manifest["by_ats"][ats]["parquet"]
-        for ats in ALLOWED_ATS
-        if ats in manifest["by_ats"]
-    ]
-    MANIFEST_HASH = manifest.get("parquet_sha256", manifest.get("sha256", ""))[:16]
-    print(f"  Manifest hash: {MANIFEST_HASH} — {len(parquet_urls)} ATS sources")
-
-    now = pd.Timestamp.now('UTC')
 
     # --- README pipeline (pasted code filters) ---
     # Country exclusions, ASCII-only titles, 60-day lookback, narrow patterns
@@ -778,19 +833,19 @@ def main(argv=None):
         extra_where=f"""
             AND title ~ '^[[:ascii:]]+$'{COUNTRY_EXCLUSIONS}""",
     )
-    readme_result = duckdb.execute(readme_query, [parquet_urls]).df()
-    readme_result = readme_result[readme_result["job_type"] != "other"]
-    ingest_stats.record("jobhive", valid=len(readme_result),
-                        note="60d README window / 90d listings window, age is its only liveness signal")
-
     # --- Listings.json pipeline (current generate_listings.py filters) ---
     # Broader patterns, 90-day lookback, tech keyword filter, no country exclusions
     listings_query = build_job_query(
         LISTINGS_INTERN_COND, LISTINGS_NEWGRAD_COND, LISTINGS_TITLE_EXCLUSIONS,
         lookback_days=90,
     )
-    listings_result = duckdb.execute(listings_query, [parquet_urls]).df()
-    listings_result = listings_result[listings_result["job_type"] != "other"]
+    manifest, parquet_urls, MANIFEST_HASH, readme_result, listings_result = (
+        load_jobhive_frames(readme_query, listings_query)
+    )
+    print(f"  Manifest hash: {MANIFEST_HASH} — {len(parquet_urls)} ATS sources")
+    now = pd.Timestamp.now('UTC')
+    ingest_stats.record("jobhive", valid=len(readme_result),
+                        note="60d README window / 90d listings window, age is its only liveness signal")
     jobhive_live_count = len(listings_result)
     if "description" in listings_result.columns:
         listings_result["description"] = listings_result["description"].map(
