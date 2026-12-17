@@ -47,21 +47,23 @@ def test_every_publisher_runs_pytest_before_the_scraper():
         assert text.index("python -m pytest -q") < text.index("generate_listings.py"), name
 
 
-def test_rejected_push_merges_instead_of_rebasing_the_binary_caches():
+def test_rejected_push_replays_changes_without_pulling_full_history():
     """A lost push race must not kill the step or corrupt the retry tree.
 
     Heavy #259-#261 and runs #49711532808/#49713878140 failed at the commit
     step: a shorter run published mid-scrape, the retry merged with
     rename/rename conflicts or refused untracked candidate/digest files, and
     the old `git add -A` fallback staged files the workflow must not commit.
-    Every publisher now uses the shared push helper, which cleans only excluded
-    outputs before merging and resolves conflicts from origin/main.
+    The shared push helper cleans only excluded outputs, fetches depth 1 (the
+    repository is ~13.7 GB and a plain fetch stalled for 12 minutes), and
+    replays the local paths while keeping remote copies on conflicts.
     """
     script = (WORKFLOWS.parent / "scripts" / "push-feed.sh").read_text(
         encoding="utf-8")
-    assert "git merge --no-edit -X theirs origin/main" in script
-    assert 'git checkout origin/main -- "$path"' in script
-    assert "git ls-files -u" in script
+    assert "timeout 180 git fetch --depth=1 origin main" in script
+    assert "git merge --no-edit -X theirs origin/main" not in script
+    assert "git diff --name-status --no-renames -z" in script
+    assert 'git checkout "$local_commit" -- "$path"' in script
     assert "git clean -fd -- candidate digests" in script
     assert "git add -A" not in script
     for name in PUBLISHERS:
