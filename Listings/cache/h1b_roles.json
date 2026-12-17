@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T20:11:47Z",
+ "built_at": "2026-12-17T23:11:27Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -53684,6 +53684,112 @@
    "fetched_at": "2026-10-25T22:12:18Z",
    "label": "SyngentaGroup",
    "titles": []
+  },
+  "sysco": {
+   "fetched_at": "2026-12-17T23:11:26Z",
+   "label": "Sysco",
+   "titles": [
+    {
+     "count": 13,
+     "median_salary": 90000,
+     "title": "PROGRAMMER ANALYST"
+    },
+    {
+     "count": 6,
+     "median_salary": 86500,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 86800,
+     "title": "IT PROJECT MANAGER"
+    },
+    {
+     "count": 3,
+     "median_salary": 105600,
+     "title": "EDI &AMP; B2B INTEGRATION ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 73500,
+     "title": "NETWORK ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 82000,
+     "title": "SOFTWARE QA ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 140000,
+     "title": "TECH DELIVERY LEAD"
+    },
+    {
+     "count": 3,
+     "median_salary": 74000,
+     "title": "WINTEL VM WARE ADMINISTRATOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 77500,
+     "title": "BUSINESS ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 84448,
+     "title": "ELECTRICAL ENGINEER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 83000,
+     "title": "BUSINESS DEVELOPMENT STRATEGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 86000,
+     "title": "COMPUTER PROGRAMMER"
+    },
+    {
+     "count": 1,
+     "median_salary": 72800,
+     "title": "CYBERSECURITY TECHNICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 65500,
+     "title": "DATABASE DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 82000,
+     "title": "DEVOPS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 87000,
+     "title": "DEVOPS SYSTEMS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 128586,
+     "title": "FULL STACK DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 113000,
+     "title": "SDET DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 93974,
+     "title": "SENIOR ANALYST, SALES PERFORMANCE MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 129730,
+     "title": "SENIOR MANAGER, PRODUCT DEVELOPMENT"
+    }
+   ]
   },
   "syska hennessy": {
    "fetched_at": "2026-10-26T18:40:22Z",
