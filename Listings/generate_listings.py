@@ -2901,6 +2901,7 @@ def main(argv=None):
             snapshots_report=_snap_report,
             required_sources=publication.CRITICAL_SOURCES,
             liveness=_liveness,
+            shard_name=("searchtern" if os.environ.get("SEARCHTERN_SHARDS", "1") == "1" else None),
         )
         try:
             feed_manifest.preserve(_pages)
@@ -2921,18 +2922,6 @@ def main(argv=None):
         })
         print(f"  PUBLICATION BLOCKED: {_pub_exc}; previous feed left intact")
         sys.exit(1)
-    # Compressed, streamable parts + manifest: clients can fetch one shard and
-    # read counts/coverage/timestamps without downloading the whole feed.
-    # On by default now that the feed leaves git (P1-3): the parts ship as
-    # release assets and never add repository churn. SEARCHTERN_SHARDS=0 turns
-    # them off for a local run.
-    if os.environ.get("SEARCHTERN_SHARDS", "1") == "1":
-        _pages = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pages")
-        _manifest = shards.publish(searchtern_result, _pages, name="searchtern")
-        if _manifest:
-            print(f"  Shards: {len(_manifest['shards'])} parts, {_manifest['rows']:,} rows, "
-                  f"{_manifest['bytes'] / 1e6:.1f} MB gz, manifest.json")
-
     _d_new, _d_total = discover_boards.update_state(searchtern_result)
     if _d_new:
         print(f"  Board discovery: +{_d_new} new employer ATS boards ({_d_total} tracked)")

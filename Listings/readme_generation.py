@@ -608,7 +608,7 @@ def generate_readme(dataframe, output_dir=".", generation=None, feed_digest=None
 def publish_generation(listings_frame, mirror_frame=None, readme_frame=None,
                        output_dir=".", snapshots_report=None, required_sources=(),
                        minimum_rows=1, include_feed_xml=True,
-                       mirror_max_age_days=None, liveness=None):
+                       mirror_max_age_days=None, liveness=None, shard_name=None):
     """Publish one coherent generation: feed, manifest, README, health, RSS.
 
     Every file that describes the publication is staged and replaced in one
@@ -680,6 +680,12 @@ def publish_generation(listings_frame, mirror_frame=None, readme_frame=None,
           f"— {prepared['counts']['searchtern']:,} listings")
     print(f"Wrote {os.path.join(pages_dir, 'feed-manifest.json')} "
           f"— {prepared['counts']['searchtern']:,} published rows")
+    if shard_name:
+        import shards
+        shard_manifest = shards.publish(prepared["mirror_records"], pages_dir, name=shard_name)
+        if shard_manifest:
+            print(f"  Shards: {len(shard_manifest['shards'])} parts, {shard_manifest['rows']:,} rows, "
+                  f"{shard_manifest['bytes'] / 1e6:.1f} MB gz, manifest.json")
     families = prepared["coverage"]["totals"]
     print(f"Coverage: {families['career_families']} career families, "
           f"{families['other_professional']:,} other professional, "
