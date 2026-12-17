@@ -15,6 +15,7 @@ import pandas as pd
 import pytest
 import readme_generation
 import readme_rendering
+import shards
 import snapshots
 
 PAIRS = ("pages/listings.json", "pages/searchtern.json", "pages/feed-manifest.json",
@@ -173,6 +174,30 @@ def test_multipage_readme_rows_and_pages_reconcile(tmp_path, monkeypatch):
         with open(path, encoding="utf-8") as handle:
             rows += handle.read().count("<tr>")
     assert rows - len(pages) == 40
+
+
+def test_published_shards_match_the_final_filtered_feed(tmp_path):
+    report = _setup(str(tmp_path))
+    frame = pd.concat([
+        _frame(role="SWE Intern", link="https://example.test/1"),
+        _frame(role="市场销售实习生 Trainee", link="https://example.test/2"),
+    ], ignore_index=True)
+    frame["ats_id"] = ["1", "2"]
+
+    readme_generation.publish_generation(
+        frame, mirror_frame=frame, readme_frame=frame, output_dir=str(tmp_path),
+        snapshots_report=report, required_sources=("jobhive",), shard_name="searchtern",
+    )
+
+    pages = tmp_path / "pages"
+    searchtern = json.loads((pages / "searchtern.json").read_text())
+    shard_manifest = json.loads((pages / "manifest.json").read_text())
+    shard_rows = []
+    for part in shard_manifest["shards"]:
+        shard_rows.extend(shards.read_shard(str(pages), part["path"]))
+    assert [row["role"] for row in searchtern] == ["SWE Intern"]
+    assert shard_manifest["rows"] == 1
+    assert shard_rows == searchtern
 
 
 def test_crash_at_every_transaction_stage_keeps_one_generation(tmp_path):
