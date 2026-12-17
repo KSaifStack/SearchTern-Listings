@@ -1,52 +1,42 @@
 {
-  "generated_at": "2026-12-17T20:12:12Z",
+  "generated_at": "2026-12-17T21:12:00Z",
   "totals": {
-    "sources": 45,
-    "discovered": 65525,
+    "sources": 44,
+    "discovered": 65544,
     "valid": 36615,
-    "new": 64,
+    "new": 34,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 461,
+    "closed": 94,
     "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 26638,
-      "searchtern": 87310
+      "listings": 26811,
+      "searchtern": 87334
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261217T201334Z-78bde99020fe",
+    "generation": "20261217T211323Z-e1cf781defe3",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 45,
-      "share_of_new_pct": 70.31,
+      "new": 34,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3941
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 15,
-      "share_of_new_pct": 23.44,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 872
+      "new_7d": 3975
     },
     {
       "source": "jobhive",
       "rows": 36615,
-      "new": 4,
-      "share_of_new_pct": 6.25,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
@@ -474,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 16,
+    "checked": 22,
     "dead": 12,
     "days": 14
   },
-  "linkless": 23040,
+  "linkless": 23027,
   "alerts": [
     {
       "kind": "failing",
@@ -503,52 +493,52 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "404.7h since last data"
+      "detail": "405.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "404.7h since last data"
+      "detail": "405.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "404.7h since last data"
+      "detail": "405.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "404.7h since last data"
+      "detail": "405.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "404.7h since last data"
+      "detail": "405.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "404.7h since last data"
+      "detail": "405.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "404.7h since last data"
+      "detail": "405.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "404.7h since last data"
+      "detail": "405.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "404.7h since last data"
+      "detail": "405.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "338.2h since last data"
+      "detail": "339.2h since last data"
     }
   ],
   "healthy": false
