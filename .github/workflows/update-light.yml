@@ -100,8 +100,11 @@ jobs:
               # the next run rebuilds these caches anyway.
               git fetch origin main || true
               if ! git merge --no-edit -X theirs origin/main; then
+                # An interrupted merge can leave index.lock behind; no other
+                # git process runs in this job.
+                rm -f .git/index.lock
                 while read -r path; do
-                  git checkout --theirs -- "$path" 2>/dev/null || git rm -q -f -- "$path"
+                  git checkout --theirs -- "$path" 2>/dev/null || git rm -q -f -- "$path" || true
                 done < <(git diff --name-only --diff-filter=U)
                 git add -A || true
                 git commit --no-edit --no-verify || true

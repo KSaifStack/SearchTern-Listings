@@ -212,6 +212,12 @@ AGGREGATOR_BRANDS = {
     "jobrapido",
     "lensa",
     "snagajob",
+    "linkedin",
+    "jobright",
+    "themuse",
+    "vansh",
+    "simplify",
+    "echojobs",
 }
 
 _TRACKING_RE = re.compile(r"[?&](?:utm_\w+|ref)=[^&#]*")

@@ -47,6 +47,12 @@ def run_link_checks():
     assert clean_link("https://remoteok.com/remote-jobs/remote-junior-data-analyst-hiredbuddy-1135673") == ""
     assert clean_link("https://builtin.com/jobs/1234") == ""
     assert clean_link("https://www.indeed.com/viewjob?jk=abc123") == ""
+    assert clean_link("https://linkedin.com/jobs/view/4256346486") == ""
+    assert clean_link("https://jobright.ai/jobs/info/x") == ""
+    assert clean_link("https://www.themuse.com/jobs/acme/123") == ""
+    assert clean_link("https://go.vansh.nyc/1Ti?s=A") == ""
+    assert clean_link("https://simplify.jobs/p/abc") == ""
+    assert clean_link("https://echojobs.io/job/acme-1") == ""
     assert clean_link("") == ""
 
     # zapply.jobs short links all redirect to the generic /jobs/ page, so the

@@ -59,6 +59,7 @@ def test_rejected_push_merges_instead_of_rebasing_the_binary_caches():
         assert "git pull --rebase" not in text, name
         assert "git merge --no-edit -X theirs origin/main" in text, name
         assert "git checkout --theirs" in text, name
+        assert "rm -f .git/index.lock" in text, name
 
 
 # ── schedules ────────────────────────────────────────────────────────────────
