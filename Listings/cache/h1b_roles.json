@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T13:24:43Z",
+ "built_at": "2026-12-18T15:02:26Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -6091,6 +6091,11 @@
   "atoms": {
    "fetched_at": "2026-12-12T00:27:02Z",
    "label": "Atoms",
+   "titles": []
+  },
+  "atsg": {
+   "fetched_at": "2026-12-18T15:02:24Z",
+   "label": "ATSG",
    "titles": []
   },
   "attainsports": {
@@ -15802,6 +15807,52 @@
      "count": 1,
      "median_salary": 56000,
      "title": "REGISTERED NURSE"
+    }
+   ]
+  },
+  "corsair": {
+   "fetched_at": "2026-12-18T15:02:25Z",
+   "label": "CORSAIR",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 117645,
+     "title": "SUPPLY CHAIN PLANNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "COMMODITY BUYER"
+    },
+    {
+     "count": 1,
+     "median_salary": 140000,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 119600,
+     "title": "GLOBAL SOURCING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 163322,
+     "title": "IT DEVOPS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 132579,
+     "title": "PRODUCT MARKETING MANAGER - SOFTWARE"
+    },
+    {
+     "count": 1,
+     "median_salary": 81000,
+     "title": "STAFF ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 74000,
+     "title": "STAFF GEOTECHNICAL ENGINEER"
     }
    ]
   },
