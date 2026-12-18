@@ -98,7 +98,7 @@ jobs:
               # the whole step in ~10s instead of retrying (heavy #259-#261).
               # Merge and keep the remote copy of anything both runs rewrote;
               # the next run rebuilds these caches anyway.
-              git fetch origin main || true
+              git fetch --depth=1 origin main || true
               if ! git merge --no-edit -X theirs origin/main; then
                 while read -r path; do
                   git checkout --theirs -- "$path" 2>/dev/null || git rm -q -f -- "$path"
