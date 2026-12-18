@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-18T00:12:14Z",
+  "generated_at": "2026-12-18T01:12:14Z",
   "totals": {
     "sources": 44,
-    "discovered": 65600,
+    "discovered": 65572,
     "valid": 36588,
-    "new": 21,
+    "new": 29,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 232,
+    "closed": 76,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 26598,
-      "searchtern": 86834
+      "listings": 26654,
+      "searchtern": 86863
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261218T001348Z-952131c0456c",
+    "generation": "20261218T011404Z-e2bc3814d228",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 21,
+      "new": 29,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4076
+      "new_7d": 4105
     },
     {
       "source": "jobhive",
@@ -333,7 +333,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zshah101 Automated List",
+      "source": "md:speedyapply AI New Grad USA",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -343,7 +343,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad USA",
+      "source": "md:zshah101 Automated List",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 25,
+    "checked": 15,
     "dead": 12,
     "days": 14
   },
-  "linkless": 23025,
+  "linkless": 23032,
   "alerts": [
     {
       "kind": "failing",
@@ -513,52 +513,52 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "408.7h since last data"
+      "detail": "409.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "408.7h since last data"
+      "detail": "409.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "408.7h since last data"
+      "detail": "409.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "408.7h since last data"
+      "detail": "409.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "408.7h since last data"
+      "detail": "409.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "408.7h since last data"
+      "detail": "409.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "408.7h since last data"
+      "detail": "409.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "408.7h since last data"
+      "detail": "409.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "408.7h since last data"
+      "detail": "409.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "342.2h since last data"
+      "detail": "343.2h since last data"
     }
   ],
   "healthy": false
