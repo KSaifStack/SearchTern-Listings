@@ -1,56 +1,46 @@
 {
-  "generated_at": "2026-12-18T10:05:06Z",
+  "generated_at": "2026-12-18T11:12:03Z",
   "totals": {
-    "sources": 45,
-    "discovered": 65735,
+    "sources": 43,
+    "discovered": 65654,
     "valid": 40649,
-    "new": 209,
+    "new": 25,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 219,
-    "dead_links": 24
+    "closed": 38,
+    "dead_links": 22
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 26964,
-      "searchtern": 87408
+      "listings": 26950,
+      "searchtern": 87410
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261218T100717Z-b087833c4e27",
+    "generation": "20261218T111353Z-98c60cc3f6ca",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 208,
-      "share_of_new_pct": 99.52,
+      "new": 23,
+      "share_of_new_pct": 92.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3911
-    },
-    {
-      "source": "freehire",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 0.48,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 152
+      "new_7d": 3934
     },
     {
       "source": "jobhive",
       "rows": 40649,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "new": 2,
+      "share_of_new_pct": 8.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 6246
+      "new_7d": 6248
     },
     {
       "source": "md:lilguy Live Feed",
@@ -393,7 +383,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -403,7 +393,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -443,16 +433,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -474,11 +454,11 @@
     }
   ],
   "stale": {
-    "checked": 19,
+    "checked": 13,
     "dead": 12,
     "days": 14
   },
-  "linkless": 21927,
+  "linkless": 21941,
   "alerts": [
     {
       "kind": "failing",
@@ -523,52 +503,52 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "418.6h since last data"
+      "detail": "419.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "418.6h since last data"
+      "detail": "419.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "418.6h since last data"
+      "detail": "419.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "418.6h since last data"
+      "detail": "419.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "418.6h since last data"
+      "detail": "419.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "418.6h since last data"
+      "detail": "419.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "418.6h since last data"
+      "detail": "419.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "418.6h since last data"
+      "detail": "419.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "418.6h since last data"
+      "detail": "419.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "352.1h since last data"
+      "detail": "353.2h since last data"
     }
   ],
   "healthy": false

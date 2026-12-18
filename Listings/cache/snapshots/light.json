@@ -1,10 +1,10 @@
 {
  "class": "markdown",
  "etag": "",
- "fetched_at": "2026-12-18T10:01:26.741574+00:00",
+ "fetched_at": "2026-12-18T11:10:12.206123+00:00",
  "provenance": "fetch",
  "rejections": 0,
- "rows": 46061,
+ "rows": 46086,
  "source": "light",
  "status": "ok",
  "ttl_hours": 48
