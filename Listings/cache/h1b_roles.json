@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T13:05:23Z",
+ "built_at": "2026-12-18T13:24:43Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -36021,6 +36021,112 @@
     }
    ]
   },
+  "marvell marvellcareers2": {
+   "fetched_at": "2026-12-18T13:24:41Z",
+   "label": "Marvell (MarvellCareers2)",
+   "titles": [
+    {
+     "count": 10,
+     "median_salary": 135000,
+     "title": "ANALOG IC DESIGN STAFF ENGINEER"
+    },
+    {
+     "count": 10,
+     "median_salary": 194000,
+     "title": "SOFTWARE FIRMWARE ENGINEERING PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 182736,
+     "title": "PHYSICAL DESIGN SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 104500,
+     "title": "PHYSICAL DESIGN STAFF ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 179000,
+     "title": "SENIOR STAFF ENGINEER, DESIGN VERIFICATION"
+    },
+    {
+     "count": 7,
+     "median_salary": 205000,
+     "title": "DESIGN VERIFICATION PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 186472,
+     "title": "DESIGN VERIFICATION SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 116800,
+     "title": "DIGITAL IC DESIGN SENIOR ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 175968,
+     "title": "ANALOG IC DESIGN SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 141000,
+     "title": "DESIGN VERIFICATION STAFF ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 179000,
+     "title": "HARDWARE &AMP; SILICON VALIDATION PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 131602,
+     "title": "HARDWARE &AMP; SILICON VALIDATION SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 179000,
+     "title": "ADVANCED PACKAGING SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 96000,
+     "title": "DESIGN VERIFICATION SENIOR ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 113000,
+     "title": "DIGITAL IC DESIGN STAFF ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 118000,
+     "title": "HARDWARE &AMP; SILICON VALIDATION SENIOR ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 118000,
+     "title": "HARDWARE DESIGN SENIOR ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 133036,
+     "title": "SOFTWARE FIRMWARE ENGINEERING SENIOR ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 133000,
+     "title": "SOFTWARE FIRMWARE ENGINEERING STAFF ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 167000,
+     "title": "ANALOG IC DESIGN PRINCIPAL ENGINEER"
+    }
+   ]
+  },
   "marvell technology": {
    "fetched_at": "2026-11-12T08:07:13Z",
    "label": "Marvell Technology",
@@ -62840,6 +62946,11 @@
   "wovencare": {
    "fetched_at": "2026-10-27T20:57:04Z",
    "label": "wovencare",
+   "titles": []
+  },
+  "wpp media": {
+   "fetched_at": "2026-12-18T13:24:43Z",
+   "label": "WPP Media",
    "titles": []
   },
   "wsfs bank": {
