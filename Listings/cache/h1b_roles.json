@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T18:11:41Z",
+ "built_at": "2026-12-18T19:06:06Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -11687,7 +11687,7 @@
    "titles": []
   },
   "carnegie mellon university": {
-   "fetched_at": "2026-11-03T18:17:48Z",
+   "fetched_at": "2026-12-18T19:06:04Z",
    "label": "Carnegie Mellon University",
    "titles": [
     {
@@ -13888,7 +13888,7 @@
    ]
   },
   "clean harbors": {
-   "fetched_at": "2026-11-03T18:17:49Z",
+   "fetched_at": "2026-12-18T19:06:05Z",
    "label": "Clean Harbors",
    "titles": [
     {
@@ -20422,7 +20422,7 @@
    ]
   },
   "entegris": {
-   "fetched_at": "2026-11-03T18:17:51Z",
+   "fetched_at": "2026-12-18T19:06:05Z",
    "label": "Entegris",
    "titles": [
     {
