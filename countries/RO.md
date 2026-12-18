@@ -141,7 +141,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Junior Marketing Data Analyst</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Bucharest<br>Romania</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4902343101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">15d</td>
+<td style="white-space:nowrap;">16d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -250,4 +250,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261218T161403Z-01984f9667ca -->
+<!-- searchtern:generation 20261218T171401Z-455809ca77b9 -->

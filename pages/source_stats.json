@@ -1,33 +1,13 @@
 {
   "sources": [
     {
-      "source": "ats",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 19,
-      "new_per_second": null
-    },
-    {
       "source": "md",
       "discovered": 0,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 17,
-      "new_per_second": null
-    },
-    {
-      "source": "freehire",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 7,
+      "new": 25,
       "new_per_second": null
     },
     {
@@ -38,7 +18,7 @@
       "calls": 2,
       "status": "ok",
       "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 3,
+      "new": 2,
       "new_per_second": null
     },
     {
@@ -83,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4313,
+      "discovered": 4314,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -93,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4313,
+      "discovered": 4314,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -112,7 +92,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2366,
       "valid": 0,
       "seconds": 0.0,
@@ -122,7 +102,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2366,
       "valid": 0,
       "seconds": 0.0,
@@ -163,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1492,
+      "discovered": 1496,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -213,7 +193,7 @@
     },
     {
       "source": "md:vanshb03 Off-Season",
-      "discovered": 1093,
+      "discovered": 1094,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -293,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 592,
+      "discovered": 588,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 481,
+      "discovered": 479,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 341,
+      "discovered": 339,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -393,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 197,
+      "discovered": 196,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -443,28 +423,38 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 90,
+      "discovered": 91,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
       "new": 0,
       "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 80,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
     }
   ],
   "totals": {
-    "sources": 45,
-    "discovered": 65659,
+    "sources": 44,
+    "discovered": 65738,
     "valid": 40344,
-    "new": 46,
+    "new": 27,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 612,
+    "closed": 74,
     "dead_links": 19
   },
   "notes": [],
-  "generated_at": "2026-12-18T16:12:17Z",
-  "elapsed_seconds": 212.7,
+  "generated_at": "2026-12-18T17:12:25Z",
+  "elapsed_seconds": 233.9,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -472,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27439,
-      "searchtern": 87128
+      "listings": 27620,
+      "searchtern": 87175
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261218T161403Z-01984f9667ca",
+    "generation": "20261218T171401Z-455809ca77b9",
     "publication_status": "published"
   }
 }

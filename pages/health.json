@@ -1,66 +1,46 @@
 {
-  "generated_at": "2026-12-18T16:12:17Z",
+  "generated_at": "2026-12-18T17:12:25Z",
   "totals": {
-    "sources": 45,
-    "discovered": 65659,
+    "sources": 44,
+    "discovered": 65738,
     "valid": 40344,
-    "new": 46,
+    "new": 27,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 612,
+    "closed": 74,
     "dead_links": 19
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27439,
-      "searchtern": 87128
+      "listings": 27620,
+      "searchtern": 87175
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261218T161403Z-01984f9667ca",
+    "generation": "20261218T171401Z-455809ca77b9",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "ats",
-      "rows": 0,
-      "new": 19,
-      "share_of_new_pct": 41.3,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 895
-    },
-    {
       "source": "md",
       "rows": 0,
-      "new": 17,
-      "share_of_new_pct": 36.96,
+      "new": 25,
+      "share_of_new_pct": 92.59,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4053
-    },
-    {
-      "source": "freehire",
-      "rows": 0,
-      "new": 7,
-      "share_of_new_pct": 15.22,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 173
+      "new_7d": 4078
     },
     {
       "source": "jobhive",
       "rows": 40344,
-      "new": 3,
-      "share_of_new_pct": 6.52,
+      "new": 2,
+      "share_of_new_pct": 7.41,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 7185
+      "new_7d": 7187
     },
     {
       "source": "md:lilguy Live Feed",
@@ -133,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -143,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -471,14 +451,24 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 19,
+    "checked": 24,
     "dead": 14,
     "days": 14
   },
-  "linkless": 21952,
+  "linkless": 22008,
   "alerts": [
     {
       "kind": "failing",
@@ -523,52 +513,52 @@
     {
       "kind": "quiet",
       "source": "breadth",
-      "detail": "424.7h since last data"
+      "detail": "425.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "424.7h since last data"
+      "detail": "425.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "424.7h since last data"
+      "detail": "425.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "424.7h since last data"
+      "detail": "425.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "424.7h since last data"
+      "detail": "425.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "424.7h since last data"
+      "detail": "425.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "424.7h since last data"
+      "detail": "425.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "424.7h since last data"
+      "detail": "425.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "424.7h since last data"
+      "detail": "425.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "358.2h since last data"
+      "detail": "359.2h since last data"
     }
   ],
   "healthy": false
