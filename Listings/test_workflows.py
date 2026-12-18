@@ -51,9 +51,12 @@ def test_rejected_push_replays_changes_without_pulling_full_history():
     """A lost push race must not kill the step or corrupt the retry tree."""
     for name in PUBLISHERS:
         text = (WORKFLOWS / name).read_text(encoding="utf-8")
-        assert "git fetch --depth=1 origin main" in text, name
-        assert "git merge --no-edit -X theirs origin/main" in text, name
         assert "git pull --rebase" not in text, name
+        if name == "update-priority.yml":
+            assert ".github/scripts/push-feed.sh" in text, name
+        else:
+            assert "git fetch --depth=1 origin main" in text, name
+            assert "git merge --no-edit -X theirs origin/main" in text, name
 
 
 # ── schedules ────────────────────────────────────────────────────────────────
