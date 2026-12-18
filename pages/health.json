@@ -1,46 +1,36 @@
 {
-  "generated_at": "2026-12-18T22:12:09Z",
+  "generated_at": "2026-12-18T23:12:50Z",
   "totals": {
-    "sources": 45,
-    "discovered": 65891,
+    "sources": 44,
+    "discovered": 65948,
     "valid": 40344,
-    "new": 9,
+    "new": 65,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 48,
+    "closed": 76,
     "dead_links": 6
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27161,
-      "searchtern": 87088
+      "listings": 27035,
+      "searchtern": 86915
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261218T221330Z-4b784bb33c65",
+    "generation": "20261218T231402Z-4e03d77941a2",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 8,
-      "share_of_new_pct": 88.89,
+      "new": 65,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4351
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 11.11,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 919
+      "new_7d": 4055
     },
     {
       "source": "jobhive",
@@ -50,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 7190
+      "new_7d": 6068
     },
     {
       "source": "md:lilguy Live Feed",
@@ -73,7 +63,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SimplifyJobs Off-Season 2027",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -83,7 +73,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:SimplifyJobs Off-Season 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -203,7 +193,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:zshah101 Summer 2027 US",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -213,7 +203,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zshah101 Summer 2027 US",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,7 +383,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -403,7 +393,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -474,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 13,
+    "checked": 29,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22034,
+  "linkless": 22102,
   "alerts": [
     {
       "kind": "failing",
