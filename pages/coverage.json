@@ -1,32 +1,32 @@
 {
   "scheme": "career-family-v1",
-  "generation": "20261217T234638Z-399b1daed8e6",
-  "generated_at": "2026-12-17T23:46:41.508540+00:00",
+  "generation": "20261218T001348Z-952131c0456c",
+  "generated_at": "2026-12-18T00:13:51.711152+00:00",
   "run": {
-    "generation": "20261217T234638Z-399b1daed8e6",
+    "generation": "20261218T001348Z-952131c0456c",
     "published": {
-      "listings": 26615,
-      "searchtern": 87218
+      "listings": 26598,
+      "searchtern": 86834
     },
     "publication_status": "published"
   },
   "totals": {
-    "published": 87218,
-    "technology_subset": 26615,
-    "snapshot_fresh": 87218,
+    "published": 86834,
+    "technology_subset": 26598,
+    "snapshot_fresh": 86834,
     "republished": 0,
     "career_families": 16,
-    "other_professional": 20308,
-    "low_confidence": 20302,
-    "liveness_checked": 51,
+    "other_professional": 20218,
+    "low_confidence": 20212,
+    "liveness_checked": 50,
     "liveness_dead": 16
   },
   "verification": {
-    "snapshot_fresh": 87218,
+    "snapshot_fresh": 86834,
     "republished": 0,
     "snapshot_fresh_pct": 100.0,
     "liveness": {
-      "checked": 51,
+      "checked": 50,
       "dead": 16,
       "policy": "liveness = the posting URL was requested this run (new rows plus a rotating stale slice) and answered. checked=0 means no evidence was gathered this run, not that every row is alive."
     },
@@ -35,68 +35,68 @@
   "fields": [
     {
       "field": "id",
-      "filled": 87217,
+      "filled": 86833,
       "pct": 100.0
     },
     {
       "field": "company",
-      "filled": 87218,
+      "filled": 86834,
       "pct": 100.0
     },
     {
       "field": "company_key",
-      "filled": 87218,
+      "filled": 86834,
       "pct": 100.0
     },
     {
       "field": "role",
-      "filled": 87218,
+      "filled": 86834,
       "pct": 100.0
     },
     {
       "field": "location",
-      "filled": 87218,
+      "filled": 86834,
       "pct": 100.0
     },
     {
       "field": "date",
-      "filled": 80076,
-      "pct": 91.81
+      "filled": 79682,
+      "pct": 91.76
     },
     {
       "field": "link",
-      "filled": 87218,
+      "filled": 86834,
       "pct": 100.0
     },
     {
       "field": "description",
-      "filled": 87218,
+      "filled": 86834,
       "pct": 100.0
     },
     {
       "field": "salary_min",
-      "filled": 2094,
-      "pct": 2.4
+      "filled": 2064,
+      "pct": 2.38
     },
     {
       "field": "first_seen_at",
-      "filled": 34453,
-      "pct": 39.5
+      "filled": 34315,
+      "pct": 39.52
     },
     {
       "field": "country_iso",
-      "filled": 84913,
-      "pct": 97.36
+      "filled": 84529,
+      "pct": 97.35
     },
     {
       "field": "job_type",
-      "filled": 87218,
+      "filled": 86834,
       "pct": 100.0
     },
     {
       "field": "ats_id",
-      "filled": 77181,
-      "pct": 88.49
+      "filled": 76811,
+      "pct": 88.46
     },
     {
       "field": "closed_at",
@@ -107,322 +107,322 @@
   "career_families": [
     {
       "name": "Software Engineering & Technology",
-      "total": 26693,
-      "snapshot_fresh": 19765,
-      "share_pct": 30.6,
-      "snapshot_fresh_pct": 74.05
+      "total": 26591,
+      "snapshot_fresh": 19714,
+      "share_pct": 30.62,
+      "snapshot_fresh_pct": 74.14
     },
     {
       "name": "Other Professional",
-      "total": 20308,
-      "snapshot_fresh": 20308,
+      "total": 20218,
+      "snapshot_fresh": 20218,
       "share_pct": 23.28,
       "snapshot_fresh_pct": 100.0,
       "fallback": true
     },
     {
       "name": "Healthcare, Clinical & Public Health",
-      "total": 9538,
-      "snapshot_fresh": 9383,
-      "share_pct": 10.94,
-      "snapshot_fresh_pct": 98.37
+      "total": 9526,
+      "snapshot_fresh": 9370,
+      "share_pct": 10.97,
+      "snapshot_fresh_pct": 98.36
     },
     {
       "name": "Engineering (Mechanical, Electrical, Civil, Industrial, Aerospace)",
-      "total": 8462,
-      "snapshot_fresh": 7984,
-      "share_pct": 9.7,
-      "snapshot_fresh_pct": 94.35
+      "total": 8381,
+      "snapshot_fresh": 7912,
+      "share_pct": 9.65,
+      "snapshot_fresh_pct": 94.4
     },
     {
       "name": "Sales & Customer Success",
-      "total": 6084,
-      "snapshot_fresh": 5576,
-      "share_pct": 6.98,
+      "total": 6036,
+      "snapshot_fresh": 5532,
+      "share_pct": 6.95,
       "snapshot_fresh_pct": 91.65
     },
     {
       "name": "Finance, Accounting & Banking",
-      "total": 5037,
-      "snapshot_fresh": 4849,
+      "total": 5018,
+      "snapshot_fresh": 4831,
       "share_pct": 5.78,
       "snapshot_fresh_pct": 96.27
     },
     {
       "name": "Supply Chain, Procurement & Logistics",
-      "total": 3421,
-      "snapshot_fresh": 3421,
+      "total": 3401,
+      "snapshot_fresh": 3401,
       "share_pct": 3.92,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Operations & Project Management",
-      "total": 3210,
-      "snapshot_fresh": 3210,
+      "total": 3197,
+      "snapshot_fresh": 3197,
       "share_pct": 3.68,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Design, UX/UI & Creative",
-      "total": 3104,
-      "snapshot_fresh": 3104,
+      "total": 3088,
+      "snapshot_fresh": 3088,
       "share_pct": 3.56,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Marketing, Communications & PR",
-      "total": 2561,
-      "snapshot_fresh": 2027,
-      "share_pct": 2.94,
-      "snapshot_fresh_pct": 79.15
+      "total": 2541,
+      "snapshot_fresh": 2010,
+      "share_pct": 2.93,
+      "snapshot_fresh_pct": 79.1
     },
     {
       "name": "Business Analysis, Consulting & Administration",
-      "total": 2280,
-      "snapshot_fresh": 2280,
-      "share_pct": 2.61,
+      "total": 2271,
+      "snapshot_fresh": 2271,
+      "share_pct": 2.62,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Scientific Research, Lab & Biotech",
-      "total": 1898,
-      "snapshot_fresh": 1898,
+      "total": 1895,
+      "snapshot_fresh": 1895,
       "share_pct": 2.18,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Legal & Compliance",
-      "total": 1181,
-      "snapshot_fresh": 1181,
+      "total": 1171,
+      "snapshot_fresh": 1171,
       "share_pct": 1.35,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Human Resources & Recruiting",
-      "total": 1087,
-      "snapshot_fresh": 1087,
-      "share_pct": 1.25,
+      "total": 1080,
+      "snapshot_fresh": 1080,
+      "share_pct": 1.24,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Education & Teaching",
-      "total": 879,
-      "snapshot_fresh": 879,
+      "total": 876,
+      "snapshot_fresh": 876,
       "share_pct": 1.01,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Government & Public Service",
-      "total": 266,
-      "snapshot_fresh": 266,
-      "share_pct": 0.3,
+      "total": 268,
+      "snapshot_fresh": 268,
+      "share_pct": 0.31,
       "snapshot_fresh_pct": 100.0
     }
   ],
   "industries": [
     {
       "name": "Unclassified",
-      "total": 20308,
-      "snapshot_fresh": 20308,
+      "total": 20218,
+      "snapshot_fresh": 20218,
       "share_pct": 23.28,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Technology",
-      "total": 19765,
-      "snapshot_fresh": 19765,
-      "share_pct": 22.66,
+      "total": 19714,
+      "snapshot_fresh": 19714,
+      "share_pct": 22.7,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Healthcare",
-      "total": 9383,
-      "snapshot_fresh": 9383,
-      "share_pct": 10.76,
+      "total": 9370,
+      "snapshot_fresh": 9370,
+      "share_pct": 10.79,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Financial Services",
-      "total": 4849,
-      "snapshot_fresh": 4849,
+      "total": 4831,
+      "snapshot_fresh": 4831,
       "share_pct": 5.56,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Construction & Trades",
-      "total": 4044,
-      "snapshot_fresh": 4044,
-      "share_pct": 4.64,
+      "total": 4003,
+      "snapshot_fresh": 4003,
+      "share_pct": 4.61,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Engineering",
-      "total": 3940,
-      "snapshot_fresh": 3940,
-      "share_pct": 4.52,
+      "total": 3909,
+      "snapshot_fresh": 3909,
+      "share_pct": 4.5,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Logistics & Manufacturing",
-      "total": 3421,
-      "snapshot_fresh": 3421,
+      "total": 3401,
+      "snapshot_fresh": 3401,
       "share_pct": 3.92,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Sales",
-      "total": 3331,
-      "snapshot_fresh": 3331,
-      "share_pct": 3.82,
+      "total": 3305,
+      "snapshot_fresh": 3305,
+      "share_pct": 3.81,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Operations",
-      "total": 3210,
-      "snapshot_fresh": 3210,
+      "total": 3197,
+      "snapshot_fresh": 3197,
       "share_pct": 3.68,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Design & Creative",
-      "total": 3104,
-      "snapshot_fresh": 3104,
+      "total": 3088,
+      "snapshot_fresh": 3088,
       "share_pct": 3.56,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Business Services",
-      "total": 2280,
-      "snapshot_fresh": 2280,
-      "share_pct": 2.61,
+      "total": 2271,
+      "snapshot_fresh": 2271,
+      "share_pct": 2.62,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Retail & Hospitality",
-      "total": 2245,
-      "snapshot_fresh": 2245,
-      "share_pct": 2.57,
+      "total": 2227,
+      "snapshot_fresh": 2227,
+      "share_pct": 2.56,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Marketing & Media",
-      "total": 2027,
-      "snapshot_fresh": 2027,
-      "share_pct": 2.32,
+      "total": 2010,
+      "snapshot_fresh": 2010,
+      "share_pct": 2.31,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Research & Science",
-      "total": 1898,
-      "snapshot_fresh": 1898,
+      "total": 1895,
+      "snapshot_fresh": 1895,
       "share_pct": 2.18,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Legal Services",
-      "total": 1181,
-      "snapshot_fresh": 1181,
+      "total": 1171,
+      "snapshot_fresh": 1171,
       "share_pct": 1.35,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Human Resources",
-      "total": 1087,
-      "snapshot_fresh": 1087,
-      "share_pct": 1.25,
+      "total": 1080,
+      "snapshot_fresh": 1080,
+      "share_pct": 1.24,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Education",
-      "total": 879,
-      "snapshot_fresh": 879,
+      "total": 876,
+      "snapshot_fresh": 876,
       "share_pct": 1.01,
       "snapshot_fresh_pct": 100.0
     },
     {
       "name": "Public Sector",
-      "total": 266,
-      "snapshot_fresh": 266,
-      "share_pct": 0.3,
+      "total": 268,
+      "snapshot_fresh": 268,
+      "share_pct": 0.31,
       "snapshot_fresh_pct": 100.0
     }
   ],
   "job_types": {
-    "internship": 67672,
-    "new_grad": 19546
+    "internship": 67365,
+    "new_grad": 19469
   },
   "sources": [
     {
       "source": "jobhive",
-      "rows": 67367,
-      "share_pct": 77.24,
-      "snapshot_fresh": 67367
+      "rows": 66938,
+      "share_pct": 77.09,
+      "snapshot_fresh": 66938
     },
     {
       "source": "aprameyak Summer 2027",
-      "rows": 3556,
-      "share_pct": 4.08,
-      "snapshot_fresh": 3556
+      "rows": 3560,
+      "share_pct": 4.1,
+      "snapshot_fresh": 3560
     },
     {
       "source": "lilguy Live Feed",
-      "rows": 2923,
-      "share_pct": 3.35,
-      "snapshot_fresh": 2923
+      "rows": 2936,
+      "share_pct": 3.38,
+      "snapshot_fresh": 2936
     },
     {
       "source": "ats",
       "rows": 2101,
-      "share_pct": 2.41,
+      "share_pct": 2.42,
       "snapshot_fresh": 2101
     },
     {
       "source": "aprameyak New Grad 2027",
-      "rows": 1699,
-      "share_pct": 1.95,
-      "snapshot_fresh": 1699
+      "rows": 1709,
+      "share_pct": 1.97,
+      "snapshot_fresh": 1709
     },
     {
       "source": "GodlyDonuts keryx Internships",
-      "rows": 1264,
-      "share_pct": 1.45,
-      "snapshot_fresh": 1264
+      "rows": 1270,
+      "share_pct": 1.46,
+      "snapshot_fresh": 1270
     },
     {
       "source": "aprameyak Off-Cycle/Co-op",
-      "rows": 1022,
-      "share_pct": 1.17,
-      "snapshot_fresh": 1022
+      "rows": 1032,
+      "share_pct": 1.19,
+      "snapshot_fresh": 1032
     },
     {
       "source": "SuryaHarikrishnan DS/AI",
-      "rows": 889,
-      "share_pct": 1.02,
-      "snapshot_fresh": 889
+      "rows": 920,
+      "share_pct": 1.06,
+      "snapshot_fresh": 920
     },
     {
       "source": "SuryaHarikrishnan SWE Track",
-      "rows": 729,
+      "rows": 732,
       "share_pct": 0.84,
-      "snapshot_fresh": 729
+      "snapshot_fresh": 732
     },
     {
       "source": "speedyapply SWE New Grad USA",
-      "rows": 727,
-      "share_pct": 0.83,
-      "snapshot_fresh": 727
+      "rows": 728,
+      "share_pct": 0.84,
+      "snapshot_fresh": 728
     },
     {
       "source": "speedyapply SWE New Grad Intl",
-      "rows": 523,
-      "share_pct": 0.6,
-      "snapshot_fresh": 523
+      "rows": 527,
+      "share_pct": 0.61,
+      "snapshot_fresh": 527
     },
     {
       "source": "SuryaHarikrishnan Hardware",
-      "rows": 512,
+      "rows": 516,
       "share_pct": 0.59,
-      "snapshot_fresh": 512
+      "snapshot_fresh": 516
     },
     {
       "source": "speedyapply AI New Grad USA",
@@ -432,27 +432,27 @@
     },
     {
       "source": "speedyapply AI New Grad Intl",
-      "rows": 370,
+      "rows": 363,
       "share_pct": 0.42,
-      "snapshot_fresh": 370
-    },
-    {
-      "source": "zshah101 Summer 2027 US",
-      "rows": 365,
-      "share_pct": 0.42,
-      "snapshot_fresh": 365
+      "snapshot_fresh": 363
     },
     {
       "source": "SimplifyJobs New Grad",
+      "rows": 353,
+      "share_pct": 0.41,
+      "snapshot_fresh": 353
+    },
+    {
+      "source": "zshah101 Summer 2027 US",
       "rows": 352,
-      "share_pct": 0.4,
+      "share_pct": 0.41,
       "snapshot_fresh": 352
     },
     {
       "source": "speedyapply AI 2027",
-      "rows": 336,
+      "rows": 338,
       "share_pct": 0.39,
-      "snapshot_fresh": 336
+      "snapshot_fresh": 338
     },
     {
       "source": "priority",
@@ -462,9 +462,9 @@
     },
     {
       "source": "speedyapply SWE 2027",
-      "rows": 262,
-      "share_pct": 0.3,
-      "snapshot_fresh": 262
+      "rows": 266,
+      "share_pct": 0.31,
+      "snapshot_fresh": 266
     },
     {
       "source": "GodlyDonuts keryx New Grad",
@@ -474,93 +474,93 @@
     },
     {
       "source": "speedyapply AI Intern Intl",
-      "rows": 206,
-      "share_pct": 0.24,
-      "snapshot_fresh": 206
+      "rows": 184,
+      "share_pct": 0.21,
+      "snapshot_fresh": 184
     },
     {
       "source": "speedyapply SWE 2027 Intern Intl",
-      "rows": 164,
-      "share_pct": 0.19,
-      "snapshot_fresh": 164
+      "rows": 160,
+      "share_pct": 0.18,
+      "snapshot_fresh": 160
     },
     {
       "source": "SuryaHarikrishnan Product",
-      "rows": 137,
+      "rows": 140,
       "share_pct": 0.16,
-      "snapshot_fresh": 137
+      "snapshot_fresh": 140
     },
     {
       "source": "SuryaHarikrishnan Quant",
       "rows": 135,
-      "share_pct": 0.15,
+      "share_pct": 0.16,
       "snapshot_fresh": 135
     },
     {
-      "source": "zshah101 Automated List",
-      "rows": 103,
-      "share_pct": 0.12,
-      "snapshot_fresh": 103
-    },
-    {
       "source": "SimplifyJobs Summer 2027",
-      "rows": 92,
+      "rows": 95,
       "share_pct": 0.11,
-      "snapshot_fresh": 92
+      "snapshot_fresh": 95
     },
     {
-      "source": "zapplyjobs New Grad SWE 2027",
-      "rows": 87,
-      "share_pct": 0.1,
-      "snapshot_fresh": 87
+      "source": "zshah101 Automated List",
+      "rows": 95,
+      "share_pct": 0.11,
+      "snapshot_fresh": 95
     },
     {
       "source": "sndsh404 Summer 2027",
+      "rows": 82,
+      "share_pct": 0.09,
+      "snapshot_fresh": 82
+    },
+    {
+      "source": "zapplyjobs New Grad SWE 2027",
       "rows": 81,
       "share_pct": 0.09,
       "snapshot_fresh": 81
     },
     {
-      "source": "ApplyGuy New Grad",
-      "rows": 54,
-      "share_pct": 0.06,
-      "snapshot_fresh": 54
+      "source": "zapplyjobs New Grad Data Science 2027",
+      "rows": 46,
+      "share_pct": 0.05,
+      "snapshot_fresh": 46
     },
     {
-      "source": "zapplyjobs New Grad Data Science 2027",
-      "rows": 47,
+      "source": "ApplyGuy New Grad",
+      "rows": 42,
       "share_pct": 0.05,
-      "snapshot_fresh": 47
+      "snapshot_fresh": 42
     },
     {
       "source": "zapplyjobs Internships 2027",
-      "rows": 40,
-      "share_pct": 0.05,
-      "snapshot_fresh": 40
+      "rows": 39,
+      "share_pct": 0.04,
+      "snapshot_fresh": 39
     },
     {
       "source": "zapplyjobs Canada 2027",
-      "rows": 37,
+      "rows": 38,
       "share_pct": 0.04,
-      "snapshot_fresh": 37
+      "snapshot_fresh": 38
     },
     {
       "source": "zapplyjobs New Grad 2027",
-      "rows": 30,
-      "share_pct": 0.03,
-      "snapshot_fresh": 30
-    },
-    {
-      "source": "skillexchange",
-      "rows": 19,
-      "share_pct": 0.02,
-      "snapshot_fresh": 19
+      "rows": 31,
+      "share_pct": 0.04,
+      "snapshot_fresh": 31
     },
     {
       "source": "SimplifyJobs Off-Season 2027",
-      "rows": 13,
-      "share_pct": 0.01,
-      "snapshot_fresh": 13
+      "rows": 29,
+      "share_pct": 0.03,
+      "snapshot_fresh": 29
+    },
+    {
+      "source": "skillexchange",
+      "rows": 20,
+      "share_pct": 0.02,
+      "snapshot_fresh": 20
     },
     {
       "source": "summer2026internships",
@@ -576,21 +576,21 @@
     }
   ],
   "rejections": {
-    "searchtern:no_apply_link": 34945,
-    "searchtern:non_english": 9235,
-    "searchtern:blocked_company": 1868,
-    "searchtern:empty_company": 40,
-    "searchtern:duplicate_url": 164,
-    "listings:no_apply_link": 23135,
-    "listings:inactive": 7807,
-    "listings:non_english": 2609,
-    "listings:blocked_company": 143,
-    "listings:empty_company": 8,
-    "listings:duplicate_url": 151
+    "searchtern:no_apply_link": 34805,
+    "searchtern:non_english": 9204,
+    "searchtern:blocked_company": 1866,
+    "searchtern:empty_company": 47,
+    "searchtern:duplicate_url": 160,
+    "listings:no_apply_link": 23023,
+    "listings:inactive": 7686,
+    "listings:non_english": 2606,
+    "listings:blocked_company": 141,
+    "listings:empty_company": 9,
+    "listings:duplicate_url": 147
   },
   "inputs": {
     "snapshots": {
-      "generated_at": "2026-12-17T23:44:36.728413+00:00",
+      "generated_at": "2026-12-18T00:11:49.013162+00:00",
       "count": 11,
       "expected": [
         "jobhive",
