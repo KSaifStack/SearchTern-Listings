@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T11:11:33Z",
+ "built_at": "2026-12-18T13:05:23Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -18268,6 +18268,11 @@
   "dnllc": {
    "fetched_at": "2026-11-09T00:12:57Z",
    "label": "dnllc",
+   "titles": []
+  },
+  "dnv": {
+   "fetched_at": "2026-12-18T13:05:22Z",
+   "label": "DNV",
    "titles": []
   },
   "doctolib": {
