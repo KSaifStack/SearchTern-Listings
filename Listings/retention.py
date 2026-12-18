@@ -30,6 +30,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from datetime import UTC, datetime
 
 import candidates
@@ -37,9 +38,9 @@ import candidates
 IMMUTABLE_PREFIXES = ("searchtern-", "listings-")
 CANDIDATE_PREFIX = "candidate-"
 PROTECTED = ("manifest.json", "feed-manifest.json")
-DEFAULT_GRACE_DAYS = 7.0
-DEFAULT_KEEP_CANDIDATES = 12
-DEFAULT_CANDIDATE_KEEP_DAYS = 30.0
+DEFAULT_GRACE_DAYS = 0.25
+DEFAULT_KEEP_CANDIDATES = 8
+DEFAULT_CANDIDATE_KEEP_DAYS = 1.0
 
 
 def _parse(value) -> datetime | None:
@@ -287,17 +288,51 @@ def main(argv=None) -> int:
 
     if not args.delete:
         return 0
-    for item in plan["delete"]:
-        # Release API delete is by asset id; resolve it immediately before each
-        # delete so a concurrently replaced release cannot remove a new asset.
-        fresh = _release_payload(args.repo, args.tag)
-        identifier = asset_id(fresh.get("assets") or [], item["name"])
+    # Delete by the ids from the listing the plan was built from. Re-reading the
+    # whole paginated release for every asset made pruning O(n^2) API calls and
+    # could exhaust the rate limit before freeing a capped release. Only an id
+    # not present in the original listing triggers a refresh.
+    ids = {
+        str(asset.get("name")): asset.get("id")
+        for asset in (payload.get("assets") or [])
+        if isinstance(asset, dict)
+    }
+
+    def delete_one(item: dict) -> str:
+        identifier = ids.get(item["name"])
         if identifier is None:
-            print(f"  {item['name']}: already gone")
-            continue
-        _run(["gh", "api", "-X", "DELETE",
-              f"repos/{args.repo}/releases/assets/{identifier}"])
-        print(f"deleted {item['name']}")
+            fresh = _release_payload(args.repo, args.tag)
+            identifier = asset_id(fresh.get("assets") or [], item["name"])
+        if identifier is None:
+            return f"  {item['name']}: already gone"
+        for attempt in range(1, 5):
+            try:
+                _run(["gh", "api", "-X", "DELETE",
+                      f"repos/{args.repo}/releases/assets/{identifier}"])
+                return f"deleted {item['name']}"
+            except subprocess.CalledProcessError as exc:
+                text = " ".join(str(part or "") for part in (
+                    getattr(exc, "stderr", ""), getattr(exc, "stdout", ""), exc,
+                )).lower()
+                if "404" in text or "not found" in text:
+                    return f"  {item['name']}: already gone"
+                transient = any(marker in text for marker in (
+                    "rate limit", "secondary rate", "abuse", "429", "500",
+                    "502", "503", "504", "timeout", "timed out", "connection",
+                ))
+                if transient and attempt < 4:
+                    time.sleep(2 * attempt)
+                    continue
+                raise RuntimeError(
+                    f"delete {item['name']} failed: {text.strip() or exc}"
+                ) from exc
+        raise RuntimeError(f"delete {item['name']} failed after retries")
+
+    from concurrent.futures import ThreadPoolExecutor
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for message in pool.map(delete_one, plan["delete"]):
+            print(message)
     return 0
 
 

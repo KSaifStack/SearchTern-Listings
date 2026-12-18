@@ -46,7 +46,8 @@ def test_protected_and_young_assets_are_kept():
         asset("searchtern-aaaa.json", 1, 10),
         asset("candidate-all-20261213T080000Z-bbbb.json", 1, 10),
     ]
-    plan = retention.plan_prune(assets, set(), NOW, grace_days=7)
+    plan = retention.plan_prune(assets, set(), NOW, grace_days=7,
+                                candidate_keep_days=30)
     assert plan["delete"] == []
     assert plan["bytes_reclaimed"] == 0
 

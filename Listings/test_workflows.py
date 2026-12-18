@@ -1,7 +1,4 @@
 """Workflow contracts: schedules, concurrency, and manifest-last publication."""
-import os
-import shutil
-import subprocess
 from pathlib import Path
 
 import yaml
@@ -47,29 +44,21 @@ def test_every_publisher_runs_pytest_before_the_scraper():
         assert text.index("python -m pytest -q") < text.index("generate_listings.py"), name
 
 
-def test_rejected_push_replays_changes_without_pulling_full_history():
-    """A lost push race must not kill the step or corrupt the retry tree.
+def test_rejected_push_merges_instead_of_rebasing_the_binary_caches():
+    """A lost push race must not kill the step.
 
-    Heavy #259-#261 and runs #49711532808/#49713878140 failed at the commit
-    step: a shorter run published mid-scrape, the retry merged with
-    rename/rename conflicts or refused untracked candidate/digest files, and
-    the old `git add -A` fallback staged files the workflow must not commit.
-    The shared push helper cleans only excluded outputs, fetches depth 1 (the
-    repository is ~13.7 GB and a plain fetch stalled for 12 minutes), and
-    replays the local paths while keeping remote copies on conflicts.
+    Heavy #259-#261 failed at the commit step after 6-21s: the push was rejected
+    because a shorter run published mid-scrape, and the unguarded
+    `git pull --rebase` that followed could not merge the binary cache parquet
+    files. `run:` is bash -e, so the non-zero pull ended the step before a
+    single retry ran. Merge, and keep the remote copy of a file both runs
+    rewrote.
     """
-    script = (WORKFLOWS.parent / "scripts" / "push-feed.sh").read_text(
-        encoding="utf-8")
-    assert "timeout 180 git fetch --depth=1 origin main" in script
-    assert "git merge --no-edit -X theirs origin/main" not in script
-    assert "git diff --name-status --no-renames -z" in script
-    assert 'git checkout "$local_commit" -- "$path"' in script
-    assert "git clean -fd -- candidate digests" in script
-    assert "git add -A" not in script
     for name in PUBLISHERS:
         text = (WORKFLOWS / name).read_text(encoding="utf-8")
         assert "git pull --rebase" not in text, name
-        assert ".github/scripts/push-feed.sh" in text, name
+        assert "git merge --no-edit -X theirs origin/main" in text, name
+        assert "git checkout --theirs" in text, name
 
 
 # ── schedules ────────────────────────────────────────────────────────────────
@@ -197,6 +186,18 @@ def test_every_publisher_recovers_recorded_candidates_before_promoting():
         assert "recover" in recover["run"], name
 
 
+def test_every_publisher_prunes_unreferenced_assets_after_promoting():
+    for name in FEED_PUBLISHERS:
+        steps = load(name)["jobs"]["publish"]["steps"]
+        names = [step.get("name") for step in steps]
+        assert "Prune unreferenced release assets" in names, name
+        assert names.index("Prune unreferenced release assets") > names.index(
+            "Promote manifests (manifest.json last)"), name
+        prune = steps[names.index("Prune unreferenced release assets")]
+        assert "retention.py" in prune["run"] and "--delete" in prune["run"], name
+        assert prune["env"]["GH_TOKEN"] == "${{ github.token }}", name
+
+
 def test_ci_runs_actionlint_and_pins_its_version():
     text = (WORKFLOWS / "lint.yml").read_text(encoding="utf-8")
     assert "download-actionlint.bash) 1.7.12" in text
@@ -207,83 +208,5 @@ def test_ci_runs_actionlint_and_pins_its_version():
 
 def test_priorities_still_commit_only_the_fast_lane():
     text = (WORKFLOWS / "update-priority.yml").read_text(encoding="utf-8")
-    assert "push-feed.sh" in text and "pages/priority.json" in text
+    assert "git add pages/priority.json" in text
     assert "release_assets.py" not in text
-
-
-def _git(cwd, *args, check=True):
-    env = os.environ.copy()
-    env.update({
-        "GIT_AUTHOR_NAME": "Test",
-        "GIT_AUTHOR_EMAIL": "test@example.test",
-        "GIT_COMMITTER_NAME": "Test",
-        "GIT_COMMITTER_EMAIL": "test@example.test",
-    })
-    return subprocess.run(
-        ["git", *args], cwd=cwd, env=env, text=True, capture_output=True,
-        check=check,
-    )
-
-
-def test_push_helper_recovers_from_rename_conflict(tmp_path):
-    """The real script resolves rename/rename and never commits candidate files."""
-    script = WORKFLOWS.parent / "scripts" / "push-feed.sh"
-    remote = tmp_path / "remote.git"
-    local = tmp_path / "local"
-    other = tmp_path / "other"
-    subprocess.run(
-        ["git", "init", "--bare", "-b", "main", str(remote)],
-        check=True, capture_output=True,
-    )
-    subprocess.run(
-        ["git", "init", "-b", "main", str(local)],
-        check=True, capture_output=True,
-    )
-    (local / ".github" / "scripts").mkdir(parents=True)
-    (local / "pages" / "shadow").mkdir(parents=True)
-    shutil.copy2(script, local / ".github" / "scripts" / "push-feed.sh")
-    (local / "pages" / "shadow" / "base.json").write_text(
-        '{"generation": 1}\n', encoding="utf-8")
-    (local / "README.md").write_text("base\n", encoding="utf-8")
-    _git(local, "add", ".")
-    _git(local, "commit", "-m", "initial")
-    _git(local, "remote", "add", "origin", str(remote))
-    _git(local, "push", "-u", "origin", "main")
-    subprocess.run(
-        ["git", "clone", str(remote), str(other)],
-        check=True, capture_output=True,
-    )
-    _git(other, "mv", "pages/shadow/base.json", "pages/shadow/remote.json")
-    (other / "README.md").write_text("remote\n", encoding="utf-8")
-    _git(other, "add", ".")
-    _git(other, "commit", "-m", "remote update")
-    _git(other, "push", "origin", "main")
-
-    _git(local, "mv", "pages/shadow/base.json", "pages/shadow/local.json")
-    (local / "README.md").write_text("local\n", encoding="utf-8")
-    (local / "candidate").mkdir()
-    (local / "candidate" / "candidate.json").write_text("{}\n", encoding="utf-8")
-    (local / "digests").mkdir()
-    (local / "digests" / "new.json").write_text("{}\n", encoding="utf-8")
-
-    env = os.environ.copy()
-    env.update({
-        "GIT_AUTHOR_NAME": "Test",
-        "GIT_AUTHOR_EMAIL": "test@example.test",
-        "GIT_COMMITTER_NAME": "Test",
-        "GIT_COMMITTER_EMAIL": "test@example.test",
-        "PUSH_FEED_RETRY_SECS": "0",
-    })
-    result = subprocess.run(
-        [
-            "bash", ".github/scripts/push-feed.sh",
-            "Update job listings [skip ci]", "README.md", "pages",
-        ],
-        cwd=local, env=env, text=True, capture_output=True,
-    )
-    assert result.returncode == 0, result.stdout + result.stderr
-    _git(local, "fetch", "origin")
-    tree = _git(local, "ls-tree", "-r", "--name-only", "origin/main").stdout.splitlines()
-    assert "pages/shadow/remote.json" in tree
-    assert "candidate/candidate.json" not in tree
-    assert "digests/new.json" not in tree
