@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T15:11:50Z",
+ "built_at": "2026-12-18T18:11:41Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -57394,7 +57394,7 @@
    ]
   },
   "trane technologies": {
-   "fetched_at": "2026-11-03T17:29:25Z",
+   "fetched_at": "2026-12-18T18:11:41Z",
    "label": "Trane Technologies",
    "titles": [
     {
@@ -57416,6 +57416,11 @@
      "count": 2,
      "median_salary": 95000,
      "title": "SENIOR ACOUSTIC ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 115617,
+     "title": "SENIOR DATABASE DEVELOPER SENIOR DEVELOPER"
     },
     {
      "count": 2,
@@ -57491,11 +57496,6 @@
      "count": 1,
      "median_salary": 130154,
      "title": "HVAC SYSTEMS APPLICATION ENGINEER"
-    },
-    {
-     "count": 1,
-     "median_salary": 132000,
-     "title": "HVAC SYSTEMS DEVELOPMENT ENGINEER"
     }
    ]
   },

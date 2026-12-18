@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-18T17:12:25Z",
+  "generated_at": "2026-12-18T18:12:12Z",
   "totals": {
     "sources": 44,
-    "discovered": 65738,
+    "discovered": 65786,
     "valid": 40344,
-    "new": 27,
+    "new": 134,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 74,
+    "closed": 217,
     "dead_links": 19
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27620,
-      "searchtern": 87175
+      "listings": 27564,
+      "searchtern": 87220
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261218T171401Z-455809ca77b9",
+    "generation": "20261218T181324Z-3f365eccf378",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 25,
-      "share_of_new_pct": 92.59,
+      "new": 134,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4078
+      "new_7d": 4212
     },
     {
       "source": "jobhive",
       "rows": 40344,
-      "new": 2,
-      "share_of_new_pct": 7.41,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
@@ -323,7 +323,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad Intl",
+      "source": "md:speedyapply AI New Grad USA",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -333,7 +333,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad USA",
+      "source": "md:speedyapply AI New Grad Intl",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 24,
-    "dead": 14,
+    "checked": 30,
+    "dead": 13,
     "days": 14
   },
-  "linkless": 22008,
+  "linkless": 21999,
   "alerts": [
     {
       "kind": "failing",
@@ -512,53 +512,48 @@
     },
     {
       "kind": "quiet",
-      "source": "breadth",
-      "detail": "425.7h since last data"
-    },
-    {
-      "kind": "quiet",
       "source": "breadth:Arbeitnow",
-      "detail": "425.7h since last data"
+      "detail": "426.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "425.7h since last data"
+      "detail": "426.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Himalayas",
-      "detail": "425.7h since last data"
+      "detail": "426.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Jobicy",
-      "detail": "425.7h since last data"
+      "detail": "426.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:RemoteOK",
-      "detail": "425.7h since last data"
+      "detail": "426.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Remotive",
-      "detail": "425.7h since last data"
+      "detail": "426.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:WeWorkRemotely",
-      "detail": "425.7h since last data"
+      "detail": "426.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "breadth:Working Nomads",
-      "detail": "425.7h since last data"
+      "detail": "426.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "ecr",
-      "detail": "359.2h since last data"
+      "detail": "360.2h since last data"
     }
   ],
   "healthy": false
