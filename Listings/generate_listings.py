@@ -28,7 +28,6 @@ import ats_new_sources
 import board_scheduler
 import breadth_sources
 import canonical
-import countries as _countries
 import classify
 import closure
 import discover_boards
@@ -66,6 +65,8 @@ from readme_utils import (
     clean_location,
     http_get,
 )
+
+import countries as _countries
 
 TIER_LIGHT = "light"
 TIER_MEDIUM = "medium"
@@ -832,7 +833,7 @@ def main(argv=None):
     readme_query = build_job_query(
         README_INTERN_COND, README_NEWGRAD_COND, README_TITLE_EXCLUSIONS,
         lookback_days=60,
-        extra_where=f"""
+        extra_where="""
             AND title ~ '^[[:ascii:]]+$'""",
     )
     # --- Listings.json pipeline (current generate_listings.py filters) ---
