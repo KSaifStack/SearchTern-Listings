@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 23,
+      "new": 7,
       "new_per_second": null
     },
     {
@@ -15,10 +15,10 @@
       "discovered": 0,
       "valid": 40649,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 1,
       "status": "ok",
       "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 2,
+      "new": 0,
       "new_per_second": null
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4300,
+      "discovered": 4303,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4300,
+      "discovered": 4303,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -92,7 +92,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2365,
       "valid": 0,
       "seconds": 0.0,
@@ -102,7 +102,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2365,
       "valid": 0,
       "seconds": 0.0,
@@ -123,7 +123,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2064,
+      "discovered": 2075,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 1900,
+      "discovered": 1885,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -143,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1502,
+      "discovered": 1498,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -163,7 +163,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1297,
+      "discovered": 1286,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -213,7 +213,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 879,
+      "discovered": 869,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 594,
+      "discovered": 592,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 479,
+      "discovered": 480,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 337,
+      "discovered": 338,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +353,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Product",
-      "discovered": 263,
+      "discovered": 258,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -383,7 +383,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Quant",
-      "discovered": 176,
+      "discovered": 174,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -430,21 +430,31 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 37,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
     }
   ],
   "totals": {
-    "sources": 43,
-    "discovered": 65654,
+    "sources": 44,
+    "discovered": 65661,
     "valid": 40649,
-    "new": 25,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 38,
-    "dead_links": 22
+    "closed": 64,
+    "dead_links": 21
   },
   "notes": [],
-  "generated_at": "2026-12-18T11:12:03Z",
-  "elapsed_seconds": 199.4,
+  "generated_at": "2026-12-18T12:12:52Z",
+  "elapsed_seconds": 246.1,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -452,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 26950,
-      "searchtern": 87410
+      "listings": 26948,
+      "searchtern": 87372
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261218T111353Z-98c60cc3f6ca",
+    "generation": "20261218T121450Z-126764c74d35",
     "publication_status": "published"
   }
 }
