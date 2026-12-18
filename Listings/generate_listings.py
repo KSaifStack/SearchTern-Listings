@@ -28,6 +28,7 @@ import ats_new_sources
 import board_scheduler
 import breadth_sources
 import canonical
+import countries as _countries
 import classify
 import closure
 import discover_boards
@@ -403,12 +404,7 @@ LISTINGS_NEWGRAD_COND = f"""
             OR commitment ILIKE '%entry%'
 """
 
-COUNTRY_EXCLUSIONS = """
-        AND country_iso NOT IN (
-            'DE', 'AT', 'CH', 'FR', 'PL', 'NO', 'SE', 'DK',
-            'NL', 'IT', 'ES', 'PT', 'RO', 'HU', 'CZ', 'SK',
-            'HR', 'BG', 'FI', 'LU', 'BE', 'MT', 'CY'
-        )"""
+COUNTRY_EXCLUSIONS = ""
 
 
 def build_job_query(intern_cond, newgrad_cond, title_exclusions, lookback_days, extra_where=""):
@@ -585,6 +581,9 @@ def _infer_country(location):
     if not location or not isinstance(location, str):
         return ''
     loc_lower = location.lower().strip()
+    inferred = _countries.infer_country(loc_lower)
+    if inferred:
+        return inferred
     for name, code in sorted(_LOC_TO_COUNTRY.items(), key=lambda x: -len(x[0])):
         if name in loc_lower:
             return code
@@ -595,7 +594,10 @@ def _infer_country(location):
             return 'US'
         if upper in _CA_PROVS and upper not in _AU_STATES:
             return 'CA'
-    code = _CITY_MAP.get(loc_lower.split(',')[0].strip())
+    city = loc_lower.split(',')[0].strip()
+    if city == 'remote':
+        return ''
+    code = _CITY_MAP.get(city)
     if code:
         return code
     return ''
@@ -831,7 +833,7 @@ def main(argv=None):
         README_INTERN_COND, README_NEWGRAD_COND, README_TITLE_EXCLUSIONS,
         lookback_days=60,
         extra_where=f"""
-            AND title ~ '^[[:ascii:]]+$'{COUNTRY_EXCLUSIONS}""",
+            AND title ~ '^[[:ascii:]]+$'""",
     )
     # --- Listings.json pipeline (current generate_listings.py filters) ---
     # Broader patterns, 90-day lookback, tech keyword filter, no country exclusions
@@ -1856,10 +1858,7 @@ def main(argv=None):
 
         # Split freehire data — README (with country/ASCII filters), listings (broader)
         fh_for_readme = fh_df[
-            ~fh_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                         'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                         'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(fh_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(fh_df["date"]) >= now - pd.Timedelta(days=60))
             & fh_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         fh_for_listings = fh_df[
@@ -1907,10 +1906,7 @@ def main(argv=None):
     if not breadth_df.empty:
         breadth_df = _dedup_across(readme_result, breadth_df)
         b_for_readme = breadth_df[
-            ~breadth_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                             'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                             'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(breadth_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(breadth_df["date"]) >= now - pd.Timedelta(days=60))
             & breadth_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         b_for_listings = breadth_df[
@@ -1941,10 +1937,7 @@ def main(argv=None):
             rss_df = _stamp(rss_df, "rss", now)
             rss_df = _dedup_across(readme_result, rss_df)
             r_for_readme = rss_df[
-                ~rss_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                             'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                             'HR','BG','FI','LU','BE','MT','CY'])
-                & (_to_dt(rss_df["date"]) >= now - pd.Timedelta(days=60))
+                (_to_dt(rss_df["date"]) >= now - pd.Timedelta(days=60))
                 & rss_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
             ].copy()
             r_for_listings = rss_df[
@@ -1986,10 +1979,7 @@ def main(argv=None):
     if not ats_new_df.empty:
         ats_new_df = _dedup_across(readme_result, ats_new_df)
         n_for_readme = ats_new_df[
-            ~ats_new_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                         'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                         'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(ats_new_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(ats_new_df["date"]) >= now - pd.Timedelta(days=60))
             & ats_new_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         n_for_listings = ats_new_df[
@@ -2032,10 +2022,7 @@ def main(argv=None):
     if not ats_df.empty:
         ats_df = _dedup_across(readme_result, ats_df)
         ats_for_readme = ats_df[
-            ~ats_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                         'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                         'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(ats_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(ats_df["date"]) >= now - pd.Timedelta(days=60))
             & ats_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         ats_for_listings = ats_df[
@@ -2077,10 +2064,7 @@ def main(argv=None):
 
     if not priority_df.empty:
         pri_for_readme = priority_df[
-            ~priority_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                              'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                              'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(priority_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(priority_df["date"]) >= now - pd.Timedelta(days=60))
             & priority_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         pri_for_listings = priority_df[
@@ -2156,10 +2140,7 @@ def main(argv=None):
         md_df = _dedup_across(readme_result, md_df)
         print(f"  After dedup vs existing sources: {len(md_df):,}")
         md_for_readme = md_df[
-            ~md_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                        'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                        'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(md_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(md_df["date"]) >= now - pd.Timedelta(days=60))
             & md_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         md_for_listings = md_df[
@@ -2206,10 +2187,7 @@ def main(argv=None):
         sx_df = _dedup_across(readme_result, sx_df)
         print(f"  SkillExchange after dedup vs existing sources: {len(sx_df):,}")
         sx_for_readme = sx_df[
-            ~sx_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                        'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                        'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(sx_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(sx_df["date"]) >= now - pd.Timedelta(days=60))
             & sx_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         sx_for_listings = sx_df[
@@ -2272,10 +2250,7 @@ def main(argv=None):
         ej_df = _dedup_across(readme_result, ej_df)
         print(f"  EchoJobs after dedup vs existing sources: {len(ej_df):,}")
         ej_for_readme = ej_df[
-            ~ej_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                        'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                        'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(ej_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(ej_df["date"]) >= now - pd.Timedelta(days=60))
             & ej_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         ej_for_listings = ej_df[
@@ -2312,10 +2287,7 @@ def main(argv=None):
         js_df = _dedup_across(readme_result, js_df)
         print(f"  JobSpy after dedup vs existing sources: {len(js_df):,}")
         js_for_readme = js_df[
-            ~js_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                        'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                        'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(js_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(js_df["date"]) >= now - pd.Timedelta(days=60))
             & js_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         js_for_listings = js_df[
@@ -3055,10 +3027,6 @@ def main(argv=None):
         md_final["location"] = md_final["location"].map(clean_location)
         md_final = md_final[md_final["company"].notna() & (md_final["company"] != "")]
 
-        md_final = md_final[
-            (md_final["country_iso"] == "US")
-            | ((md_final["country_iso"] == "") & md_final["location"].str.contains(_us_loc_re, na=False))
-        ]
         md_final = md_final[
             md_final["role"].str.lower().str.contains(TECH_KEYWORDS_RE, regex=True, na=False)
         ]
