@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-18T19:06:06Z",
+ "built_at": "2026-12-18T20:38:03Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -54646,7 +54646,7 @@
    "titles": []
   },
   "td bank": {
-   "fetched_at": "2026-10-25T22:12:19Z",
+   "fetched_at": "2026-12-18T20:38:03Z",
    "label": "TD Bank",
    "titles": [
     {

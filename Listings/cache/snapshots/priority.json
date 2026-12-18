@@ -1,10 +1,10 @@
 {
  "class": "priority_ats",
  "etag": "",
- "fetched_at": "2026-12-18T15:08:10.007014+00:00",
+ "fetched_at": "2026-12-18T20:35:40.394778+00:00",
  "provenance": "fetch",
  "rejections": 0,
- "rows": 320,
+ "rows": 318,
  "source": "priority",
  "status": "ok",
  "ttl_hours": 24
