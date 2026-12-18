@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T23:11:27Z",
+ "built_at": "2026-12-18T10:04:07Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -3663,6 +3663,22 @@
    "fetched_at": "2026-10-24T22:23:13Z",
    "label": "andurilindustries",
    "titles": []
+  },
+  "angelini pharma spa": {
+   "fetched_at": "2026-12-18T10:03:56Z",
+   "label": "Angelini Pharma Spa",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 105000,
+     "title": "QUALITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 111330,
+     "title": "COMPUTER SYSTEMS VALIDATION ENGINEER"
+    }
+   ]
   },
   "antares": {
    "fetched_at": "2026-11-07T23:32:28Z",
@@ -7992,6 +8008,11 @@
     }
    ]
   },
+  "bdo": {
+   "fetched_at": "2026-12-18T10:03:57Z",
+   "label": "BDO",
+   "titles": []
+  },
   "bechtel": {
    "fetched_at": "2026-11-17T21:43:29Z",
    "label": "Bechtel",
@@ -8389,6 +8410,17 @@
      "count": 1,
      "median_salary": 105000,
      "title": "ENGINEER"
+    }
+   ]
+  },
+  "bertelsmann": {
+   "fetched_at": "2026-12-18T10:03:57Z",
+   "label": "Bertelsmann",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 169541,
+     "title": "MANAGER, DATA SCIENCE"
     }
    ]
   },
@@ -23371,6 +23403,112 @@
     }
    ]
   },
+  "four seasons hotels and resorts": {
+   "fetched_at": "2026-12-18T10:03:58Z",
+   "label": "Four Seasons Hotels and Resorts",
+   "titles": [
+    {
+     "count": 19,
+     "median_salary": 106000,
+     "title": "SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 5,
+     "median_salary": 110000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 105997,
+     "title": "FULL STACK DEVELOPER"
+    },
+    {
+     "count": 3,
+     "median_salary": 135000,
+     "title": "PLM ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 165000,
+     "title": "SENIOR ELECTROLYZER TEST ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 177121,
+     "title": "CLIENT SOLUTIONS ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 72250,
+     "title": "CLINICAL SERVICES OUTPATIENT THERAPIST - BILINGUAL"
+    },
+    {
+     "count": 2,
+     "median_salary": 165000,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 181280,
+     "title": "DATA SCIENTIST BIG DATA"
+    },
+    {
+     "count": 2,
+     "median_salary": 175000,
+     "title": "FORWARD DEPLOYED ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 108453,
+     "title": "IT SYSTEMS ENGINEER CLIENT PLATFORM ENGINEERING"
+    },
+    {
+     "count": 2,
+     "median_salary": 74999,
+     "title": "MECHANICAL ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 110000,
+     "title": "ORACLE APPS CONSULTANT"
+    },
+    {
+     "count": 2,
+     "median_salary": 100000,
+     "title": "ORACLE DATABASE ADMINISTRATOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 146733,
+     "title": "PLM DEVELOPER"
+    },
+    {
+     "count": 2,
+     "median_salary": 132000,
+     "title": "PRODUCT LIFECYCLE MANAGEMENT ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 221671,
+     "title": "SENIOR SOFTWARE ENGINEER DELIVERY PLATFORM"
+    },
+    {
+     "count": 2,
+     "median_salary": 140000,
+     "title": "TECHNICAL PROJECT MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 76525,
+     "title": "VALIDATION ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 117589,
+     "title": "ACCOUNT EXECUTIVE"
+    }
+   ]
+  },
   "fox": {
    "fetched_at": "2026-11-05T12:12:54Z",
    "label": "FOX",
@@ -31130,6 +31268,11 @@
     }
    ]
   },
+  "j j": {
+   "fetched_at": "2026-12-18T10:04:00Z",
+   "label": "J&J",
+   "titles": []
+  },
   "j m smucker": {
    "fetched_at": "2026-10-25T22:41:21Z",
    "label": "J M Smucker",
@@ -38038,6 +38181,11 @@
     }
    ]
   },
+  "migen service": {
+   "fetched_at": "2026-12-18T10:04:01Z",
+   "label": "Migen Service",
+   "titles": []
+  },
   "militaryjobs mci": {
    "fetched_at": "2026-10-26T15:03:51Z",
    "label": "militaryjobs-mci",
@@ -44259,6 +44407,17 @@
     }
    ]
   },
+  "prysmian": {
+   "fetched_at": "2026-12-18T10:04:01Z",
+   "label": "Prysmian",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 99326,
+     "title": "QUALITY MANAGER"
+    }
+   ]
+  },
   "psu": {
    "fetched_at": "2026-11-30T16:32:54Z",
    "label": "Psu",
@@ -44277,6 +44436,16 @@
   "pwc": {
    "fetched_at": "2026-12-10T11:13:33Z",
    "label": "Pwc",
+   "titles": []
+  },
+  "pwc italy": {
+   "fetched_at": "2026-12-18T10:04:03Z",
+   "label": "PwC Italy",
+   "titles": []
+  },
+  "pwc nonpublic postings": {
+   "fetched_at": "2026-12-18T10:04:04Z",
+   "label": "PwC (Nonpublic Postings)",
    "titles": []
   },
   "pwc uk": {
@@ -47332,6 +47501,37 @@
    "fetched_at": "2026-11-30T16:32:55Z",
    "label": "Rockwellautomation (External Rockwell Automation Early Careers)",
    "titles": []
+  },
+  "roland berger": {
+   "fetched_at": "2026-12-18T10:04:05Z",
+   "label": "Roland Berger",
+   "titles": [
+    {
+     "count": 5,
+     "median_salary": 215000,
+     "title": "PROJECT MANAGER"
+    },
+    {
+     "count": 5,
+     "median_salary": 180000,
+     "title": "SENIOR CONSULTANT"
+    },
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "JUNIOR CONSULTANT"
+    },
+    {
+     "count": 1,
+     "median_salary": 230000,
+     "title": "PRINCIPAL"
+    },
+    {
+     "count": 1,
+     "median_salary": 270000,
+     "title": "PRINICPAL"
+    }
+   ]
   },
   "rolandberger": {
    "fetched_at": "2026-11-08T00:16:02Z",
@@ -50736,6 +50936,11 @@
     }
    ]
   },
+  "sia": {
+   "fetched_at": "2026-12-18T10:04:05Z",
+   "label": "Sia",
+   "titles": []
+  },
   "siemens healthineers": {
    "fetched_at": "2026-11-15T17:16:54Z",
    "label": "Siemens Healthineers",
@@ -50883,6 +51088,102 @@
    "fetched_at": "2026-12-03T08:27:42Z",
    "label": "Signet Jewelers",
    "titles": []
+  },
+  "signify": {
+   "fetched_at": "2026-12-18T10:04:06Z",
+   "label": "Signify",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 116334,
+     "title": "SOFTWARE DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 135150,
+     "title": "SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 145086,
+     "title": "SR NETWORK ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 200900,
+     "title": "STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 156628,
+     "title": "CHANNEL MARKETING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 107993,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 147846,
+     "title": "DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 153046,
+     "title": "DIGITAL LEAD FUNCTIONAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 127504,
+     "title": "IT TECHNICAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 161400,
+     "title": "LEGAL COUNSEL"
+    },
+    {
+     "count": 1,
+     "median_salary": 200000,
+     "title": "PRINCIPAL PRODUCT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 113090,
+     "title": "PRODUCT ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "PRODUCT DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 161400,
+     "title": "QUALITY MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 135000,
+     "title": "SENIOR DATA ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 170000,
+     "title": "STAFF SOFTWARE DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 180000,
+     "title": "STAFF SOFTWARE ENGINEER FULL STACK"
+    },
+    {
+     "count": 1,
+     "median_salary": 115900,
+     "title": "SUPPLY CHAIN MANAGER"
+    }
+   ]
   },
   "signify https lighting wd3 myworkdayjobs com jobs and careers job peachtree city product management intern cooper lighting solutions spring 2027 366870": {
    "fetched_at": "2026-11-03T17:29:23Z",
