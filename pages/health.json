@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-19T02:13:25Z",
+  "generated_at": "2026-12-19T03:12:44Z",
   "totals": {
     "sources": 44,
-    "discovered": 66154,
+    "discovered": 66039,
     "valid": 39765,
-    "new": 26,
+    "new": 11,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 69,
+    "closed": 82,
     "dead_links": 5
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27004,
-      "searchtern": 86914
+      "listings": 26979,
+      "searchtern": 86923
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T021511Z-c13be1d83bb5",
+    "generation": "20261219T031454Z-5d227bd390a4",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 26,
+      "new": 11,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4164
+      "new_7d": 4175
     },
     {
       "source": "jobhive",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,7 +383,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,7 +393,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -414,16 +414,6 @@
     },
     {
       "source": "md:LorenzoLaCorte EU Internships 2026",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -461,14 +451,24 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 21,
+    "checked": 13,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22155,
+  "linkless": 22065,
   "alerts": [
     {
       "kind": "failing",
