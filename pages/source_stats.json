@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 7,
+      "new": 8,
       "new_per_second": null
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4364,
+      "discovered": 4365,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4364,
+      "discovered": 4365,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 344,
+      "discovered": 342,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 203,
+      "discovered": 202,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -412,6 +412,16 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 116,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:summer2026internships",
       "discovered": 100,
       "valid": 0,
@@ -430,31 +440,21 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 60,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
     }
   ],
   "totals": {
     "sources": 44,
-    "discovered": 66077,
+    "discovered": 66132,
     "valid": 39765,
-    "new": 7,
+    "new": 8,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 29,
+    "closed": 33,
     "dead_links": 5
   },
   "notes": [],
-  "generated_at": "2026-12-19T04:12:19Z",
-  "elapsed_seconds": 210.1,
+  "generated_at": "2026-12-19T05:01:13Z",
+  "elapsed_seconds": 242.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27020,
-      "searchtern": 86968
+      "listings": 27016,
+      "searchtern": 86970
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T041342Z-18738f68844e",
+    "generation": "20261219T050235Z-5e379e522380",
     "publication_status": "published"
   }
 }
