@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T01:12:08Z",
+  "generated_at": "2026-12-19T02:13:25Z",
   "totals": {
     "sources": 44,
-    "discovered": 66058,
+    "discovered": 66154,
     "valid": 39765,
-    "new": 40,
+    "new": 26,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 77,
+    "closed": 69,
     "dead_links": 5
   },
   "run": {
@@ -15,22 +15,22 @@
     "workers": 12,
     "published": {
       "listings": 27004,
-      "searchtern": 86929
+      "searchtern": 86914
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T011354Z-032f8a882cc6",
+    "generation": "20261219T021511Z-c13be1d83bb5",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 40,
+      "new": 26,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4138
+      "new_7d": 4164
     },
     {
       "source": "jobhive",
@@ -383,7 +383,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,7 +393,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -414,6 +414,16 @@
     },
     {
       "source": "md:LorenzoLaCorte EU Internships 2026",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 17,
+    "checked": 21,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22050,
+  "linkless": 22155,
   "alerts": [
     {
       "kind": "failing",
