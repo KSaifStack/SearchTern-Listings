@@ -1,6 +1,6 @@
 # 🇲🇹 Malta — SearchTern Listings
 
-**5 listings** as of December 18, 2026
+**5 listings** as of December 19, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -66,4 +66,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261218T235429Z-3a78d02c6676 -->
+<!-- searchtern:generation 20261219T001304Z-5a640ce4a7bb -->
