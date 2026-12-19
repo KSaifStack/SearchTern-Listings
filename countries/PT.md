@@ -29,7 +29,7 @@
 <td title="Extracurricular Internship: Hardware Test Intern (f/m/div.)" style="word-break:break-word; overflow-wrap:anywhere;">Extracurricular Internship: Hardware Test Int...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Ovar<br>Portugal</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BoschGroup/744000167843212" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">Today</td>
+<td style="white-space:nowrap;">1d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">IT Intern | Natixis Trainee Program 2027 S1</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Moscavide<br>Lisbon District<br>Portugal</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000167610739" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1d</td>
+<td style="white-space:nowrap;">2d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -85,7 +85,7 @@
 <td title="Academic Internship in Computer Science (f/m/div.)" style="word-break:break-word; overflow-wrap:anywhere;">Academic Internship in Computer Science (f/m/...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Braga<br>Braga<br>Portugal</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BoschGroup/744000163410519" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">24d</td>
+<td style="white-space:nowrap;">25d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -186,4 +186,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261219T071224Z-2c1bf90962ff -->
+<!-- searchtern:generation 20261219T104702Z-74cfeb0c82a2 -->
