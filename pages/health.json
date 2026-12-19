@@ -1,27 +1,37 @@
 {
-  "generated_at": "2026-12-19T23:02:34Z",
+  "generated_at": "2026-12-19T23:12:26Z",
   "totals": {
-    "sources": 43,
-    "discovered": 69435,
+    "sources": 44,
+    "discovered": 69419,
     "valid": 39640,
-    "new": 0,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 58,
-    "dead_links": 10
+    "closed": 76,
+    "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28843,
-      "searchtern": 88435
+      "listings": 28916,
+      "searchtern": 88467
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T230449Z-08181a1910dc",
+    "generation": "20261219T231401Z-9548b1b153b1",
     "publication_status": "published"
   },
   "sources": [
+    {
+      "source": "md",
+      "rows": 0,
+      "new": 1,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 3919
+    },
     {
       "source": "jobhive",
       "rows": 39640,
@@ -30,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4037
+      "new_7d": 4035
     },
     {
       "source": "md:lilguy Live Feed",
@@ -423,7 +433,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -433,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:summer2026internships",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -454,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 16,
-    "dead": 16,
+    "checked": 18,
+    "dead": 15,
     "days": 14
   },
-  "linkless": 22170,
+  "linkless": 22117,
   "alerts": [
     {
       "kind": "failing",

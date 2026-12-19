@@ -1,6 +1,16 @@
 {
   "sources": [
     {
+      "source": "md",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 1,
+      "new_per_second": null
+    },
+    {
       "source": "jobhive",
       "discovered": 0,
       "valid": 39640,
@@ -323,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 481,
+      "discovered": 480,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 350,
+      "discovered": 347,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 199,
+      "discovered": 195,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +373,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 179,
+      "discovered": 178,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -402,21 +412,21 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 107,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:summer2026internships",
       "discovered": 100,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 100,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -433,18 +443,18 @@
     }
   ],
   "totals": {
-    "sources": 43,
-    "discovered": 69435,
+    "sources": 44,
+    "discovered": 69419,
     "valid": 39640,
-    "new": 0,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 58,
-    "dead_links": 10
+    "closed": 76,
+    "dead_links": 11
   },
   "notes": [],
-  "generated_at": "2026-12-19T23:02:34Z",
-  "elapsed_seconds": 292.5,
+  "generated_at": "2026-12-19T23:12:26Z",
+  "elapsed_seconds": 231.4,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -452,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28843,
-      "searchtern": 88435
+      "listings": 28916,
+      "searchtern": 88467
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T230449Z-08181a1910dc",
+    "generation": "20261219T231401Z-9548b1b153b1",
     "publication_status": "published"
   }
 }
