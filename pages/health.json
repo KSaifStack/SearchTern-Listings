@@ -1,36 +1,46 @@
 {
-  "generated_at": "2026-12-19T19:50:23Z",
+  "generated_at": "2026-12-19T20:13:04Z",
   "totals": {
-    "sources": 44,
-    "discovered": 69548,
+    "sources": 45,
+    "discovered": 69333,
     "valid": 39640,
-    "new": 1,
+    "new": 10,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 51,
+    "closed": 108,
     "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28934,
-      "searchtern": 88483
+      "listings": 29067,
+      "searchtern": 88462
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T195142Z-3634f1ad4e83",
+    "generation": "20261219T201518Z-b6228386cae2",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 100.0,
+      "new": 7,
+      "share_of_new_pct": 70.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4166
+      "new_7d": 4170
+    },
+    {
+      "source": "freehire",
+      "rows": 0,
+      "new": 3,
+      "share_of_new_pct": 30.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 112
     },
     {
       "source": "jobhive",
@@ -40,7 +50,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 5288
+      "new_7d": 5219
     },
     {
       "source": "md:lilguy Live Feed",
@@ -123,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +143,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,16 +393,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
@@ -461,6 +461,16 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
@@ -468,7 +478,7 @@
     "dead": 15,
     "days": 14
   },
-  "linkless": 22211,
+  "linkless": 22099,
   "alerts": [
     {
       "kind": "failing",
