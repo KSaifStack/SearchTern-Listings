@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-19T15:56:34Z",
+ "built_at": "2026-12-19T18:39:51Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -9374,6 +9374,82 @@
      "count": 1,
      "median_salary": 139402,
      "title": "SENIOR QA AUTOMATION ENGINEER"
+    }
+   ]
+  },
+  "boston dynamics": {
+   "fetched_at": "2026-12-19T18:39:51Z",
+   "label": "Boston Dynamics",
+   "titles": [
+    {
+     "count": 8,
+     "median_salary": 186358,
+     "title": "RESEARCH SCIENTIST II"
+    },
+    {
+     "count": 6,
+     "median_salary": 176167,
+     "title": "APPLIED SCIENTIST II"
+    },
+    {
+     "count": 5,
+     "median_salary": 160813,
+     "title": "STAFF RESEARCH ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 182250,
+     "title": "STAFF RESEARCH SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 190052,
+     "title": "SENIOR STAFF RESEARCH ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 163504,
+     "title": "STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 185000,
+     "title": "MACHINE LEARNING ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 162400,
+     "title": "MANAGER OF FIELD APPLICATIONS ENGINEERING, STRETCH"
+    },
+    {
+     "count": 1,
+     "median_salary": 220780,
+     "title": "MANAGER, BEHAVIOR LEARNING"
+    },
+    {
+     "count": 1,
+     "median_salary": 205000,
+     "title": "SENIOR STAFF ACTUATOR CONTROLS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 162400,
+     "title": "SENIOR STAFF FIELD APPLICATIONS ENGINEER - ATLAS"
+    },
+    {
+     "count": 1,
+     "median_salary": 186300,
+     "title": "SENIOR STAFF RESEARCH SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 185209,
+     "title": "SENIOR STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 176750,
+     "title": "STAFF SIMULATION SOFTWARE ENGINEER"
     }
    ]
   },
