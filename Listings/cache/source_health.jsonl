@@ -1,5 +1,3 @@
-{"ts": 1797354782.403716, "source": "md:zapplyjobs New Grad 2027", "discovered": 590, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1797354782.403716, "source": "md:speedyapply SWE 2027 Intern Intl", "discovered": 552, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797354782.403716, "source": "md:speedyapply AI Intern Intl", "discovered": 550, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797354782.403716, "source": "md:speedyapply AI New Grad USA", "discovered": 510, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797354782.403716, "source": "md:zshah101 Automated List", "discovered": 501, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4996,5 @@
 {"ts": 1797721946.0608768, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797721946.0608768, "source": "jobspy (linkedin)", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797721946.0608768, "source": "md:zapplyjobs Canada 2027", "discovered": 92, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797724190.679581, "source": "jobhive", "discovered": 0, "valid": 39640, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797724190.679581, "source": "ats-probe", "discovered": 168, "valid": 161, "new": 0, "seconds": 1151.904, "status": "ok"}
