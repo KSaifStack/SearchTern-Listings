@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-19T02:12:56Z",
+ "built_at": "2026-12-19T04:11:57Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -53217,7 +53217,7 @@
    ]
   },
   "state street": {
-   "fetched_at": "2026-11-04T03:51:50Z",
+   "fetched_at": "2026-12-19T04:11:56Z",
    "label": "State Street",
    "titles": [
     {
