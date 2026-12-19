@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-19T17:13:56Z",
+  "generated_at": "2026-12-19T18:14:02Z",
   "totals": {
     "sources": 44,
-    "discovered": 66179,
+    "discovered": 69406,
     "valid": 39640,
-    "new": 75,
+    "new": 776,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 273,
-    "dead_links": 2
+    "closed": 132,
+    "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 26931,
-      "searchtern": 86289
+      "listings": 28309,
+      "searchtern": 87722
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T171607Z-683e1f21b00f",
+    "generation": "20261219T181513Z-86a6ae31c876",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 75,
+      "new": 776,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4097
+      "new_7d": 4409
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 5915
+      "new_7d": 5280
     },
     {
       "source": "md:lilguy Live Feed",
@@ -103,7 +103,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SimplifyJobs New Grad",
+      "source": "md:aprameyak New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:SimplifyJobs New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:aprameyak New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -163,7 +163,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SimplifyJobs Summer 2027",
+      "source": "md:aprameyak Off-Cycle/Co-op",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -173,7 +173,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:aprameyak Off-Cycle/Co-op",
+      "source": "md:SimplifyJobs Summer 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -193,7 +193,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zshah101 Summer 2027 US",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -203,7 +203,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:zshah101 Summer 2027 US",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,7 +383,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,7 +393,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -423,16 +423,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -453,6 +443,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 27,
-    "dead": 14,
+    "checked": 67,
+    "dead": 13,
     "days": 14
   },
-  "linkless": 22143,
+  "linkless": 22184,
   "alerts": [
     {
       "kind": "failing",
