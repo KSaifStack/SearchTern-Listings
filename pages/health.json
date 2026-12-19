@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-19T16:15:37Z",
+  "generated_at": "2026-12-19T17:13:56Z",
   "totals": {
     "sources": 44,
-    "discovered": 66324,
+    "discovered": 66179,
     "valid": 39640,
-    "new": 31,
+    "new": 75,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 119,
-    "dead_links": 1
+    "closed": 273,
+    "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27049,
-      "searchtern": 86275
+      "listings": 26931,
+      "searchtern": 86289
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T161746Z-57c7ade0deba",
+    "generation": "20261219T171607Z-683e1f21b00f",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 31,
+      "new": 75,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4181
+      "new_7d": 4097
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 6800
+      "new_7d": 5915
     },
     {
       "source": "md:lilguy Live Feed",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -373,16 +373,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:SuryaHarikrishnan Product",
       "rows": 0,
       "new": 0,
@@ -433,6 +423,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 21,
+    "checked": 27,
     "dead": 14,
     "days": 14
   },
-  "linkless": 22202,
+  "linkless": 22143,
   "alerts": [
     {
       "kind": "failing",
