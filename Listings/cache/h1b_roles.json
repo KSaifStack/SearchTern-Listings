@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-19T19:09:22Z",
+ "built_at": "2026-12-19T19:56:46Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -42158,6 +42158,11 @@
      "title": "ASSISTANT ENGINEER"
     }
    ]
+  },
+  "omterra": {
+   "fetched_at": "2026-12-19T19:56:46Z",
+   "label": "Omterra",
+   "titles": []
   },
   "one medical": {
    "fetched_at": "2026-11-16T18:39:32Z",
