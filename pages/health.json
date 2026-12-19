@@ -1,56 +1,46 @@
 {
-  "generated_at": "2026-12-19T15:57:12Z",
+  "generated_at": "2026-12-19T16:15:37Z",
   "totals": {
-    "sources": 45,
-    "discovered": 66320,
+    "sources": 44,
+    "discovered": 66324,
     "valid": 39640,
-    "new": 796,
+    "new": 31,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 886,
+    "closed": 119,
     "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 26900,
-      "searchtern": 86241
+      "listings": 27049,
+      "searchtern": 86275
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T155847Z-184558ca2e68",
+    "generation": "20261219T161746Z-57c7ade0deba",
     "publication_status": "published"
   },
   "sources": [
     {
+      "source": "md",
+      "rows": 0,
+      "new": 31,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 4181
+    },
+    {
       "source": "jobhive",
       "rows": 39640,
-      "new": 741,
-      "share_of_new_pct": 93.09,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 6800
-    },
-    {
-      "source": "md",
-      "rows": 0,
-      "new": 54,
-      "share_of_new_pct": 6.78,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 4150
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 0.13,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 824
     },
     {
       "source": "md:lilguy Live Feed",
@@ -123,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -474,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 94,
+    "checked": 21,
     "dead": 14,
     "days": 14
   },
-  "linkless": 22329,
+  "linkless": 22202,
   "alerts": [
     {
       "kind": "failing",
