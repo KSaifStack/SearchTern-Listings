@@ -1,6 +1,6 @@
 # 🇸🇪 Sweden — SearchTern Listings
 
-**52 listings** as of December 19, 2026
+**50 listings** as of December 19, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -281,22 +281,6 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://kurppahosk.teamtailor.com/jobs/8651680-internship-spring-2027-brand-design-stockholm"><strong>Kurppa Hosk</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Internship Spring 2027, Brand Design, Stockholm</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Stockholm<br>Sweden<br>Sweden</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://kurppahosk.teamtailor.com/jobs/8651680-internship-spring-2027-brand-design-stockholm" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5000652101"><strong>Isar Aerospace</strong></a></td>
-<td title="12 months internship - Propulsion Test Engineer (m/f/d)" style="word-break:break-word; overflow-wrap:anywhere;">12 months internship - Propulsion Test Engine...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Kiruna<br>Norrbotten<br>Sweden</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5000652101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/AFRY/744000167108228-junior-utvecklare-inom-embedded-c-c-?oga=true"><strong>AFRY</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Junior utvecklare inom Embedded C/C++</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Linköping<br>Sweden</td>
@@ -402,4 +386,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261219T123728Z-5fb7ec8951e1 -->
+<!-- searchtern:generation 20261219T130758Z-6427891e5a54 -->
