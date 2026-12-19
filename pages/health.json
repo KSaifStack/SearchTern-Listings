@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-19T21:13:31Z",
+  "generated_at": "2026-12-19T22:12:13Z",
   "totals": {
     "sources": 44,
-    "discovered": 69446,
+    "discovered": 69417,
     "valid": 39640,
-    "new": 6,
+    "new": 53,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 136,
-    "dead_links": 11
+    "closed": 74,
+    "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28849,
-      "searchtern": 88385
+      "listings": 28820,
+      "searchtern": 88426
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261219T211455Z-9e6a288fa54a",
+    "generation": "20261219T221348Z-dded191d1080",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 6,
+      "new": 53,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4022
+      "new_7d": 4075
     },
     {
       "source": "jobhive",
@@ -383,16 +383,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
@@ -461,14 +451,24 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 36,
-    "dead": 15,
+    "checked": 16,
+    "dead": 16,
     "days": 14
   },
-  "linkless": 22249,
+  "linkless": 22172,
   "alerts": [
     {
       "kind": "failing",
