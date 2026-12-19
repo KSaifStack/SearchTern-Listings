@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-19T05:11:32Z",
+ "built_at": "2026-12-19T15:56:34Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -38379,6 +38379,37 @@
    "label": "militaryjobs-mci",
    "titles": []
   },
+  "millerknoll": {
+   "fetched_at": "2026-12-19T15:56:33Z",
+   "label": "MillerKnoll",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 123843,
+     "title": "CLIENT DEVELOPMENT EXECUTIVE"
+    },
+    {
+     "count": 1,
+     "median_salary": 136989,
+     "title": "DIGITAL LEAD SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 122720,
+     "title": "DIGITAL SOFTWARE ENGINEER \u2013 SALESFORCE B2B"
+    },
+    {
+     "count": 1,
+     "median_salary": 80000,
+     "title": "IT DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 153489,
+     "title": "IT SENIOR ARCHITECT"
+    }
+   ]
+  },
   "minerals technologies": {
    "fetched_at": "2026-11-12T10:35:55Z",
    "label": "Minerals Technologies",
@@ -52168,6 +52199,11 @@
   "som": {
    "fetched_at": "2026-11-06T00:34:17Z",
    "label": "som",
+   "titles": []
+  },
+  "sompo": {
+   "fetched_at": "2026-12-19T15:56:34Z",
+   "label": "Sompo",
    "titles": []
   },
   "sonos": {
