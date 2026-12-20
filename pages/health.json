@@ -1,46 +1,36 @@
 {
-  "generated_at": "2026-12-20T17:12:37Z",
+  "generated_at": "2026-12-20T18:12:01Z",
   "totals": {
-    "sources": 45,
-    "discovered": 69329,
+    "sources": 44,
+    "discovered": 69299,
     "valid": 37222,
-    "new": 15,
+    "new": 8,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 102,
+    "closed": 52,
     "dead_links": 12
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27961,
-      "searchtern": 84390
+      "listings": 28048,
+      "searchtern": 84402
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T171417Z-d8147bfcba85",
+    "generation": "20261220T181320Z-65e49808dc4b",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 13,
-      "share_of_new_pct": 86.67,
+      "new": 8,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3391
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 2,
-      "share_of_new_pct": 13.33,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 604
+      "new_7d": 3351
     },
     {
       "source": "jobhive",
@@ -50,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4087
+      "new_7d": 2952
     },
     {
       "source": "md:lilguy Live Feed",
@@ -133,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -143,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -474,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 16,
+    "checked": 13,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22028,
+  "linkless": 21995,
   "alerts": [
     {
       "kind": "failing",
@@ -518,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "52.1h since last data"
+      "detail": "53.1h since last data"
     }
   ],
   "healthy": false

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T16:13:03Z",
+ "built_at": "2026-12-20T18:11:39Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -47529,11 +47529,11 @@
    ]
   },
   "roche": {
-   "fetched_at": "2026-11-05T17:49:06Z",
+   "fetched_at": "2026-12-20T18:11:37Z",
    "label": "Roche",
    "titles": [
     {
-     "count": 33,
+     "count": 34,
      "median_salary": 58700,
      "title": "ASSISTANT PROFESSOR"
     },
@@ -56393,7 +56393,7 @@
    "titles": []
   },
   "the social hub": {
-   "fetched_at": "2026-11-05T17:49:16Z",
+   "fetched_at": "2026-12-20T18:11:38Z",
    "label": "The Social Hub",
    "titles": []
   },
