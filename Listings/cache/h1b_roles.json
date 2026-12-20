@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T20:08:57Z",
+ "built_at": "2026-12-20T23:55:18Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -18893,7 +18893,7 @@
    "titles": []
   },
   "dow jones": {
-   "fetched_at": "2026-10-25T16:11:07Z",
+   "fetched_at": "2026-12-20T23:55:15Z",
    "label": "Dow Jones",
    "titles": [
     {
@@ -30753,6 +30753,17 @@
     }
    ]
   },
+  "interdigital interdigital intern": {
+   "fetched_at": "2026-12-20T23:55:16Z",
+   "label": "InterDigital (InterDigital Intern)",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 280000,
+     "title": "HEAD OF PORTFOLIO CREATION, SENIOR DIRECTOR"
+    }
+   ]
+  },
   "intermountain health": {
    "fetched_at": "2026-12-18T15:11:49Z",
    "label": "Intermountain Health",
@@ -33633,8 +33644,8 @@
    ]
   },
   "labcorp": {
-   "fetched_at": "2026-11-05T16:02:38Z",
-   "label": "LabCorp",
+   "fetched_at": "2026-12-20T23:55:17Z",
+   "label": "Labcorp",
    "titles": [
     {
      "count": 3,
