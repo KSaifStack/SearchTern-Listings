@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T01:12:55Z",
+ "built_at": "2026-12-20T05:01:08Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -8472,6 +8472,112 @@
      "count": 1,
      "median_salary": 115000,
      "title": "MANAGER CORPORATE STRATEGY"
+    }
+   ]
+  },
+  "biomarin pharmaceutical": {
+   "fetched_at": "2026-12-20T05:01:07Z",
+   "label": "BioMarin Pharmaceutical Inc.",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 200304,
+     "title": "ASSOCIATE DIRECTOR, INFORMATION TECHNOLOGY"
+    },
+    {
+     "count": 2,
+     "median_salary": 85197,
+     "title": "RESEARCH ASSOCIATE 2, FLOW CYTOMETRY CORE"
+    },
+    {
+     "count": 1,
+     "median_salary": 156270,
+     "title": "ASSOCIATE DIRECTOR, SITE TECHNICAL LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 204859,
+     "title": "DIRECTOR \u201c GLOBAL TECHNOLOGY TRANSFER"
+    },
+    {
+     "count": 1,
+     "median_salary": 193170,
+     "title": "DIRECTOR, MOLECULAR ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 206190,
+     "title": "DIRECTOR, REGULATORY AFFAIRS"
+    },
+    {
+     "count": 1,
+     "median_salary": 85966,
+     "title": "FINANCE ANALYST-FINANCE STRATEGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 125341,
+     "title": "MANAGER, REGULATORY CLINICAL NON-CLINICAL"
+    },
+    {
+     "count": 1,
+     "median_salary": 90251,
+     "title": "MANUFACTURING QUALITY ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 63731,
+     "title": "RESEARCH ASSOCIATE 2, DRUG PRODUCT DEVELOPMENT DPDT"
+    },
+    {
+     "count": 1,
+     "median_salary": 126728,
+     "title": "SCIENTIST 1"
+    },
+    {
+     "count": 1,
+     "median_salary": 85197,
+     "title": "SCIENTIST 1, GENE EDITING"
+    },
+    {
+     "count": 1,
+     "median_salary": 131560,
+     "title": "SCIENTIST 1, GENE THERAPY RESEARCH"
+    },
+    {
+     "count": 1,
+     "median_salary": 104915,
+     "title": "SCIENTIST 1, OLIGONUCLEOTIDE CHEMIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 95638,
+     "title": "SCIENTIST 1, PHARMACOLOGY TOXICOLOGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 112882,
+     "title": "SCIENTIST 2, ANALYTICAL SCIENCES"
+    },
+    {
+     "count": 1,
+     "median_salary": 116000,
+     "title": "SCIENTIST 2, NEUROSCIENCE RESEARCH"
+    },
+    {
+     "count": 1,
+     "median_salary": 133910,
+     "title": "SENIOR ENGINEER 1, QA VALIDATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 164798,
+     "title": "SENIOR IM BUSINESS SYSTEMS ANALYST MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 153130,
+     "title": "SENIOR MANAGER, ASSAY SERVICES"
     }
    ]
   },
@@ -60105,6 +60211,112 @@
      "count": 1,
      "median_salary": 138060,
      "title": "FUNCTIONAL SAFETY ENGINEER"
+    }
+   ]
+  },
+  "valley bank": {
+   "fetched_at": "2026-12-20T05:01:08Z",
+   "label": "Valley Bank",
+   "titles": [
+    {
+     "count": 5,
+     "median_salary": 173316,
+     "title": "DENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 7082,
+     "title": "ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 3,
+     "median_salary": 345000,
+     "title": "NEONATOLOGIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 550000,
+     "title": "CARDIOLOGIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 98426,
+     "title": "MANAGER OF PERFORMANCE IMPROVEMENT"
+    },
+    {
+     "count": 2,
+     "median_salary": 43000,
+     "title": "MARKETING SPECIALIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 275625,
+     "title": "PEDIATRIC HOSPITALIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 250977,
+     "title": "PEDIATRICIAN"
+    },
+    {
+     "count": 2,
+     "median_salary": 77487,
+     "title": "PHYSICAL THERAPIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 104750,
+     "title": "QUANTITATIVE MODEL &AMP; VALIDATION ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 275000,
+     "title": "RETINA FELLOW"
+    },
+    {
+     "count": 2,
+     "median_salary": 63900,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 133488,
+     "title": "SR ALM QUANTITATIVE ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 330000,
+     "title": "ADDICTION PSYCHIATRIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 5778,
+     "title": "ASSISTANT PROFESSOR - DEPARTMENT OF BUSINESS"
+    },
+    {
+     "count": 1,
+     "median_salary": 104715,
+     "title": "AVP, ASSET LIABILITY MANAGEMENT ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 316455,
+     "title": "CELL THERAPY HEMATOLOGIST-ONCOLOGIST PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 250000,
+     "title": "CHILD ABUSE PEDIATRICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 123000,
+     "title": "COMMERCIAL BANKING ASSOCIATE RELATIONSHIP MANAGER I"
+    },
+    {
+     "count": 1,
+     "median_salary": 123000,
+     "title": "COMMERCIAL BANKING RELATIONSHIP MANAGER I"
     }
    ]
   },
