@@ -1,46 +1,66 @@
 {
-  "generated_at": "2026-12-20T14:29:36Z",
+  "generated_at": "2026-12-20T15:13:46Z",
   "totals": {
-    "sources": 44,
-    "discovered": 69532,
-    "valid": 39256,
-    "new": 1,
+    "sources": 46,
+    "discovered": 69398,
+    "valid": 38884,
+    "new": 126,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 44,
+    "closed": 479,
     "dead_links": 14
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28761,
-      "searchtern": 88408
+      "listings": 28635,
+      "searchtern": 87996
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T143134Z-aa5ccce28c4c",
+    "generation": "20261220T151601Z-d6bea110ce79",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 100.0,
+      "source": "jobhive",
+      "rows": 38884,
+      "new": 85,
+      "share_of_new_pct": 67.46,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3321
+      "new_7d": 4087
     },
     {
-      "source": "jobhive",
-      "rows": 39256,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "source": "md",
+      "rows": 0,
+      "new": 29,
+      "share_of_new_pct": 23.02,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4002
+      "new_7d": 3345
+    },
+    {
+      "source": "freehire",
+      "rows": 0,
+      "new": 11,
+      "share_of_new_pct": 8.73,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 127
+    },
+    {
+      "source": "breadth",
+      "rows": 0,
+      "new": 1,
+      "share_of_new_pct": 0.79,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 20
     },
     {
       "source": "md:lilguy Live Feed",
@@ -373,16 +393,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:SuryaHarikrishnan Product",
       "rows": 0,
       "new": 0,
@@ -443,6 +453,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -464,11 +484,11 @@
     }
   ],
   "stale": {
-    "checked": 15,
-    "dead": 15,
+    "checked": 68,
+    "dead": 13,
     "days": 14
   },
-  "linkless": 22200,
+  "linkless": 22078,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +528,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "49.4h since last data"
+      "detail": "50.1h since last data"
     }
   ],
   "healthy": false
