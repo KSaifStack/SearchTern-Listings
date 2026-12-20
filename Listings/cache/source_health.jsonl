@@ -1,6 +1,3 @@
-{"ts": 1797435311.6261466, "source": "eightfold:Qualcomm", "discovered": 137, "valid": 137, "new": 0, "seconds": 21.297, "status": "ok"}
-{"ts": 1797435311.6261466, "source": "eightfold:CACI", "discovered": 118, "valid": 118, "new": 0, "seconds": 17.131, "status": "ok"}
-{"ts": 1797435311.6261466, "source": "wfn:Intuitive Machines", "discovered": 100, "valid": 100, "new": 0, "seconds": 2.745, "status": "truncated"}
 {"ts": 1797435311.6261466, "source": "eightfold:Arcadis", "discovered": 72, "valid": 72, "new": 0, "seconds": 11.741, "status": "ok"}
 {"ts": 1797435311.6261466, "source": "wfn:Patriot Group International", "discovered": 60, "valid": 60, "new": 0, "seconds": 1.636, "status": "ok"}
 {"ts": 1797435311.6261466, "source": "wfn:North Wind", "discovered": 59, "valid": 59, "new": 0, "seconds": 1.288, "status": "ok"}
@@ -4998,3 +4995,6 @@
 {"ts": 1797792039.9895859, "source": "icims:Sargent & Lundy", "discovered": 0, "valid": 0, "new": 0, "seconds": 2.222, "status": "unreachable"}
 {"ts": 1797792039.9895859, "source": "icims:Peraton", "discovered": 0, "valid": 0, "new": 0, "seconds": 2.591, "status": "unreachable"}
 {"ts": 1797792039.9895859, "source": "icims:Novelis", "discovered": 0, "valid": 0, "new": 0, "seconds": 2.823, "status": "unreachable"}
+{"ts": 1797792905.263943, "source": "jobhive-closure", "discovered": 128818, "valid": 128649, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797792905.263943, "source": "jobhive", "discovered": 0, "valid": 37222, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1797792905.263943, "source": "ats-probe", "discovered": 59930, "valid": 4734, "new": 0, "seconds": 286.847, "status": "ok"}

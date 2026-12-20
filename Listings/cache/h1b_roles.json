@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T18:40:18Z",
+ "built_at": "2026-12-20T18:54:41Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -43928,7 +43928,7 @@
    ]
   },
   "petronas": {
-   "fetched_at": "2026-11-05T16:02:46Z",
+   "fetched_at": "2026-12-20T18:54:37Z",
    "label": "PETRONAS",
    "titles": []
   },
@@ -50683,7 +50683,7 @@
    "titles": []
   },
   "scor": {
-   "fetched_at": "2026-11-05T17:49:10Z",
+   "fetched_at": "2026-12-20T18:54:38Z",
    "label": "SCOR",
    "titles": [
     {
@@ -51327,7 +51327,7 @@
    "titles": []
   },
   "sherwin williams": {
-   "fetched_at": "2026-11-05T17:49:11Z",
+   "fetched_at": "2026-12-20T18:54:39Z",
    "label": "Sherwin-Williams",
    "titles": []
   },
@@ -63527,7 +63527,7 @@
    "titles": []
   },
   "wtw": {
-   "fetched_at": "2026-11-05T17:49:21Z",
+   "fetched_at": "2026-12-20T18:54:40Z",
    "label": "WTW",
    "titles": []
   },
