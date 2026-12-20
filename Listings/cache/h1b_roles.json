@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T18:11:39Z",
+ "built_at": "2026-12-20T18:40:18Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -868,6 +868,112 @@
      "count": 7,
      "median_salary": 154565,
      "title": "SMTS PRODUCT DEVELOPMENT ENG."
+    }
+   ]
+  },
+  "advantest": {
+   "fetched_at": "2026-12-20T18:40:16Z",
+   "label": "Advantest",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 124197,
+     "title": "R&AMP;D ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 147662,
+     "title": "APPLICATION ENGINEER SENIOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 130000,
+     "title": "DATABASE ADMINISTRATOR SENIOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 66400,
+     "title": "TEST ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 127500,
+     "title": "ALGORITHM SCIENTIST R&AMP;D ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 117684,
+     "title": "APPLICATION ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 91000,
+     "title": "APPLICATION ENGINEER ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 146690,
+     "title": "APPLICATION ENGINEER EXPERT"
+    },
+    {
+     "count": 1,
+     "median_salary": 106974,
+     "title": "APPLICATIONS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 143550,
+     "title": "FIELD SERVICE ENGINEER EXPERT"
+    },
+    {
+     "count": 1,
+     "median_salary": 145000,
+     "title": "FIELD SERVICE PRODUCT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 98218,
+     "title": "GLOBAL LICENSE SUPPORT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 82400,
+     "title": "PROJECT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 143550,
+     "title": "R&AMP;D CONSULTING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 75816,
+     "title": "R&AMP;D ENGINEER - DEVELOPING"
+    },
+    {
+     "count": 1,
+     "median_salary": 143441,
+     "title": "R&AMP;D ENGINEER - EXPERT"
+    },
+    {
+     "count": 1,
+     "median_salary": 127500,
+     "title": "SECURITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 91894,
+     "title": "SENIOR PROCESS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 107952,
+     "title": "SENIOR QUALITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 95493,
+     "title": "SOFTWARE ENGINEER"
     }
    ]
   },
@@ -34557,7 +34663,7 @@
    "titles": []
   },
   "lilly": {
-   "fetched_at": "2026-11-05T16:02:39Z",
+   "fetched_at": "2026-12-20T18:40:17Z",
    "label": "Lilly",
    "titles": [
     {
