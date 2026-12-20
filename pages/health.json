@@ -1,36 +1,46 @@
 {
-  "generated_at": "2026-12-20T22:13:14Z",
+  "generated_at": "2026-12-20T23:14:16Z",
   "totals": {
-    "sources": 44,
-    "discovered": 69434,
+    "sources": 45,
+    "discovered": 69439,
     "valid": 37222,
-    "new": 5,
+    "new": 4,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 67,
-    "dead_links": 2
+    "closed": 93,
+    "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27268,
-      "searchtern": 83680
+      "listings": 27340,
+      "searchtern": 83640
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T221443Z-566405e8cc3a",
+    "generation": "20261220T231545Z-685a857d7d9a",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 5,
-      "share_of_new_pct": 100.0,
+      "new": 3,
+      "share_of_new_pct": 75.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3170
+      "new_7d": 3128
+    },
+    {
+      "source": "freehire",
+      "rows": 0,
+      "new": 1,
+      "share_of_new_pct": 25.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 109
     },
     {
       "source": "jobhive",
@@ -123,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +143,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,7 +393,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,7 +403,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +474,11 @@
     }
   ],
   "stale": {
-    "checked": 10,
+    "checked": 17,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22087,
+  "linkless": 22067,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +518,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "57.1h since last data"
+      "detail": "58.1h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "49.6h since last data"
+      "detail": "50.6h since last data"
     }
   ],
   "healthy": false
