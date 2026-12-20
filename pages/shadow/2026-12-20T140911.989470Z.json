@@ -4,7 +4,7 @@
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 11129,
+   "count": 10397,
    "kind": "ats_identity_split"
   },
   {
@@ -881,6 +881,15 @@
    "kind": "ats_id_under_multiple_ats_types"
   },
   {
+   "ats_id": "314",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
    "ats_id": "316",
    "ats_types": [
     "bamboohr",
@@ -891,6 +900,15 @@
   },
   {
    "ats_id": "317",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
+   "ats_id": "322",
    "ats_types": [
     "bamboohr",
     "cornerstone"
@@ -930,6 +948,33 @@
    "ats_types": [
     "cornerstone",
     "icims"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
+   "ats_id": "328",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
+   "ats_id": "330",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
+   "ats_id": "331",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
    ],
    "count": 2,
    "kind": "ats_id_under_multiple_ats_types"
@@ -1601,6 +1646,15 @@
    "kind": "ats_id_under_multiple_ats_types"
   },
   {
+   "ats_id": "888",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
    "ats_id": "89396",
    "ats_types": [
     "cornerstone",
@@ -1638,36 +1692,37 @@
   }
  ],
  "base": {
-  "identities": 87648,
+  "identities": 88426,
   "path": "pages/searchtern.json",
-  "rows": 87648
+  "rows": 88426
  },
  "dropped_at_write": {
   "by_reason": {
-   "blocked_company": 18,
-   "duplicate_url": 222,
-   "inactive": 947,
-   "no_apply_link": 124,
-   "non_english": 151
+   "blocked_company": 14,
+   "duplicate_id": 61,
+   "duplicate_url": 120,
+   "inactive": 954,
+   "no_apply_link": 117,
+   "non_english": 268
   },
   "by_source": {
-   "ats_new": 192,
+   "ats_new": 124,
    "breadth": 8,
-   "heavy": 1062,
-   "medium": 122,
-   "priority": 78
+   "heavy": 1027,
+   "medium": 116,
+   "priority": 259
   },
-  "count": 1462,
+  "count": 1534,
   "reason": "rows readme_generation._build_json_records refuses: no apply link, non-English text, inactive posting date, or a canonical URL already published"
  },
  "duplicates": {
   "by_source": {
-   "ats_new": 403,
+   "ats_new": 350,
    "breadth": 11,
-   "heavy": 811,
-   "priority": 233
+   "heavy": 3695,
+   "priority": 52
   },
-  "count": 1458
+  "count": 4108
  },
  "expired": [
   {
@@ -1678,7 +1733,7 @@
    "ttl_hours": 168
   },
   {
-   "age_hours": 468.69,
+   "age_hours": 470.68,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
@@ -1686,14 +1741,14 @@
   },
   {
    "age_hours": -0.03,
-   "rows": 70,
+   "rows": 83,
    "source": "jobspy",
    "status": "ok",
    "ttl_hours": 72
   },
   {
    "age_hours": -0.01,
-   "rows": 47822,
+   "rows": 47828,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48
@@ -1721,7 +1776,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2026-12-20T12:09:45.281050+00:00",
+ "generated_at": "2026-12-20T14:09:11.989470+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -1749,43 +1804,43 @@
  "source_contributions": [
   {
    "added": 0,
-   "age_hours": 6.8,
+   "age_hours": 1.47,
    "class": "direct_ats",
-   "duplicates": 403,
-   "rows": 694,
-   "rows_after_scope": 595,
-   "rows_publishable": 403,
+   "duplicates": 350,
+   "rows": 573,
+   "rows_after_scope": 474,
+   "rows_publishable": 350,
    "source": "ats_new",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 6.22,
+   "age_hours": 0.98,
    "class": "direct_ats",
-   "duplicates": 811,
-   "rows": 4168,
-   "rows_after_scope": 1873,
-   "rows_publishable": 811,
+   "duplicates": 3695,
+   "rows": 5890,
+   "rows_after_scope": 4722,
+   "rows_publishable": 3695,
    "source": "heavy",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 7.22,
+   "age_hours": 9.21,
    "class": "priority_ats",
-   "duplicates": 233,
+   "duplicates": 52,
    "rows": 319,
    "rows_after_scope": 311,
-   "rows_publishable": 233,
+   "rows_publishable": 52,
    "source": "priority",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 6.82,
+   "age_hours": 1.49,
    "class": "aggregators",
    "duplicates": 11,
-   "rows": 22,
+   "rows": 25,
    "rows_after_scope": 19,
    "rows_publishable": 11,
    "source": "breadth",
@@ -1793,11 +1848,11 @@
   },
   {
    "added": 0,
-   "age_hours": 6.82,
+   "age_hours": 1.49,
    "class": "aggregators",
    "duplicates": 0,
-   "rows": 124,
-   "rows_after_scope": 122,
+   "rows": 118,
+   "rows_after_scope": 116,
    "rows_publishable": 0,
    "source": "medium",
    "stale": false
@@ -1805,14 +1860,14 @@
  ],
  "summary": {
   "added": 0,
-  "ats_conflicts": 182,
-  "dropped_at_write": 1462,
-  "duplicates": 1458,
+  "ats_conflicts": 188,
+  "dropped_at_write": 1534,
+  "duplicates": 4108,
   "expired_snapshots": 5,
-  "production_rows": 87648,
+  "production_rows": 88426,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 87648,
+  "shadow_rows": 88426,
   "unexplained_removed": 0
  }
 }
