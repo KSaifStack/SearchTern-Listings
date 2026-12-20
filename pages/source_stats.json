@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 3,
+      "new": 4,
       "new_per_second": null
     },
     {
@@ -173,7 +173,7 @@
     },
     {
       "source": "md:zshah101 Summer 2027 US",
-      "discovered": 1151,
+      "discovered": 1150,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 588,
+      "discovered": 591,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 93,
+      "discovered": 92,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 86,
+      "discovered": 50,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 1,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69323,
+    "discovered": 69288,
     "valid": 39256,
-    "new": 3,
+    "new": 4,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 73,
+    "closed": 67,
     "dead_links": 1
   },
   "notes": [],
-  "generated_at": "2026-12-20T10:12:18Z",
-  "elapsed_seconds": 221.8,
+  "generated_at": "2026-12-20T11:11:47Z",
+  "elapsed_seconds": 191.1,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28054,
-      "searchtern": 87580
+      "listings": 28203,
+      "searchtern": 87613
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T101353Z-fc224fbeb380",
+    "generation": "20261220T111306Z-7cbd1112ff43",
     "publication_status": "published"
   }
 }

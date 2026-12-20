@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T08:00:07Z",
+ "built_at": "2026-12-20T11:11:25Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -1197,7 +1197,7 @@
    ]
   },
   "airbus": {
-   "fetched_at": "2026-11-05T10:41:12Z",
+   "fetched_at": "2026-12-20T11:11:22Z",
    "label": "Airbus",
    "titles": [
     {
@@ -10801,7 +10801,7 @@
    ]
   },
   "cadence": {
-   "fetched_at": "2026-11-05T10:41:17Z",
+   "fetched_at": "2026-12-20T11:11:23Z",
    "label": "Cadence",
    "titles": [
     {
@@ -11217,8 +11217,8 @@
    ]
   },
   "capitaland": {
-   "fetched_at": "2026-11-05T10:41:19Z",
-   "label": "capitaland",
+   "fetched_at": "2026-12-20T11:11:24Z",
+   "label": "CapitaLand",
    "titles": []
   },
   "capitaland investment": {
@@ -19107,7 +19107,7 @@
    "titles": []
   },
   "dxc technology": {
-   "fetched_at": "2026-11-05T10:41:24Z",
+   "fetched_at": "2026-12-20T11:11:25Z",
    "label": "DXC Technology",
    "titles": [
     {
