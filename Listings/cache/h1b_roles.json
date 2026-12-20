@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T15:13:00Z",
+ "built_at": "2026-12-20T16:13:03Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -33425,7 +33425,7 @@
    "titles": []
   },
   "kraft heinz": {
-   "fetched_at": "2026-11-05T16:02:38Z",
+   "fetched_at": "2026-12-20T16:12:57Z",
    "label": "Kraft Heinz",
    "titles": [
     {
@@ -35766,7 +35766,7 @@
    ]
   },
   "marriott": {
-   "fetched_at": "2026-11-05T16:02:41Z",
+   "fetched_at": "2026-12-20T16:12:58Z",
    "label": "Marriott",
    "titles": [
     {
@@ -38982,7 +38982,7 @@
    ]
   },
   "monolithic power systems": {
-   "fetched_at": "2026-11-05T16:02:43Z",
+   "fetched_at": "2026-12-20T16:12:59Z",
    "label": "Monolithic Power Systems",
    "titles": [
     {
@@ -42022,8 +42022,8 @@
    ]
   },
   "nxp semiconductors": {
-   "fetched_at": "2026-11-05T16:02:45Z",
-   "label": "Nxp Semiconductors",
+   "fetched_at": "2026-12-20T16:13:00Z",
+   "label": "NXP Semiconductors",
    "titles": []
   },
   "oak island accommodations": {
@@ -42875,7 +42875,7 @@
    "titles": []
   },
   "parsons": {
-   "fetched_at": "2026-11-05T16:02:45Z",
+   "fetched_at": "2026-12-20T16:13:01Z",
    "label": "Parsons",
    "titles": [
     {
@@ -44204,7 +44204,7 @@
    ]
   },
   "plexus": {
-   "fetched_at": "2026-11-05T16:02:48Z",
+   "fetched_at": "2026-12-20T16:13:01Z",
    "label": "Plexus",
    "titles": [
     {
@@ -62854,6 +62854,11 @@
      "title": "DEVOPS ENGINEER"
     }
    ]
+  },
+  "wme": {
+   "fetched_at": "2026-12-20T16:13:02Z",
+   "label": "WME",
+   "titles": []
   },
   "wme private": {
    "fetched_at": "2026-12-20T15:13:00Z",

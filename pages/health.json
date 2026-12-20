@@ -1,66 +1,46 @@
 {
-  "generated_at": "2026-12-20T15:13:46Z",
+  "generated_at": "2026-12-20T16:15:01Z",
   "totals": {
-    "sources": 46,
-    "discovered": 69398,
-    "valid": 38884,
-    "new": 126,
+    "sources": 44,
+    "discovered": 69425,
+    "valid": 37222,
+    "new": 48,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 479,
+    "closed": 1246,
     "dead_links": 14
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28635,
-      "searchtern": 87996
+      "listings": 28066,
+      "searchtern": 84435
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T151601Z-d6bea110ce79",
+    "generation": "20261220T161711Z-8cf3c64f34d4",
     "publication_status": "published"
   },
   "sources": [
     {
+      "source": "md",
+      "rows": 0,
+      "new": 48,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 3386
+    },
+    {
       "source": "jobhive",
-      "rows": 38884,
-      "new": 85,
-      "share_of_new_pct": 67.46,
+      "rows": 37222,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 4087
-    },
-    {
-      "source": "md",
-      "rows": 0,
-      "new": 29,
-      "share_of_new_pct": 23.02,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 3345
-    },
-    {
-      "source": "freehire",
-      "rows": 0,
-      "new": 11,
-      "share_of_new_pct": 8.73,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 127
-    },
-    {
-      "source": "breadth",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 0.79,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 20
     },
     {
       "source": "md:lilguy Live Feed",
@@ -143,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -153,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -433,6 +413,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -444,16 +434,6 @@
     },
     {
       "source": "md:sndsh404 Summer 2027",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -484,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 68,
+    "checked": 29,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22078,
+  "linkless": 22070,
   "alerts": [
     {
       "kind": "failing",
@@ -528,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "50.1h since last data"
+      "detail": "51.1h since last data"
     }
   ],
   "healthy": false
