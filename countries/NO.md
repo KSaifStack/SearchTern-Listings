@@ -37,9 +37,9 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Backend &amp; Cloud Engineer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Oslo<br>Norway</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.lever.co/netlight/d198e2cf-c988-4c66-9a97-fa94f25d770f" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">22d</td>
+<td style="white-space:nowrap;">23d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261220T161711Z-8cf3c64f34d4 -->
+<!-- searchtern:generation 20261220T171417Z-d8147bfcba85 -->
