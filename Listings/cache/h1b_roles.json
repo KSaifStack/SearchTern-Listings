@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T11:11:25Z",
+ "built_at": "2026-12-20T12:42:20Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -20035,7 +20035,7 @@
    "titles": []
   },
   "emerson": {
-   "fetched_at": "2026-11-05T12:12:52Z",
+   "fetched_at": "2026-12-20T12:42:15Z",
    "label": "Emerson",
    "titles": [
     {
@@ -20057,6 +20057,11 @@
      "count": 2,
      "median_salary": 140000,
      "title": "GLOBAL CATEGORY MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 125000,
+     "title": "INFORMATION TECHNOLOGY ANALYST"
     },
     {
      "count": 1,
@@ -20087,11 +20092,6 @@
      "count": 1,
      "median_salary": 162800,
      "title": "DIRECTOR, UPSTREAM OIL &AMP; GAS"
-    },
-    {
-     "count": 1,
-     "median_salary": 125000,
-     "title": "INFORMATION TECHNOLOGY ANALYST"
     },
     {
      "count": 1,
@@ -25601,7 +25601,7 @@
    ]
   },
   "global infrastructure": {
-   "fetched_at": "2026-11-05T12:12:58Z",
+   "fetched_at": "2026-12-20T12:42:16Z",
    "label": "Global Infrastructure",
    "titles": [
     {
@@ -28951,7 +28951,7 @@
    ]
   },
   "honeywell international": {
-   "fetched_at": "2026-11-05T12:13:00Z",
+   "fetched_at": "2026-12-20T12:42:17Z",
    "label": "Honeywell International",
    "titles": [
     {
@@ -29057,7 +29057,7 @@
    ]
   },
   "honeywell technologies": {
-   "fetched_at": "2026-11-05T12:13:01Z",
+   "fetched_at": "2026-12-20T12:42:18Z",
    "label": "Honeywell Technologies",
    "titles": [
     {
@@ -31695,7 +31695,7 @@
    "titles": []
   },
   "jefferson health": {
-   "fetched_at": "2026-11-05T12:13:07Z",
+   "fetched_at": "2026-12-20T12:42:19Z",
    "label": "Jefferson Health",
    "titles": [
     {
@@ -32348,7 +32348,7 @@
    ]
   },
   "johnson controls": {
-   "fetched_at": "2026-11-05T12:13:08Z",
+   "fetched_at": "2026-12-20T12:42:19Z",
    "label": "Johnson Controls",
    "titles": [
     {
