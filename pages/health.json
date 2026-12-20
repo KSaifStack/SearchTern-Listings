@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-20T01:54:34Z",
+  "generated_at": "2026-12-20T02:13:28Z",
   "totals": {
     "sources": 44,
-    "discovered": 69321,
+    "discovered": 69412,
     "valid": 39256,
-    "new": 10,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 65,
+    "closed": 33,
     "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28779,
-      "searchtern": 88411
+      "listings": 28783,
+      "searchtern": 88446
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T015647Z-c18da18b55c4",
+    "generation": "20261220T021519Z-95bea021332a",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 10,
+      "new": 1,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3781
+      "new_7d": 3733
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4032
+      "new_7d": 4030
     },
     {
       "source": "md:lilguy Live Feed",
@@ -423,6 +423,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 15,
+    "checked": 17,
     "dead": 15,
     "days": 14
   },
-  "linkless": 22098,
+  "linkless": 22103,
   "alerts": [
     {
       "kind": "failing",
