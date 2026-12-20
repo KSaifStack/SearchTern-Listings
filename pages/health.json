@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-20T02:13:28Z",
+  "generated_at": "2026-12-20T03:13:22Z",
   "totals": {
     "sources": 44,
-    "discovered": 69412,
+    "discovered": 69430,
     "valid": 39256,
-    "new": 1,
+    "new": 2,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 33,
+    "closed": 106,
     "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28783,
-      "searchtern": 88446
+      "listings": 28748,
+      "searchtern": 88402
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T021519Z-95bea021332a",
+    "generation": "20261220T031510Z-3824ada40c62",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 1,
+      "new": 2,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3733
+      "new_7d": 3708
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 4030
+      "new_7d": 4028
     },
     {
       "source": "md:lilguy Live Feed",
@@ -393,6 +393,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
@@ -414,16 +424,6 @@
     },
     {
       "source": "jobspy (indeed)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -468,7 +468,7 @@
     "dead": 15,
     "days": 14
   },
-  "linkless": 22103,
+  "linkless": 22212,
   "alerts": [
     {
       "kind": "failing",
