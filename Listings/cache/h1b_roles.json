@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T05:57:39Z",
+ "built_at": "2026-12-20T08:00:07Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -43193,7 +43193,7 @@
    ]
   },
   "paypal": {
-   "fetched_at": "2026-11-05T07:38:15Z",
+   "fetched_at": "2026-12-20T08:00:07Z",
    "label": "PayPal",
    "titles": [
     {

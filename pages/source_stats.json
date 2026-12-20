@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 1,
+      "new": 3,
       "new_per_second": null
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "source": "md:aprameyak Summer 2027",
-      "discovered": 8175,
+      "discovered": 8180,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -83,7 +83,7 @@
     },
     {
       "source": "md:aprameyak New Grad 2027",
-      "discovered": 3505,
+      "discovered": 3506,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1515,
+      "discovered": 1514,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 592,
+      "discovered": 591,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -393,7 +393,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 160,
+      "discovered": 158,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -422,6 +422,16 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 97,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 3,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs Canada 2027",
       "discovered": 92,
       "valid": 0,
@@ -430,31 +440,21 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 60,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
     }
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69300,
+    "discovered": 69339,
     "valid": 39256,
-    "new": 1,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 33,
+    "closed": 31,
     "dead_links": 1
   },
   "notes": [],
-  "generated_at": "2026-12-20T07:11:45Z",
-  "elapsed_seconds": 193.4,
+  "generated_at": "2026-12-20T08:00:33Z",
+  "elapsed_seconds": 239.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28093,
-      "searchtern": 87576
+      "listings": 28072,
+      "searchtern": 87584
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T071258Z-ae64668cdb09",
+    "generation": "20261220T080204Z-19e5ea60220a",
     "publication_status": "published"
   }
 }
