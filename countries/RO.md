@@ -69,7 +69,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Working Student Production Controlling</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Blaj<br>Alba<br>Romania</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BoschGroup/744000162663049" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">29d</td>
+<td style="white-space:nowrap;">30d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -226,4 +226,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261220T061340Z-61befcb99821 -->
+<!-- searchtern:generation 20261220T071258Z-ae64668cdb09 -->

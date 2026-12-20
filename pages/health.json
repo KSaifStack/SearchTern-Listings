@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-20T06:12:06Z",
+  "generated_at": "2026-12-20T07:11:45Z",
   "totals": {
     "sources": 44,
-    "discovered": 69272,
+    "discovered": 69300,
     "valid": 39256,
-    "new": 3,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 99,
+    "closed": 33,
     "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28120,
-      "searchtern": 87620
+      "listings": 28093,
+      "searchtern": 87576
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T061340Z-61befcb99821",
+    "generation": "20261220T071258Z-ae64668cdb09",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 3,
+      "new": 1,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3521
+      "new_7d": 3518
     },
     {
       "source": "jobhive",
@@ -468,7 +468,7 @@
     "dead": 13,
     "days": 14
   },
-  "linkless": 22063,
+  "linkless": 22096,
   "alerts": [
     {
       "kind": "failing",
