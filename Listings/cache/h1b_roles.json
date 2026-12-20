@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T05:01:08Z",
+ "built_at": "2026-12-20T05:57:39Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -17061,7 +17061,7 @@
    "titles": []
   },
   "daimler truck": {
-   "fetched_at": "2026-11-05T00:21:04Z",
+   "fetched_at": "2026-12-20T05:57:39Z",
    "label": "Daimler Truck",
    "titles": [
     {
@@ -17070,14 +17070,14 @@
      "title": "BIG DATA IOT SOFTWARE ARCHITECT IV"
     },
     {
-     "count": 2,
-     "median_salary": 145454,
-     "title": "DAIMLER TRUCK NORTH AMERICA, LLC"
+     "count": 3,
+     "median_salary": 98393,
+     "title": "MECHANICAL PRODUCT DESIGN ENGINEER II"
     },
     {
      "count": 2,
-     "median_salary": 95034,
-     "title": "MECHANICAL PRODUCT DESIGN ENGINEER II"
+     "median_salary": 145454,
+     "title": "DAIMLER TRUCK NORTH AMERICA, LLC"
     },
     {
      "count": 2,
