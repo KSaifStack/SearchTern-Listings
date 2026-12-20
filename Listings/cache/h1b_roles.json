@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T18:54:41Z",
+ "built_at": "2026-12-20T19:14:41Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -62969,6 +62969,11 @@
   "wme private": {
    "fetched_at": "2026-12-20T15:13:00Z",
    "label": "WME (Private)",
+   "titles": []
+  },
+  "wme wmegrp": {
+   "fetched_at": "2026-12-20T19:14:41Z",
+   "label": "WME (WMEGRP)",
    "titles": []
   },
   "wolf trap foundation for the performing arts": {
