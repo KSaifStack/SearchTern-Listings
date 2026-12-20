@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 5,
+      "new": 1,
       "new_per_second": null
     },
     {
@@ -15,10 +15,10 @@
       "discovered": 0,
       "valid": 39256,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 1,
       "status": "ok",
       "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 1,
+      "new": 0,
       "new_per_second": null
     },
     {
@@ -352,6 +352,16 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 292,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 4,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:SuryaHarikrishnan Product",
       "discovered": 259,
       "valid": 0,
@@ -393,7 +403,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 153,
+      "discovered": 152,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -430,31 +440,21 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 50,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
     }
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69291,
+    "discovered": 69532,
     "valid": 39256,
-    "new": 6,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 58,
+    "closed": 44,
     "dead_links": 14
   },
   "notes": [],
-  "generated_at": "2026-12-20T14:11:37Z",
-  "elapsed_seconds": 186.6,
+  "generated_at": "2026-12-20T14:29:36Z",
+  "elapsed_seconds": 390.3,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28867,
-      "searchtern": 88426
+      "listings": 28761,
+      "searchtern": 88408
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T141248Z-1a720192cbf1",
+    "generation": "20261220T143134Z-aa5ccce28c4c",
     "publication_status": "published"
   }
 }
