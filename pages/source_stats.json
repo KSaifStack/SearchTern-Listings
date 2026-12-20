@@ -1,26 +1,6 @@
 {
   "sources": [
     {
-      "source": "md",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 3,
-      "new_per_second": null
-    },
-    {
-      "source": "freehire",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 1,
-      "new_per_second": null
-    },
-    {
       "source": "jobhive",
       "discovered": 0,
       "valid": 37222,
@@ -372,18 +352,8 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 225,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 4,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 193,
+      "discovered": 196,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +393,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 121,
+      "discovered": 120,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -442,6 +412,16 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 100,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 3,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs Canada 2027",
       "discovered": 92,
       "valid": 0,
@@ -453,18 +433,18 @@
     }
   ],
   "totals": {
-    "sources": 45,
-    "discovered": 69439,
+    "sources": 43,
+    "discovered": 69316,
     "valid": 37222,
-    "new": 4,
+    "new": 0,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 93,
+    "closed": 58,
     "dead_links": 1
   },
   "notes": [],
-  "generated_at": "2026-12-20T23:14:16Z",
-  "elapsed_seconds": 309.9,
+  "generated_at": "2026-12-20T23:28:23Z",
+  "elapsed_seconds": 273.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -472,11 +452,11 @@
       "light"
     ],
     "published": {
-      "listings": 27340,
-      "searchtern": 83640
+      "listings": 27276,
+      "searchtern": 83594
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T231545Z-685a857d7d9a",
+    "generation": "20261220T233030Z-1d38ac247a04",
     "publication_status": "published"
   }
 }

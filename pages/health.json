@@ -1,47 +1,27 @@
 {
-  "generated_at": "2026-12-20T23:14:16Z",
+  "generated_at": "2026-12-20T23:28:23Z",
   "totals": {
-    "sources": 45,
-    "discovered": 69439,
+    "sources": 43,
+    "discovered": 69316,
     "valid": 37222,
-    "new": 4,
+    "new": 0,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 93,
+    "closed": 58,
     "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27340,
-      "searchtern": 83640
+      "listings": 27276,
+      "searchtern": 83594
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T231545Z-685a857d7d9a",
+    "generation": "20261220T233030Z-1d38ac247a04",
     "publication_status": "published"
   },
   "sources": [
-    {
-      "source": "md",
-      "rows": 0,
-      "new": 3,
-      "share_of_new_pct": 75.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 3128
-    },
-    {
-      "source": "freehire",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 25.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 109
-    },
     {
       "source": "jobhive",
       "rows": 37222,
@@ -393,16 +373,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
@@ -463,6 +433,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
@@ -474,11 +454,11 @@
     }
   ],
   "stale": {
-    "checked": 17,
+    "checked": 10,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22067,
+  "linkless": 21999,
   "alerts": [
     {
       "kind": "failing",
@@ -518,12 +498,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "58.1h since last data"
+      "detail": "58.4h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "50.6h since last data"
+      "detail": "50.8h since last data"
     }
   ],
   "healthy": false
