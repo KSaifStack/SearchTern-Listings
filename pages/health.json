@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-20T21:12:09Z",
+  "generated_at": "2026-12-20T22:13:14Z",
   "totals": {
     "sources": 44,
-    "discovered": 69341,
+    "discovered": 69434,
     "valid": 37222,
-    "new": 3,
+    "new": 5,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 85,
+    "closed": 67,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27414,
-      "searchtern": 83678
+      "listings": 27268,
+      "searchtern": 83680
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261220T211331Z-e22c462698bc",
+    "generation": "20261220T221443Z-566405e8cc3a",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 3,
+      "new": 5,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 3165
+      "new_7d": 3170
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,6 +393,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
@@ -413,7 +423,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -423,7 +433,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:sndsh404 Summer 2027",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 18,
+    "checked": 10,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22063,
+  "linkless": 22087,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "56.1h since last data"
+      "detail": "57.1h since last data"
+    },
+    {
+      "kind": "quiet",
+      "source": "priority",
+      "detail": "49.6h since last data"
     }
   ],
   "healthy": false
