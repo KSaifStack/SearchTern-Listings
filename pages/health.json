@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-21T05:13:16Z",
+  "generated_at": "2026-12-21T05:31:20Z",
   "totals": {
     "sources": 44,
-    "discovered": 69402,
+    "discovered": 70088,
     "valid": 36877,
-    "new": 1,
+    "new": 76,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 57,
+    "closed": 34,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27244,
-      "searchtern": 83326
+      "listings": 27181,
+      "searchtern": 83299
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261221T051436Z-bf2e52c7c517",
+    "generation": "20261221T053327Z-607b5755724f",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 1,
+      "new": 76,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2869
+      "new_7d": 2914
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -224,6 +224,16 @@
     },
     {
       "source": "md:negarprh Canada 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,16 +393,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 11,
+    "checked": 20,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22061,
+  "linkless": 22474,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "64.1h since last data"
+      "detail": "64.4h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "56.6h since last data"
+      "detail": "56.9h since last data"
     }
   ],
   "healthy": false
