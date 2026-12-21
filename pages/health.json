@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-21T01:11:04Z",
+  "generated_at": "2026-12-21T02:12:24Z",
   "totals": {
     "sources": 44,
-    "discovered": 69224,
+    "discovered": 69253,
     "valid": 36877,
-    "new": 2,
+    "new": 10,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 16,
+    "closed": 76,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27237,
-      "searchtern": 83323
+      "listings": 27263,
+      "searchtern": 83363
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261221T011214Z-74084fb76161",
+    "generation": "20261221T021355Z-d61ae536bad7",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 2,
+      "new": 10,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2968
+      "new_7d": 2933
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -468,7 +468,7 @@
     "dead": 10,
     "days": 14
   },
-  "linkless": 22055,
+  "linkless": 21986,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "60.1h since last data"
+      "detail": "61.1h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "52.5h since last data"
+      "detail": "53.6h since last data"
     }
   ],
   "healthy": false
