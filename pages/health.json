@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-21T22:12:23Z",
+  "generated_at": "2026-12-21T22:35:28Z",
   "totals": {
     "sources": 44,
-    "discovered": 69282,
+    "discovered": 69204,
     "valid": 38031,
-    "new": 38,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 107,
-    "dead_links": 13
+    "closed": 48,
+    "dead_links": 14
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28280,
-      "searchtern": 86717
+      "listings": 28234,
+      "searchtern": 86765
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261221T221355Z-8d2ed31413a0",
+    "generation": "20261221T223741Z-204747a5f84c",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 38,
+      "new": 7,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2786
+      "new_7d": 2762
     },
     {
       "source": "jobhive",
@@ -443,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -453,7 +453,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 21,
+    "checked": 13,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22033,
+  "linkless": 22036,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "81.1h since last data"
+      "detail": "81.5h since last data"
     }
   ],
   "healthy": false

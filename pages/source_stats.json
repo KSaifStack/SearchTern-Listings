@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 38,
+      "new": 7,
       "new_per_second": null
     },
     {
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1497,
+      "discovered": 1494,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 344,
+      "discovered": 343,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,17 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 87,
+      "discovered": 86,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (indeed)",
+      "discovered": 66,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,17 +433,7 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 79,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "jobspy (indeed)",
-      "discovered": 70,
+      "discovered": 10,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69282,
+    "discovered": 69204,
     "valid": 38031,
-    "new": 38,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 107,
-    "dead_links": 13
+    "closed": 48,
+    "dead_links": 14
   },
   "notes": [],
-  "generated_at": "2026-12-21T22:12:23Z",
-  "elapsed_seconds": 231.4,
+  "generated_at": "2026-12-21T22:35:28Z",
+  "elapsed_seconds": 233.5,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28280,
-      "searchtern": 86717
+      "listings": 28234,
+      "searchtern": 86765
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261221T221355Z-8d2ed31413a0",
+    "generation": "20261221T223741Z-204747a5f84c",
     "publication_status": "published"
   }
 }
