@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-21T11:11:37Z",
+  "generated_at": "2026-12-21T12:13:51Z",
   "totals": {
     "sources": 44,
-    "discovered": 69186,
+    "discovered": 69481,
     "valid": 36877,
-    "new": 2,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 64,
+    "closed": 52,
     "dead_links": 12
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28065,
+      "listings": 27927,
       "searchtern": 84177
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261221T111306Z-53a73468e764",
+    "generation": "20261221T121457Z-e4622d301003",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 2,
+      "new": 1,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2801
+      "new_7d": 2796
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -373,6 +373,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:SuryaHarikrishnan Product",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 16,
     "dead": 12,
     "days": 14
   },
-  "linkless": 21968,
+  "linkless": 22086,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "70.1h since last data"
+      "detail": "71.1h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "62.6h since last data"
+      "detail": "63.6h since last data"
     }
   ],
   "healthy": false
