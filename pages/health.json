@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-21T21:13:33Z",
+  "generated_at": "2026-12-21T22:12:23Z",
   "totals": {
     "sources": 44,
-    "discovered": 69304,
+    "discovered": 69282,
     "valid": 38031,
-    "new": 51,
+    "new": 38,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 111,
-    "dead_links": 12
+    "closed": 107,
+    "dead_links": 13
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28412,
-      "searchtern": 86685
+      "listings": 28280,
+      "searchtern": 86717
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261221T211544Z-79439fd19b10",
+    "generation": "20261221T221355Z-8d2ed31413a0",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 51,
+      "new": 38,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2765
+      "new_7d": 2786
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -423,16 +423,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -453,6 +443,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 16,
+    "checked": 21,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22043,
+  "linkless": 22033,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "80.1h since last data"
+      "detail": "81.1h since last data"
     }
   ],
   "healthy": false
