@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-21T00:53:00Z",
+ "built_at": "2026-12-21T06:17:39Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -20016,6 +20016,112 @@
      "count": 1,
      "median_salary": 81016,
      "title": "OCCUPATIONAL THERAPIST"
+    }
+   ]
+  },
+  "eli lilly and": {
+   "fetched_at": "2026-12-21T06:17:39Z",
+   "label": "Eli Lilly and Company",
+   "titles": [
+    {
+     "count": 30,
+     "median_salary": 110065,
+     "title": "SR. COMPUTATIONAL STATISTICIAN"
+    },
+    {
+     "count": 13,
+     "median_salary": 166978,
+     "title": "ADVISOR - STATISTICS"
+    },
+    {
+     "count": 11,
+     "median_salary": 136000,
+     "title": "ADVISOR - ENGINEERING"
+    },
+    {
+     "count": 9,
+     "median_salary": 139555,
+     "title": "PRINCIPAL COMPUTATIONAL STATISTICIAN"
+    },
+    {
+     "count": 9,
+     "median_salary": 219235,
+     "title": "SR. ADVISOR - STATISTICS"
+    },
+    {
+     "count": 7,
+     "median_salary": 154270,
+     "title": "RESEARCH ADVISOR - STATISTICS"
+    },
+    {
+     "count": 6,
+     "median_salary": 140030,
+     "title": "ASSOCIATE DIRECTOR - FINANCE"
+    },
+    {
+     "count": 6,
+     "median_salary": 85000,
+     "title": "ENGINEER"
+    },
+    {
+     "count": 6,
+     "median_salary": 119110,
+     "title": "PRINCIPAL SCIENTIST"
+    },
+    {
+     "count": 6,
+     "median_salary": 168057,
+     "title": "SR. ADVISOR - CHEMISTRY"
+    },
+    {
+     "count": 5,
+     "median_salary": 132000,
+     "title": "ADVISOR - CHEMISTRY"
+    },
+    {
+     "count": 4,
+     "median_salary": 185000,
+     "title": "ADVISOR - SAP APPLICATION DEVELOPMENT ARCHITECT"
+    },
+    {
+     "count": 4,
+     "median_salary": 150000,
+     "title": "ADVISOR - SMDD"
+    },
+    {
+     "count": 4,
+     "median_salary": 144986,
+     "title": "PRINCIPAL ENGINEER - SYSTEMS"
+    },
+    {
+     "count": 4,
+     "median_salary": 174152,
+     "title": "SR. PRINCIPAL ENGINEER - DATA"
+    },
+    {
+     "count": 3,
+     "median_salary": 179550,
+     "title": "ADVISOR - LP1 PROCESS ENGINEERING"
+    },
+    {
+     "count": 3,
+     "median_salary": 87341,
+     "title": "ASSOCIATE - FULL STACK ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 142830,
+     "title": "ASSOCIATE DIRECTOR-PROCUREMENT"
+    },
+    {
+     "count": 3,
+     "median_salary": 140000,
+     "title": "DATA ANALYTICS ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 86520,
+     "title": "ENGINEER - SOFTWARE"
     }
    ]
   },
