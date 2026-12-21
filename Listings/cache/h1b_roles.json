@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-21T16:14:19Z",
+ "built_at": "2026-12-21T17:11:44Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -17273,7 +17273,7 @@
    ]
   },
   "daimler truck north america": {
-   "fetched_at": "2026-11-06T16:44:49Z",
+   "fetched_at": "2026-12-21T17:11:40Z",
    "label": "Daimler Truck North America",
    "titles": [
     {
@@ -17282,14 +17282,14 @@
      "title": "BIG DATA IOT SOFTWARE ARCHITECT IV"
     },
     {
-     "count": 2,
-     "median_salary": 145454,
-     "title": "DAIMLER TRUCK NORTH AMERICA, LLC"
+     "count": 3,
+     "median_salary": 98393,
+     "title": "MECHANICAL PRODUCT DESIGN ENGINEER II"
     },
     {
      "count": 2,
-     "median_salary": 95034,
-     "title": "MECHANICAL PRODUCT DESIGN ENGINEER II"
+     "median_salary": 145454,
+     "title": "DAIMLER TRUCK NORTH AMERICA, LLC"
     },
     {
      "count": 2,
@@ -19319,7 +19319,7 @@
    ]
   },
   "e on": {
-   "fetched_at": "2026-11-06T16:44:50Z",
+   "fetched_at": "2026-12-21T17:11:41Z",
    "label": "E.ON",
    "titles": []
   },
@@ -26298,7 +26298,7 @@
    "titles": []
   },
   "gm financial united states": {
-   "fetched_at": "2026-11-06T16:44:54Z",
+   "fetched_at": "2026-12-21T17:11:42Z",
    "label": "GM Financial United States",
    "titles": []
   },
@@ -33217,7 +33217,7 @@
    ]
   },
   "katapult network": {
-   "fetched_at": "2026-11-06T16:44:56Z",
+   "fetched_at": "2026-12-21T17:11:43Z",
    "label": "Katapult Network",
    "titles": [
     {
@@ -47353,7 +47353,7 @@
    "titles": []
   },
   "richemont": {
-   "fetched_at": "2026-11-06T16:45:00Z",
+   "fetched_at": "2026-12-21T17:11:44Z",
    "label": "Richemont",
    "titles": [
     {
