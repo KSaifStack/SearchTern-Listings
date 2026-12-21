@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-21T09:14:49Z",
+ "built_at": "2026-12-21T15:52:20Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -19584,6 +19584,112 @@
      "count": 1,
      "median_salary": 199500,
      "title": "MEMBER OF TECHNICAL STAFF - AI RESEARCH ENGINEER"
+    }
+   ]
+  },
+  "edwards lifesciences": {
+   "fetched_at": "2026-12-21T15:52:19Z",
+   "label": "Edwards Lifesciences",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 135720,
+     "title": "MANAGER, REGULATORY AFFAIRS"
+    },
+    {
+     "count": 3,
+     "median_salary": 120494,
+     "title": "PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 118664,
+     "title": "SR. BIOSTATISTICIAN"
+    },
+    {
+     "count": 3,
+     "median_salary": 176467,
+     "title": "SR. MANAGER, REGULATORY AFFAIRS"
+    },
+    {
+     "count": 2,
+     "median_salary": 194043,
+     "title": "DIRECTOR, U.S. REGIONAL DOWNSTREAM MARKETING"
+    },
+    {
+     "count": 2,
+     "median_salary": 117800,
+     "title": "MANAGER, BUSINESS EXCELLENCE"
+    },
+    {
+     "count": 2,
+     "median_salary": 118664,
+     "title": "PRINCIPAL BIOSTATISTICIAN"
+    },
+    {
+     "count": 2,
+     "median_salary": 114740,
+     "title": "PRINCIPAL, STATISTICAL PROGRAMMING"
+    },
+    {
+     "count": 2,
+     "median_salary": 109300,
+     "title": "SENIOR QUALITY ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 112839,
+     "title": "SR. ENGR., R&AMP;D"
+    },
+    {
+     "count": 1,
+     "median_salary": 96678,
+     "title": "ANALYST, DATA ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 94203,
+     "title": "ANALYST, DATA MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 117800,
+     "title": "ARCHITECT, BUSINESS SYSTEMS"
+    },
+    {
+     "count": 1,
+     "median_salary": 79248,
+     "title": "ASSOCIATE ANALYST, CLINICAL SYSTEMS"
+    },
+    {
+     "count": 1,
+     "median_salary": 110822,
+     "title": "BIOSTATISTICIAN II"
+    },
+    {
+     "count": 1,
+     "median_salary": 197500,
+     "title": "DIRECTOR, CLINICAL EDUCATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 155600,
+     "title": "DIRECTOR, DATA STRATEGY &AMP; ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 155600,
+     "title": "DIRECTOR, MASTER DATA MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 200562,
+     "title": "DIRECTOR, STRATEGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 176134,
+     "title": "DISTINGUISHED ARCHITECT, APP SOLUTIONS"
     }
    ]
   },
@@ -63081,6 +63187,11 @@
   "wme": {
    "fetched_at": "2026-12-20T16:13:02Z",
    "label": "WME",
+   "titles": []
+  },
+  "wme early careers": {
+   "fetched_at": "2026-12-21T15:52:20Z",
+   "label": "WME (Early Careers)",
    "titles": []
   },
   "wme private": {
