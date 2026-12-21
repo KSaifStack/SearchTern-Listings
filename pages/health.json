@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-21T06:12:18Z",
+  "generated_at": "2026-12-21T07:11:58Z",
   "totals": {
     "sources": 44,
-    "discovered": 69247,
+    "discovered": 69224,
     "valid": 36877,
-    "new": 1,
+    "new": 2,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 38,
+    "closed": 51,
     "dead_links": 12
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27938,
-      "searchtern": 84126
+      "listings": 28082,
+      "searchtern": 84167
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261221T061349Z-8be340c05a9e",
+    "generation": "20261221T071325Z-546c79eb631c",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 1,
+      "new": 2,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2878
+      "new_7d": 2872
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -423,7 +423,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -433,7 +433,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:summer2026internships",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 13,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22484,
+  "linkless": 22482,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "65.1h since last data"
+      "detail": "66.1h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "57.6h since last data"
+      "detail": "58.6h since last data"
     }
   ],
   "healthy": false
