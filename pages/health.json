@@ -1,56 +1,36 @@
 {
-  "generated_at": "2026-12-21T19:12:56Z",
+  "generated_at": "2026-12-21T20:12:41Z",
   "totals": {
-    "sources": 46,
-    "discovered": 69314,
+    "sources": 44,
+    "discovered": 69302,
     "valid": 38031,
-    "new": 26,
+    "new": 31,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 77,
+    "closed": 112,
     "dead_links": 12
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28302,
-      "searchtern": 86670
+      "listings": 28419,
+      "searchtern": 86692
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261221T191407Z-ac017440ecf7",
+    "generation": "20261221T201411Z-6fac3720c79c",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 24,
-      "share_of_new_pct": 92.31,
+      "new": 31,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2820
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 3.85,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 490
-    },
-    {
-      "source": "priority",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 3.85,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 6
+      "new_7d": 2825
     },
     {
       "source": "jobhive",
@@ -488,7 +468,7 @@
     "dead": 12,
     "days": 14
   },
-  "linkless": 22107,
+  "linkless": 22005,
   "alerts": [
     {
       "kind": "failing",
@@ -528,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "78.1h since last data"
+      "detail": "79.1h since last data"
     }
   ],
   "healthy": false
