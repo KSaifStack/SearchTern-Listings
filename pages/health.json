@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-21T02:12:24Z",
+  "generated_at": "2026-12-21T03:13:23Z",
   "totals": {
     "sources": 44,
-    "discovered": 69253,
+    "discovered": 69362,
     "valid": 36877,
-    "new": 10,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 76,
+    "closed": 56,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27263,
-      "searchtern": 83363
+      "listings": 27160,
+      "searchtern": 83276
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261221T021355Z-d61ae536bad7",
+    "generation": "20261221T031514Z-9bca9534c0bc",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 10,
+      "new": 1,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2933
+      "new_7d": 2890
     },
     {
       "source": "jobhive",
@@ -343,7 +343,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zshah101 Automated List",
+      "source": "md:zapplyjobs New Grad SWE 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -353,7 +353,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs New Grad SWE 2027",
+      "source": "md:zshah101 Automated List",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -413,6 +413,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -451,16 +461,6 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
@@ -468,7 +468,7 @@
     "dead": 10,
     "days": 14
   },
-  "linkless": 21986,
+  "linkless": 22063,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "61.1h since last data"
+      "detail": "62.1h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "53.6h since last data"
+      "detail": "54.6h since last data"
     }
   ],
   "healthy": false
