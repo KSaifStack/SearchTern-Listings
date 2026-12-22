@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-22T05:12:25Z",
+  "generated_at": "2026-12-22T06:12:51Z",
   "totals": {
     "sources": 44,
-    "discovered": 69309,
+    "discovered": 69499,
     "valid": 37626,
-    "new": 13,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 42,
+    "closed": 95,
     "dead_links": 15
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28124,
-      "searchtern": 86454
+      "listings": 28399,
+      "searchtern": 86516
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261222T051435Z-95b408e3c820",
+    "generation": "20261222T061401Z-d7ce3e97180a",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 13,
+      "new": 7,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2752
+      "new_7d": 2551
     },
     {
       "source": "jobhive",
@@ -393,6 +393,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 13,
+    "checked": 15,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22089,
+  "linkless": 22131,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "88.1h since last data"
+      "detail": "89.1h since last data"
     }
   ],
   "healthy": false
