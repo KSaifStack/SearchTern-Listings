@@ -1,36 +1,46 @@
 {
-  "generated_at": "2026-12-22T07:12:52Z",
+  "generated_at": "2026-12-22T08:12:53Z",
   "totals": {
-    "sources": 44,
-    "discovered": 69358,
+    "sources": 45,
+    "discovered": 69500,
     "valid": 37626,
-    "new": 4,
+    "new": 33,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 70,
+    "closed": 136,
     "dead_links": 15
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28128,
-      "searchtern": 86474
+      "listings": 28192,
+      "searchtern": 86925
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261222T071502Z-11551b974d06",
+    "generation": "20261222T081405Z-f04f44f16b60",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
+      "source": "ats",
       "rows": 0,
-      "new": 4,
-      "share_of_new_pct": 100.0,
+      "new": 24,
+      "share_of_new_pct": 72.73,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2525
+      "new_7d": 484
+    },
+    {
+      "source": "md",
+      "rows": 0,
+      "new": 9,
+      "share_of_new_pct": 27.27,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 2534
     },
     {
       "source": "jobhive",
@@ -40,7 +50,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2071
+      "new_7d": 2070
     },
     {
       "source": "md:lilguy Live Feed",
@@ -123,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +143,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,6 +403,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
@@ -451,24 +471,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 13,
-    "dead": 12,
+    "checked": 12,
+    "dead": 11,
     "days": 14
   },
-  "linkless": 22141,
+  "linkless": 22090,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +518,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "90.1h since last data"
+      "detail": "91.1h since last data"
     }
   ],
   "healthy": false
