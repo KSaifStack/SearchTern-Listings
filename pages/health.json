@@ -1,66 +1,46 @@
 {
-  "generated_at": "2026-12-22T22:12:44Z",
+  "generated_at": "2026-12-22T23:13:09Z",
   "totals": {
-    "sources": 46,
-    "discovered": 69434,
+    "sources": 44,
+    "discovered": 69387,
     "valid": 38445,
-    "new": 38,
+    "new": 40,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 441,
+    "closed": 73,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27639,
-      "searchtern": 86862
+      "listings": 27633,
+      "searchtern": 86873
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261222T221429Z-c5677ddbc943",
+    "generation": "20261222T231457Z-fb23e4290f27",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 29,
-      "share_of_new_pct": 76.32,
+      "new": 40,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2342
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 6,
-      "share_of_new_pct": 15.79,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 216
+      "new_7d": 2356
     },
     {
       "source": "jobhive",
       "rows": 38445,
-      "new": 2,
-      "share_of_new_pct": 5.26,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 1968
-    },
-    {
-      "source": "priority",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 2.63,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 4
     },
     {
       "source": "md:lilguy Live Feed",
@@ -484,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 12,
-    "dead": 9,
+    "checked": 14,
+    "dead": 10,
     "days": 14
   },
-  "linkless": 22133,
+  "linkless": 22086,
   "alerts": [
     {
       "kind": "failing",
