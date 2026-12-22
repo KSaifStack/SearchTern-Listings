@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22T16:14:07Z",
+ "built_at": "2026-12-22T21:13:03Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -1252,8 +1252,8 @@
    ]
   },
   "agoda": {
-   "fetched_at": "2026-11-07T20:37:14Z",
-   "label": "agoda",
+   "fetched_at": "2026-12-22T21:13:02Z",
+   "label": "Agoda",
    "titles": []
   },
   "aia": {
@@ -4910,7 +4910,7 @@
    ]
   },
   "ascension": {
-   "fetched_at": "2026-11-07T20:37:15Z",
+   "fetched_at": "2026-12-22T21:13:03Z",
    "label": "Ascension",
    "titles": [
     {
@@ -4935,6 +4935,11 @@
     },
     {
      "count": 2,
+     "median_salary": 146307,
+     "title": "BACKEND ENGINEER"
+    },
+    {
+     "count": 2,
      "median_salary": 116457,
      "title": "DATA ENGINEER"
     },
@@ -4942,6 +4947,11 @@
      "count": 2,
      "median_salary": 166000,
      "title": "DEVELOPMENT PROGRAM MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 130000,
+     "title": "FIELD DATA ENGINEER"
     },
     {
      "count": 2,
@@ -4980,11 +4990,6 @@
     },
     {
      "count": 1,
-     "median_salary": 146307,
-     "title": "BACKEND ENGINEER"
-    },
-    {
-     "count": 1,
      "median_salary": 88379,
      "title": "CLOUD PLATFORMS ENGINEER"
     },
@@ -5007,11 +5012,6 @@
      "count": 1,
      "median_salary": 118851,
      "title": "DATAOPS DELIVERY MANAGER"
-    },
-    {
-     "count": 1,
-     "median_salary": 155480,
-     "title": "DATAVERSE DELIVERY MANAGER"
     }
    ]
   },
