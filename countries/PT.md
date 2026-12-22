@@ -29,7 +29,7 @@
 <td title="Academic Internship in Industrial Engineering/Economics/International Relations (f/m/div.)" style="word-break:break-word; overflow-wrap:anywhere;">Academic Internship in Industrial Engineering...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Braga<br>Braga<br>Portugal</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BoschGroup/744000168209124" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">Today</td>
+<td style="white-space:nowrap;">1d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -170,4 +170,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261222T101334Z-340c6851cba6 -->
+<!-- searchtern:generation 20261222T111456Z-c058c6080b56 -->

@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 16,
+      "new": 6,
       "new_per_second": null
     },
     {
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1487,
+      "discovered": 1488,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 587,
+      "discovered": 589,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 307,
+      "discovered": 306,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 199,
+      "discovered": 201,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 88,
+      "discovered": 89,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 63,
+      "discovered": 65,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 10,
+      "discovered": 59,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69313,
+    "discovered": 69369,
     "valid": 37626,
-    "new": 16,
+    "new": 6,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 41,
+    "closed": 73,
     "dead_links": 15
   },
   "notes": [],
-  "generated_at": "2026-12-22T10:12:09Z",
-  "elapsed_seconds": 188.5,
+  "generated_at": "2026-12-22T11:13:00Z",
+  "elapsed_seconds": 261.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28226,
-      "searchtern": 86944
+      "listings": 28344,
+      "searchtern": 86941
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261222T101334Z-340c6851cba6",
+    "generation": "20261222T111456Z-c058c6080b56",
     "publication_status": "published"
   }
 }
