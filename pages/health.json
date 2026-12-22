@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-22T17:12:18Z",
+  "generated_at": "2026-12-22T18:12:01Z",
   "totals": {
     "sources": 44,
-    "discovered": 69344,
+    "discovered": 69395,
     "valid": 38445,
-    "new": 32,
+    "new": 23,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 110,
+    "closed": 90,
     "dead_links": 7
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28646,
-      "searchtern": 88336
+      "listings": 28447,
+      "searchtern": 88341
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261222T171352Z-0c6bdfe30b2c",
+    "generation": "20261222T181311Z-0aa5ed4da12d",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 32,
+      "new": 23,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2282
+      "new_7d": 2297
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 13,
+    "checked": 14,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22136,
+  "linkless": 22122,
   "alerts": [
     {
       "kind": "failing",
