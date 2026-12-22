@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-22T18:12:01Z",
+  "generated_at": "2026-12-22T19:13:21Z",
   "totals": {
     "sources": 44,
-    "discovered": 69395,
+    "discovered": 69411,
     "valid": 38445,
-    "new": 23,
+    "new": 125,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 90,
+    "closed": 287,
     "dead_links": 7
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28447,
-      "searchtern": 88341
+      "listings": 28475,
+      "searchtern": 88263
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261222T181311Z-0aa5ed4da12d",
+    "generation": "20261222T191457Z-f921b898bf09",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 23,
+      "new": 125,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2297
+      "new_7d": 2357
     },
     {
       "source": "jobhive",
@@ -63,7 +63,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:SimplifyJobs Off-Season 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -73,7 +73,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SimplifyJobs Off-Season 2027",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -323,16 +323,6 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad USA",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:zapplyjobs New Grad SWE 2027",
       "rows": 0,
       "new": 0,
@@ -344,6 +334,16 @@
     },
     {
       "source": "md:speedyapply AI New Grad Intl",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply AI New Grad USA",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -423,6 +423,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 14,
+    "checked": 36,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22122,
+  "linkless": 22160,
   "alerts": [
     {
       "kind": "failing",
