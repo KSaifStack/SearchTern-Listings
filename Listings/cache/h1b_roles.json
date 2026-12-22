@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22T11:36:44Z",
+ "built_at": "2026-12-22T16:14:07Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -8099,6 +8099,112 @@
      "count": 1,
      "median_salary": 90000,
      "title": "SOFTWARE TEST ENGINEER"
+    }
+   ]
+  },
+  "baxter": {
+   "fetched_at": "2026-12-22T16:14:05Z",
+   "label": "Baxter",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 150000,
+     "title": "MANAGER, IT \u2013 LABORATORY SYSTEMS"
+    },
+    {
+     "count": 2,
+     "median_salary": 500000,
+     "title": "PHYSICIAN - GENERAL SURGERY SURGICAL ONCOLOGY"
+    },
+    {
+     "count": 2,
+     "median_salary": 160000,
+     "title": "SR. MGR. IT"
+    },
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "CONSULTANT, IT"
+    },
+    {
+     "count": 1,
+     "median_salary": 150000,
+     "title": "CONSULTANT, IT - CLINICAL, MED, &AMP; REG AFFAIRS"
+    },
+    {
+     "count": 1,
+     "median_salary": 140000,
+     "title": "CONSULTANT, IT-DATA PLATFORM MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 165000,
+     "title": "ENGINEER SPECIALIST, OPS"
+    },
+    {
+     "count": 1,
+     "median_salary": 95000,
+     "title": "MANUFACTURING TECHNICAL WRITER PHARMA"
+    },
+    {
+     "count": 1,
+     "median_salary": 206000,
+     "title": "MGR, COMMERCIAL &AMP; STRATEGIC FINANCIAL PLANNING &AMP; ANALYSIS"
+    },
+    {
+     "count": 1,
+     "median_salary": 110000,
+     "title": "PRINCIPAL SPECIALIST, RA"
+    },
+    {
+     "count": 1,
+     "median_salary": 116390,
+     "title": "PROCESS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 130000,
+     "title": "PRODUCT OWNER, CORP SYSTEMS"
+    },
+    {
+     "count": 1,
+     "median_salary": 133661,
+     "title": "QUALITY MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 103200,
+     "title": "SENIOR ENGINEER - PRODUCTION SUPPORT"
+    },
+    {
+     "count": 1,
+     "median_salary": 187000,
+     "title": "SR MGR, PROGRAMMING"
+    },
+    {
+     "count": 1,
+     "median_salary": 180000,
+     "title": "SR. DATA AND AI ML ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 175000,
+     "title": "SR. MANAGER, TECHNICAL SOURCING - ELECTRONICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 146000,
+     "title": "SR. MGR., IT DTO"
+    },
+    {
+     "count": 1,
+     "median_salary": 135000,
+     "title": "SR. PRINCIPAL ENGINEER, PDO &AMP; VERIFICATION"
+    },
+    {
+     "count": 1,
+     "median_salary": 149000,
+     "title": "TECHNICAL CONSULTANT"
     }
    ]
   },
@@ -42704,6 +42810,112 @@
     }
    ]
   },
+  "ochsner health ochsner": {
+   "fetched_at": "2026-12-22T16:14:06Z",
+   "label": "Ochsner Health (Ochsner)",
+   "titles": [
+    {
+     "count": 40,
+     "median_salary": 51200,
+     "title": "MEDICAL TECHNOLOGIST"
+    },
+    {
+     "count": 10,
+     "median_salary": 39480,
+     "title": "HISTOTECHNOLOGIST"
+    },
+    {
+     "count": 6,
+     "median_salary": 51200,
+     "title": "CLINICAL MEDICAL LABORATORY SCIENTIST"
+    },
+    {
+     "count": 6,
+     "median_salary": 250000,
+     "title": "NEPHROLOGIST"
+    },
+    {
+     "count": 6,
+     "median_salary": 64800,
+     "title": "REGISTERED NURSE, STAFF RN - BSN MEDSURG TELE SD"
+    },
+    {
+     "count": 5,
+     "median_salary": 58800,
+     "title": "HISTOCOMPATIBILITY TECHNOLOGIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 47650,
+     "title": "ATHLETIC TRAINER"
+    },
+    {
+     "count": 3,
+     "median_salary": 250000,
+     "title": "FAMILY MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 3,
+     "median_salary": 251750,
+     "title": "NEUROLOGIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 64800,
+     "title": "REGISTERED NURSE, STAFF RN - BSN CRITICAL CARE"
+    },
+    {
+     "count": 3,
+     "median_salary": 70408,
+     "title": "SENIOR FINANCIAL ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 481438,
+     "title": "CARDIOLOGIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 70408,
+     "title": "IS BUSINESS INTELLIGENCE DEVELOPER"
+    },
+    {
+     "count": 2,
+     "median_salary": 164320,
+     "title": "MEDICAL PHYSICIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 318270,
+     "title": "NOCTURNIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 269250,
+     "title": "RHEUMATOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 73313,
+     "title": "ABDOMINAL TRANSPLANT SURGERY"
+    },
+    {
+     "count": 1,
+     "median_salary": 405000,
+     "title": "ADVANCED HEART FAILURE PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 73424,
+     "title": "AUTONOMICS LAB ASSOCIATE PROGRAM MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 400000,
+     "title": "CARDIOTHORACIC SURGEON"
+    }
+   ]
+  },
   "oclc": {
    "fetched_at": "2026-12-14T22:47:00Z",
    "label": "OCLC",
@@ -53991,6 +54203,112 @@
     }
    ]
   },
+  "starbucks": {
+   "fetched_at": "2026-12-22T16:14:06Z",
+   "label": "Starbucks",
+   "titles": [
+    {
+     "count": 14,
+     "median_salary": 164563,
+     "title": "ENGINEER SR - ST"
+    },
+    {
+     "count": 10,
+     "median_salary": 147504,
+     "title": "ENGINEER II - ST"
+    },
+    {
+     "count": 8,
+     "median_salary": 188844,
+     "title": "ENGINEER LEAD - ST"
+    },
+    {
+     "count": 6,
+     "median_salary": 176326,
+     "title": "APPLICATION DEVELOPER LEAD"
+    },
+    {
+     "count": 6,
+     "median_salary": 176694,
+     "title": "TECHNICAL PRODUCT MANAGER SR - ST"
+    },
+    {
+     "count": 5,
+     "median_salary": 170071,
+     "title": "SYSTEMS ANALYST LEAD - ST"
+    },
+    {
+     "count": 4,
+     "median_salary": 148617,
+     "title": "SYSTEMS ANALYST SR - ST"
+    },
+    {
+     "count": 3,
+     "median_salary": 151256,
+     "title": "DATA ENGINEER SR"
+    },
+    {
+     "count": 3,
+     "median_salary": 141281,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 177150,
+     "title": "DATA SCIENTIST SR"
+    },
+    {
+     "count": 3,
+     "median_salary": 171375,
+     "title": "PROJECT MANAGER SR - ST"
+    },
+    {
+     "count": 3,
+     "median_salary": 128544,
+     "title": "SYSTEMS ANALYST II - ST"
+    },
+    {
+     "count": 2,
+     "median_salary": 138580,
+     "title": "APPLICATION DEVELOPER II"
+    },
+    {
+     "count": 2,
+     "median_salary": 166006,
+     "title": "APPLICATION DEVELOPER SENIOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 132613,
+     "title": "ASSOCIATE PRODUCT MANAGER - ST"
+    },
+    {
+     "count": 2,
+     "median_salary": 223686,
+     "title": "DIRECTOR, INTERNATIONAL COMMUNICATIONS"
+    },
+    {
+     "count": 2,
+     "median_salary": 149968,
+     "title": "ENGINEER II \u201c ST"
+    },
+    {
+     "count": 2,
+     "median_salary": 190827,
+     "title": "ENGINEER LEAD- ST"
+    },
+    {
+     "count": 2,
+     "median_salary": 217858,
+     "title": "MANAGER APPLICATION DEVELOPER"
+    },
+    {
+     "count": 2,
+     "median_salary": 214038,
+     "title": "MANAGER ENGINEER"
+    }
+   ]
+  },
   "state of north carolina": {
    "fetched_at": "2026-12-12T00:27:04Z",
    "label": "State of North Carolina",
@@ -58381,7 +58699,7 @@
    ]
   },
   "travelers": {
-   "fetched_at": "2026-11-07T06:11:34Z",
+   "fetched_at": "2026-12-22T16:14:07Z",
    "label": "Travelers",
    "titles": []
   },
