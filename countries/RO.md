@@ -1,6 +1,6 @@
 # 🇷🇴 Romania — SearchTern Listings
 
-**24 listings** as of December 22, 2026
+**23 listings** as of December 22, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -194,4 +194,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261222T112841Z-bce7cb6d1ff4 -->
+<!-- searchtern:generation 20261222T121739Z-b61ee1c72931 -->

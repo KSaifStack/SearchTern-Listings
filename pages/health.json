@@ -1,36 +1,46 @@
 {
-  "generated_at": "2026-12-22T11:27:20Z",
+  "generated_at": "2026-12-22T12:15:51Z",
   "totals": {
-    "sources": 44,
-    "discovered": 69379,
+    "sources": 45,
+    "discovered": 69681,
     "valid": 37626,
-    "new": 1,
+    "new": 26,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 43,
+    "closed": 59,
     "dead_links": 15
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28228,
-      "searchtern": 86955
+      "listings": 28110,
+      "searchtern": 86888
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261222T112841Z-bce7cb6d1ff4",
+    "generation": "20261222T121739Z-b61ee1c72931",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 100.0,
+      "new": 24,
+      "share_of_new_pct": 92.31,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2447
+      "new_7d": 2446
+    },
+    {
+      "source": "breadth",
+      "rows": 0,
+      "new": 2,
+      "share_of_new_pct": 7.69,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 45
     },
     {
       "source": "jobhive",
@@ -40,7 +50,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1134
+      "new_7d": 1132
     },
     {
       "source": "md:lilguy Live Feed",
@@ -63,7 +73,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SimplifyJobs Off-Season 2027",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -73,7 +83,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:SimplifyJobs Off-Season 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +143,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -363,6 +373,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:zapplyjobs New Grad Data Science 2027",
       "rows": 0,
       "new": 0,
@@ -443,16 +463,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -464,11 +474,11 @@
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 19,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22056,
+  "linkless": 22125,
   "alerts": [
     {
       "kind": "failing",
