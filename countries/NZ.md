@@ -1,6 +1,6 @@
 # 🇳🇿 New Zealand — SearchTern Listings
 
-**13 listings** as of December 21, 2026
+**13 listings** as of December 22, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -37,7 +37,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Game Backend Development Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">New Zealand-Auckland</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/lightspeed/job/New-Zealand-Auckland/Game-Backend-Development-Intern_R106470" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">13d</td>
+<td style="white-space:nowrap;">14d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -122,4 +122,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261221T231329Z-ba3b159616b1 -->
+<!-- searchtern:generation 20261222T001444Z-aaa72b03df8c -->
