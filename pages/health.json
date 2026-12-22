@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-22T09:12:01Z",
+  "generated_at": "2026-12-22T10:12:09Z",
   "totals": {
     "sources": 44,
-    "discovered": 69330,
+    "discovered": 69313,
     "valid": 37626,
-    "new": 2,
+    "new": 16,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 32,
+    "closed": 41,
     "dead_links": 15
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28210,
-      "searchtern": 86971
+      "listings": 28226,
+      "searchtern": 86944
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261222T091335Z-43d22c7a0f0c",
+    "generation": "20261222T101334Z-340c6851cba6",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 2,
+      "new": 16,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2492
+      "new_7d": 2479
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2063
+      "new_7d": 1759
     },
     {
       "source": "md:lilguy Live Feed",
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 13,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22093,
+  "linkless": 22094,
   "alerts": [
     {
       "kind": "failing",

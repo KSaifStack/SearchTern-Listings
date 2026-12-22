@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22T06:56:08Z",
+ "built_at": "2026-12-22T10:11:46Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -24892,7 +24892,7 @@
    ]
   },
   "generac": {
-   "fetched_at": "2026-11-07T06:11:29Z",
+   "fetched_at": "2026-12-22T10:11:43Z",
    "label": "Generac",
    "titles": [
     {
@@ -29835,7 +29835,7 @@
    "titles": []
   },
   "idaho national laboratory": {
-   "fetched_at": "2026-11-07T09:13:27Z",
+   "fetched_at": "2026-12-22T10:11:43Z",
    "label": "Idaho National Laboratory",
    "titles": [
     {
@@ -49364,7 +49364,7 @@
    ]
   },
   "saic": {
-   "fetched_at": "2026-11-07T09:13:29Z",
+   "fetched_at": "2026-12-22T10:11:44Z",
    "label": "SAIC",
    "titles": [
     {
@@ -56553,7 +56553,7 @@
    ]
   },
   "the church of jesus christ of latter day saints": {
-   "fetched_at": "2026-11-07T09:13:32Z",
+   "fetched_at": "2026-12-22T10:11:45Z",
    "label": "The Church of Jesus Christ of Latter-day Saints",
    "titles": []
   },
@@ -59119,7 +59119,7 @@
    "titles": []
   },
   "ul solutions": {
-   "fetched_at": "2026-11-07T09:13:33Z",
+   "fetched_at": "2026-12-22T10:11:45Z",
    "label": "UL Solutions",
    "titles": []
   },
