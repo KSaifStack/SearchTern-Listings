@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22T21:13:03Z",
+ "built_at": "2026-12-22T21:47:14Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -63917,7 +63917,7 @@
    ]
   },
   "wood": {
-   "fetched_at": "2026-11-07T09:13:34Z",
+   "fetched_at": "2026-12-22T21:47:14Z",
    "label": "Wood",
    "titles": [
     {
@@ -63926,7 +63926,7 @@
      "title": "RESEARCH ASSOCIATE III"
     },
     {
-     "count": 4,
+     "count": 5,
      "median_salary": 186368,
      "title": "BUSINESS DEVELOPMENT MANAGER"
     },
@@ -63934,6 +63934,11 @@
      "count": 4,
      "median_salary": 150000,
      "title": "RESEARCH ASSOCIATE"
+    },
+    {
+     "count": 3,
+     "median_salary": 64459,
+     "title": "DESIGNER"
     },
     {
      "count": 3,
@@ -63949,11 +63954,6 @@
      "count": 2,
      "median_salary": 117349,
      "title": "ASSISTANT SCIENTIST"
-    },
-    {
-     "count": 2,
-     "median_salary": 67229,
-     "title": "DESIGNER"
     },
     {
      "count": 2,
