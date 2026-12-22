@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22T01:11:44Z",
+ "built_at": "2026-12-22T04:12:55Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -51137,6 +51137,82 @@
    "fetched_at": "2026-12-17T06:48:29Z",
    "label": "SCS Engineers",
    "titles": []
+  },
+  "seagate technology": {
+   "fetched_at": "2026-12-22T04:12:55Z",
+   "label": "Seagate Technology",
+   "titles": [
+    {
+     "count": 10,
+     "median_salary": 117353,
+     "title": "SR. ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 131830,
+     "title": "STAFF ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 99265,
+     "title": "ENGINEER II"
+    },
+    {
+     "count": 3,
+     "median_salary": 157186,
+     "title": "SR. STAFF ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 100006,
+     "title": "DATA SCIENTIST II"
+    },
+    {
+     "count": 2,
+     "median_salary": 168553,
+     "title": "PRINCIPAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 145184,
+     "title": "SENIOR STAFF ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 113547,
+     "title": "SR ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 168709,
+     "title": "SR STAFF ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 153941,
+     "title": "SR STAFF ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 116616,
+     "title": "SR. DATA SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 174554,
+     "title": "SR. ENGINEERING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 164362,
+     "title": "SR. STAFF ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 138133,
+     "title": "STAFF DATA SCIENTIST"
+    }
+   ]
   },
   "seaspan": {
    "fetched_at": "2026-11-08T00:16:04Z",
