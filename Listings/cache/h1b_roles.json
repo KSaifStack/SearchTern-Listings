@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22T06:12:32Z",
+ "built_at": "2026-12-22T06:56:08Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -1299,6 +1299,112 @@
      "count": 1,
      "median_salary": 136802,
      "title": "SENIOR PROJECT ENGINEER"
+    }
+   ]
+  },
+  "airbnb": {
+   "fetched_at": "2026-12-22T06:56:08Z",
+   "label": "Airbnb",
+   "titles": [
+    {
+     "count": 66,
+     "median_salary": 191000,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 27,
+     "median_salary": 157000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 14,
+     "median_salary": 204000,
+     "title": "STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 13,
+     "median_salary": 191000,
+     "title": "SENIOR DATA ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 191000,
+     "title": "SENIOR MACHINE LEARNING ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 204000,
+     "title": "ENGINEERING MANAGER"
+    },
+    {
+     "count": 5,
+     "median_salary": 174000,
+     "title": "SENIOR ANALYTICS ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 194000,
+     "title": "PLATFORM MANAGER"
+    },
+    {
+     "count": 4,
+     "median_salary": 194000,
+     "title": "STAFF DATA SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 148000,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 154000,
+     "title": "EX PROGRAM MANAGER TECHNOLOGY"
+    },
+    {
+     "count": 3,
+     "median_salary": 157000,
+     "title": "LEAD ADVANCED ANALYTICS"
+    },
+    {
+     "count": 3,
+     "median_salary": 176000,
+     "title": "PROGRAM MANAGER"
+    },
+    {
+     "count": 3,
+     "median_salary": 132000,
+     "title": "SENIOR ANALYST"
+    },
+    {
+     "count": 3,
+     "median_salary": 177000,
+     "title": "SENIOR DATA SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 224000,
+     "title": "SENIOR STAFF EXPERIENCE DESIGNER"
+    },
+    {
+     "count": 3,
+     "median_salary": 244000,
+     "title": "SENIOR STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 194000,
+     "title": "STAFF PLATFORM MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 276000,
+     "title": "ASSOCIATE GENERAL COUNSEL"
+    },
+    {
+     "count": 2,
+     "median_salary": 154000,
+     "title": "PROCESS AND STRATEGY OPTIMIZATION LEAD"
     }
    ]
   },
