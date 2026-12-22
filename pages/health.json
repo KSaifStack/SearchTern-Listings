@@ -1,46 +1,66 @@
 {
-  "generated_at": "2026-12-22T14:11:49Z",
+  "generated_at": "2026-12-22T15:17:34Z",
   "totals": {
-    "sources": 44,
-    "discovered": 69405,
-    "valid": 37626,
-    "new": 5,
+    "sources": 46,
+    "discovered": 69641,
+    "valid": 37859,
+    "new": 866,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 45,
-    "dead_links": 15
+    "closed": 837,
+    "dead_links": 7
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28329,
-      "searchtern": 86916
+      "listings": 28454,
+      "searchtern": 87003
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261222T141257Z-ed65682ae50e",
+    "generation": "20261222T151844Z-6c168213ed33",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
-      "rows": 0,
-      "new": 5,
-      "share_of_new_pct": 100.0,
+      "source": "jobhive",
+      "rows": 37859,
+      "new": 805,
+      "share_of_new_pct": 92.96,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2327
+      "new_7d": 1934
     },
     {
-      "source": "jobhive",
-      "rows": 37626,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "source": "md",
+      "rows": 0,
+      "new": 54,
+      "share_of_new_pct": 6.24,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1129
+      "new_7d": 2303
+    },
+    {
+      "source": "ats",
+      "rows": 0,
+      "new": 5,
+      "share_of_new_pct": 0.58,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 206
+    },
+    {
+      "source": "freehire",
+      "rows": 0,
+      "new": 2,
+      "share_of_new_pct": 0.23,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 70
     },
     {
       "source": "md:lilguy Live Feed",
@@ -123,7 +143,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +153,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -373,6 +393,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:SuryaHarikrishnan Product",
       "rows": 0,
       "new": 0,
@@ -443,16 +473,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -464,11 +484,11 @@
     }
   ],
   "stale": {
-    "checked": 11,
+    "checked": 104,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22060,
+  "linkless": 22237,
   "alerts": [
     {
       "kind": "failing",
