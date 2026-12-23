@@ -45,7 +45,7 @@
 <td title="Extracurricular Internship: Hardware Test Intern (f/m/div.)" style="word-break:break-word; overflow-wrap:anywhere;">Extracurricular Internship: Hardware Test Int...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Ovar<br>Portugal</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BoschGroup/744000167843212" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
+<td style="white-space:nowrap;">5d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -178,4 +178,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261223T091344Z-a44a3f2a5e01 -->
+<!-- searchtern:generation 20261223T101424Z-5fbb12a70ea9 -->

@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-23T09:12:15Z",
+  "generated_at": "2026-12-23T10:13:04Z",
   "totals": {
     "sources": 44,
-    "discovered": 69570,
+    "discovered": 69640,
     "valid": 38112,
-    "new": 1,
+    "new": 11,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 35,
+    "closed": 61,
     "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27648,
-      "searchtern": 86171
+      "listings": 27819,
+      "searchtern": 86191
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261223T091344Z-a44a3f2a5e01",
+    "generation": "20261223T101424Z-5fbb12a70ea9",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 1,
+      "new": 11,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2372
+      "new_7d": 2352
     },
     {
       "source": "jobhive",
@@ -423,6 +423,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -444,16 +454,6 @@
     },
     {
       "source": "jobspy (indeed)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,

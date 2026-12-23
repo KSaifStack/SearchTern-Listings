@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23T04:11:27Z",
+ "built_at": "2026-12-23T10:12:37Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -17839,108 +17839,108 @@
    ]
   },
   "databricks": {
-   "fetched_at": "2026-10-25T09:13:35Z",
+   "fetched_at": "2026-12-23T10:12:36Z",
    "label": "Databricks",
    "titles": [
     {
-     "count": 77,
-     "median_salary": 145000,
+     "count": 108,
+     "median_salary": 142200,
      "title": "SOFTWARE ENGINEER"
     },
     {
-     "count": 30,
-     "median_salary": 175000,
-     "title": "SENIOR SOFTWARE ENGINEER"
+     "count": 53,
+     "median_salary": 190000,
+     "title": "SR. SOFTWARE ENGINEER"
     },
     {
-     "count": 20,
-     "median_salary": 140000,
+     "count": 22,
+     "median_salary": 141887,
      "title": "SOLUTIONS ARCHITECT"
     },
     {
      "count": 20,
-     "median_salary": 199534,
-     "title": "SR. SOFTWARE ENGINEER"
-    },
-    {
-     "count": 17,
-     "median_salary": 150000,
-     "title": "DELIVERY SOLUTIONS ARCHITECT"
-    },
-    {
-     "count": 15,
-     "median_salary": 160000,
-     "title": "RESIDENT SOLUTIONS ARCHITECT"
-    },
-    {
-     "count": 13,
-     "median_salary": 210000,
-     "title": "STAFF SOFTWARE ENGINEER"
-    },
-    {
-     "count": 8,
-     "median_salary": 169946,
-     "title": "SPECIALIST SOLUTIONS ARCHITECT"
-    },
-    {
-     "count": 7,
-     "median_salary": 160000,
-     "title": "SENIOR SOLUTIONS ARCHITECT"
-    },
-    {
-     "count": 6,
-     "median_salary": 240000,
-     "title": "SENIOR MANAGER, ENGINEERING"
-    },
-    {
-     "count": 4,
-     "median_salary": 166962,
-     "title": "SR. DELIVERY SOLUTIONS ARCHITECT"
-    },
-    {
-     "count": 4,
-     "median_salary": 154814,
+     "median_salary": 163550,
      "title": "SR. SOLUTIONS ARCHITECT"
     },
     {
-     "count": 4,
-     "median_salary": 199534,
+     "count": 17,
+     "median_salary": 163550,
+     "title": "RESIDENT SOLUTIONS ARCHITECT"
+    },
+    {
+     "count": 15,
+     "median_salary": 226138,
+     "title": "STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 10,
+     "median_salary": 157934,
+     "title": "SPECIALIST SOLUTIONS ARCHITECT"
+    },
+    {
+     "count": 10,
+     "median_salary": 125112,
+     "title": "SR. SOLUTIONS ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 153244,
+     "title": "DELIVERY SOLUTIONS ARCHITECT"
+    },
+    {
+     "count": 5,
+     "median_salary": 226158,
+     "title": "MEMBER OF TECHNICAL STAFF"
+    },
+    {
+     "count": 5,
+     "median_salary": 134971,
+     "title": "SR. DELIVERY SOLUTIONS ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 155709,
+     "title": "SR. SOLUTIONS CONSULTANT"
+    },
+    {
+     "count": 5,
+     "median_salary": 157000,
      "title": "SR. SPECIALIST SOLUTIONS ARCHITECT"
     },
     {
-     "count": 3,
-     "median_salary": 135000,
-     "title": "ASSOCIATE PRODUCT MANAGER"
+     "count": 5,
+     "median_salary": 141000,
+     "title": "SR. TECHNICAL SOLUTIONS ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 149781,
+     "title": "STAFF TECHNICAL SOLUTIONS ENGINEER"
     },
     {
      "count": 3,
-     "median_salary": 200000,
-     "title": "PRINCIPAL PRODUCT MARKETING MANAGER"
+     "median_salary": 199534,
+     "title": "SENIOR SOFTWARE ENGINEER"
     },
     {
      "count": 3,
-     "median_salary": 170000,
-     "title": "SENIOR DELIVERY SOLUTIONS ARCHITECT"
+     "median_salary": 128190,
+     "title": "SENIOR SOLUTIONS ENGINEER"
     },
     {
      "count": 3,
-     "median_salary": 175000,
-     "title": "SENIOR SALESFORCE ENGINEER"
+     "median_salary": 209394,
+     "title": "SR. MANAGER, FIELD ENGINEERING"
     },
     {
      "count": 3,
-     "median_salary": 170000,
-     "title": "SENIOR SPECIALIST SOLUTIONS ARCHITECT"
+     "median_salary": 223579,
+     "title": "SR. RESEARCH SCIENTIST"
     },
     {
-     "count": 2,
-     "median_salary": 140000,
-     "title": "DATA SCIENTIST"
-    },
-    {
-     "count": 2,
-     "median_salary": 218295,
-     "title": "ENGINEERING MANAGER"
+     "count": 3,
+     "median_salary": 151070,
+     "title": "SR. SPECIALIST SOLUTIONS ENGINEER"
     }
    ]
   },
