@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T14:13:47Z",
+  "generated_at": "2026-12-23T14:59:08Z",
   "totals": {
     "sources": 44,
-    "discovered": 69574,
+    "discovered": 69928,
     "valid": 38112,
-    "new": 2,
+    "new": 15,
     "seconds": 0.0,
     "failed": 0,
     "closed": 49,
@@ -14,23 +14,23 @@
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27598,
-      "searchtern": 86673
+      "listings": 27612,
+      "searchtern": 86655
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261223T141558Z-1c8ddafdc781",
+    "generation": "20261223T150041Z-7ea834e9fab9",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 2,
+      "new": 15,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1534
+      "new_7d": 1496
     },
     {
       "source": "jobhive",
@@ -353,6 +353,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:zshah101 Automated List",
       "rows": 0,
       "new": 0,
@@ -413,16 +423,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -443,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -453,7 +453,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs Canada 2027",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 14,
+    "checked": 23,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22153,
+  "linkless": 22418,
   "alerts": [
     {
       "kind": "failing",
