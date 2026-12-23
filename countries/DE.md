@@ -73,18 +73,10 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.marsh.com/global/en/job/R_372278"><strong>Marsh</strong></a></td>
-<td title="Fachbetreuer:in* Cyber Risk Insurance and Security Solutions (CYRIS)" style="word-break:break-word; overflow-wrap:anywhere;">Fachbetreuer:in* Cyber Risk Insurance and Sec...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.marsh.com/global/en/job/R_372278" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Eschborn-Germany/Technical-Sales-Intern---Summer-Internship---Germany_2035298"><strong>Cisco</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.cisco.com/global/en/job/2035298"><strong>Cisco</strong></a></td>
 <td title="Technical Sales Intern - Summer Internship - Germany" style="word-break:break-word; overflow-wrap:anywhere;">Technical Sales Intern - Summer Internship - ...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>5 locations</strong></summary>Eschborn<br>Germany | Berlin<br>Germany | Cologne<br>Germany | Munich<br>Germany</details></td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Eschborn-Germany/Technical-Sales-Intern---Summer-Internship---Germany_2035298" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Eschborn<br>Hesse<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.cisco.com/global/en/job/2035298" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">1d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -97,10 +89,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.cisco.com/global/en/job/2035298"><strong>Cisco</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.marsh.com/global/en/job/R_372278">↳ <strong>Marsh</strong></a></td>
+<td title="Fachbetreuer:in* Cyber Risk Insurance and Security Solutions (CYRIS)" style="word-break:break-word; overflow-wrap:anywhere;">Fachbetreuer:in* Cyber Risk Insurance and Sec...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.marsh.com/global/en/job/R_372278" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Eschborn-Germany/Technical-Sales-Intern---Summer-Internship---Germany_2035298"><strong>Cisco</strong></a></td>
 <td title="Technical Sales Intern - Summer Internship - Germany" style="word-break:break-word; overflow-wrap:anywhere;">Technical Sales Intern - Summer Internship - ...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Eschborn<br>Hesse<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.cisco.com/global/en/job/2035298" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>5 locations</strong></summary>Eschborn<br>Germany | Berlin<br>Germany | Cologne<br>Germany | Munich<br>Germany</details></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Eschborn-Germany/Technical-Sales-Intern---Summer-Internship---Germany_2035298" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">1d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -117,7 +117,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">IT Application &amp; Data Support Intern - Germany</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Germany - Munich</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://sungrow-emea.jobs.personio.com/job/2946225" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1d</td>
+<td style="white-space:nowrap;">2d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -173,7 +173,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Software Engineer, Intern, Summer 2027</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Hub - Berlin</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/e981057f-bde5-46fb-b86e-8654e8379e56" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
+<td style="white-space:nowrap;">5d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -305,6 +305,14 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184">🔥 <strong>Nvidia</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Software Engineering Intern - 2027</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Germany<br>Munich</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">8d</td>
+<td style="text-align:center; white-space:nowrap;">role</td>
+</tr>
+<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://mmc.wd1.myworkdayjobs.com/mmc/job/Dsseldorf---Carl-Theodor/Senior-Fachbetreuer----Cyber-Risk-Insurance-and-Security-Solutions--CYRIS-_R_371621"><strong>Marsh</strong></a></td>
 <td title="Senior Fachbetreuer* - Cyber Risk Insurance and Security Solutions (CYRIS)" style="word-break:break-word; overflow-wrap:anywhere;">Senior Fachbetreuer* - Cyber Risk Insurance a...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Düsseldorf - Carl-Theodor | Stuttgart - Calwer | Berlin - Mittelstrasse | Munich - Müllerstrasse | Frankfurt - Einheit 1 | Hamburg - Brandstwiete</td>
@@ -319,14 +327,6 @@
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.marsh.com/global/en/job/R_371621" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">8d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184">🔥 <strong>Nvidia</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Software Engineering Intern - 2027</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Germany<br>Munich</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">8d</td>
-<td style="text-align:center; white-space:nowrap;">role</td>
 </tr>
 <tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nxp.wd116.myworkdayjobs.com/careers/job/Hamburg/Intern--f-m-d--AI-Driven-Data-Analysis-for-Non-Volatile-Memory-Design_R-10066893"><strong>Nxp Semiconductors</strong></a></td>
@@ -357,7 +357,7 @@
 <td title="Praktikum Data Processing/Systems | Intern Data Processing/Systems" style="word-break:break-word; overflow-wrap:anywhere;">Praktikum Data Processing/Systems | Intern Da...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Neuburg an der Donau</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://audi-formula-racing.jobs.personio.com/job/2935198" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">8d</td>
+<td style="white-space:nowrap;">9d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -369,20 +369,20 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.bcg.com/global/en/job/71465"><strong>BCG</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">LEAP Automation &amp; Platform Engineering Intern</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Munich<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.bcg.com/global/en/job/71465" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">9d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://autodesk.eightfold.ai/careers/job/1443154440833"><strong>Autodesk</strong></a></td>
 <td title="Intern, Research Working Student - Environmental Psychology Datasets and Cognitive Models" style="word-break:break-word; overflow-wrap:anywhere;">Intern, Research Working Student - Environmen...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">DE; BN<br>NRW<br>DE</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://autodesk.eightfold.ai/careers/job/1443154440833" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">9d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.bcg.com/global/en/job/71465"><strong>BCG</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">LEAP Automation &amp; Platform Engineering Intern</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Munich<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.bcg.com/global/en/job/71465" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">9d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/intuitive/744000166625309"><strong>Intuitive</strong></a></td>
@@ -521,18 +521,18 @@
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Intern-Customer-Insights-Analyst_R-17637"><strong>Luxexperience</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Intern Customer Insights Analyst</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Intern-Business---Web-Analytics--f-m-d---MYTHERESA_R-17634"><strong>Luxexperience</strong></a></td>
+<td title="Intern Business &amp; Web Analytics (f/m/d) @MYTHERESA" style="word-break:break-word; overflow-wrap:anywhere;">Intern Business &amp; Web Analytics (f/m/d) @MYTH...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Aschheim</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Intern-Customer-Insights-Analyst_R-17637" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Intern-Business---Web-Analytics--f-m-d---MYTHERESA_R-17634" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">22d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Intern-Business---Web-Analytics--f-m-d---MYTHERESA_R-17634">↳ <strong>Luxexperience</strong></a></td>
-<td title="Intern Business &amp; Web Analytics (f/m/d) @MYTHERESA" style="word-break:break-word; overflow-wrap:anywhere;">Intern Business &amp; Web Analytics (f/m/d) @MYTH...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Intern-Customer-Insights-Analyst_R-17637">↳ <strong>Luxexperience</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Intern Customer Insights Analyst</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Aschheim</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Intern-Business---Web-Analytics--f-m-d---MYTHERESA_R-17634" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Intern-Customer-Insights-Analyst_R-17637" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">22d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -561,18 +561,18 @@
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://analogdevices.wd1.myworkdayjobs.com/external/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086"><strong>Analog Devices</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">RF &amp; Embedded Software Intern</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Germany<br>Munich<br>Otl-Aicher-Strasse</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://analogdevices.wd1.myworkdayjobs.com/external/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">23d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nvidia.eightfold.ai/careers/job/893399016923"><strong>Nvidia Corporation</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Software Engineer Intern - Test Infrastructure</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Würselen<br>NRW<br>DE</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nvidia.eightfold.ai/careers/job/893399016923" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">23d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://analogdevices.wd1.myworkdayjobs.com/external/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086"><strong>Analog Devices</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">RF &amp; Embedded Software Intern</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Germany<br>Munich<br>Otl-Aicher-Strasse</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://analogdevices.wd1.myworkdayjobs.com/external/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">23d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
@@ -585,18 +585,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern">🔥 <strong>Amazon</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern">🔥 <strong>Amazon</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Security &amp; Loss Prevention Intern</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Achim<br>Lower-Saxony<br>DEU</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Winsen (Luhe)<br>Lower-Saxony<br>DEU</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">27d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern">↳ 🔥 <strong>Amazon</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern">↳ 🔥 <strong>Amazon</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Security &amp; Loss Prevention Intern</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Winsen (Luhe)<br>Lower-Saxony<br>DEU</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Achim<br>Lower-Saxony<br>DEU</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">27d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -625,18 +625,18 @@
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nvidia.eightfold.ai/careers/job/893397913168"><strong>Nvidia Corporation</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Image and Data Processing Libraries Intern</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>5 locations</strong></summary>Warsaw<br>Masovian Voivodeship<br>PL; Berlin<br>Berlin<br>DE</details></td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nvidia.eightfold.ai/careers/job/893397913168" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nvidia.eightfold.ai/careers/job/893398947714"><strong>Nvidia Corporation</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Developer Technology Intern - Video</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Würselen<br>NRW<br>DE</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nvidia.eightfold.ai/careers/job/893398947714" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">28d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nvidia.eightfold.ai/careers/job/893398947714">↳ <strong>Nvidia Corporation</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Developer Technology Intern - Video</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Würselen<br>NRW<br>DE</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nvidia.eightfold.ai/careers/job/893398947714" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nvidia.eightfold.ai/careers/job/893397913168">↳ <strong>Nvidia Corporation</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Image and Data Processing Libraries Intern</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>5 locations</strong></summary>Warsaw<br>Masovian Voivodeship<br>PL; Berlin<br>Berlin<br>DE</details></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nvidia.eightfold.ai/careers/job/893397913168" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">28d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
@@ -953,22 +953,6 @@
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1"><strong>Amentum</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Software Engineer 1</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Hanover<br>MD</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">6d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.vtgdefense.com/jobs/9669?icims=1"><strong>VTG</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Hanover<br>MD</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.vtgdefense.com/jobs/9669?icims=1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">2mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/IT-Manager--Cyber-Security--hybrid-_R-032623"><strong>Eversource Energy</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">IT Manager, Cyber Security (hybrid)</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>CT</td>
@@ -982,6 +966,22 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>CT</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/Technical-Advisor_R-032958" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">Today</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1"><strong>Amentum</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Software Engineer 1</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Hanover<br>MD</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">6d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.vtgdefense.com/jobs/9669?icims=1"><strong>VTG</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Hanover<br>MD</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.vtgdefense.com/jobs/9669?icims=1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">2mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -1165,310 +1165,6 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Praktikum im AI Software Engineering - m/w/d</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Mannheim<br>Germany</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.deere.com/careers/job/137484403529" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168184239-ai-first-frontend-engineer-w-m-d-?oga=true"><strong>Bertelsmann</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">AI-First Frontend Engineer - w/m/d</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168184239-ai-first-frontend-engineer-w-m-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004"><strong>Accenture</strong></a></td>
-<td title="Junior Hybrid Cloud &amp; Agentic AI Analyst - all genders" style="word-break:break-word; overflow-wrap:anywhere;">Junior Hybrid Cloud &amp; Agentic AI Analyst - al...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Kronberg<br>Germany +7</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000167876313-software-solutions-manager-m-w-d-?oga=true"><strong>Beumer Group</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Software Solutions Manager - m/w/d</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Dortmund<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000167876313-software-solutions-manager-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000167874373-software-solutions-manager-m-w-d-?oga=true">↳ <strong>Beumer Group</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Software Solutions Manager - m/w/d</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Beckum<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000167874373-software-solutions-manager-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://havas.wd3.myworkdayjobs.com/en-US/mediaexternalcareersite/job/Dsseldorf/Junior-Software-Engineer--all-gender-_JR0102763"><strong>Havas</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer - all gender</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Düsseldorf<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://havas.wd3.myworkdayjobs.com/en-US/mediaexternalcareersite/job/Dsseldorf/Junior-Software-Engineer--all-gender-_JR0102763" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://havas.wd3.myworkdayjobs.com/en-US/groupexternalcareersite/job/Dsseldorf/Junior-Software-Engineer--all-gender-_JR0102763-1">↳ <strong>Havas</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer - all gender</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Düsseldorf<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://havas.wd3.myworkdayjobs.com/en-US/groupexternalcareersite/job/Dsseldorf/Junior-Software-Engineer--all-gender-_JR0102763-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082993101"><strong>Alpine Eagle</strong></a></td>
-<td title="Junior Radar Software Engineer for Drone Systems - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">Junior Radar Software Engineer for Drone Syst...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Karlsruhe<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082993101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">5d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082999101">↳ <strong>Alpine Eagle</strong></a></td>
-<td title="Junior DevOps Engineer - Software Infrastructure - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">Junior DevOps Engineer - Software Infrastruct...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Karlsruhe<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082999101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">5d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082995101">↳ <strong>Alpine Eagle</strong></a></td>
-<td title="Junior Embedded Software Engineer - Platform - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">Junior Embedded Software Engineer - Platform ...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Karlsruhe<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082995101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">5d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/HaufeGroup/744000167619784--full-stack-entwickler-in-d-m-w-digital-banking?oga=true"><strong>Haufe Group</strong></a></td>
-<td title="Full Stack Entwickler:in - d/m/w - Digital Banking" style="word-break:break-word; overflow-wrap:anywhere;">Full Stack Entwickler:in - d/m/w - Digital Ba...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Freiburg<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/HaufeGroup/744000167619784--full-stack-entwickler-in-d-m-w-digital-banking?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">5d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000167450304-junior-backend-engineer-marketing-core-technology-all-genders-?oga=true"><strong>ABOUT YOU</strong></a></td>
-<td title="Junior Backend Engineer - Marketing Core Technology - all genders" style="word-break:break-word; overflow-wrap:anywhere;">Junior Backend Engineer - Marketing Core Tech...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000167450304-junior-backend-engineer-marketing-core-technology-all-genders-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">6d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000167450549-junior-backend-engineer-marketing-core-technology-all-genders-?oga=true">↳ <strong>ABOUT YOU</strong></a></td>
-<td title="Junior Backend Engineer - Marketing Core Technology - all genders" style="word-break:break-word; overflow-wrap:anywhere;">Junior Backend Engineer - Marketing Core Tech...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000167450549-junior-backend-engineer-marketing-core-technology-all-genders-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">6d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/linro/5393058f-6f5b-4b6a-8f8e-9f58ba79f350"><strong>Linro</strong></a></td>
-<td title="Junior Backend Engineer - all genders - Berlin - hybrid" style="word-break:break-word; overflow-wrap:anywhere;">Junior Backend Engineer - all genders - Berli...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/linro/5393058f-6f5b-4b6a-8f8e-9f58ba79f350" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">7d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441"><strong>Sartorius</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Associate Software Engineer - x-f-m</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Guxhagen<br>Germany +1</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">7d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Taufkirchen--Ottobrunn/Junior-Solution-Architect---Cloud-Native--IaaS---AI-Infrastructure--m-f-d-_JR10433806-1"><strong>Airbus</strong></a></td>
-<td title="Junior Solution Architect - Cloud-Native - IaaS &amp; AI Infrastructure - d/f/m" style="word-break:break-word; overflow-wrap:anywhere;">Junior Solution Architect - Cloud-Native - Ia...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Ottobrunn bei München<br>Germany +1</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Taufkirchen--Ottobrunn/Junior-Solution-Architect---Cloud-Native--IaaS---AI-Infrastructure--m-f-d-_JR10433806-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">8d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/ALTEN/744000166879880-defence-software-integration-test-engineer-all-gender-?oga=true"><strong>Alten</strong></a></td>
-<td title="Defence Software - Integration &amp; Test Engineer - all gender" style="word-break:break-word; overflow-wrap:anywhere;">Defence Software - Integration &amp; Test Enginee...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/ALTEN/744000166879880-defence-software-integration-test-engineer-all-gender-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">8d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Mnchen-Area/Duales-Studium-BEng-Embedded-Systems---Aerospace-Engineering--d-m-w--zum-01092027_JR10417000"><strong>Airbus</strong></a></td>
-<td title="Duales Studium B.Eng. Embedded Systems / Aerospace Engineering - d/m/w zum 01.09.2027" style="word-break:break-word; overflow-wrap:anywhere;">Duales Studium B.Eng. Embedded Systems / Aero...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Munich<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Mnchen-Area/Duales-Studium-BEng-Embedded-Systems---Aerospace-Engineering--d-m-w--zum-01092027_JR10417000" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">12d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Immenstaad-am-Bodensee/Junior-Software-Development-Engineer--d-m-w-_JR10446854"><strong>Airbus</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Development Engineer - d/m/w</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Immenstaad am Bodensee<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Immenstaad-am-Bodensee/Junior-Software-Development-Engineer--d-m-w-_JR10446854" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">13d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166166019-devops-engineer-w-m-d-cloud-platform-engineering?oga=true"><strong>Bertelsmann</strong></a></td>
-<td title="DevOps Engineer - w/m/d - Cloud &amp; Platform Engineering" style="word-break:break-word; overflow-wrap:anywhere;">DevOps Engineer - w/m/d - Cloud &amp; Platform En...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166166019-devops-engineer-w-m-d-cloud-platform-engineering?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">13d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Vattenfall/744000166266199-abap-developer-sap-is-u?oga=true"><strong>Vattenfall</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">ABAP Developer - SAP IS-U</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Vattenfall/744000166266199-abap-developer-sap-is-u?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">13d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Vattenfall/744000166265889-abap-developer-sap-is-u?oga=true">↳ <strong>Vattenfall</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">ABAP Developer - SAP IS-U</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Vattenfall/744000166265889-abap-developer-sap-is-u?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">13d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000165690604-fullstack-entwickler-in-java-?oga=true"><strong>Barmeniagothaer</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Fullstack-Entwicklerin Java</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Wuppertal<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000165690604-fullstack-entwickler-in-java-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">15d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://zalando.wd3.myworkdayjobs.com/en-US/zalandositewd/job/Dortmund/Junior-Software-Engineer---Fulfillment-Core--all-genders-_2726479"><strong>Zalando</strong></a></td>
-<td title="Junior Software Engineer - Fulfillment Core - all genders" style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer - Fulfillment Core -...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Dortmund<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://zalando.wd3.myworkdayjobs.com/en-US/zalandositewd/job/Dortmund/Junior-Software-Engineer---Fulfillment-Core--all-genders-_2726479" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">18d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164262055-fullstack-entwickler-in-java-?oga=true"><strong>Barmeniagothaer</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Fullstack-Entwicklerin Java</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Wuppertal<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164262055-fullstack-entwickler-in-java-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">22d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302758-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true"><strong>Bertelsmann</strong></a></td>
-<td title="IT Solution Architect Cloud &amp; Infrastructure - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">IT Solution Architect Cloud &amp; Infrastructure ...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Gütersloh<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302758-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">22d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302313-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true">↳ <strong>Bertelsmann</strong></a></td>
-<td title="IT Solution Architect Cloud &amp; Infrastructure - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">IT Solution Architect Cloud &amp; Infrastructure ...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Köln<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302313-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">22d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302380-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true">↳ <strong>Bertelsmann</strong></a></td>
-<td title="IT Solution Architect Cloud &amp; Infrastructure - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">IT Solution Architect Cloud &amp; Infrastructure ...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Dortmund<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302380-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">22d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164024938-full-stack-entwickler-in-endkundenrechner?oga=true"><strong>Barmeniagothaer</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Full Stack Entwicklerin Endkundenrechner</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Köln<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164024938-full-stack-entwickler-in-endkundenrechner?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">25d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://kla.wd1.myworkdayjobs.com/en-US/search/job/DEU-Saxony-Dresden-City-Center/Software-Engineer-NET-AI_2644045"><strong>KLA</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Software Engineer .NET/AI</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Dresden-City Center<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://kla.wd1.myworkdayjobs.com/en-US/search/job/DEU-Saxony-Dresden-City-Center/Software-Engineer-NET-AI_2644045" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">27d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000163157189-software-sales-systems-manager-m-f-d-?oga=true"><strong>Beumer Group</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Software Sales &amp; Systems Manager - m/f/d</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Dortmund<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000163157189-software-sales-systems-manager-m-f-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">29d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5037069101"><strong>Agile Robots</strong></a></td>
-<td title="Robotics Software Deployment &amp; Operations Engineer - m/f/d" style="word-break:break-word; overflow-wrap:anywhere;">Robotics Software Deployment &amp; Operations Eng...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Munich<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5037069101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://cloudimperiumgames.wd503.myworkdayjobs.com/en-US/broadbean_external/job/Frankfurt/Embedded-QA-Specialist-I---Engine_JR101624"><strong>Cloud Imperium Games</strong></a></td>
-<td title="Embedded QA Specialist I - Engine - 6 months Fixed Term Contract" style="word-break:break-word; overflow-wrap:anywhere;">Embedded QA Specialist I - Engine - 6 months ...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Frankfurt am Main<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cloudimperiumgames.wd503.myworkdayjobs.com/en-US/broadbean_external/job/Frankfurt/Embedded-QA-Specialist-I---Engine_JR101624" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://cloudimperiumgames.wd503.myworkdayjobs.com/en-US/cig_global_careers/job/Frankfurt/Embedded-QA-Specialist-I---Engine_JR101624-1">↳ <strong>Cloud Imperium Games</strong></a></td>
-<td title="Embedded QA Specialist I - Engine - 6 months Fixed Term Contract" style="word-break:break-word; overflow-wrap:anywhere;">Embedded QA Specialist I - Engine - 6 months ...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Frankfurt am Main<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cloudimperiumgames.wd503.myworkdayjobs.com/en-US/cig_global_careers/job/Frankfurt/Embedded-QA-Specialist-I---Engine_JR101624-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://apply.workable.com/fioneer/j/B22C92D066/"><strong>Sap Fioneer</strong></a></td>
-<td title="Junior Deal Strategy Manager Insurance Software - m/f/d" style="word-break:break-word; overflow-wrap:anywhere;">Junior Deal Strategy Manager Insurance Softwa...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Munich<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://apply.workable.com/fioneer/j/B22C92D066/" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000160571795-cloud-platform-engineer-data-ai?oga=true"><strong>Barmeniagothaer</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Cloud Platform Engineer Data &amp; AI</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Köln<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000160571795-cloud-platform-engineer-data-ai?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000160186825-software-sales-systems-manager-m-f-d-?oga=true"><strong>Beumer Group</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Software Sales &amp; Systems Manager - m/f/d</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Beckum<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000160186825-software-sales-systems-manager-m-f-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/StepStoneGroup/744000159799790-anaplan-developer-m-f-d-?oga=true"><strong>Appcast</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Anaplan Developer - m/f/d</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Düsseldorf<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/StepStoneGroup/744000159799790-anaplan-developer-m-f-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://navan.com/careers/openings?gh_jid=8336679"><strong>Navan</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Backend Software Engineer</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://navan.com/careers/openings?gh_jid=8336679" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -1865,6 +1561,310 @@
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168184239-ai-first-frontend-engineer-w-m-d-?oga=true"><strong>Bertelsmann</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">AI-First Frontend Engineer - w/m/d</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168184239-ai-first-frontend-engineer-w-m-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004"><strong>Accenture</strong></a></td>
+<td title="Junior Hybrid Cloud &amp; Agentic AI Analyst - all genders" style="word-break:break-word; overflow-wrap:anywhere;">Junior Hybrid Cloud &amp; Agentic AI Analyst - al...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Kronberg<br>Germany +7</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">4d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000167876313-software-solutions-manager-m-w-d-?oga=true"><strong>Beumer Group</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Software Solutions Manager - m/w/d</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Dortmund<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000167876313-software-solutions-manager-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">4d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000167874373-software-solutions-manager-m-w-d-?oga=true">↳ <strong>Beumer Group</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Software Solutions Manager - m/w/d</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Beckum<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000167874373-software-solutions-manager-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">4d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://havas.wd3.myworkdayjobs.com/en-US/mediaexternalcareersite/job/Dsseldorf/Junior-Software-Engineer--all-gender-_JR0102763"><strong>Havas</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer - all gender</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Düsseldorf<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://havas.wd3.myworkdayjobs.com/en-US/mediaexternalcareersite/job/Dsseldorf/Junior-Software-Engineer--all-gender-_JR0102763" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">4d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://havas.wd3.myworkdayjobs.com/en-US/groupexternalcareersite/job/Dsseldorf/Junior-Software-Engineer--all-gender-_JR0102763-1">↳ <strong>Havas</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer - all gender</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Düsseldorf<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://havas.wd3.myworkdayjobs.com/en-US/groupexternalcareersite/job/Dsseldorf/Junior-Software-Engineer--all-gender-_JR0102763-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">4d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082993101"><strong>Alpine Eagle</strong></a></td>
+<td title="Junior Radar Software Engineer for Drone Systems - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">Junior Radar Software Engineer for Drone Syst...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Karlsruhe<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082993101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">5d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082999101">↳ <strong>Alpine Eagle</strong></a></td>
+<td title="Junior DevOps Engineer - Software Infrastructure - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">Junior DevOps Engineer - Software Infrastruct...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Karlsruhe<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082999101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">5d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082995101">↳ <strong>Alpine Eagle</strong></a></td>
+<td title="Junior Embedded Software Engineer - Platform - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">Junior Embedded Software Engineer - Platform ...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Karlsruhe<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082995101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">5d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/HaufeGroup/744000167619784--full-stack-entwickler-in-d-m-w-digital-banking?oga=true"><strong>Haufe Group</strong></a></td>
+<td title="Full Stack Entwickler:in - d/m/w - Digital Banking" style="word-break:break-word; overflow-wrap:anywhere;">Full Stack Entwickler:in - d/m/w - Digital Ba...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Freiburg<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/HaufeGroup/744000167619784--full-stack-entwickler-in-d-m-w-digital-banking?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">5d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000167450304-junior-backend-engineer-marketing-core-technology-all-genders-?oga=true"><strong>ABOUT YOU</strong></a></td>
+<td title="Junior Backend Engineer - Marketing Core Technology - all genders" style="word-break:break-word; overflow-wrap:anywhere;">Junior Backend Engineer - Marketing Core Tech...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000167450304-junior-backend-engineer-marketing-core-technology-all-genders-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">6d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000167450549-junior-backend-engineer-marketing-core-technology-all-genders-?oga=true">↳ <strong>ABOUT YOU</strong></a></td>
+<td title="Junior Backend Engineer - Marketing Core Technology - all genders" style="word-break:break-word; overflow-wrap:anywhere;">Junior Backend Engineer - Marketing Core Tech...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000167450549-junior-backend-engineer-marketing-core-technology-all-genders-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">6d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/linro/5393058f-6f5b-4b6a-8f8e-9f58ba79f350"><strong>Linro</strong></a></td>
+<td title="Junior Backend Engineer - all genders - Berlin - hybrid" style="word-break:break-word; overflow-wrap:anywhere;">Junior Backend Engineer - all genders - Berli...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/linro/5393058f-6f5b-4b6a-8f8e-9f58ba79f350" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">7d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441"><strong>Sartorius</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Associate Software Engineer - x-f-m</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Guxhagen<br>Germany +1</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Guxhagen/Associate-Software-Engineer--x-f-m--_R43441" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">7d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Taufkirchen--Ottobrunn/Junior-Solution-Architect---Cloud-Native--IaaS---AI-Infrastructure--m-f-d-_JR10433806-1"><strong>Airbus</strong></a></td>
+<td title="Junior Solution Architect - Cloud-Native - IaaS &amp; AI Infrastructure - d/f/m" style="word-break:break-word; overflow-wrap:anywhere;">Junior Solution Architect - Cloud-Native - Ia...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Ottobrunn bei München<br>Germany +1</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Taufkirchen--Ottobrunn/Junior-Solution-Architect---Cloud-Native--IaaS---AI-Infrastructure--m-f-d-_JR10433806-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">8d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/ALTEN/744000166879880-defence-software-integration-test-engineer-all-gender-?oga=true"><strong>Alten</strong></a></td>
+<td title="Defence Software - Integration &amp; Test Engineer - all gender" style="word-break:break-word; overflow-wrap:anywhere;">Defence Software - Integration &amp; Test Enginee...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/ALTEN/744000166879880-defence-software-integration-test-engineer-all-gender-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">8d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Mnchen-Area/Duales-Studium-BEng-Embedded-Systems---Aerospace-Engineering--d-m-w--zum-01092027_JR10417000"><strong>Airbus</strong></a></td>
+<td title="Duales Studium B.Eng. Embedded Systems / Aerospace Engineering - d/m/w zum 01.09.2027" style="word-break:break-word; overflow-wrap:anywhere;">Duales Studium B.Eng. Embedded Systems / Aero...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Munich<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Mnchen-Area/Duales-Studium-BEng-Embedded-Systems---Aerospace-Engineering--d-m-w--zum-01092027_JR10417000" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">12d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Immenstaad-am-Bodensee/Junior-Software-Development-Engineer--d-m-w-_JR10446854"><strong>Airbus</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Development Engineer - d/m/w</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Immenstaad am Bodensee<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Immenstaad-am-Bodensee/Junior-Software-Development-Engineer--d-m-w-_JR10446854" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">13d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166166019-devops-engineer-w-m-d-cloud-platform-engineering?oga=true"><strong>Bertelsmann</strong></a></td>
+<td title="DevOps Engineer - w/m/d - Cloud &amp; Platform Engineering" style="word-break:break-word; overflow-wrap:anywhere;">DevOps Engineer - w/m/d - Cloud &amp; Platform En...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166166019-devops-engineer-w-m-d-cloud-platform-engineering?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">13d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Vattenfall/744000166266199-abap-developer-sap-is-u?oga=true"><strong>Vattenfall</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">ABAP Developer - SAP IS-U</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Hamburg<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Vattenfall/744000166266199-abap-developer-sap-is-u?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">13d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Vattenfall/744000166265889-abap-developer-sap-is-u?oga=true">↳ <strong>Vattenfall</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">ABAP Developer - SAP IS-U</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Vattenfall/744000166265889-abap-developer-sap-is-u?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">13d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000165690604-fullstack-entwickler-in-java-?oga=true"><strong>Barmeniagothaer</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Fullstack-Entwicklerin Java</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Wuppertal<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000165690604-fullstack-entwickler-in-java-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">15d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://zalando.wd3.myworkdayjobs.com/en-US/zalandositewd/job/Dortmund/Junior-Software-Engineer---Fulfillment-Core--all-genders-_2726479"><strong>Zalando</strong></a></td>
+<td title="Junior Software Engineer - Fulfillment Core - all genders" style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer - Fulfillment Core -...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Dortmund<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://zalando.wd3.myworkdayjobs.com/en-US/zalandositewd/job/Dortmund/Junior-Software-Engineer---Fulfillment-Core--all-genders-_2726479" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">18d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164262055-fullstack-entwickler-in-java-?oga=true"><strong>Barmeniagothaer</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Fullstack-Entwicklerin Java</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Wuppertal<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164262055-fullstack-entwickler-in-java-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">22d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302758-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true"><strong>Bertelsmann</strong></a></td>
+<td title="IT Solution Architect Cloud &amp; Infrastructure - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">IT Solution Architect Cloud &amp; Infrastructure ...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Gütersloh<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302758-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">22d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302313-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true">↳ <strong>Bertelsmann</strong></a></td>
+<td title="IT Solution Architect Cloud &amp; Infrastructure - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">IT Solution Architect Cloud &amp; Infrastructure ...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Köln<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302313-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">22d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302380-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true">↳ <strong>Bertelsmann</strong></a></td>
+<td title="IT Solution Architect Cloud &amp; Infrastructure - m/w/d" style="word-break:break-word; overflow-wrap:anywhere;">IT Solution Architect Cloud &amp; Infrastructure ...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Dortmund<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164302380-it-solution-architect-cloud-infrastructure-m-w-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">22d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164024938-full-stack-entwickler-in-endkundenrechner?oga=true"><strong>Barmeniagothaer</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Full Stack Entwicklerin Endkundenrechner</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Köln<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164024938-full-stack-entwickler-in-endkundenrechner?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">25d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://kla.wd1.myworkdayjobs.com/en-US/search/job/DEU-Saxony-Dresden-City-Center/Software-Engineer-NET-AI_2644045"><strong>KLA</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Software Engineer .NET/AI</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Dresden-City Center<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://kla.wd1.myworkdayjobs.com/en-US/search/job/DEU-Saxony-Dresden-City-Center/Software-Engineer-NET-AI_2644045" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">27d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000163157189-software-sales-systems-manager-m-f-d-?oga=true"><strong>Beumer Group</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Software Sales &amp; Systems Manager - m/f/d</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Dortmund<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000163157189-software-sales-systems-manager-m-f-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">29d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5037069101"><strong>Agile Robots</strong></a></td>
+<td title="Robotics Software Deployment &amp; Operations Engineer - m/f/d" style="word-break:break-word; overflow-wrap:anywhere;">Robotics Software Deployment &amp; Operations Eng...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Munich<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5037069101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://cloudimperiumgames.wd503.myworkdayjobs.com/en-US/broadbean_external/job/Frankfurt/Embedded-QA-Specialist-I---Engine_JR101624"><strong>Cloud Imperium Games</strong></a></td>
+<td title="Embedded QA Specialist I - Engine - 6 months Fixed Term Contract" style="word-break:break-word; overflow-wrap:anywhere;">Embedded QA Specialist I - Engine - 6 months ...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Frankfurt am Main<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cloudimperiumgames.wd503.myworkdayjobs.com/en-US/broadbean_external/job/Frankfurt/Embedded-QA-Specialist-I---Engine_JR101624" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://cloudimperiumgames.wd503.myworkdayjobs.com/en-US/cig_global_careers/job/Frankfurt/Embedded-QA-Specialist-I---Engine_JR101624-1">↳ <strong>Cloud Imperium Games</strong></a></td>
+<td title="Embedded QA Specialist I - Engine - 6 months Fixed Term Contract" style="word-break:break-word; overflow-wrap:anywhere;">Embedded QA Specialist I - Engine - 6 months ...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Frankfurt am Main<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cloudimperiumgames.wd503.myworkdayjobs.com/en-US/cig_global_careers/job/Frankfurt/Embedded-QA-Specialist-I---Engine_JR101624-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://apply.workable.com/fioneer/j/B22C92D066/"><strong>Sap Fioneer</strong></a></td>
+<td title="Junior Deal Strategy Manager Insurance Software - m/f/d" style="word-break:break-word; overflow-wrap:anywhere;">Junior Deal Strategy Manager Insurance Softwa...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Munich<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://apply.workable.com/fioneer/j/B22C92D066/" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000160571795-cloud-platform-engineer-data-ai?oga=true"><strong>Barmeniagothaer</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Cloud Platform Engineer Data &amp; AI</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Köln<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000160571795-cloud-platform-engineer-data-ai?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000160186825-software-sales-systems-manager-m-f-d-?oga=true"><strong>Beumer Group</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Software Sales &amp; Systems Manager - m/f/d</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Beckum<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000160186825-software-sales-systems-manager-m-f-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/StepStoneGroup/744000159799790-anaplan-developer-m-f-d-?oga=true"><strong>Appcast</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Anaplan Developer - m/f/d</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Düsseldorf<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/StepStoneGroup/744000159799790-anaplan-developer-m-f-d-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://navan.com/careers/openings?gh_jid=8336679"><strong>Navan</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Backend Software Engineer</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Berlin<br>Germany</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://navan.com/careers/openings?gh_jid=8336679" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178798-1"><strong>PAE</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Software Engineer 1</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Hanover<br>MD</td>
@@ -1882,4 +1882,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261223T161320Z-3a1ad1642954 -->
+<!-- searchtern:generation 20261223T171509Z-cced8c7b697a -->

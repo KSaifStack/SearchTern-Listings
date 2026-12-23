@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-23T16:12:12Z",
+  "generated_at": "2026-12-23T17:12:58Z",
   "totals": {
     "sources": 44,
-    "discovered": 69491,
+    "discovered": 69482,
     "valid": 38710,
-    "new": 29,
+    "new": 26,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 99,
-    "dead_links": 2
+    "closed": 68,
+    "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27899,
-      "searchtern": 87302
+      "listings": 27752,
+      "searchtern": 87253
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261223T161320Z-3a1ad1642954",
+    "generation": "20261223T171509Z-cced8c7b697a",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 29,
-      "share_of_new_pct": 100.0,
+      "new": 24,
+      "share_of_new_pct": 92.31,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1562
+      "new_7d": 1578
     },
     {
       "source": "jobhive",
       "rows": 38710,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "new": 2,
+      "share_of_new_pct": 7.69,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2115
+      "new_7d": 2117
     },
     {
       "source": "md:lilguy Live Feed",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -323,7 +323,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad Intl",
+      "source": "md:zapplyjobs New Grad SWE 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -333,7 +333,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs New Grad SWE 2027",
+      "source": "md:speedyapply AI New Grad Intl",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 14,
+    "checked": 15,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22189,
+  "linkless": 22187,
   "alerts": [
     {
       "kind": "failing",
