@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-23T05:13:33Z",
+  "generated_at": "2026-12-23T06:12:32Z",
   "totals": {
     "sources": 44,
-    "discovered": 69680,
+    "discovered": 69549,
     "valid": 38112,
-    "new": 12,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 85,
+    "closed": 26,
     "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27574,
-      "searchtern": 86180
+      "listings": 27549,
+      "searchtern": 86118
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261223T051521Z-d019476c4672",
+    "generation": "20261223T061441Z-8e86d6a6924b",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 12,
+      "new": 7,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2437
+      "new_7d": 2444
     },
     {
       "source": "jobhive",
@@ -323,7 +323,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad Intl",
+      "source": "md:zapplyjobs New Grad SWE 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -333,7 +333,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs New Grad SWE 2027",
+      "source": "md:speedyapply AI New Grad Intl",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -413,16 +413,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -461,14 +451,24 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 13,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22135,
+  "linkless": 22162,
   "alerts": [
     {
       "kind": "failing",
