@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23T10:12:37Z",
+ "built_at": "2026-12-23T11:35:04Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -58683,8 +58683,8 @@
    "titles": []
   },
   "trace3": {
-   "fetched_at": "2026-11-08T00:01:36Z",
-   "label": "trace3",
+   "fetched_at": "2026-12-23T11:35:03Z",
+   "label": "Trace3",
    "titles": [
     {
      "count": 1,
