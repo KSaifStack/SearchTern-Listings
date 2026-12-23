@@ -1,46 +1,36 @@
 {
-  "generated_at": "2026-12-23T20:12:40Z",
+  "generated_at": "2026-12-23T20:39:51Z",
   "totals": {
-    "sources": 45,
-    "discovered": 69639,
+    "sources": 44,
+    "discovered": 69526,
     "valid": 38710,
-    "new": 47,
+    "new": 17,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 93,
+    "closed": 71,
     "dead_links": 7
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27888,
-      "searchtern": 86878
+      "listings": 27968,
+      "searchtern": 86821
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261223T201352Z-e5761e50576d",
+    "generation": "20261223T204112Z-b7d723891ccd",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 44,
-      "share_of_new_pct": 93.62,
+      "new": 17,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1717
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 3,
-      "share_of_new_pct": 6.38,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 127
+      "new_7d": 1733
     },
     {
       "source": "jobhive",
@@ -133,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -143,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -403,16 +393,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
@@ -471,14 +451,24 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 16,
+    "checked": 11,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22289,
+  "linkless": 22227,
   "alerts": [
     {
       "kind": "failing",
