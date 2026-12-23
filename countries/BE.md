@@ -37,7 +37,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Cross Media Design Internship (m/f/x)</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Lokeren<br>Vlaanderen<br>Belgium</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/stowgroup/744000167820140" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
+<td style="white-space:nowrap;">5d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -314,4 +314,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261223T071149Z-4258746503c4 -->
+<!-- searchtern:generation 20261223T081350Z-c86ee026498b -->
