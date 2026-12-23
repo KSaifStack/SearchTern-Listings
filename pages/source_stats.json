@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 67,
+      "new": 31,
       "new_per_second": null
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4454,
+      "discovered": 4459,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4454,
+      "discovered": 4459,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -102,7 +102,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2400,
       "valid": 0,
       "seconds": 0.0,
@@ -112,7 +112,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2400,
       "valid": 0,
       "seconds": 0.0,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 587,
+      "discovered": 586,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 330,
+      "discovered": 370,
       "valid": 0,
       "seconds": 0.0,
       "calls": 4,
@@ -423,7 +423,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 89,
+      "discovered": 90,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69735,
+    "discovered": 69785,
     "valid": 38112,
-    "new": 67,
+    "new": 31,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 230,
+    "closed": 107,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-23T00:14:27Z",
-  "elapsed_seconds": 355.9,
+  "generated_at": "2026-12-23T00:28:52Z",
+  "elapsed_seconds": 361.7,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27602,
-      "searchtern": 86564
+      "listings": 27551,
+      "searchtern": 86527
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261223T001535Z-9e142f62d5c0",
+    "generation": "20261223T003002Z-e5c65e892b26",
     "publication_status": "published"
   }
 }
