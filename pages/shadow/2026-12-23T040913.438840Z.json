@@ -4,7 +4,7 @@
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 10246,
+   "count": 10237,
    "kind": "ats_identity_split"
   },
   {
@@ -603,36 +603,36 @@
   }
  ],
  "base": {
-  "identities": 86164,
+  "identities": 86123,
   "path": "pages/searchtern.json",
-  "rows": 86164
+  "rows": 86123
  },
  "dropped_at_write": {
   "by_reason": {
    "blocked_company": 3,
    "duplicate_id": 2,
-   "inactive": 594,
-   "no_apply_link": 117,
-   "non_english": 97
+   "inactive": 595,
+   "no_apply_link": 119,
+   "non_english": 99
   },
   "by_source": {
-   "ats_new": 202,
-   "breadth": 4,
+   "ats_new": 203,
+   "breadth": 6,
    "heavy": 409,
-   "medium": 116,
+   "medium": 118,
    "priority": 82
   },
-  "count": 813,
+  "count": 818,
   "reason": "rows readme_generation._build_json_records refuses: no apply link, non-English text, inactive posting date, or a canonical URL already published"
  },
  "duplicates": {
   "by_source": {
-   "ats_new": 383,
-   "breadth": 21,
+   "ats_new": 384,
+   "breadth": 22,
    "heavy": 980,
    "priority": 226
   },
-  "count": 1610
+  "count": 1612
  },
  "expired": [
   {
@@ -643,22 +643,22 @@
    "ttl_hours": 168
   },
   {
-   "age_hours": 529.69,
+   "age_hours": 532.69,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.05,
-   "rows": 206,
+   "age_hours": -0.03,
+   "rows": 89,
    "source": "jobspy",
    "status": "ok",
    "ttl_hours": 72
   },
   {
    "age_hours": -0.01,
-   "rows": 48268,
+   "rows": 48284,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48
@@ -686,7 +686,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2026-12-23T01:09:14.654504+00:00",
+ "generated_at": "2026-12-23T04:09:13.438840+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -714,18 +714,18 @@
  "source_contributions": [
   {
    "added": 0,
-   "age_hours": 0.65,
+   "age_hours": 1.51,
    "class": "direct_ats",
-   "duplicates": 383,
-   "rows": 684,
-   "rows_after_scope": 585,
-   "rows_publishable": 383,
+   "duplicates": 384,
+   "rows": 686,
+   "rows_after_scope": 587,
+   "rows_publishable": 384,
    "source": "ats_new",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 0.62,
+   "age_hours": 1.21,
    "class": "direct_ats",
    "duplicates": 980,
    "rows": 1509,
@@ -736,7 +736,7 @@
   },
   {
    "added": 0,
-   "age_hours": 0.62,
+   "age_hours": 3.62,
    "class": "priority_ats",
    "duplicates": 226,
    "rows": 316,
@@ -747,22 +747,22 @@
   },
   {
    "added": 0,
-   "age_hours": 0.67,
+   "age_hours": 1.53,
    "class": "aggregators",
-   "duplicates": 21,
-   "rows": 26,
-   "rows_after_scope": 25,
-   "rows_publishable": 21,
+   "duplicates": 22,
+   "rows": 30,
+   "rows_after_scope": 28,
+   "rows_publishable": 22,
    "source": "breadth",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 0.67,
+   "age_hours": 1.53,
    "class": "aggregators",
    "duplicates": 0,
-   "rows": 120,
-   "rows_after_scope": 116,
+   "rows": 122,
+   "rows_after_scope": 118,
    "rows_publishable": 0,
    "source": "medium",
    "stale": false
@@ -771,13 +771,13 @@
  "summary": {
   "added": 0,
   "ats_conflicts": 67,
-  "dropped_at_write": 813,
-  "duplicates": 1610,
+  "dropped_at_write": 818,
+  "duplicates": 1612,
   "expired_snapshots": 5,
-  "production_rows": 86164,
+  "production_rows": 86123,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 86164,
+  "shadow_rows": 86123,
   "unexplained_removed": 0
  }
 }

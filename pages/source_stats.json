@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 21,
+      "new": 35,
       "new_per_second": null
     },
     {
@@ -42,8 +42,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5209,
+      "source": "md:GodlyDonuts keryx Internships",
+      "discovered": 5223,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -52,8 +52,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 5201,
+      "source": "md:SimplifyJobs Off-Season 2027",
+      "discovered": 5209,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -173,7 +173,7 @@
     },
     {
       "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 1170,
+      "discovered": 1201,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -263,7 +263,7 @@
     },
     {
       "source": "md:zapplyjobs Internships 2027",
-      "discovered": 599,
+      "discovered": 600,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 586,
+      "discovered": 588,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -302,7 +302,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:speedyapply AI New Grad Intl",
+      "source": "md:zapplyjobs New Grad SWE 2027",
       "discovered": 501,
       "valid": 0,
       "seconds": 0.0,
@@ -312,8 +312,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 500,
+      "source": "md:speedyapply AI New Grad Intl",
+      "discovered": 501,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 305,
+      "discovered": 306,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -362,18 +362,8 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 239,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 4,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 199,
+      "discovered": 203,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 90,
+      "discovered": 89,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +423,20 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 82,
+      "discovered": 78,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 76,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69695,
+    "discovered": 69589,
     "valid": 38112,
-    "new": 21,
+    "new": 35,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 123,
+    "closed": 85,
     "dead_links": 10
   },
   "notes": [],
-  "generated_at": "2026-12-23T03:14:10Z",
-  "elapsed_seconds": 307.9,
+  "generated_at": "2026-12-23T04:11:46Z",
+  "elapsed_seconds": 192.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27820,
-      "searchtern": 86178
+      "listings": 27766,
+      "searchtern": 86123
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261223T031531Z-4934ea29daa3",
+    "generation": "20261223T041250Z-06fa914b1c44",
     "publication_status": "published"
   }
 }

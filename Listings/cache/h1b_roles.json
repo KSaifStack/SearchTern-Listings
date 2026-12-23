@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23T01:12:38Z",
+ "built_at": "2026-12-23T04:11:27Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -56,6 +56,112 @@
    "fetched_at": "2026-12-08T21:56:50Z",
    "label": "ABB",
    "titles": []
+  },
+  "abbott": {
+   "fetched_at": "2026-12-23T04:11:27Z",
+   "label": "Abbott",
+   "titles": [
+    {
+     "count": 7,
+     "median_salary": 136000,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 124681,
+     "title": "SENIOR SOFTWARE TEST ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 92914,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 84115,
+     "title": "REGULATORY AFFAIRS SPECIALIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 145000,
+     "title": "STAFF SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 135125,
+     "title": "EMBEDDED SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 133240,
+     "title": "PROJECT MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 91648,
+     "title": "QUALITY ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 86055,
+     "title": "QUALITY ENGINEER II"
+    },
+    {
+     "count": 2,
+     "median_salary": 92500,
+     "title": "REGULATORY AFFAIRS SPECIALIST II"
+    },
+    {
+     "count": 2,
+     "median_salary": 141500,
+     "title": "SENIOR DESIGN PRODUCT DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 170000,
+     "title": "SENIOR ELECTRICAL ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 92500,
+     "title": "SENIOR GLOBAL SERVICE PROFESSIONAL"
+    },
+    {
+     "count": 2,
+     "median_salary": 120500,
+     "title": "SENIOR MANUFACTURING PROCESS ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 150000,
+     "title": "SENIOR PRODUCT MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 122000,
+     "title": "SENIOR REGULATORY AFFAIRS SPECIALIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 96500,
+     "title": "SENIOR SPECIALIST REGULATORY AFFAIRS"
+    },
+    {
+     "count": 2,
+     "median_salary": 115751,
+     "title": "SENIOR SYSTEMS ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 131560,
+     "title": "SYSTEMS ENGINEER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 190000,
+     "title": "AI ENGINEER"
+    }
+   ]
   },
   "abbvie": {
    "fetched_at": "2026-12-08T21:56:51Z",
