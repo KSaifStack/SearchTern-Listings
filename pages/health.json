@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-23T10:13:04Z",
+  "generated_at": "2026-12-23T11:13:06Z",
   "totals": {
     "sources": 44,
-    "discovered": 69640,
+    "discovered": 69673,
     "valid": 38112,
-    "new": 11,
+    "new": 27,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 61,
+    "closed": 117,
     "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27819,
-      "searchtern": 86191
+      "listings": 27667,
+      "searchtern": 86152
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261223T101424Z-5fbb12a70ea9",
+    "generation": "20261223T111416Z-dd5890cd3136",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 11,
+      "new": 27,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2352
+      "new_7d": 2304
     },
     {
       "source": "jobhive",
@@ -63,7 +63,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:SimplifyJobs Off-Season 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -73,7 +73,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SimplifyJobs Off-Season 2027",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,6 +383,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
@@ -423,16 +433,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 13,
+    "checked": 32,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22138,
+  "linkless": 22269,
   "alerts": [
     {
       "kind": "failing",
