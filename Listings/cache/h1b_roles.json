@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23T15:14:45Z",
+ "built_at": "2026-12-23T18:14:21Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -43201,6 +43201,112 @@
    "fetched_at": "2026-11-13T07:53:26Z",
    "label": "Openings at SalesDraft Recruiting",
    "titles": []
+  },
+  "oracle": {
+   "fetched_at": "2026-12-23T18:14:21Z",
+   "label": "Oracle",
+   "titles": [
+    {
+     "count": 400,
+     "median_salary": 134971,
+     "title": "SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 79,
+     "median_salary": 124613,
+     "title": "TECHNICAL ANALYST"
+    },
+    {
+     "count": 68,
+     "median_salary": 151840,
+     "title": "APPLICATIONS DEVELOPER"
+    },
+    {
+     "count": 53,
+     "median_salary": 154193,
+     "title": "SITE RELIABILITY DEVELOPER"
+    },
+    {
+     "count": 45,
+     "median_salary": 153358,
+     "title": "CONSULTING TECHNICAL MANAGER"
+    },
+    {
+     "count": 37,
+     "median_salary": 140837,
+     "title": "NETWORK DEVELOPER"
+    },
+    {
+     "count": 31,
+     "median_salary": 132007,
+     "title": "SENIOR PRINCIPAL CONSULTANT"
+    },
+    {
+     "count": 31,
+     "median_salary": 156998,
+     "title": "SOFTWARE DEVELOPMENT MANAGER"
+    },
+    {
+     "count": 27,
+     "median_salary": 220801,
+     "title": "SOFTWARE DEVELOPMENT SNR MANAGER"
+    },
+    {
+     "count": 23,
+     "median_salary": 132434,
+     "title": "SYSTEMS ANALYST"
+    },
+    {
+     "count": 22,
+     "median_salary": 146941,
+     "title": "PROGRAM MANAGER-PRODDEV"
+    },
+    {
+     "count": 21,
+     "median_salary": 183643,
+     "title": "APPLIED SCIENTIST"
+    },
+    {
+     "count": 19,
+     "median_salary": 142657,
+     "title": "CLOUD SOLUTION ENGINEER"
+    },
+    {
+     "count": 19,
+     "median_salary": 120266,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 19,
+     "median_salary": 131893,
+     "title": "PRINCIPAL CONSULTANT"
+    },
+    {
+     "count": 18,
+     "median_salary": 139738,
+     "title": "PRODUCT MANAGER STRATEGY-PRODDEV"
+    },
+    {
+     "count": 17,
+     "median_salary": 97032,
+     "title": "SENIOR CONSULTANT"
+    },
+    {
+     "count": 14,
+     "median_salary": 237744,
+     "title": "SOFTWARE DEVELOPMENT DIRECTOR"
+    },
+    {
+     "count": 13,
+     "median_salary": 150280,
+     "title": "PROGRAMMER ANALYST-IT"
+    },
+    {
+     "count": 10,
+     "median_salary": 175818,
+     "title": "PRODUCT MANAGER STRATEGY -PRODDEV"
+    }
+   ]
   },
   "oshkosh": {
    "fetched_at": "2026-12-10T11:13:29Z",
