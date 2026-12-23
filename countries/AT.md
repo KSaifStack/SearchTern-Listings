@@ -1,6 +1,6 @@
 # 🇦🇹 Austria — SearchTern Listings
 
-**25 listings** as of December 23, 2026
+**26 listings** as of December 23, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -24,6 +24,14 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/AT-EXT-WP-Praktikum-UCBA-COO-Digital-Security-2027-DE-EN/124713"><strong>Unicredit</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Intern (f/m/d) in Digital Security</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Vienna<br>Austria</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/AT-EXT-WP-Praktikum-UCBA-COO-Digital-Security-2027-DE-EN/124713" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
 <tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://qualcomm.eightfold.ai/careers/job/446722788318"><strong>Qualcomm</strong></a></td>
 <td title="FY27 Intern - Machine Learning &amp; Embedded Systems Engineering Intern - 6 months, Salzburg" style="word-break:break-word; overflow-wrap:anywhere;">FY27 Intern - Machine Learning &amp; Embedded Sys...</td>
@@ -186,4 +194,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261223T150041Z-7ea834e9fab9 -->
+<!-- searchtern:generation 20261223T151646Z-9391da01bfa9 -->

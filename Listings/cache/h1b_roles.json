@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23T11:35:04Z",
+ "built_at": "2026-12-23T15:14:45Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -7508,6 +7508,11 @@
      "title": "SVP, CHIEF INFORMATION SECURITY OFFICER"
     }
    ]
+  },
+  "ayvens": {
+   "fetched_at": "2026-12-23T15:14:43Z",
+   "label": "Ayvens",
+   "titles": []
   },
   "backmarket": {
    "fetched_at": "2026-11-03T22:44:20Z",
@@ -19395,6 +19400,17 @@
      "count": 1,
      "median_salary": 190757,
      "title": "SENIOR VICE PRESIDENT OF FINANCE"
+    }
+   ]
+  },
+  "driven brands": {
+   "fetched_at": "2026-12-23T15:14:43Z",
+   "label": "Driven Brands",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 107800,
+     "title": "SENIOR STRATEGY ANALYST"
     }
    ]
   },
@@ -43207,6 +43223,17 @@
    "label": "Osu",
    "titles": []
   },
+  "outsight": {
+   "fetched_at": "2026-12-23T15:14:44Z",
+   "label": "Outsight",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 117700,
+     "title": "SALES ENGINEER"
+    }
+   ]
+  },
   "own retail": {
    "fetched_at": "2026-11-06T16:45:00Z",
    "label": "Own Retail",
@@ -57515,7 +57542,7 @@
    "titles": []
   },
   "the walt disney": {
-   "fetched_at": "2026-10-25T22:36:22Z",
+   "fetched_at": "2026-12-23T15:14:45Z",
    "label": "The Walt Disney Company",
    "titles": []
   },
