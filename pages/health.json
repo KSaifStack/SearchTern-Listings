@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-23T21:12:36Z",
+  "generated_at": "2026-12-23T22:12:27Z",
   "totals": {
     "sources": 44,
-    "discovered": 69587,
+    "discovered": 69625,
     "valid": 38710,
-    "new": 19,
+    "new": 44,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 59,
+    "closed": 121,
     "dead_links": 7
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27861,
-      "searchtern": 86889
+      "listings": 28157,
+      "searchtern": 86933
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261223T211410Z-ce8dc0a0e5d7",
+    "generation": "20261223T221400Z-762ffdd35ca1",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 19,
-      "share_of_new_pct": 100.0,
+      "new": 43,
+      "share_of_new_pct": 97.73,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1735
+      "new_7d": 1778
     },
     {
       "source": "jobhive",
       "rows": 38710,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "new": 1,
+      "share_of_new_pct": 2.27,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2126
+      "new_7d": 2127
     },
     {
       "source": "md:lilguy Live Feed",
@@ -63,7 +63,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SimplifyJobs Off-Season 2027",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -73,7 +73,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:SimplifyJobs Off-Season 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -443,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -453,7 +453,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs Canada 2027",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 37,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22285,
+  "linkless": 22337,
   "alerts": [
     {
       "kind": "failing",
