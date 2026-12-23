@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23T18:14:21Z",
+ "built_at": "2026-12-23T19:07:48Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -49613,6 +49613,112 @@
      "count": 1,
      "median_salary": 82000,
      "title": "VDC ENGINEER"
+    }
+   ]
+  },
+  "ryder": {
+   "fetched_at": "2026-12-23T19:07:47Z",
+   "label": "Ryder",
+   "titles": [
+    {
+     "count": 8,
+     "median_salary": 100150,
+     "title": "CONTINUOUS IMPROVEMENT ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 136284,
+     "title": "APPLICATION DEVELOPMENT LEAD"
+    },
+    {
+     "count": 4,
+     "median_salary": 93772,
+     "title": "ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 118961,
+     "title": "LEAD CONTINUOUS IMPROVEMENT ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 123550,
+     "title": "DATA ANALYST III"
+    },
+    {
+     "count": 3,
+     "median_salary": 121575,
+     "title": "DATA DEVELOPMENT LEAD"
+    },
+    {
+     "count": 2,
+     "median_salary": 138962,
+     "title": "APPLICATION DEVELOPER IV"
+    },
+    {
+     "count": 2,
+     "median_salary": 129754,
+     "title": "DATA ENGINEER III"
+    },
+    {
+     "count": 2,
+     "median_salary": 109540,
+     "title": "SENIOR CONTINUOUS IMPROVEMENT ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 117729,
+     "title": "SR. CONTINUOUS IMPROVEMENT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 111145,
+     "title": "CONSULTANT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 88095,
+     "title": "DATA ANALYST II"
+    },
+    {
+     "count": 1,
+     "median_salary": 123867,
+     "title": "DATA ANALYST IV"
+    },
+    {
+     "count": 1,
+     "median_salary": 209955,
+     "title": "DIRECTOR TECHNOLOGY DELIVERY"
+    },
+    {
+     "count": 1,
+     "median_salary": 114691,
+     "title": "INTEGRATION DEVELOPER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 138258,
+     "title": "INTEGRATION SUPPORT DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 80000,
+     "title": "IT BUSINESS ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 130000,
+     "title": "MANAGER CONTINUOUS IMPROVEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 142800,
+     "title": "MANAGER IT QA"
+    },
+    {
+     "count": 1,
+     "median_salary": 141228,
+     "title": "SENIOR DATA DEVELOPMENT LEAD"
     }
    ]
   },
