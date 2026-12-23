@@ -1,6 +1,6 @@
 # 🇵🇹 Portugal — SearchTern Listings
 
-**24 listings** as of December 22, 2026
+**24 listings** as of December 23, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -29,7 +29,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Finance Technology &amp; AI Intern (f/m/d)</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Porto</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Porto/Finance-Technology---AI-Intern--f-m-d-_R_00111469" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">Today</td>
+<td style="white-space:nowrap;">1d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -77,7 +77,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Kearney Summer Business Analyst Intern 2027</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Lisbon</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://kearney.wd504.myworkdayjobs.com/External/job/Lisbon/Kearney-Summer-Business-Analyst-Intern-2027_JR100718" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">7d</td>
+<td style="white-space:nowrap;">8d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -178,4 +178,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261222T231457Z-fb23e4290f27 -->
+<!-- searchtern:generation 20261223T001535Z-9e142f62d5c0 -->
