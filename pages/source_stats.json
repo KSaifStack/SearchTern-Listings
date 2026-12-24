@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 27,
+      "new": 3,
       "new_per_second": null
     },
     {
@@ -263,7 +263,7 @@
     },
     {
       "source": "md:zapplyjobs Internships 2027",
-      "discovered": 600,
+      "discovered": 599,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 589,
+      "discovered": 590,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -342,16 +342,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 358,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 4,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:zapplyjobs New Grad Data Science 2027",
       "discovered": 308,
       "valid": 0,
@@ -373,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 197,
+      "discovered": 202,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -403,7 +393,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 127,
+      "discovered": 131,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,7 +423,17 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 89,
+      "discovered": 87,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 20,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69991,
+    "discovered": 69660,
     "valid": 38678,
-    "new": 27,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 100,
+    "closed": 46,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-24T03:15:07Z",
-  "elapsed_seconds": 372.6,
+  "generated_at": "2026-12-24T04:12:05Z",
+  "elapsed_seconds": 214.6,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28088,
-      "searchtern": 86989
+      "listings": 28065,
+      "searchtern": 86943
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261224T031640Z-742cf8584582",
+    "generation": "20261224T041342Z-4d2b78c529ea",
     "publication_status": "published"
   }
 }
