@@ -1,6 +1,6 @@
 # 🇷🇴 Romania — SearchTern Listings
 
-**23 listings** as of December 23, 2026
+**23 listings** as of December 24, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -29,7 +29,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">BorgWarner IT Student Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Bucharest - Romania</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://borgwarner.wd5.myworkdayjobs.com/borgwarner_careers/job/Bucharest---Romania/BorgWarner-IT-Student-Intern_R2026-4924-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">7d</td>
+<td style="white-space:nowrap;">8d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <td title="Early Careers: Rotational Program - FPGA Engineer" style="word-break:break-word; overflow-wrap:anywhere;">Early Careers: Rotational Program - FPGA Engi...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Bucharest<br>ROU</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bucharest-ROU/Early-Careers--Rotational-Program---FPGA-Engineer-Engineer_260004985-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">15d</td>
+<td style="white-space:nowrap;">16d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
@@ -121,6 +121,14 @@
 <td style="text-align:center; white-space:nowrap;">role</td>
 </tr>
 <tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.qualcomm.com/careers/job/446722247054"><strong>Qualcomm</strong></a></td>
+<td title="FY27 Intern - ADAS - AD Solution - Software Engineering - 12 months - Timisoara - Romania" style="word-break:break-word; overflow-wrap:anywhere;">FY27 Intern - ADAS - AD Solution - Software E...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Timişoara<br>Romania</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.qualcomm.com/careers/job/446722247054" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://allcloud.io/careers/co/romania/92.775/ai-engineer/all/"><strong>Allcloud</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">AI Engineer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Romania</td>
@@ -153,14 +161,6 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.qualcomm.com/careers/job/446722247054"><strong>Qualcomm</strong></a></td>
-<td title="FY27 Intern - ADAS - AD Solution - Software Engineering - 12 months - Timisoara - Romania" style="word-break:break-word; overflow-wrap:anywhere;">FY27 Intern - ADAS - AD Solution - Software E...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Timişoara<br>Romania</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.qualcomm.com/careers/job/446722247054" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://www.amazon.jobs/jobs/10594271/apply">🔥 <strong>Amazon</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Software Development Engineer - 2027</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Iaşi<br>Romania</td>
@@ -186,4 +186,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261223T231513Z-900233c86d55 -->
+<!-- searchtern:generation 20261224T001701Z-e5ccfaaaa7e8 -->
