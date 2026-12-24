@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-24T05:12:26Z",
+  "generated_at": "2026-12-24T06:13:29Z",
   "totals": {
     "sources": 44,
-    "discovered": 69672,
+    "discovered": 69726,
     "valid": 38678,
-    "new": 5,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 109,
-    "dead_links": 4
+    "closed": 51,
+    "dead_links": 5
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27956,
-      "searchtern": 87036
+      "listings": 27842,
+      "searchtern": 86999
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261224T051359Z-649aff662d21",
+    "generation": "20261224T061540Z-b763d73a2c1f",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 5,
+      "new": 3,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1881
+      "new_7d": 1882
     },
     {
       "source": "jobhive",
@@ -443,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs Canada 2027",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -453,7 +453,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 11,
+    "checked": 17,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22233,
+  "linkless": 22309,
   "alerts": [
     {
       "kind": "failing",
