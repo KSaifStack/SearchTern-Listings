@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23T19:07:48Z",
+ "built_at": "2026-12-24T00:28:58Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -6166,6 +6166,11 @@
   "astranis": {
    "fetched_at": "2026-12-09T06:33:24Z",
    "label": "Astranis",
+   "titles": []
+  },
+  "astranis space technologies": {
+   "fetched_at": "2026-12-24T00:28:57Z",
+   "label": "Astranis Space Technologies",
    "titles": []
   },
   "astrazeneca": {
