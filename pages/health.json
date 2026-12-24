@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-24T13:11:24Z",
+  "generated_at": "2026-12-24T14:13:01Z",
   "totals": {
     "sources": 44,
-    "discovered": 69689,
+    "discovered": 69811,
     "valid": 38678,
-    "new": 4,
+    "new": 15,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 49,
+    "closed": 104,
     "dead_links": 6
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28147,
-      "searchtern": 87079
+      "listings": 28005,
+      "searchtern": 87010
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261224T131233Z-fc970352c14a",
+    "generation": "20261224T141434Z-f3b386f23dd8",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 4,
+      "new": 15,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1821
+      "new_7d": 1836
     },
     {
       "source": "jobhive",
@@ -423,6 +423,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 17,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22369,
+  "linkless": 22324,
   "alerts": [
     {
       "kind": "failing",
