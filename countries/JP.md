@@ -65,15 +65,7 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/Japan-Tokyo-Business-Tower/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--CPaaS_R108535"><strong>Tencent</strong></a></td>
-<td title="[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, CPaaS" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Prod...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Japan-Tokyo-Business Tower</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/Japan-Tokyo-Business-Tower/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--CPaaS_R108535" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">3d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/Japan-Tokyo-Business-Tower/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Technology-Product-Manager-Intern--Cloud-Storage_R108512">↳ <strong>Tencent</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/Japan-Tokyo-Business-Tower/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Technology-Product-Manager-Intern--Cloud-Storage_R108512"><strong>Tencent</strong></a></td>
 <td title="[Tencent Cloud 2028 Bright Star Program] Technology Product Manager Intern, Cloud Storage" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Tech...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Japan-Tokyo-Business Tower</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/Japan-Tokyo-Business-Tower/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Technology-Product-Manager-Intern--Cloud-Storage_R108512" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
@@ -93,6 +85,14 @@
 <td title="[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Data &amp; AI" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Prod...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Japan-Tokyo-Business Tower</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/Japan-Tokyo-Business-Tower/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Data---AI_R108527" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">3d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/Japan-Tokyo-Business-Tower/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--CPaaS_R108535">↳ <strong>Tencent</strong></a></td>
+<td title="[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, CPaaS" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Prod...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Japan-Tokyo-Business Tower</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/Japan-Tokyo-Business-Tower/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--CPaaS_R108535" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">3d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -410,4 +410,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261224T171602Z-229b0d8636c9 -->
+<!-- searchtern:generation 20261224T172750Z-fbbbf906d384 -->
