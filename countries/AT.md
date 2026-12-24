@@ -145,6 +145,14 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/DeloitteAT/744000164606800--junior-consultant-all-genders-ai-transformation?oga=true"><strong>Deloitte</strong></a></td>
+<td title="Junior Consultant - all genders AI Transformation" style="word-break:break-word; overflow-wrap:anywhere;">Junior Consultant - all genders AI Transforma...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Vienna<br>Austria</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/DeloitteAT/744000164606800--junior-consultant-all-genders-ai-transformation?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">22d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/RedBull/744000168171900-internship-ai-product-engineering?oga=true"><strong>Red Bull</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Internship AI Product Engineering</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Salzburg<br>Austria</td>
@@ -184,14 +192,6 @@
 <td style="white-space:nowrap;">22d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/DeloitteAT/744000164606800--junior-consultant-all-genders-ai-transformation?oga=true"><strong>Deloitte</strong></a></td>
-<td title="Junior Consultant - all genders AI Transformation" style="word-break:break-word; overflow-wrap:anywhere;">Junior Consultant - all genders AI Transforma...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Vienna<br>Austria</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/DeloitteAT/744000164606800--junior-consultant-all-genders-ai-transformation?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">22d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261224T111320Z-84a5604007a4 -->
+<!-- searchtern:generation 20261224T113635Z-95f451bdec89 -->

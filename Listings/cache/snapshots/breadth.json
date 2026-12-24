@@ -1,10 +1,10 @@
 {
  "class": "aggregators",
  "etag": "",
- "fetched_at": "2026-12-24T09:02:18.323468+00:00",
+ "fetched_at": "2026-12-24T11:28:27.661253+00:00",
  "provenance": "fetch",
  "rejections": 0,
- "rows": 24,
+ "rows": 26,
  "source": "breadth",
  "status": "ok",
  "ttl_hours": 72
