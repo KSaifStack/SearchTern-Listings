@@ -1,24 +1,24 @@
 {
   "sources": [
     {
-      "source": "jobhive",
-      "discovered": 0,
-      "valid": 38861,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 598,
-      "new_per_second": null
-    },
-    {
       "source": "md",
       "discovered": 0,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 23,
+      "new": 9,
+      "new_per_second": null
+    },
+    {
+      "source": "jobhive",
+      "discovered": 0,
+      "valid": 38861,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "note": "60d README window / 90d listings window, age is its only liveness signal",
+      "new": 0,
       "new_per_second": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5205,
+      "discovered": 5206,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4497,
+      "discovered": 4500,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4497,
+      "discovered": 4500,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 1905,
+      "discovered": 1903,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1501,
+      "discovered": 1505,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -163,7 +163,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1274,
+      "discovered": 1280,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 597,
+      "discovered": 596,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,20 +343,10 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 306,
+      "discovered": 307,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 263,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -373,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 200,
+      "discovered": 197,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -403,7 +393,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 134,
+      "discovered": 131,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -417,6 +407,16 @@
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 117,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 4,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69936,
+    "discovered": 69799,
     "valid": 38861,
-    "new": 621,
+    "new": 9,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 731,
+    "closed": 80,
     "dead_links": 2
   },
   "notes": [],
-  "generated_at": "2026-12-24T15:15:24Z",
-  "elapsed_seconds": 393.8,
+  "generated_at": "2026-12-24T16:12:42Z",
+  "elapsed_seconds": 246.4,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27969,
-      "searchtern": 87182
+      "listings": 28151,
+      "searchtern": 87190
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261224T151657Z-d77e5d5edeef",
+    "generation": "20261224T161402Z-a59b4fb7a221",
     "publication_status": "published"
   }
 }

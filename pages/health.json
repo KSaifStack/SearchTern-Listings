@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-24T15:15:24Z",
+  "generated_at": "2026-12-24T16:12:42Z",
   "totals": {
     "sources": 44,
-    "discovered": 69936,
+    "discovered": 69799,
     "valid": 38861,
-    "new": 621,
+    "new": 9,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 731,
+    "closed": 80,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27969,
-      "searchtern": 87182
+      "listings": 28151,
+      "searchtern": 87190
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261224T151657Z-d77e5d5edeef",
+    "generation": "20261224T161402Z-a59b4fb7a221",
     "publication_status": "published"
   },
   "sources": [
     {
+      "source": "md",
+      "rows": 0,
+      "new": 9,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 1860
+    },
+    {
       "source": "jobhive",
       "rows": 38861,
-      "new": 598,
-      "share_of_new_pct": 96.3,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 2640
-    },
-    {
-      "source": "md",
-      "rows": 0,
-      "new": 23,
-      "share_of_new_pct": 3.7,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 1856
     },
     {
       "source": "md:lilguy Live Feed",
@@ -373,16 +373,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:SuryaHarikrishnan Product",
       "rows": 0,
       "new": 0,
@@ -443,6 +433,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 49,
+    "checked": 12,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22342,
+  "linkless": 22287,
   "alerts": [
     {
       "kind": "failing",
