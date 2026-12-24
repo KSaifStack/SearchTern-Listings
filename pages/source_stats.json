@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 3,
+      "new": 5,
       "new_per_second": null
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "source": "md:aprameyak Summer 2027",
-      "discovered": 8326,
+      "discovered": 8327,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -93,7 +93,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2585,
+      "discovered": 2584,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 590,
+      "discovered": 588,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 202,
+      "discovered": 197,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 87,
+      "discovered": 88,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 20,
+      "discovered": 38,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69660,
+    "discovered": 69672,
     "valid": 38678,
-    "new": 3,
+    "new": 5,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 46,
+    "closed": 109,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-24T04:12:05Z",
-  "elapsed_seconds": 214.6,
+  "generated_at": "2026-12-24T05:12:26Z",
+  "elapsed_seconds": 210.1,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28065,
-      "searchtern": 86943
+      "listings": 27956,
+      "searchtern": 87036
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261224T041342Z-4d2b78c529ea",
+    "generation": "20261224T051359Z-649aff662d21",
     "publication_status": "published"
   }
 }
