@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-24T16:12:42Z",
+  "generated_at": "2026-12-24T16:31:46Z",
   "totals": {
     "sources": 44,
-    "discovered": 69799,
+    "discovered": 70181,
     "valid": 38861,
-    "new": 9,
+    "new": 17,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 80,
+    "closed": 55,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28151,
-      "searchtern": 87190
+      "listings": 27951,
+      "searchtern": 87156
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261224T161402Z-a59b4fb7a221",
+    "generation": "20261224T163346Z-cd3396a7216c",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 9,
-      "share_of_new_pct": 100.0,
+      "new": 16,
+      "share_of_new_pct": 94.12,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1860
+      "new_7d": 1873
     },
     {
       "source": "jobhive",
       "rows": 38861,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "new": 1,
+      "share_of_new_pct": 5.88,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2640
+      "new_7d": 2641
     },
     {
       "source": "md:lilguy Live Feed",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -343,6 +343,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:speedyapply AI New Grad USA",
       "rows": 0,
       "new": 0,
@@ -433,16 +443,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 46,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22287,
+  "linkless": 22540,
   "alerts": [
     {
       "kind": "failing",
