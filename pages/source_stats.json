@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 1,
+      "new": 24,
       "new_per_second": null
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4496,
+      "discovered": 4497,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4496,
+      "discovered": 4497,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 589,
+      "discovered": 593,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -393,7 +393,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 137,
+      "discovered": 133,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 87,
+      "discovered": 88,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69664,
+    "discovered": 69667,
     "valid": 38678,
-    "new": 1,
+    "new": 24,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 71,
+    "closed": 91,
     "dead_links": 6
   },
   "notes": [],
-  "generated_at": "2026-12-24T08:12:35Z",
-  "elapsed_seconds": 241.6,
+  "generated_at": "2026-12-24T08:46:37Z",
+  "elapsed_seconds": 195.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28074,
-      "searchtern": 86943
+      "listings": 27952,
+      "searchtern": 87017
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261224T081430Z-f8c15d85a141",
+    "generation": "20261224T084758Z-9c6cace88875",
     "publication_status": "published"
   }
 }
