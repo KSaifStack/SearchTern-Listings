@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-24T15:14:46Z",
+ "built_at": "2026-12-24T18:49:37Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -52120,6 +52120,11 @@
     }
    ]
   },
+  "sealaska": {
+   "fetched_at": "2026-12-24T18:49:35Z",
+   "label": "Sealaska",
+   "titles": []
+  },
   "seaspan": {
    "fetched_at": "2026-11-08T00:16:04Z",
    "label": "Seaspan",
@@ -52226,6 +52231,112 @@
    "fetched_at": "2026-11-07T19:40:05Z",
    "label": "SEL",
    "titles": []
+  },
+  "self help": {
+   "fetched_at": "2026-12-24T18:49:36Z",
+   "label": "Self-Help",
+   "titles": [
+    {
+     "count": 4,
+     "median_salary": 239200,
+     "title": "CARDIOLOGIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 125000,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 239200,
+     "title": "ELECTROPHYSIOLOGIST CARDIOLOGIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 84700,
+     "title": "OPERATIONS MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 175000,
+     "title": "SOFTWARE DEVELOPMENT LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 71614,
+     "title": "ASSISTANT DIRECTOR OF INNOVATIVE SENIOR CENTER"
+    },
+    {
+     "count": 1,
+     "median_salary": 151216,
+     "title": "BUSINESS DEVELOPMENT AND SUPPLY CHAIN MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 54000,
+     "title": "CASE MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 60174,
+     "title": "DIGITAL COMMUNICATIONS ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 214240,
+     "title": "DISTINGUISHED SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 60000,
+     "title": "ELEMENTARY SCHOOL TEACHER"
+    },
+    {
+     "count": 1,
+     "median_salary": 57013,
+     "title": "FRAUD ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 120000,
+     "title": "IMPLEMENTATION ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 239200,
+     "title": "NEPHROLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 110000,
+     "title": "PRODUCT &AMP; DATA OPERATIONS ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 110000,
+     "title": "PRODUCT OPERATIONS ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 300000,
+     "title": "PSYCHIATRIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 142800,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 239200,
+     "title": "SLEEP MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 145942,
+     "title": "SOFTWARE ENGINEER"
+    }
+   ]
   },
   "sembcorp": {
    "fetched_at": "2026-10-25T20:25:03Z",
