@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-24T21:15:59Z",
+  "generated_at": "2026-12-24T22:02:17Z",
   "totals": {
     "sources": 44,
-    "discovered": 70240,
+    "discovered": 69929,
     "valid": 38861,
-    "new": 23,
+    "new": 28,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 29,
+    "closed": 164,
     "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28633,
-      "searchtern": 88534
+      "listings": 28902,
+      "searchtern": 88571
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261224T211706Z-9c8b818efe5a",
+    "generation": "20261224T220340Z-b448ccfb74fd",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 23,
+      "new": 28,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2008
+      "new_7d": 1960
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -313,16 +313,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:speedyapply SWE 2027 Intern Intl",
       "rows": 0,
       "new": 0,
@@ -423,6 +413,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 21,
+    "checked": 26,
     "dead": 15,
     "days": 14
   },
-  "linkless": 22599,
+  "linkless": 22385,
   "alerts": [
     {
       "kind": "failing",
