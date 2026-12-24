@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-24T00:28:58Z",
+ "built_at": "2026-12-24T15:14:46Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -15970,6 +15970,67 @@
     }
    ]
   },
+  "consumers credit union": {
+   "fetched_at": "2026-12-24T15:14:43Z",
+   "label": "Consumers Credit Union",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 148680,
+     "title": "SR. PLATFORM ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 118008,
+     "title": "CORPORATE STRATEGY CONSULTANT"
+    },
+    {
+     "count": 1,
+     "median_salary": 103560,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 183552,
+     "title": "PRINCIPAL PRODUCT ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 154728,
+     "title": "PRINCIPAL SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 149280,
+     "title": "SENIOR DEVOPS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 115728,
+     "title": "SENIOR MECHANICAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 142944,
+     "title": "SENIOR PLATFORM ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 142800,
+     "title": "SENIOR PRINCIPAL SECURITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 205000,
+     "title": "SENIOR SOFTWARE ENGINEERING MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 109608,
+     "title": "STRATEGY CONSULTANT"
+    }
+   ]
+  },
   "continental": {
    "fetched_at": "2026-11-05T00:41:12Z",
    "label": "continental",
@@ -27347,6 +27408,112 @@
    "fetched_at": "2026-11-05T12:12:59Z",
    "label": "GSK",
    "titles": []
+  },
+  "guardant health": {
+   "fetched_at": "2026-12-24T15:14:44Z",
+   "label": "Guardant Health",
+   "titles": [
+    {
+     "count": 4,
+     "median_salary": 144394,
+     "title": "BIOINFORMATICS SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 178506,
+     "title": "MANAGER, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 3,
+     "median_salary": 167877,
+     "title": "SENIOR BIOINFORMATICS SCIENTIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 172931,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 174096,
+     "title": "SENIOR SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 148793,
+     "title": "SENIOR SOFTWARE ENGINEER IN TEST"
+    },
+    {
+     "count": 1,
+     "median_salary": 174304,
+     "title": "ASSOCIATE DIRECTOR, SALES ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 139443,
+     "title": "ASSOCIATE TECHNICAL PRODUCT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 132350,
+     "title": "DEV OPS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 167024,
+     "title": "DIRECTOR OF PRODUCT, SCREENING"
+    },
+    {
+     "count": 1,
+     "median_salary": 150571,
+     "title": "PROCESS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 148699,
+     "title": "SALES ANALYTICS MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 126942,
+     "title": "SCIENTIST \u2013 TECHNOLOGY DEVELOPMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 157934,
+     "title": "SENIOR BIOINFORMATICS SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 180752,
+     "title": "SENIOR BUSINESS DEVELOPMENT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 153130,
+     "title": "SENIOR CLINICAL TRIAL ETMF MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 196602,
+     "title": "SENIOR MANAGER, BUSINESS SYSTEMS ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 186139,
+     "title": "SENIOR MANAGER, CLINICAL PROGRAM MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 216590,
+     "title": "SENIOR MANAGER, SOFTWARE ENGINEERING IN TEST"
+    },
+    {
+     "count": 1,
+     "median_salary": 178110,
+     "title": "SENIOR MARKETING ANALYTICS MANAGER"
+    }
+   ]
   },
   "guardian life": {
    "fetched_at": "2026-10-26T04:10:24Z",
@@ -41485,6 +41652,67 @@
     }
    ]
   },
+  "neurocrine": {
+   "fetched_at": "2026-12-24T15:14:44Z",
+   "label": "Neurocrine",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 141856,
+     "title": "PRINCIPAL BIOSTATISTICIAN"
+    },
+    {
+     "count": 2,
+     "median_salary": 108600,
+     "title": "SR. SCIENTIST, PRODUCT DEVELOPMENT-LATE STAGE"
+    },
+    {
+     "count": 1,
+     "median_salary": 141856,
+     "title": "PRINCIPAL ANALYST, STATISTICAL PROGRAMMING"
+    },
+    {
+     "count": 1,
+     "median_salary": 88130,
+     "title": "SCIENTIST, MEDICINAL CHEMISTRY"
+    },
+    {
+     "count": 1,
+     "median_salary": 88130,
+     "title": "SCIENTIST, PRODUCT DEVELOPMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 154900,
+     "title": "SENIOR PROGRAM MANAGER \u2013 DRUG DEVELOPMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 108701,
+     "title": "SENIOR SCIENTIST, ANALYTICAL DEVELOPMENT STABILITY"
+    },
+    {
+     "count": 1,
+     "median_salary": 108701,
+     "title": "SENIOR SPECIALIST, ANALYTICAL DEVELOPMENT STABILITY"
+    },
+    {
+     "count": 1,
+     "median_salary": 136300,
+     "title": "SR. PATENT SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 124654,
+     "title": "SR. SCIENTIST, CHEMICAL DEVELOPMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 116355,
+     "title": "SR. SPECIALIST, R&AMP;D STRATEGIC OPERATIONS"
+    }
+   ]
+  },
   "newyork presbyterian": {
    "fetched_at": "2026-11-12T01:17:50Z",
    "label": "NewYork-Presbyterian",
@@ -42831,6 +43059,11 @@
     }
    ]
   },
+  "oceanx": {
+   "fetched_at": "2026-12-24T15:14:45Z",
+   "label": "OceanX",
+   "titles": []
+  },
   "ochsner health": {
    "fetched_at": "2026-11-06T12:26:31Z",
    "label": "Ochsner Health",
@@ -43195,6 +43428,11 @@
   "onsemi": {
    "fetched_at": "2026-12-17T06:48:29Z",
    "label": "onsemi",
+   "titles": []
+  },
+  "oos management": {
+   "fetched_at": "2026-12-24T15:14:46Z",
+   "label": "OOS Management Corp.",
    "titles": []
   },
   "oosmanagementcorp": {
