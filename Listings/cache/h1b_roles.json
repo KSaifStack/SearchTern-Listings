@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-25T21:11:42Z",
+ "built_at": "2026-12-25T21:27:06Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -34393,6 +34393,37 @@
      "count": 1,
      "median_salary": 112250,
      "title": "STAFF ENGINEER"
+    }
+   ]
+  },
+  "kontoor brands inc kontoor brands": {
+   "fetched_at": "2026-12-25T21:27:06Z",
+   "label": "Kontoor Brands, Inc. Kontoor Brands",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 57000,
+     "title": "ASSOCIATE TECHNICAL DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 195700,
+     "title": "DIRECTOR, SECURITY GOVERNANCE"
+    },
+    {
+     "count": 1,
+     "median_salary": 149700,
+     "title": "MANAGER, ECOMMERCE DATA AND ANALYTICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 140000,
+     "title": "SR IT ANALYST, PLANNING AND FORECASTING"
+    },
+    {
+     "count": 1,
+     "median_salary": 145000,
+     "title": "SYSTEMS ANALYST III"
     }
    ]
   },
