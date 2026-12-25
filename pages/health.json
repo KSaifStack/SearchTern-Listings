@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-25T07:14:15Z",
+  "generated_at": "2026-12-25T08:12:55Z",
   "totals": {
     "sources": 44,
-    "discovered": 69938,
+    "discovered": 69869,
     "valid": 38836,
-    "new": 5,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 48,
+    "closed": 111,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27866,
-      "searchtern": 86785
+      "listings": 28146,
+      "searchtern": 86820
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T071625Z-f5e165b0b131",
+    "generation": "20261225T081416Z-c10934586271",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 5,
+      "new": 1,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1924
+      "new_7d": 1899
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2361
+      "new_7d": 2360
     },
     {
       "source": "md:lilguy Live Feed",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,16 +383,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
@@ -414,6 +404,16 @@
     },
     {
       "source": "md:LorenzoLaCorte EU Internships 2026",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -468,7 +468,7 @@
     "dead": 11,
     "days": 14
   },
-  "linkless": 22406,
+  "linkless": 22314,
   "alerts": [
     {
       "kind": "failing",
