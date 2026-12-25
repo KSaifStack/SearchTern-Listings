@@ -65,18 +65,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://qualcomm.eightfold.ai/careers/job/446721911135"><strong>Qualcomm</strong></a></td>
-<td title="FY27 Intern - Wireless R&amp;D, Engineering Internship - 6 month, France" style="word-break:break-word; overflow-wrap:anywhere;">FY27 Intern - Wireless R&amp;D, Engineering Inter...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>5 locations</strong></summary>Issy-les-Moulineaux<br>Île-de-France<br>FR; Lannion<br>Brittany<br>France</details></td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://qualcomm.eightfold.ai/careers/job/446721911135" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">2d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Global-Operations-Analyst-Intern---March-2027_JR-054681-1"><strong>Pernod Ricard</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Global Operations Analyst Intern - March 2027</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Global-Operations-Analyst-Intern---March-2027_JR-054681-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">2d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://qualcomm.eightfold.ai/careers/job/446721911135"><strong>Qualcomm</strong></a></td>
+<td title="FY27 Intern - Wireless R&amp;D, Engineering Internship - 6 month, France" style="word-break:break-word; overflow-wrap:anywhere;">FY27 Intern - Wireless R&amp;D, Engineering Inter...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>5 locations</strong></summary>Issy-les-Moulineaux<br>Île-de-France<br>FR; Lannion<br>Brittany<br>France</details></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://qualcomm.eightfold.ai/careers/job/446721911135" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">2d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -177,18 +177,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Edge---Networking_R108541"><strong>Tencent</strong></a></td>
-<td title="[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Edge &amp; Networking" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Prod...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Procurement-Business-Management-Intern--Cloud-Supply-Chain_R108522"><strong>Tencent</strong></a></td>
+<td title="[Tencent Cloud 2028 Bright Star Program] Procurement Business Management Intern, Cloud Supply Chain" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Proc...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">France-Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Edge---Networking_R108541" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Procurement-Business-Management-Intern--Cloud-Supply-Chain_R108522" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">4d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Procurement-Business-Management-Intern--Cloud-Supply-Chain_R108522">↳ <strong>Tencent</strong></a></td>
-<td title="[Tencent Cloud 2028 Bright Star Program] Procurement Business Management Intern, Cloud Supply Chain" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Proc...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Edge---Networking_R108541">↳ <strong>Tencent</strong></a></td>
+<td title="[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Edge &amp; Networking" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Prod...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">France-Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Procurement-Business-Management-Intern--Cloud-Supply-Chain_R108522" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Edge---Networking_R108541" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">4d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -277,7 +277,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Ops WFM Forecasting Analyst Intern F/M</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Saint-Ouen<br>Seine-Saint-Denis<br>France</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.allianz.com/us/en/job/109140" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">7d</td>
+<td style="white-space:nowrap;">8d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -337,18 +337,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://flir.wd1.myworkdayjobs.com/flircareers/job/France---Grenoble/XMLNAME--INTERN--Industrial-Engineer_REQ36803-1"><strong>FLIR</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">[INTERN] Industrial Engineer</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">France - Grenoble</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://flir.wd1.myworkdayjobs.com/flircareers/job/France---Grenoble/XMLNAME--INTERN--Industrial-Engineer_REQ36803-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">9d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Supplier-Carbon-Analyst-Intern---March-2027_JR-054828"><strong>Pernod Ricard</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Climate &amp; Nature analyst intern - March 2027</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Supplier-Carbon-Analyst-Intern---March-2027_JR-054828" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">9d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://flir.wd1.myworkdayjobs.com/flircareers/job/France---Grenoble/XMLNAME--INTERN--Industrial-Engineer_REQ36803-1"><strong>FLIR</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">[INTERN] Industrial Engineer</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">France - Grenoble</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://flir.wd1.myworkdayjobs.com/flircareers/job/France---Grenoble/XMLNAME--INTERN--Industrial-Engineer_REQ36803-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">9d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -365,7 +365,7 @@
 <td title="Stage - Data Engineer - Services Publics - Nantes" style="word-break:break-word; overflow-wrap:anywhere;">Stage - Data Engineer - Services Publics - Na...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Nantes<br>Pays de la Loire<br>France</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/SopraSteria1/744000167104371" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">9d</td>
+<td style="white-space:nowrap;">10d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -381,7 +381,7 @@
 <td title="Final year internship - Data Scientist &amp; AI Consultant" style="word-break:break-word; overflow-wrap:anywhere;">Final year internship - Data Scientist &amp; AI C...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>IDF<br>France</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/sia/744000166888951" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">10d</td>
+<td style="white-space:nowrap;">11d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -425,6 +425,22 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS-AI-Platform-Engineer-H-F_JR10463408"><strong>Airbus</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">#DIGITALCAMPUS AI Platform Engineer H/F</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Marseille Area</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS-AI-Platform-Engineer-H-F_JR10463408" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">14d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS---Platform-Engineer-AH--M-F-_JR10464775">↳ <strong>Airbus</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">#DIGITALCAMPUS - Platform Engineer AH (M/F)</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Marseille Area</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS---Platform-Engineer-AH--M-F-_JR10464775" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">14d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Massy-France/AI-IT-Governance-and-Compliance-Intern_JR101613-1"><strong>Viridien</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">AI IT Governance and Compliance Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Massy<br>France</td>
@@ -437,22 +453,6 @@
 <td title="BALENCIAGA - E-Commerce Content Production Intern - Mars 2027 (F/H)" style="word-break:break-word; overflow-wrap:anywhere;">BALENCIAGA - E-Commerce Content Production In...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>IDF<br>France</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://kering.eightfold.ai/careers/job/563705893183686" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">14d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS---Platform-Engineer-AH--M-F-_JR10464775"><strong>Airbus</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">#DIGITALCAMPUS - Platform Engineer AH (M/F)</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Marseille Area</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS---Platform-Engineer-AH--M-F-_JR10464775" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">14d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS-AI-Platform-Engineer-H-F_JR10463408">↳ <strong>Airbus</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">#DIGITALCAMPUS AI Platform Engineer H/F</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Marseille Area</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS-AI-Platform-Engineer-H-F_JR10463408" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">14d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -657,15 +657,23 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nxp.wd116.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1"><strong>Nxp Semiconductors</strong></a></td>
-<td title="Graduate RF/mmWave IC Design Engineer (PhD Entry Level) for Radar applications" style="word-break:break-word; overflow-wrap:anywhere;">Graduate RF/mmWave IC Design Engineer (PhD En...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Grenoble</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nxp.wd116.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Short-Term-Power-Markets-_JR1001554"><strong>Edf Trading</strong></a></td>
+<td title="Optimisation and Trading Analyst Intern (Short-Term Power Markets)" style="word-break:break-word; overflow-wrap:anywhere;">Optimisation and Trading Analyst Intern (Shor...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Short-Term-Power-Markets-_JR1001554" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">28d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Short-Term-Analyst-Intern_JR1001545"><strong>Edf Trading</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555">↳ <strong>Edf Trading</strong></a></td>
+<td title="Optimisation and Trading Analyst Intern (Long-Term Power)" style="word-break:break-word; overflow-wrap:anywhere;">Optimisation and Trading Analyst Intern (Long...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">28d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Short-Term-Analyst-Intern_JR1001545">↳ <strong>Edf Trading</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Short-Term Analyst Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Short-Term-Analyst-Intern_JR1001545" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
@@ -681,14 +689,6 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Short-Term-Power-Markets-_JR1001554">↳ <strong>Edf Trading</strong></a></td>
-<td title="Optimisation and Trading Analyst Intern (Short-Term Power Markets)" style="word-break:break-word; overflow-wrap:anywhere;">Optimisation and Trading Analyst Intern (Shor...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Short-Term-Power-Markets-_JR1001554" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">28d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Intraday-Trading-Intern--AI-Integration_JR1001547">↳ <strong>Edf Trading</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Intraday Trading Intern, AI Integration</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
@@ -697,18 +697,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555">↳ <strong>Edf Trading</strong></a></td>
-<td title="Optimisation and Trading Analyst Intern (Long-Term Power)" style="word-break:break-word; overflow-wrap:anywhere;">Optimisation and Trading Analyst Intern (Long...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">28d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://condenast.wd115.myworkdayjobs.com/condecareers/job/91-93-Rue-de-Richelieu-Paris-FR/Business-Analyst-Junior-Intern_R-25399"><strong>Cond Nast</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Business Analyst Junior Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">91-93 Rue de Richelieu<br>Paris<br>France</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://condenast.wd115.myworkdayjobs.com/condecareers/job/91-93-Rue-de-Richelieu-Paris-FR/Business-Analyst-Junior-Intern_R-25399" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">28d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nxp.wd116.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1"><strong>Nxp Semiconductors</strong></a></td>
+<td title="Graduate RF/mmWave IC Design Engineer (PhD Entry Level) for Radar applications" style="word-break:break-word; overflow-wrap:anywhere;">Graduate RF/mmWave IC Design Engineer (PhD En...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Grenoble</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nxp.wd116.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">28d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -1201,6 +1201,14 @@
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/remanence/07fc4962-bf28-4255-a7d4-3f5d52a4c525/application?embed=true"><strong>Remanence</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Engineer Intern</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>4 locations</strong></summary>London<br>UK<br>Paris<br>France</details></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/remanence/07fc4962-bf28-4255-a7d4-3f5d52a4c525/application?embed=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c/application?embed=true"><strong>Mistral Ai</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Applied Scientist Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>4 locations</strong></summary>London<br>UK<br>Île-de-France<br>France</details></td>
@@ -1225,11 +1233,51 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/remanence/07fc4962-bf28-4255-a7d4-3f5d52a4c525/application?embed=true">↳ <strong>Remanence</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Engineer Intern</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>4 locations</strong></summary>London<br>UK<br>Paris<br>France</details></td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/remanence/07fc4962-bf28-4255-a7d4-3f5d52a4c525/application?embed=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.apple.com/en-us/details/200695891-2911">🔥 <strong>Apple</strong></a></td>
+<td title="Graduate Systems Software Engineer - File Provider Sync - CoreOS" style="word-break:break-word; overflow-wrap:anywhere;">Graduate Systems Software Engineer - File Pro...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.apple.com/en-us/details/200695891-2911" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000168230232-devops-platform-engineer?oga=true"><strong>SIA</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">DevOps / Platform Engineer</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000168230232-devops-platform-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">3d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Toulouse-Area/STAGE-2027---Automatisation-pour-des-solutions-Zero-Trust-pour-Cloud-militaire--h-f-_JR10443270"><strong>Airbus</strong></a></td>
+<td title="STAGE 2027 - Automatisation pour des solutions Zero Trust pour Cloud militaire - h/f" style="word-break:break-word; overflow-wrap:anywhere;">STAGE 2027 - Automatisation pour des solution...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Toulouse<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Toulouse-Area/STAGE-2027---Automatisation-pour-des-solutions-Zero-Trust-pour-Cloud-militaire--h-f-_JR10443270" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">13d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Paris-France/Junior-Storage-Engineer---Cloud-Souverain-F-H_R-153420-1"><strong>NTT</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Storage Engineer - Cloud Souverain F/H</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Paris-France/Junior-Storage-Engineer---Cloud-Souverain-F-H_R-153420-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">17d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Paris-France/Junior-Cloud-OpenStack-Engineer---Cloud-Souverain-F-H_R-153423-1">↳ <strong>NTT</strong></a></td>
+<td title="Junior Cloud OpenStack Engineer - Cloud Souverain F/H" style="word-break:break-word; overflow-wrap:anywhere;">Junior Cloud OpenStack Engineer - Cloud Souve...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Paris-France/Junior-Cloud-OpenStack-Engineer---Cloud-Souverain-F-H_R-153423-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">17d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer?oga=true"><strong>SIA</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">20d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -1289,51 +1337,67 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.apple.com/en-us/details/200695891-2911">🔥 <strong>Apple</strong></a></td>
-<td title="Graduate Systems Software Engineer - File Provider Sync - CoreOS" style="word-break:break-word; overflow-wrap:anywhere;">Graduate Systems Software Engineer - File Pro...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/harmattan-ai/cc9d3bd7-0eca-473d-b2b0-5a62b1641d1f"><strong>Harmattan Ai</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">AI Automation Engineer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.apple.com/en-us/details/200695891-2911" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/harmattan-ai/cc9d3bd7-0eca-473d-b2b0-5a62b1641d1f" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">2d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000168230232-devops-platform-engineer?oga=true"><strong>SIA</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">DevOps / Platform Engineer</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000168231099-data-engineer?oga=true"><strong>SIA</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Data Engineer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000168230232-devops-platform-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000168231099-data-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">3d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Toulouse-Area/STAGE-2027---Automatisation-pour-des-solutions-Zero-Trust-pour-Cloud-militaire--h-f-_JR10443270"><strong>Airbus</strong></a></td>
-<td title="STAGE 2027 - Automatisation pour des solutions Zero Trust pour Cloud militaire - h/f" style="word-break:break-word; overflow-wrap:anywhere;">STAGE 2027 - Automatisation pour des solution...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Toulouse<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Toulouse-Area/STAGE-2027---Automatisation-pour-des-solutions-Zero-Trust-pour-Cloud-militaire--h-f-_JR10443270" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">13d</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://cc.wd3.myworkdayjobs.com/en-US/chanelcareers/job/Paris/Stage---Assistant-e--AI-Power-Platform---IT-EUROPE---Mars-2027---H-F-X_JOBREQ00119994"><strong>Chanel</strong></a></td>
+<td title="Stage - Assistant- e AI Power Platform - IT EUROPE - Mars 2027 - H/F/X" style="word-break:break-word; overflow-wrap:anywhere;">Stage - Assistant- e AI Power Platform - IT E...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cc.wd3.myworkdayjobs.com/en-US/chanelcareers/job/Paris/Stage---Assistant-e--AI-Power-Platform---IT-EUROPE---Mars-2027---H-F-X_JOBREQ00119994" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">8d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/ALTEN/744000166469630-data-engineer-secteur-de-l-energie-h-f-?oga=true"><strong>Alten</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Data Engineer - Secteur de l&#x27;Energie - H/F</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Bezons<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/ALTEN/744000166469630-data-engineer-secteur-de-l-energie-h-f-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">14d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Paris-France/Junior-Storage-Engineer---Cloud-Souverain-F-H_R-153420-1"><strong>NTT</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Storage Engineer - Cloud Souverain F/H</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Paris-France/Junior-Storage-Engineer---Cloud-Souverain-F-H_R-153420-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">17d</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/EVERIENCE/744000166444547-consultant-ai-delivery-adoption-coordinator-h-f-?oga=true"><strong>Everience</strong></a></td>
+<td title="Consultant AI Delivery &amp; Adoption Coordinator - H/F" style="word-break:break-word; overflow-wrap:anywhere;">Consultant AI Delivery &amp; Adoption Coordinator...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Courbevoie<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/EVERIENCE/744000166444547-consultant-ai-delivery-adoption-coordinator-h-f-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">14d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Paris-France/Junior-Cloud-OpenStack-Engineer---Cloud-Souverain-F-H_R-153423-1">↳ <strong>NTT</strong></a></td>
-<td title="Junior Cloud OpenStack Engineer - Cloud Souverain F/H" style="word-break:break-word; overflow-wrap:anywhere;">Junior Cloud OpenStack Engineer - Cloud Souve...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/voodoo/d3d1a993-3a5b-41b1-95c0-9c4ea3642caa"><strong>Voodoo</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">AI Content Producer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Paris-France/Junior-Cloud-OpenStack-Engineer---Cloud-Souverain-F-H_R-153423-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">17d</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/voodoo/d3d1a993-3a5b-41b1-95c0-9c4ea3642caa" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer?oga=true"><strong>SIA</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/mistral.ai/16ba2bfe-ddaa-4d0b-98f2-42fe7fc8535d"><strong>Mistral Ai</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Associate AI Deployment Strategist</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">20d</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/mistral.ai/16ba2bfe-ddaa-4d0b-98f2-42fe7fc8535d" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/EVERIENCE/744000161280164-practice-manager-ai-powered-engineering-f-h-?oga=true"><strong>Everience</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Practice Manager Ai-Powered Engineering - F/H</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Courbevoie<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/EVERIENCE/744000161280164-practice-manager-ai-powered-engineering-f-h-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -1536,70 +1600,6 @@
 <td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/harmattan-ai/cc9d3bd7-0eca-473d-b2b0-5a62b1641d1f"><strong>Harmattan Ai</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">AI Automation Engineer</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/harmattan-ai/cc9d3bd7-0eca-473d-b2b0-5a62b1641d1f" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">2d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000168231099-data-engineer?oga=true"><strong>SIA</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Data Engineer</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000168231099-data-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">3d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://cc.wd3.myworkdayjobs.com/en-US/chanelcareers/job/Paris/Stage---Assistant-e--AI-Power-Platform---IT-EUROPE---Mars-2027---H-F-X_JOBREQ00119994"><strong>Chanel</strong></a></td>
-<td title="Stage - Assistant- e AI Power Platform - IT EUROPE - Mars 2027 - H/F/X" style="word-break:break-word; overflow-wrap:anywhere;">Stage - Assistant- e AI Power Platform - IT E...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cc.wd3.myworkdayjobs.com/en-US/chanelcareers/job/Paris/Stage---Assistant-e--AI-Power-Platform---IT-EUROPE---Mars-2027---H-F-X_JOBREQ00119994" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">8d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/ALTEN/744000166469630-data-engineer-secteur-de-l-energie-h-f-?oga=true"><strong>Alten</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Data Engineer - Secteur de l&#x27;Energie - H/F</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Bezons<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/ALTEN/744000166469630-data-engineer-secteur-de-l-energie-h-f-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">14d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/EVERIENCE/744000166444547-consultant-ai-delivery-adoption-coordinator-h-f-?oga=true"><strong>Everience</strong></a></td>
-<td title="Consultant AI Delivery &amp; Adoption Coordinator - H/F" style="word-break:break-word; overflow-wrap:anywhere;">Consultant AI Delivery &amp; Adoption Coordinator...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Courbevoie<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/EVERIENCE/744000166444547-consultant-ai-delivery-adoption-coordinator-h-f-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">14d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/voodoo/d3d1a993-3a5b-41b1-95c0-9c4ea3642caa"><strong>Voodoo</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">AI Content Producer</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/voodoo/d3d1a993-3a5b-41b1-95c0-9c4ea3642caa" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.ashbyhq.com/mistral.ai/16ba2bfe-ddaa-4d0b-98f2-42fe7fc8535d"><strong>Mistral Ai</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Associate AI Deployment Strategist</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.ashbyhq.com/mistral.ai/16ba2bfe-ddaa-4d0b-98f2-42fe7fc8535d" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/EVERIENCE/744000161280164-practice-manager-ai-powered-engineering-f-h-?oga=true"><strong>Everience</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Practice Manager Ai-Powered Engineering - F/H</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Courbevoie<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/EVERIENCE/744000161280164-practice-manager-ai-powered-engineering-f-h-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261225T081416Z-c10934586271 -->
+<!-- searchtern:generation 20261225T091535Z-717242032d74 -->
