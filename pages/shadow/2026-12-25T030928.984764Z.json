@@ -4,7 +4,7 @@
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 10011,
+   "count": 10015,
    "kind": "ats_identity_split"
   },
   {
@@ -594,86 +594,67 @@
   }
  ],
  "base": {
-  "identities": 85699,
+  "identities": 86019,
   "path": "pages/searchtern.json",
-  "rows": 85699
+  "rows": 86019
  },
  "dropped_at_write": {
-  "by_reason": {},
-  "by_source": {},
-  "count": 0,
+  "by_reason": {
+   "duplicate_id": 2,
+   "inactive": 311,
+   "no_apply_link": 115,
+   "non_english": 44
+  },
+  "by_source": {
+   "ats_new": 133,
+   "breadth": 4,
+   "heavy": 140,
+   "medium": 113,
+   "priority": 82
+  },
+  "count": 472,
   "reason": "rows readme_generation._build_json_records refuses: no apply link, non-English text, inactive posting date, or a canonical URL already published"
  },
  "duplicates": {
-  "by_source": {},
-  "count": 0
+  "by_source": {
+   "ats_new": 328,
+   "breadth": 17,
+   "heavy": 284,
+   "priority": 222
+  },
+  "count": 851
  },
  "expired": [
   {
    "age_hours": -0.03,
-   "rows": 560,
-   "source": "ats_new",
-   "status": "ok",
-   "ttl_hours": 48
-  },
-  {
-   "age_hours": -0.02,
-   "rows": 23,
-   "source": "breadth",
-   "status": "ok",
-   "ttl_hours": 72
-  },
-  {
-   "age_hours": -0.08,
    "rows": 92,
    "source": "echo",
    "status": "rejected:empty",
    "ttl_hours": 168
   },
   {
-   "age_hours": 576.71,
+   "age_hours": 579.69,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.06,
-   "rows": 447,
-   "source": "heavy",
-   "status": "ok:recovered",
-   "ttl_hours": 48
-  },
-  {
-   "age_hours": -0.09,
-   "rows": 128,
+   "age_hours": -0.07,
+   "rows": 292,
    "source": "jobspy",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.06,
-   "rows": 48557,
+   "age_hours": -0.01,
+   "rows": 48490,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48
   },
   {
    "age_hours": -0.02,
-   "rows": 117,
-   "source": "medium",
-   "status": "ok",
-   "ttl_hours": 72
-  },
-  {
-   "age_hours": -0.06,
-   "rows": 311,
-   "source": "priority",
-   "status": "ok",
-   "ttl_hours": 24
-  },
-  {
-   "age_hours": -0.07,
    "rows": 10,
    "source": "skill",
    "status": "ok",
@@ -695,7 +676,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2026-12-25T00:10:27.577954+00:00",
+ "generated_at": "2026-12-25T03:09:28.984764+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -720,17 +701,73 @@
   "reason": "production base is merged first, so a loss here is a bug",
   "samples": []
  },
- "source_contributions": [],
+ "source_contributions": [
+  {
+   "added": 0,
+   "age_hours": 2.95,
+   "class": "direct_ats",
+   "duplicates": 328,
+   "rows": 560,
+   "rows_after_scope": 461,
+   "rows_publishable": 328,
+   "source": "ats_new",
+   "stale": false
+  },
+  {
+   "added": 0,
+   "age_hours": 2.93,
+   "class": "direct_ats",
+   "duplicates": 284,
+   "rows": 447,
+   "rows_after_scope": 424,
+   "rows_publishable": 284,
+   "source": "heavy",
+   "stale": false
+  },
+  {
+   "added": 0,
+   "age_hours": 2.92,
+   "class": "priority_ats",
+   "duplicates": 222,
+   "rows": 311,
+   "rows_after_scope": 304,
+   "rows_publishable": 222,
+   "source": "priority",
+   "stale": false
+  },
+  {
+   "added": 0,
+   "age_hours": 2.97,
+   "class": "aggregators",
+   "duplicates": 17,
+   "rows": 23,
+   "rows_after_scope": 21,
+   "rows_publishable": 17,
+   "source": "breadth",
+   "stale": false
+  },
+  {
+   "added": 0,
+   "age_hours": 2.97,
+   "class": "aggregators",
+   "duplicates": 0,
+   "rows": 117,
+   "rows_after_scope": 113,
+   "rows_publishable": 0,
+   "source": "medium",
+   "stale": false
+  }
+ ],
  "summary": {
   "added": 0,
   "ats_conflicts": 66,
-  "dropped_at_write": 0,
-  "duplicates": 0,
-  "expired_snapshots": 10,
-  "production_rows": 85699,
+  "dropped_at_write": 472,
+  "duplicates": 851,
+  "expired_snapshots": 5,
+  "production_rows": 86019,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 85699,
+  "shadow_rows": 86019,
   "unexplained_removed": 0
  }
 }
