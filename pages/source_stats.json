@@ -352,16 +352,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 247,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 4,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:ApplyGuy New Grad",
       "discovered": 185,
       "valid": 0,
@@ -413,7 +403,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 99,
+      "discovered": 98,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -430,21 +420,31 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 49,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
     }
   ],
   "totals": {
     "sources": 43,
-    "discovered": 70597,
+    "discovered": 70398,
     "valid": 38953,
     "new": 0,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 57,
+    "closed": 18,
     "dead_links": 12
   },
   "notes": [],
-  "generated_at": "2026-12-25T22:50:53Z",
-  "elapsed_seconds": 276.3,
+  "generated_at": "2026-12-25T23:12:24Z",
+  "elapsed_seconds": 203.9,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -452,11 +452,11 @@
       "light"
     ],
     "published": {
-      "listings": 29004,
-      "searchtern": 87862
+      "listings": 28995,
+      "searchtern": 87841
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T225200Z-e19e1ed8638b",
+    "generation": "20261225T231347Z-836004ee6226",
     "publication_status": "published"
   }
 }

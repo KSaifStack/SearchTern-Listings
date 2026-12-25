@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-25T22:50:53Z",
+  "generated_at": "2026-12-25T23:12:24Z",
   "totals": {
     "sources": 43,
-    "discovered": 70597,
+    "discovered": 70398,
     "valid": 38953,
     "new": 0,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 57,
+    "closed": 18,
     "dead_links": 12
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 29004,
-      "searchtern": 87862
+      "listings": 28995,
+      "searchtern": 87841
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T225200Z-e19e1ed8638b",
+    "generation": "20261225T231347Z-836004ee6226",
     "publication_status": "published"
   },
   "sources": [
@@ -373,16 +373,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
@@ -451,14 +441,24 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 16,
+    "checked": 15,
     "dead": 15,
     "days": 14
   },
-  "linkless": 22460,
+  "linkless": 22463,
   "alerts": [
     {
       "kind": "failing",
@@ -498,12 +498,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "59.3h since last data"
+      "detail": "59.6h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "51.7h since last data"
+      "detail": "52.1h since last data"
     }
   ],
   "healthy": false
