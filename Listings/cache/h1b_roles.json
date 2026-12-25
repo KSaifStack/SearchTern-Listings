@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-25T15:13:33Z",
+ "built_at": "2026-12-25T15:49:46Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -59126,6 +59126,42 @@
      "count": 1,
      "median_salary": 105997,
      "title": "SOFTWARE ENGINEER"
+    }
+   ]
+  },
+  "total quality logistics": {
+   "fetched_at": "2026-12-25T15:49:45Z",
+   "label": "Total Quality Logistics",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 112986,
+     "title": "DATA ENGINEER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 119392,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 156998,
+     "title": "KAFKA ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 87900,
+     "title": "QUALITY ASSURANCE AND RELEASE SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 120403,
+     "title": "SOFTWARE DEVELOPER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 154669,
+     "title": "STAFF ENGINEER"
     }
    ]
   },
