@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 26,
+      "new": 74,
       "new_per_second": null
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 5238,
+      "discovered": 5294,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5212,
+      "discovered": 5216,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4542,
+      "discovered": 4559,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4542,
+      "discovered": 4559,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -93,17 +93,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2600,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:cvrve New Grad",
-      "discovered": 2413,
+      "discovered": 2603,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -113,7 +103,17 @@
     },
     {
       "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2413,
+      "discovered": 2414,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:cvrve New Grad",
+      "discovered": 2414,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1614,
+      "discovered": 1623,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -173,7 +173,7 @@
     },
     {
       "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 1183,
+      "discovered": 1218,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -183,7 +183,7 @@
     },
     {
       "source": "md:vanshb03 Off-Season",
-      "discovered": 1115,
+      "discovered": 1117,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -273,7 +273,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 591,
+      "discovered": 599,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -313,7 +313,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 500,
+      "discovered": 501,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -337,16 +337,6 @@
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 324,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 4,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -440,21 +430,31 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 20,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
     }
   ],
   "totals": {
     "sources": 44,
-    "discovered": 70428,
+    "discovered": 70278,
     "valid": 38953,
-    "new": 26,
+    "new": 74,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 95,
+    "closed": 90,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-25T20:14:57Z",
-  "elapsed_seconds": 378.8,
+  "generated_at": "2026-12-25T21:12:12Z",
+  "elapsed_seconds": 204.5,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28217,
-      "searchtern": 86369
+      "listings": 28443,
+      "searchtern": 86405
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T201644Z-dbaa15370445",
+    "generation": "20261225T211345Z-8d29bc9bec33",
     "publication_status": "published"
   }
 }
