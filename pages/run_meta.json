@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-25T05:09:43.156028+00:00",
-  "total": 60252,
+  "generated_at": "2026-12-25T05:55:55.560813+00:00",
+  "total": 60757,
   "per_source": {
-    "jobhive": 24282,
-    "vanshb03 Summer 2027": 4248,
-    "aprameyak Summer 2027": 4146,
-    "SimplifyJobs Off-Season 2027": 3810,
-    "aprameyak New Grad 2027": 2810,
-    "vanshb03 New Grad 2027": 2252,
-    "lilguy Live Feed": 2225,
+    "jobhive": 23487,
+    "vanshb03 Summer 2027": 4265,
+    "aprameyak Summer 2027": 4121,
+    "SimplifyJobs Off-Season 2027": 3808,
+    "aprameyak New Grad 2027": 2785,
+    "ats": 2321,
+    "cvrve New Grad": 2252,
+    "lilguy Live Feed": 2200,
     "SuryaHarikrishnan Other 2027": 2076,
-    "SimplifyJobs New Grad": 1994,
-    "GodlyDonuts keryx Internships": 1426,
-    "aprameyak Off-Cycle/Co-op": 1119,
-    "vanshb03 Off-Season": 1056,
-    "SuryaHarikrishnan DS/AI": 784,
-    "speedyapply SWE New Grad USA": 747,
-    "SuryaHarikrishnan SWE Track": 707,
+    "SimplifyJobs New Grad": 1980,
+    "GodlyDonuts keryx Internships": 1329,
+    "aprameyak Off-Cycle/Co-op": 1123,
+    "vanshb03 Off-Season": 1039,
+    "SuryaHarikrishnan DS/AI": 781,
+    "speedyapply SWE New Grad USA": 750,
+    "SuryaHarikrishnan SWE Track": 690,
     "negarprh Canada 2027": 636,
-    "speedyapply SWE New Grad Intl": 592,
-    "ats": 503,
-    "SuryaHarikrishnan Hardware": 481,
-    "speedyapply AI New Grad USA": 438,
-    "speedyapply AI New Grad Intl": 413,
-    "zshah101 Summer 2027 US": 403,
-    "speedyapply AI 2027": 357,
-    "speedyapply SWE 2027": 269,
-    "zapplyjobs New Grad 2027": 257,
-    "priority": 221,
-    "GodlyDonuts keryx New Grad": 213,
-    "speedyapply AI Intern Intl": 194,
-    "speedyapply SWE 2027 Intern Intl": 186,
+    "speedyapply SWE New Grad Intl": 594,
+    "SuryaHarikrishnan Hardware": 455,
+    "speedyapply AI New Grad USA": 427,
+    "speedyapply AI New Grad Intl": 414,
+    "zshah101 Summer 2027 US": 401,
+    "speedyapply AI 2027": 327,
+    "speedyapply SWE 2027": 260,
+    "zapplyjobs New Grad 2027": 214,
+    "speedyapply AI Intern Intl": 189,
+    "speedyapply SWE 2027 Intern Intl": 187,
+    "GodlyDonuts keryx New Grad": 169,
     "LorenzoLaCorte EU Internships 2026": 160,
-    "zshah101 Automated List": 148,
+    "zshah101 Automated List": 140,
     "SuryaHarikrishnan Product": 136,
-    "zapplyjobs New Grad SWE 2027": 127,
-    "jobspy": 107,
-    "freehire": 103,
-    "SimplifyJobs Summer 2027": 100,
-    "sndsh404 Summer 2027": 100,
-    "SuryaHarikrishnan Quant": 80,
+    "zapplyjobs New Grad Data Science 2027": 117,
+    "jobspy": 115,
+    "zapplyjobs New Grad SWE 2027": 113,
+    "freehire": 108,
+    "SimplifyJobs Summer 2027": 98,
+    "sndsh404 Summer 2027": 94,
+    "SuryaHarikrishnan Quant": 77,
+    "zapplyjobs Internships 2027": 76,
     "echojobs": 76,
-    "zapplyjobs New Grad Data Science 2027": 72,
-    "zapplyjobs Internships 2027": 60,
-    "ApplyGuy New Grad": 54,
-    "zapplyjobs Canada 2027": 40,
+    "ApplyGuy New Grad": 46,
+    "priority": 38,
+    "zapplyjobs Canada 2027": 38,
     "summer2026internships": 36,
-    "breadth": 5,
+    "breadth": 6,
     "skillexchange": 3
   },
-  "new": 0,
-  "closed": 52,
-  "dead_links": 4,
-  "stale_checked": 11,
-  "stale_dead": 11,
-  "linkless_rows": 22324,
+  "new": 11,
+  "closed": 87,
+  "dead_links": 11,
+  "stale_checked": 15,
+  "stale_dead": 14,
+  "linkless_rows": 22337,
   "linkless_by_source": {
     "jobhive": 5005,
-    "vanshb03 Summer 2027": 4248,
+    "vanshb03 Summer 2027": 4265,
     "SimplifyJobs Off-Season 2027": 3799,
-    "vanshb03 New Grad 2027": 2252,
+    "cvrve New Grad": 2252,
     "SuryaHarikrishnan Other 2027": 2076,
     "SimplifyJobs New Grad": 1609,
-    "vanshb03 Off-Season": 1056,
+    "vanshb03 Off-Season": 1039,
     "lilguy Live Feed": 929,
     "negarprh Canada 2027": 635,
     "LorenzoLaCorte EU Internships 2026": 160,
+    "jobspy": 115,
     "GodlyDonuts keryx Internships": 111,
-    "jobspy": 107,
-    "freehire": 103,
+    "freehire": 108,
     "echojobs": 76,
     "GodlyDonuts keryx New Grad": 69,
     "summer2026internships": 27,
@@ -83,14 +83,14 @@
   },
   "apply_link_rejections": {
     "no_http_link": 9901,
-    "unusable_http_link": 12423
+    "unusable_http_link": 12436
   },
   "verification": {
-    "new_checked": 4,
-    "new_dead": 4,
-    "stale_eligible": 11,
-    "stale_checked": 11,
-    "stale_dead": 11,
+    "new_checked": 22,
+    "new_dead": 11,
+    "stale_eligible": 15,
+    "stale_checked": 15,
+    "stale_dead": 14,
     "rotating": true
   },
   "sources_this_run": {
@@ -105,76 +105,64 @@
   },
   "markdown_source_stats": [
     {
-      "name": "sndsh404 Summer 2027",
-      "rows": 124
-    },
-    {
-      "name": "speedyapply AI New Grad USA",
-      "rows": 480
-    },
-    {
-      "name": "zapplyjobs New Grad 2027",
-      "rows": 593
-    },
-    {
       "name": "zapplyjobs Canada 2027",
       "rows": 87
-    },
-    {
-      "name": "speedyapply AI 2027",
-      "rows": 795
-    },
-    {
-      "name": "zapplyjobs New Grad Data Science 2027",
-      "rows": 307
     },
     {
       "name": "speedyapply SWE New Grad USA",
       "rows": 839
     },
     {
-      "name": "zapplyjobs New Grad SWE 2027",
-      "rows": 501
+      "name": "zapplyjobs New Grad Data Science 2027",
+      "rows": 307
     },
     {
-      "name": "SimplifyJobs New Grad",
-      "rows": 2585
+      "name": "speedyapply AI New Grad USA",
+      "rows": 480
     },
     {
-      "name": "zapplyjobs Internships 2027",
-      "rows": 599
-    },
-    {
-      "name": "LorenzoLaCorte EU Internships 2026",
-      "rows": 168
+      "name": "sndsh404 Summer 2027",
+      "rows": 124
     },
     {
       "name": "speedyapply SWE 2027",
       "rows": 659
     },
     {
-      "name": "vanshb03 Off-Season",
-      "rows": 1112
+      "name": "zapplyjobs New Grad 2027",
+      "rows": 592
     },
     {
-      "name": "SuryaHarikrishnan Product",
-      "rows": 264
+      "name": "zapplyjobs Internships 2027",
+      "rows": 599
     },
     {
       "name": "vanshb03 Summer 2027",
       "rows": 4520
     },
     {
-      "name": "SuryaHarikrishnan Quant",
-      "rows": 175
+      "name": "zapplyjobs New Grad SWE 2027",
+      "rows": 500
+    },
+    {
+      "name": "LorenzoLaCorte EU Internships 2026",
+      "rows": 168
+    },
+    {
+      "name": "SimplifyJobs New Grad",
+      "rows": 2585
+    },
+    {
+      "name": "speedyapply AI 2027",
+      "rows": 795
+    },
+    {
+      "name": "vanshb03 Off-Season",
+      "rows": 1112
     },
     {
       "name": "SuryaHarikrishnan SWE Track",
       "rows": 1283
-    },
-    {
-      "name": "SuryaHarikrishnan Hardware",
-      "rows": 852
     },
     {
       "name": "SuryaHarikrishnan DS/AI",
@@ -185,48 +173,56 @@
       "rows": 100
     },
     {
+      "name": "SuryaHarikrishnan Quant",
+      "rows": 175
+    },
+    {
+      "name": "SuryaHarikrishnan Hardware",
+      "rows": 852
+    },
+    {
       "name": "negarprh Canada 2027",
       "rows": 962
-    },
-    {
-      "name": "speedyapply AI Intern Intl",
-      "rows": 547
-    },
-    {
-      "name": "SuryaHarikrishnan Other 2027",
-      "rows": 2172
     },
     {
       "name": "speedyapply SWE 2027 Intern Intl",
       "rows": 508
     },
     {
-      "name": "speedyapply AI New Grad Intl",
-      "rows": 496
+      "name": "SuryaHarikrishnan Product",
+      "rows": 264
+    },
+    {
+      "name": "SuryaHarikrishnan Other 2027",
+      "rows": 2172
     },
     {
       "name": "speedyapply SWE New Grad Intl",
       "rows": 780
     },
     {
+      "name": "SimplifyJobs Summer 2027",
+      "rows": 1501
+    },
+    {
+      "name": "speedyapply AI Intern Intl",
+      "rows": 547
+    },
+    {
       "name": "vanshb03 Summer 2026",
       "rows": 4520
     },
     {
-      "name": "zshah101 Automated List",
-      "rows": 457
-    },
-    {
-      "name": "ApplyGuy New Grad",
-      "rows": 196
+      "name": "speedyapply AI New Grad Intl",
+      "rows": 496
     },
     {
       "name": "aprameyak Off-Cycle/Co-op",
       "rows": 1663
     },
     {
-      "name": "SimplifyJobs Summer 2027",
-      "rows": 1502
+      "name": "zshah101 Automated List",
+      "rows": 457
     },
     {
       "name": "aprameyak New Grad 2027",
@@ -237,8 +233,16 @@
       "rows": 1114
     },
     {
-      "name": "vanshb03 New Grad 2027",
-      "rows": 2412
+      "name": "ApplyGuy New Grad",
+      "rows": 191
+    },
+    {
+      "name": "aprameyak Summer 2027",
+      "rows": 8358
+    },
+    {
+      "name": "SimplifyJobs Off-Season 2027",
+      "rows": 5196
     },
     {
       "name": "cvrve New Grad",
@@ -249,16 +253,12 @@
       "rows": 1169
     },
     {
-      "name": "SimplifyJobs Off-Season 2027",
-      "rows": 5196
-    },
-    {
-      "name": "aprameyak Summer 2027",
-      "rows": 8358
-    },
-    {
       "name": "GodlyDonuts keryx Internships",
       "rows": 5229
+    },
+    {
+      "name": "vanshb03 New Grad 2027",
+      "rows": 2412
     },
     {
       "name": "lilguy Live Feed",
@@ -266,11 +266,11 @@
     }
   ],
   "published": {
-    "listings": 27881,
-    "searchtern": 85972
+    "listings": 28081,
+    "searchtern": 86458
   },
   "published_manifest": "pages/feed-manifest.json",
   "total_stage": "pre_write_candidate_rows",
-  "generation": "20261225T051517Z-60a3c55c94a9",
+  "generation": "20261225T060526Z-44e5bfb7dafb",
   "publication_status": "published"
 }
