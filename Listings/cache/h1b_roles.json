@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-25T00:16:34Z",
+ "built_at": "2026-12-25T15:13:33Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -14441,6 +14441,27 @@
    "fetched_at": "2026-11-07T23:32:36Z",
    "label": "citizensenergygroup",
    "titles": []
+  },
+  "city of new york": {
+   "fetched_at": "2026-12-25T15:13:31Z",
+   "label": "City of New York",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 87144,
+     "title": "CITY PLANNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 79580,
+     "title": "DATA ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 65333,
+     "title": "DATABASE ANALYST"
+    }
+   ]
   },
   "cityofnewyork": {
    "fetched_at": "2026-10-25T19:01:30Z",
@@ -62170,6 +62191,112 @@
      "count": 1,
      "median_salary": 180000,
      "title": "SENIOR SOFTWARE ENGINEER IN TEST"
+    }
+   ]
+  },
+  "veolia": {
+   "fetched_at": "2026-12-25T15:13:32Z",
+   "label": "Veolia",
+   "titles": [
+    {
+     "count": 5,
+     "median_salary": 103064,
+     "title": "PROJECT ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 120000,
+     "title": "CAPITAL PROGRAM CONSTRUCTION MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 67000,
+     "title": "CHEMIST I"
+    },
+    {
+     "count": 2,
+     "median_salary": 111680,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 150000,
+     "title": "ORACLE PLATFORM &AMP; SQL SERVER DBA"
+    },
+    {
+     "count": 2,
+     "median_salary": 155000,
+     "title": "SENIOR PROCESS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 105000,
+     "title": "ANALYST PERFORMANCE"
+    },
+    {
+     "count": 1,
+     "median_salary": 70688,
+     "title": "APPROVALS COORDINATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 118000,
+     "title": "ASSOCIATE CHEMICAL CATEGORY MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 72450,
+     "title": "ASSOCIATE RATE ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 98552,
+     "title": "ENERGY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 72000,
+     "title": "ENGINEERING TECHNICAL WRITER"
+    },
+    {
+     "count": 1,
+     "median_salary": 138748,
+     "title": "EV - PROJECT ENGINEER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 100046,
+     "title": "HYDRAULIC ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 138711,
+     "title": "LAB MANAGER RESEARCH AND DEVELOPMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 118693,
+     "title": "LEAD DATA ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 102752,
+     "title": "LEAD RESEARCHER - MICROBIOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 122018,
+     "title": "NETWORK ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 123738,
+     "title": "NEW DIGITAL OFFERINGS MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 160000,
+     "title": "PRINCIPAL ENERGY MARKET ANALYST"
     }
    ]
   },

@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-25T14:12:41Z",
+  "generated_at": "2026-12-25T15:14:05Z",
   "totals": {
     "sources": 44,
-    "discovered": 69891,
-    "valid": 38836,
-    "new": 2,
+    "discovered": 69953,
+    "valid": 38953,
+    "new": 442,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 75,
-    "dead_links": 4
+    "closed": 380,
+    "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27975,
-      "searchtern": 86821
+      "listings": 28234,
+      "searchtern": 86967
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T141352Z-79257e86d397",
+    "generation": "20261225T151514Z-9a3a079c2171",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
-      "rows": 0,
-      "new": 2,
-      "share_of_new_pct": 100.0,
+      "source": "jobhive",
+      "rows": 38953,
+      "new": 431,
+      "share_of_new_pct": 97.51,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1771
+      "new_7d": 2790
     },
     {
-      "source": "jobhive",
-      "rows": 38836,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "source": "md",
+      "rows": 0,
+      "new": 11,
+      "share_of_new_pct": 2.49,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2360
+      "new_7d": 1781
     },
     {
       "source": "md:lilguy Live Feed",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,6 +383,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
@@ -404,16 +414,6 @@
     },
     {
       "source": "md:LorenzoLaCorte EU Internships 2026",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 13,
+    "checked": 57,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22367,
+  "linkless": 22262,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "50.6h since last data"
+      "detail": "51.6h since last data"
     }
   ],
   "healthy": false
