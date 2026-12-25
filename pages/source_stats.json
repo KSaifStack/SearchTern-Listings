@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 23,
+      "new": 9,
       "new_per_second": null
     },
     {
@@ -15,10 +15,20 @@
       "discovered": 0,
       "valid": 38836,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 2,
       "status": "ok",
       "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 0,
+      "new": 2,
+      "new_per_second": null
+    },
+    {
+      "source": "ats",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 2,
       "new_per_second": null
     },
     {
@@ -63,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4517,
+      "discovered": 4518,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +83,17 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4517,
+      "discovered": 4518,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:aprameyak New Grad 2027",
+      "discovered": 3551,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -92,7 +112,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2412,
       "valid": 0,
       "seconds": 0.0,
@@ -102,7 +122,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2412,
       "valid": 0,
       "seconds": 0.0,
@@ -164,6 +184,26 @@
     {
       "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 1211,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:zshah101 Summer 2027 US",
+      "discovered": 1117,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:vanshb03 Off-Season",
+      "discovered": 1111,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -262,8 +302,18 @@
       "new_per_second": null
     },
     {
+      "source": "md:speedyapply SWE 2027 Intern Intl",
+      "discovered": 508,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 501,
+      "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -323,20 +373,10 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 199,
+      "discovered": 194,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 178,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -363,7 +403,17 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 133,
+      "discovered": 131,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:sndsh404 Summer 2027",
+      "discovered": 124,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -392,69 +442,29 @@
       "new_per_second": null
     },
     {
-      "source": "md:aprameyak New Grad 2027",
-      "discovered": 0,
+      "source": "jobspy (linkedin)",
+      "discovered": 50,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:sndsh404 Summer 2027",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:vanshb03 Off-Season",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:zshah101 Summer 2027 US",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:speedyapply SWE 2027 Intern Intl",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
     }
   ],
   "totals": {
-    "sources": 44,
-    "discovered": 63570,
+    "sources": 45,
+    "discovered": 69847,
     "valid": 38836,
-    "new": 23,
+    "new": 13,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 3168,
-    "dead_links": 13
+    "closed": 668,
+    "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-25T00:13:33Z",
-  "elapsed_seconds": 302.2,
+  "generated_at": "2026-12-25T01:12:37Z",
+  "elapsed_seconds": 241.7,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +472,11 @@
       "light"
     ],
     "published": {
-      "listings": 26107,
-      "searchtern": 85311
+      "listings": 27869,
+      "searchtern": 86000
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T001443Z-3da019657f63",
+    "generation": "20261225T011444Z-04e2ff03d98e",
     "publication_status": "published"
   }
 }

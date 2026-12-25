@@ -1,6 +1,6 @@
 # 🇸🇪 Sweden — SearchTern Listings
 
-**53 listings** as of December 25, 2026
+**52 listings** as of December 25, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -41,18 +41,18 @@
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://career2.successfactors.eu/sfcareer/jobreqcareer?jobId=793545&amp;company=Ericsson">↳ <strong>Ericsson</strong></a></td>
-<td title="Business Analyst and Transformation Lead | Early Career Program" style="word-break:break-word; overflow-wrap:anywhere;">Business Analyst and Transformation Lead | Ea...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Stockholm<br>Sweden</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://career2.successfactors.eu/sfcareer/jobreqcareer?jobId=793545&amp;company=Ericsson" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">2d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://career2.successfactors.eu/sfcareer/jobreqcareer?jobId=796111&amp;company=Ericsson">↳ <strong>Ericsson</strong></a></td>
 <td title="Business Analyst, Strategy &amp; Portfolio Management | Early Career Program" style="word-break:break-word; overflow-wrap:anywhere;">Business Analyst, Strategy &amp; Portfolio Manage...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Stockholm<br>Sweden</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://career2.successfactors.eu/sfcareer/jobreqcareer?jobId=796111&amp;company=Ericsson" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">2d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://career2.successfactors.eu/sfcareer/jobreqcareer?jobId=793545&amp;company=Ericsson">↳ <strong>Ericsson</strong></a></td>
+<td title="Business Analyst and Transformation Lead | Early Career Program" style="word-break:break-word; overflow-wrap:anywhere;">Business Analyst and Transformation Lead | Ea...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Stockholm<br>Sweden</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://career2.successfactors.eu/sfcareer/jobreqcareer?jobId=793545&amp;company=Ericsson" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">2d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
@@ -289,14 +289,6 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5000652101"><strong>Isar Aerospace</strong></a></td>
-<td title="12 months internship - Propulsion Test Engineer (m/f/d)" style="word-break:break-word; overflow-wrap:anywhere;">12 months internship - Propulsion Test Engine...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Kiruna<br>Norrbotten<br>Sweden</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5000652101" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://hoganas.wd3.myworkdayjobs.com/en-US/careers/job/Hgans/Junior-Business-Intelligence-Developer_JR1574"><strong>H Gan S</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Junior Business Intelligence Developer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Höganäs<br>Sweden</td>
@@ -402,4 +394,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261225T001443Z-3da019657f63 -->
+<!-- searchtern:generation 20261225T011444Z-04e2ff03d98e -->
