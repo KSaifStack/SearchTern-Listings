@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-25T16:11:54Z",
+  "generated_at": "2026-12-25T17:12:20Z",
   "totals": {
     "sources": 45,
-    "discovered": 69891,
+    "discovered": 69871,
     "valid": 38953,
-    "new": 66,
+    "new": 21,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 99,
-    "dead_links": 6
+    "closed": 60,
+    "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28371,
-      "searchtern": 86364
+      "listings": 28233,
+      "searchtern": 86409
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T161302Z-7cdb1a4260a3",
+    "generation": "20261225T171340Z-4c37a08c6631",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 64,
-      "share_of_new_pct": 96.97,
+      "new": 19,
+      "share_of_new_pct": 90.48,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1764
-    },
-    {
-      "source": "jobhive",
-      "rows": 38953,
-      "new": 1,
-      "share_of_new_pct": 1.52,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 2792
+      "new_7d": 1783
     },
     {
       "source": "ats",
       "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 1.52,
+      "new": 2,
+      "share_of_new_pct": 9.52,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 193
+      "new_7d": 195
+    },
+    {
+      "source": "jobhive",
+      "rows": 38953,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 2792
     },
     {
       "source": "md:lilguy Live Feed",
@@ -474,11 +474,11 @@
     }
   ],
   "stale": {
-    "checked": 19,
+    "checked": 12,
     "dead": 12,
     "days": 14
   },
-  "linkless": 23028,
+  "linkless": 23045,
   "alerts": [
     {
       "kind": "failing",
@@ -518,7 +518,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "52.6h since last data"
+      "detail": "53.6h since last data"
     }
   ],
   "healthy": false
