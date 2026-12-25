@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-25T19:13:04Z",
+  "generated_at": "2026-12-25T20:14:57Z",
   "totals": {
     "sources": 44,
-    "discovered": 70241,
+    "discovered": 70428,
     "valid": 38953,
-    "new": 108,
+    "new": 26,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 151,
+    "closed": 95,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28277,
-      "searchtern": 86394
+      "listings": 28217,
+      "searchtern": 86369
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T191420Z-f98eb8a15e03",
+    "generation": "20261225T201644Z-dbaa15370445",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 108,
+      "new": 26,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1803
+      "new_7d": 1816
     },
     {
       "source": "jobhive",
@@ -363,6 +363,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:zapplyjobs New Grad Data Science 2027",
       "rows": 0,
       "new": 0,
@@ -374,16 +384,6 @@
     },
     {
       "source": "md:SuryaHarikrishnan Product",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 29,
+    "checked": 14,
     "dead": 12,
     "days": 14
   },
-  "linkless": 23175,
+  "linkless": 23209,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "55.6h since last data"
+      "detail": "56.7h since last data"
+    },
+    {
+      "kind": "quiet",
+      "source": "priority",
+      "detail": "49.1h since last data"
     }
   ],
   "healthy": false
