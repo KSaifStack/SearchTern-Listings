@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-25T09:13:25Z",
+  "generated_at": "2026-12-25T10:13:13Z",
   "totals": {
     "sources": 44,
-    "discovered": 69825,
+    "discovered": 69884,
     "valid": 38836,
-    "new": 9,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 56,
+    "closed": 85,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28184,
-      "searchtern": 86848
+      "listings": 27867,
+      "searchtern": 86778
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T091535Z-717242032d74",
+    "generation": "20261225T101501Z-67be012c1924",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 9,
+      "new": 1,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1908
+      "new_7d": 1885
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -413,6 +413,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 20,
+    "checked": 12,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22316,
+  "linkless": 22371,
   "alerts": [
     {
       "kind": "failing",
