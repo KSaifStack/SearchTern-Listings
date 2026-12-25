@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 9,
+      "new": 3,
       "new_per_second": null
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4519,
+      "discovered": 4520,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,7 +73,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4519,
+      "discovered": 4520,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -193,7 +193,7 @@
     },
     {
       "source": "md:vanshb03 Off-Season",
-      "discovered": 1111,
+      "discovered": 1112,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -352,16 +352,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 279,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:SuryaHarikrishnan Product",
       "discovered": 264,
       "valid": 0,
@@ -377,6 +367,16 @@
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 191,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -403,7 +403,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 129,
+      "discovered": 125,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 70010,
+    "discovered": 69921,
     "valid": 38836,
-    "new": 9,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 75,
+    "closed": 83,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-25T03:14:43Z",
-  "elapsed_seconds": 364.7,
+  "generated_at": "2026-12-25T04:14:02Z",
+  "elapsed_seconds": 326.5,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27769,
-      "searchtern": 86019
+      "listings": 27840,
+      "searchtern": 86031
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T031642Z-8d4152af9d1b",
+    "generation": "20261225T041610Z-f2898eb50c77",
     "publication_status": "published"
   }
 }

@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-25T03:14:43Z",
+  "generated_at": "2026-12-25T04:14:02Z",
   "totals": {
     "sources": 44,
-    "discovered": 70010,
+    "discovered": 69921,
     "valid": 38836,
-    "new": 9,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 75,
+    "closed": 83,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27769,
-      "searchtern": 86019
+      "listings": 27840,
+      "searchtern": 86031
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T031642Z-8d4152af9d1b",
+    "generation": "20261225T041610Z-f2898eb50c77",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 9,
+      "new": 3,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2010
+      "new_7d": 2012
     },
     {
       "source": "jobhive",
@@ -373,16 +373,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:SuryaHarikrishnan Product",
       "rows": 0,
       "new": 0,
@@ -394,6 +384,16 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -468,7 +468,7 @@
     "dead": 11,
     "days": 14
   },
-  "linkless": 22404,
+  "linkless": 22407,
   "alerts": [
     {
       "kind": "failing",
