@@ -1,56 +1,46 @@
 {
-  "generated_at": "2026-12-25T17:12:20Z",
+  "generated_at": "2026-12-25T17:43:49Z",
   "totals": {
-    "sources": 45,
-    "discovered": 69871,
+    "sources": 44,
+    "discovered": 69965,
     "valid": 38953,
-    "new": 21,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 60,
+    "closed": 47,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28233,
-      "searchtern": 86409
+      "listings": 28367,
+      "searchtern": 86368
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T171340Z-4c37a08c6631",
+    "generation": "20261225T174511Z-b8472729d97b",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 19,
-      "share_of_new_pct": 90.48,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 1783
-    },
-    {
-      "source": "ats",
-      "rows": 0,
       "new": 2,
-      "share_of_new_pct": 9.52,
+      "share_of_new_pct": 66.67,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 195
+      "new_7d": 1739
     },
     {
       "source": "jobhive",
       "rows": 38953,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "new": 1,
+      "share_of_new_pct": 33.33,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2792
+      "new_7d": 2793
     },
     {
       "source": "md:lilguy Live Feed",
@@ -433,6 +423,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -461,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 17,
     "dead": 12,
     "days": 14
   },
-  "linkless": 23045,
+  "linkless": 23098,
   "alerts": [
     {
       "kind": "failing",
@@ -518,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "53.6h since last data"
+      "detail": "54.1h since last data"
     }
   ],
   "healthy": false
