@@ -102,7 +102,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2412,
       "valid": 0,
       "seconds": 0.0,
@@ -112,7 +112,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2412,
       "valid": 0,
       "seconds": 0.0,
@@ -372,16 +372,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 188,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:SuryaHarikrishnan Quant",
       "discovered": 175,
       "valid": 0,
@@ -402,6 +392,16 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 144,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 4,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "discovered": 124,
       "valid": 0,
@@ -413,7 +413,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 119,
+      "discovered": 118,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 69936,
+    "discovered": 69891,
     "valid": 38836,
     "new": 2,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 49,
+    "closed": 75,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-25T13:13:05Z",
-  "elapsed_seconds": 272.2,
+  "generated_at": "2026-12-25T14:12:41Z",
+  "elapsed_seconds": 251.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27869,
-      "searchtern": 86769
+      "listings": 27975,
+      "searchtern": 86821
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T131438Z-f84ad7500f18",
+    "generation": "20261225T141352Z-79257e86d397",
     "publication_status": "published"
   }
 }
