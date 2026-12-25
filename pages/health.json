@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-25T12:13:23Z",
+  "generated_at": "2026-12-25T13:13:05Z",
   "totals": {
     "sources": 44,
-    "discovered": 69912,
+    "discovered": 69936,
     "valid": 38836,
-    "new": 6,
+    "new": 2,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 25,
+    "closed": 49,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27979,
-      "searchtern": 86793
+      "listings": 27869,
+      "searchtern": 86769
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T121443Z-0e8af4fd5970",
+    "generation": "20261225T131438Z-f84ad7500f18",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 6,
+      "new": 2,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1812
+      "new_7d": 1776
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -203,7 +203,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zshah101 Summer 2027 US",
+      "source": "md:vanshb03 Off-Season",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -213,7 +213,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 Off-Season",
+      "source": "md:zshah101 Summer 2027 US",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,6 +393,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
@@ -404,16 +414,6 @@
     },
     {
       "source": "md:LorenzoLaCorte EU Internships 2026",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 15,
+    "checked": 14,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22329,
+  "linkless": 22402,
   "alerts": [
     {
       "kind": "failing",
@@ -504,6 +504,11 @@
       "kind": "failing",
       "source": "oracle:WSP",
       "detail": "truncated"
+    },
+    {
+      "kind": "quiet",
+      "source": "breadth:TheMuse",
+      "detail": "49.6h since last data"
     }
   ],
   "healthy": false
