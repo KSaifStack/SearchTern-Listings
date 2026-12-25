@@ -1,56 +1,46 @@
 {
-  "generated_at": "2026-12-25T01:12:37Z",
+  "generated_at": "2026-12-25T02:13:00Z",
   "totals": {
-    "sources": 45,
-    "discovered": 69847,
+    "sources": 44,
+    "discovered": 69828,
     "valid": 38836,
-    "new": 13,
+    "new": 20,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 668,
+    "closed": 153,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27869,
-      "searchtern": 86000
+      "listings": 28012,
+      "searchtern": 85966
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T011444Z-04e2ff03d98e",
+    "generation": "20261225T021433Z-2626584e01f6",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 9,
-      "share_of_new_pct": 69.23,
+      "new": 20,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1984
+      "new_7d": 2003
     },
     {
       "source": "jobhive",
       "rows": 38836,
-      "new": 2,
-      "share_of_new_pct": 15.38,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 2643
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 2,
-      "share_of_new_pct": 15.38,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 131
     },
     {
       "source": "md:lilguy Live Feed",
@@ -133,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -143,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -453,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs Canada 2027",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -463,7 +453,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -474,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 17,
-    "dead": 12,
+    "checked": 16,
+    "dead": 11,
     "days": 14
   },
-  "linkless": 22306,
+  "linkless": 22278,
   "alerts": [
     {
       "kind": "failing",

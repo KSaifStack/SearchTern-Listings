@@ -1,17 +1,10 @@
 {
- "additions": [
-  {
-   "added": 2381,
-   "samples": [],
-   "samples_truncated": true,
-   "source": "light"
-  }
- ],
+ "additions": [],
  "ats_conflicts": [
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 12696,
+   "count": 9977,
    "kind": "ats_identity_split"
   },
   {
@@ -100,15 +93,6 @@
    "ats_types": [
     "bamboohr",
     "cornerstone"
-   ],
-   "count": 2,
-   "kind": "ats_id_under_multiple_ats_types"
-  },
-  {
-   "ats_id": "1704",
-   "ats_types": [
-    "cornerstone",
-    "taleo"
    ],
    "count": 2,
    "kind": "ats_id_under_multiple_ats_types"
@@ -258,6 +242,15 @@
    "kind": "ats_id_under_multiple_ats_types"
   },
   {
+   "ats_id": "314",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
    "ats_id": "316",
    "ats_types": [
     "bamboohr",
@@ -268,6 +261,15 @@
   },
   {
    "ats_id": "317",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
+   "ats_id": "322",
    "ats_types": [
     "bamboohr",
     "cornerstone"
@@ -304,6 +306,24 @@
   },
   {
    "ats_id": "328",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
+   "ats_id": "330",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
+   "ats_id": "331",
    "ats_types": [
     "bamboohr",
     "cornerstone"
@@ -562,65 +582,90 @@
    ],
    "count": 2,
    "kind": "ats_id_under_multiple_ats_types"
+  },
+  {
+   "ats_id": "888",
+   "ats_types": [
+    "bamboohr",
+    "cornerstone"
+   ],
+   "count": 2,
+   "kind": "ats_id_under_multiple_ats_types"
   }
  ],
  "base": {
-  "identities": 88415,
+  "identities": 85966,
   "path": "pages/searchtern.json",
-  "rows": 88415
+  "rows": 85966
  },
  "dropped_at_write": {
   "by_reason": {
-   "blocked_company": 115,
-   "duplicate_id": 34,
-   "duplicate_url": 111,
-   "inactive": 6833,
-   "no_apply_link": 21830,
-   "non_english": 1124
+   "duplicate_id": 2,
+   "inactive": 311,
+   "no_apply_link": 115,
+   "non_english": 44
   },
   "by_source": {
-   "ats_new": 196,
-   "breadth": 3,
-   "echo": 79,
-   "jobspy": 48,
-   "light": 29521,
-   "medium": 120,
-   "priority": 80
+   "ats_new": 133,
+   "breadth": 4,
+   "heavy": 140,
+   "medium": 113,
+   "priority": 82
   },
-  "count": 30047,
+  "count": 472,
   "reason": "rows readme_generation._build_json_records refuses: no apply link, non-English text, inactive posting date, or a canonical URL already published"
  },
  "duplicates": {
   "by_source": {
-   "ats_new": 371,
-   "breadth": 16,
-   "light": 15877,
-   "priority": 224,
-   "skill": 10
+   "ats_new": 328,
+   "breadth": 17,
+   "heavy": 284,
+   "priority": 222
   },
-  "count": 16498
+  "count": 851
  },
  "expired": [
   {
-   "age_hours": 575.77,
+   "age_hours": -0.02,
+   "rows": 92,
+   "source": "echo",
+   "status": "rejected:empty",
+   "ttl_hours": 168
+  },
+  {
+   "age_hours": 578.69,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.07,
-   "rows": 9526,
-   "source": "heavy",
-   "status": "rejected:shrunken",
+   "age_hours": -0.04,
+   "rows": 88,
+   "source": "jobspy",
+   "status": "ok",
+   "ttl_hours": 72
+  },
+  {
+   "age_hours": -0.01,
+   "rows": 48495,
+   "source": "light",
+   "status": "ok",
    "ttl_hours": 48
+  },
+  {
+   "age_hours": -0.02,
+   "rows": 10,
+   "source": "skill",
+   "status": "ok",
+   "ttl_hours": 168
   }
  ],
  "explained": {
   "additions": {
-   "attributed": 2381,
+   "attributed": 0,
    "reason": "the source that first supplied the identity key",
-   "total": 2381,
+   "total": 0,
    "unattributed": 0
   },
   "removals": {
@@ -631,7 +676,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2026-12-24T23:14:08.222353+00:00",
+ "generated_at": "2026-12-25T02:09:34.139786+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -659,103 +704,70 @@
  "source_contributions": [
   {
    "added": 0,
-   "age_hours": 4.48,
+   "age_hours": 1.95,
    "class": "direct_ats",
-   "duplicates": 371,
-   "rows": 666,
-   "rows_after_scope": 567,
-   "rows_publishable": 371,
+   "duplicates": 328,
+   "rows": 560,
+   "rows_after_scope": 461,
+   "rows_publishable": 328,
    "source": "ats_new",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 4.46,
-   "class": "priority_ats",
-   "duplicates": 224,
-   "rows": 311,
-   "rows_after_scope": 304,
-   "rows_publishable": 224,
-   "source": "priority",
-   "stale": false
-  },
-  {
-   "added": 2381,
-   "age_hours": 1.07,
-   "class": "markdown",
-   "duplicates": 15877,
-   "rows": 48566,
-   "rows_after_scope": 47779,
-   "rows_publishable": 18258,
-   "source": "light",
+   "age_hours": 1.93,
+   "class": "direct_ats",
+   "duplicates": 284,
+   "rows": 447,
+   "rows_after_scope": 424,
+   "rows_publishable": 284,
+   "source": "heavy",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 4.5,
+   "age_hours": 1.93,
+   "class": "priority_ats",
+   "duplicates": 222,
+   "rows": 311,
+   "rows_after_scope": 304,
+   "rows_publishable": 222,
+   "source": "priority",
+   "stale": false
+  },
+  {
+   "added": 0,
+   "age_hours": 1.97,
    "class": "aggregators",
-   "duplicates": 16,
-   "rows": 20,
-   "rows_after_scope": 19,
-   "rows_publishable": 16,
+   "duplicates": 17,
+   "rows": 23,
+   "rows_after_scope": 21,
+   "rows_publishable": 17,
    "source": "breadth",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 1.05,
+   "age_hours": 1.97,
    "class": "aggregators",
    "duplicates": 0,
-   "rows": 48,
-   "rows_after_scope": 48,
-   "rows_publishable": 0,
-   "source": "jobspy",
-   "stale": false
-  },
-  {
-   "added": 0,
-   "age_hours": 4.5,
-   "class": "aggregators",
-   "duplicates": 0,
-   "rows": 125,
-   "rows_after_scope": 120,
+   "rows": 117,
+   "rows_after_scope": 113,
    "rows_publishable": 0,
    "source": "medium",
-   "stale": false
-  },
-  {
-   "added": 0,
-   "age_hours": 1.05,
-   "class": "specialty",
-   "duplicates": 0,
-   "rows": 92,
-   "rows_after_scope": 79,
-   "rows_publishable": 0,
-   "source": "echo",
-   "stale": true
-  },
-  {
-   "added": 0,
-   "age_hours": 1.06,
-   "class": "specialty",
-   "duplicates": 10,
-   "rows": 10,
-   "rows_after_scope": 10,
-   "rows_publishable": 10,
-   "source": "skill",
    "stale": false
   }
  ],
  "summary": {
-  "added": 2381,
-  "ats_conflicts": 62,
-  "dropped_at_write": 30047,
-  "duplicates": 16498,
-  "expired_snapshots": 2,
-  "production_rows": 88415,
+  "added": 0,
+  "ats_conflicts": 66,
+  "dropped_at_write": 472,
+  "duplicates": 851,
+  "expired_snapshots": 5,
+  "production_rows": 85966,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 90796,
+  "shadow_rows": 85966,
   "unexplained_removed": 0
  }
 }
