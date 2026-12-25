@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-25T17:43:49Z",
+  "generated_at": "2026-12-25T18:13:00Z",
   "totals": {
     "sources": 44,
-    "discovered": 69965,
+    "discovered": 69907,
     "valid": 38953,
-    "new": 3,
+    "new": 5,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 47,
+    "closed": 80,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28367,
-      "searchtern": 86368
+      "listings": 28090,
+      "searchtern": 86354
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T174511Z-b8472729d97b",
+    "generation": "20261225T181512Z-c56d2f730101",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 2,
-      "share_of_new_pct": 66.67,
+      "new": 5,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1739
+      "new_7d": 1735
     },
     {
       "source": "jobhive",
       "rows": 38953,
-      "new": 1,
-      "share_of_new_pct": 33.33,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
@@ -423,16 +423,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -461,14 +451,24 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 17,
+    "checked": 12,
     "dead": 12,
     "days": 14
   },
-  "linkless": 23098,
+  "linkless": 23045,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "54.1h since last data"
+      "detail": "54.6h since last data"
     }
   ],
   "healthy": false

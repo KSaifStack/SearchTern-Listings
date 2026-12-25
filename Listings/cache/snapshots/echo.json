@@ -1,9 +1,9 @@
 {
  "class": "specialty",
  "etag": "",
- "fetched_at": "2026-12-25T17:41:50.765445+00:00",
+ "fetched_at": "2026-12-25T18:11:07.504022+00:00",
  "provenance": "fetch",
- "rejections": 389,
+ "rejections": 390,
  "rows": 92,
  "source": "echo",
  "status": "rejected:empty",
