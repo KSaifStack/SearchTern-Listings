@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:27:05.563990+00:00",
+ "generated_at": "2026-12-25T21:41:12.065011+00:00",
  "policy": {
   "ttl_hours": {
    "priority_ats": 24,
@@ -43,6 +43,7 @@
  "fresh": [
   "ats_new",
   "breadth",
+  "heavy",
   "jobhive",
   "light",
   "medium",
@@ -55,7 +56,6 @@
  "empty": [],
  "rejected": [
   "echo",
-  "heavy",
   "jobspy"
  ],
  "invalid": [],
@@ -63,11 +63,10 @@
  "legacy_provenance": [],
  "serving_previous": [
   "echo",
-  "heavy",
   "jobspy"
  ],
- "rows_fresh": 139177,
- "rows_eligible": 143897,
+ "rows_fresh": 148537,
+ "rows_eligible": 148943,
  "sources": {
   "ats_new": {
    "class": "direct_ats",
@@ -87,7 +86,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 0.01,
+   "age_hours": 0.25,
    "fresh": true,
    "servable": true
   },
@@ -109,7 +108,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 0.03,
+   "age_hours": 0.26,
    "fresh": true,
    "servable": true
   },
@@ -131,7 +130,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 0.27,
+   "age_hours": 0.5,
    "fresh": false,
    "servable": true
   },
@@ -153,19 +152,19 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 597.98,
+   "age_hours": 598.22,
    "fresh": false,
    "servable": false
   },
   "heavy": {
    "class": "direct_ats",
    "etag": "",
-   "fetched_at": "2026-12-25T16:03:14.751474+00:00",
+   "fetched_at": "2026-12-25T21:40:19.252154+00:00",
    "provenance": "fetch",
-   "rejections": 1,
-   "rows": 4314,
+   "rejections": 0,
+   "rows": 9360,
    "source": "heavy",
-   "status": "rejected:shrunken",
+   "status": "ok:recovered",
    "ttl_hours": 48,
    "file_source": "heavy",
    "source_match": true,
@@ -175,14 +174,14 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 5.4,
-   "fresh": false,
+   "age_hours": 0.01,
+   "fresh": true,
    "servable": true
   },
   "jobhive": {
    "class": "jobhive",
    "etag": "",
-   "fetched_at": "2026-12-25T21:24:38.651100+00:00",
+   "fetched_at": "2026-12-25T21:34:09.225327+00:00",
    "provenance": "fetch",
    "rejections": 0,
    "rows": 89182,
@@ -197,7 +196,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 0.04,
+   "age_hours": 0.12,
    "fresh": true,
    "servable": true
   },
@@ -219,7 +218,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 0.26,
+   "age_hours": 0.5,
    "fresh": false,
    "servable": true
   },
@@ -241,7 +240,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 0.28,
+   "age_hours": 0.51,
    "fresh": true,
    "servable": true
   },
@@ -263,7 +262,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 0.03,
+   "age_hours": 0.27,
    "fresh": true,
    "servable": true
   },
@@ -285,7 +284,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 5.66,
+   "age_hours": 5.89,
    "fresh": true,
    "servable": true
   },
@@ -307,7 +306,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 0.27,
+   "age_hours": 0.51,
    "fresh": true,
    "servable": true
   }
