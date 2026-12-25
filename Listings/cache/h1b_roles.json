@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-25T15:49:46Z",
+ "built_at": "2026-12-25T16:04:15Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -34048,6 +34048,57 @@
      "count": 1,
      "median_salary": 111925,
      "title": "SYSTEMS ELECTRICAL ENGINEER"
+    }
+   ]
+  },
+  "kipp dc": {
+   "fetched_at": "2026-12-25T16:04:15Z",
+   "label": "KIPP DC",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 55745,
+     "title": "LEAD TEACHER"
+    },
+    {
+     "count": 2,
+     "median_salary": 52760,
+     "title": "MIDDLE SCHOOL SCIENCE TEACHER"
+    },
+    {
+     "count": 2,
+     "median_salary": 121837,
+     "title": "PRODUCT MANAGER, KIPP FORWARD PRODUCT TEAM"
+    },
+    {
+     "count": 2,
+     "median_salary": 53455,
+     "title": "TEACHER"
+    },
+    {
+     "count": 1,
+     "median_salary": 88400,
+     "title": "DIRECTOR OF OPERATIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 109801,
+     "title": "DIRECTOR OF SCHOOL OPERATIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 72273,
+     "title": "FAMILY AND COMMUNITY ENGAGEMENT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 63000,
+     "title": "SECONDARY SCHOOL TEACHER"
+    },
+    {
+     "count": 1,
+     "median_salary": 89652,
+     "title": "SPANISH TEACHER"
     }
    ]
   },
