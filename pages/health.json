@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-26T12:12:37Z",
+  "generated_at": "2026-12-26T13:13:14Z",
   "totals": {
     "sources": 44,
-    "discovered": 70633,
+    "discovered": 70713,
     "valid": 38347,
-    "new": 181,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 123,
+    "closed": 48,
     "dead_links": 7
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28419,
-      "searchtern": 87002
+      "listings": 28346,
+      "searchtern": 86981
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261226T121417Z-a938a2c587b3",
+    "generation": "20261226T131504Z-6f833f9c22da",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 181,
+      "new": 1,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1758
+      "new_7d": 1728
     },
     {
       "source": "jobhive",
@@ -413,6 +413,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 19,
+    "checked": 13,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22668,
+  "linkless": 22664,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "72.6h since last data"
+      "detail": "73.6h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "65.1h since last data"
+      "detail": "66.1h since last data"
     }
   ],
   "healthy": false
