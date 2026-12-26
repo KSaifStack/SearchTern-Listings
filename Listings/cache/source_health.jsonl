@@ -1,7 +1,3 @@
-{"ts": 1798020784.4982402, "source": "md:lilguy Live Feed", "discovered": 8398, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798020784.4982402, "source": "md:aprameyak Summer 2027", "discovered": 8288, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798020784.4982402, "source": "md:GodlyDonuts keryx Internships", "discovered": 5223, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798020784.4982402, "source": "md:SimplifyJobs Off-Season 2027", "discovered": 5207, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798020784.4982402, "source": "md:vanshb03 Summer 2027", "discovered": 4464, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798020784.4982402, "source": "md:vanshb03 Summer 2026", "discovered": 4464, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798020784.4982402, "source": "md:aprameyak New Grad 2027", "discovered": 3529, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1798316073.3518744, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798316073.3518744, "source": "md:zapplyjobs Canada 2027", "discovered": 86, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798316073.3518744, "source": "jobspy (indeed)", "discovered": 55, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798316946.5847483, "source": "freehire", "discovered": 0, "valid": 0, "new": 2, "seconds": 0.0, "status": "ok"}
+{"ts": 1798316946.5847483, "source": "ats", "discovered": 0, "valid": 0, "new": 1, "seconds": 0.0, "status": "ok"}
+{"ts": 1798316946.5847483, "source": "jobhive", "discovered": 0, "valid": 38883, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798316946.5847483, "source": "ats-probe", "discovered": 0, "valid": 0, "new": 0, "seconds": 152.288, "status": "empty"}
