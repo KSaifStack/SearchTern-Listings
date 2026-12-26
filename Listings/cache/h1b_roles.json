@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-25T21:27:06Z",
+ "built_at": "2026-12-26T05:54:59Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -54152,7 +54152,7 @@
    ]
   },
   "soti": {
-   "fetched_at": "2026-11-07T06:11:32Z",
+   "fetched_at": "2026-12-26T05:54:58Z",
    "label": "SOTI",
    "titles": []
   },
