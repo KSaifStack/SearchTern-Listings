@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-26T04:12:33Z",
+  "generated_at": "2026-12-26T05:13:11Z",
   "totals": {
     "sources": 44,
-    "discovered": 70332,
+    "discovered": 68173,
     "valid": 38347,
-    "new": 4,
+    "new": 114,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 55,
+    "closed": 504,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28099,
-      "searchtern": 86954
+      "listings": 28433,
+      "searchtern": 86621
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261226T041422Z-2924c4438cfb",
+    "generation": "20261226T051443Z-d56a307df183",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 4,
+      "new": 114,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1796
+      "new_7d": 1910
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1989
+      "new_7d": 1966
     },
     {
       "source": "md:lilguy Live Feed",
@@ -144,16 +144,6 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "md:SuryaHarikrishnan DS/AI",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -283,7 +273,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs Internships 2027",
+      "source": "md:zapplyjobs New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -293,7 +283,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
+      "source": "md:zapplyjobs Internships 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -423,7 +413,27 @@
       "new_7d": 0
     },
     {
-      "source": "md:summer2026internships",
+      "source": "jobspy (indeed)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:SuryaHarikrishnan DS/AI",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -443,17 +453,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
+      "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 11,
+    "checked": 21,
     "dead": 11,
     "days": 14
   },
-  "linkless": 22383,
+  "linkless": 22295,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "64.6h since last data"
+      "detail": "65.6h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "57.1h since last data"
+      "detail": "58.1h since last data"
     }
   ],
   "healthy": false
