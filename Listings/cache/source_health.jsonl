@@ -1,6 +1,3 @@
-{"ts": 1797974005.8668604, "source": "md:vanshb03 Summer 2026", "discovered": 4443, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1797974005.8668604, "source": "md:aprameyak New Grad 2027", "discovered": 3518, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1797974005.8668604, "source": "md:SimplifyJobs New Grad", "discovered": 2585, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797974005.8668604, "source": "md:vanshb03 New Grad 2027", "discovered": 2398, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797974005.8668604, "source": "md:cvrve New Grad", "discovered": 2398, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1797974005.8668604, "source": "md:SuryaHarikrishnan Other 2027", "discovered": 2142, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4995,6 @@
 {"ts": 1798272774.4903722, "source": "jobspy (linkedin)", "discovered": 98, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798272774.4903722, "source": "md:zapplyjobs Canada 2027", "discovered": 85, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798272774.4903722, "source": "jobspy (indeed)", "discovered": 71, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798275985.4666753, "source": "jobhive-closure", "discovered": 127268, "valid": 127261, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798275985.4666753, "source": "jobhive", "discovered": 0, "valid": 38347, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798275985.4666753, "source": "ats-probe", "discovered": 1139, "valid": 294, "new": 0, "seconds": 197.119, "status": "ok"}
