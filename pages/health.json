@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-26T13:13:14Z",
+  "generated_at": "2026-12-26T14:15:39Z",
   "totals": {
     "sources": 44,
-    "discovered": 70713,
+    "discovered": 67918,
     "valid": 38347,
-    "new": 1,
+    "new": 103,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 48,
-    "dead_links": 7
+    "closed": 1735,
+    "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28346,
-      "searchtern": 86981
+      "listings": 28549,
+      "searchtern": 86801
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261226T131504Z-6f833f9c22da",
+    "generation": "20261226T141713Z-36d976a2b3ac",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 1,
+      "new": 103,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1728
+      "new_7d": 1808
     },
     {
       "source": "jobhive",
@@ -104,16 +104,6 @@
     },
     {
       "source": "md:aprameyak New Grad 2027",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "md:SimplifyJobs New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,7 +373,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,7 +383,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SuryaHarikrishnan Quant",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -413,7 +403,27 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:summer2026internships",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (indeed)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:SimplifyJobs New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -433,16 +443,6 @@
       "new_7d": 0
     },
     {
-      "source": "md:summer2026internships",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
@@ -453,7 +453,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 13,
-    "dead": 12,
+    "checked": 32,
+    "dead": 10,
     "days": 14
   },
-  "linkless": 22664,
+  "linkless": 21292,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "73.6h since last data"
+      "detail": "74.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "66.1h since last data"
+      "detail": "67.1h since last data"
     }
   ],
   "healthy": false
