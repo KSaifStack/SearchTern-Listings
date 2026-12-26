@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-26T11:10:25Z",
+ "built_at": "2026-12-26T12:12:01Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -39771,6 +39771,11 @@
   "minitab": {
    "fetched_at": "2026-12-03T17:59:27Z",
    "label": "Minitab",
+   "titles": []
+  },
+  "mit lincoln laboratory": {
+   "fetched_at": "2026-12-26T12:12:00Z",
+   "label": "MIT Lincoln Laboratory",
    "titles": []
   },
   "mitre": {
