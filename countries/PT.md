@@ -1,6 +1,6 @@
 # 🇵🇹 Portugal — SearchTern Listings
 
-**25 listings** as of December 26, 2026
+**26 listings** as of December 26, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -186,4 +186,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261226T090749Z-f1cbdbefb644 -->
+<!-- searchtern:generation 20261226T094925Z-3281763e3b1e -->
