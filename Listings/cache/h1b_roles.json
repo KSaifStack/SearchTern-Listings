@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-26T18:12:24Z",
+ "built_at": "2026-12-26T20:15:03Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -49202,6 +49202,112 @@
      "count": 2,
      "median_salary": 63149,
      "title": "POST DOCTORAL RESEARCHER"
+    }
+   ]
+  },
+  "rocket": {
+   "fetched_at": "2026-12-26T20:15:03Z",
+   "label": "Rocket",
+   "titles": [
+    {
+     "count": 21,
+     "median_salary": 120500,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 19,
+     "median_salary": 85000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 17,
+     "median_salary": 106000,
+     "title": "SOFTWARE ENGINEER II"
+    },
+    {
+     "count": 10,
+     "median_salary": 103000,
+     "title": "DATA ENGINEER II"
+    },
+    {
+     "count": 5,
+     "median_salary": 103000,
+     "title": "SENIOR DATA ANALYST"
+    },
+    {
+     "count": 5,
+     "median_salary": 130707,
+     "title": "SENIOR DATA ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 133500,
+     "title": "TEAM LEADER, ENGINEERING"
+    },
+    {
+     "count": 3,
+     "median_salary": 87200,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 180000,
+     "title": "DIRECTOR, ENGINEERING"
+    },
+    {
+     "count": 3,
+     "median_salary": 120500,
+     "title": "SENIOR APPLICATION ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 147950,
+     "title": "SENIOR DATABASE ADMINISTRATOR"
+    },
+    {
+     "count": 3,
+     "median_salary": 156998,
+     "title": "SOFTWARE ARCHITECT"
+    },
+    {
+     "count": 2,
+     "median_salary": 144630,
+     "title": "ASSOCIATE MANAGER, BUSINESS APPLICATIONS"
+    },
+    {
+     "count": 2,
+     "median_salary": 96278,
+     "title": "DATA ENGINEER I"
+    },
+    {
+     "count": 2,
+     "median_salary": 102250,
+     "title": "DATA SCIENTIST II"
+    },
+    {
+     "count": 2,
+     "median_salary": 112500,
+     "title": "DATABASE ADMINISTRATOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 181145,
+     "title": "DIRECTOR, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 2,
+     "median_salary": 215000,
+     "title": "LEAD PRODUCT DESIGNER"
+    },
+    {
+     "count": 2,
+     "median_salary": 152523,
+     "title": "MANAGER, MANUFACTURING ENGINEERING"
+    },
+    {
+     "count": 2,
+     "median_salary": 156750,
+     "title": "MANAGER, SOFTWARE ENGINEERING"
     }
    ]
   },
