@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 43,
+      "new": 8,
       "new_per_second": null
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 5379,
+      "discovered": 5394,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -173,7 +173,7 @@
     },
     {
       "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 1185,
+      "discovered": 1190,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -262,7 +262,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs Internships 2027",
+      "source": "md:zapplyjobs New Grad 2027",
       "discovered": 599,
       "valid": 0,
       "seconds": 0.0,
@@ -272,7 +272,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
+      "source": "md:zapplyjobs Internships 2027",
       "discovered": 599,
       "valid": 0,
       "seconds": 0.0,
@@ -382,18 +382,18 @@
       "new_per_second": null
     },
     {
-      "source": "md:LorenzoLaCorte EU Internships 2026",
-      "discovered": 168,
+      "source": "jobspy (linkedin)",
+      "discovered": 171,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 147,
+      "source": "md:LorenzoLaCorte EU Internships 2026",
+      "discovered": 168,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,7 +433,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 60,
+      "discovered": 56,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 71047,
+    "discovered": 71087,
     "valid": 38883,
-    "new": 43,
+    "new": 8,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 124,
+    "closed": 74,
     "dead_links": 3
   },
   "notes": [],
-  "generated_at": "2026-12-26T18:12:50Z",
-  "elapsed_seconds": 254.9,
+  "generated_at": "2026-12-26T19:13:33Z",
+  "elapsed_seconds": 291.6,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28412,
-      "searchtern": 88245
+      "listings": 28471,
+      "searchtern": 88308
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261226T181424Z-ea877d869658",
+    "generation": "20261226T191520Z-c5607bbdd40b",
     "publication_status": "published"
   }
 }
