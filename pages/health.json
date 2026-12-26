@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-26T07:11:57Z",
+  "generated_at": "2026-12-26T08:12:54Z",
   "totals": {
     "sources": 44,
-    "discovered": 70326,
+    "discovered": 70348,
     "valid": 38347,
-    "new": 3,
+    "new": 8,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 86,
+    "closed": 71,
     "dead_links": 5
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28121,
-      "searchtern": 86735
+      "listings": 28408,
+      "searchtern": 86776
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261226T071318Z-737ce72b02d7",
+    "generation": "20261226T081427Z-df3b314a08e4",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 3,
+      "new": 8,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1710
+      "new_7d": 1705
     },
     {
       "source": "jobhive",
@@ -283,7 +283,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
+      "source": "md:zapplyjobs Internships 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -293,7 +293,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs Internships 2027",
+      "source": "md:zapplyjobs New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -433,6 +433,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 14,
     "dead": 12,
     "days": 14
   },
-  "linkless": 22650,
+  "linkless": 22641,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "67.6h since last data"
+      "detail": "68.6h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "60.1h since last data"
+      "detail": "61.1h since last data"
     }
   ],
   "healthy": false
