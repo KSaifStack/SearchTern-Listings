@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-26T06:13:14Z",
+  "generated_at": "2026-12-26T07:11:57Z",
   "totals": {
     "sources": 44,
-    "discovered": 70444,
+    "discovered": 70326,
     "valid": 38347,
-    "new": 5,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 30,
+    "closed": 86,
     "dead_links": 5
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28324,
-      "searchtern": 86705
+      "listings": 28121,
+      "searchtern": 86735
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261226T061435Z-717db02c09a4",
+    "generation": "20261226T071318Z-737ce72b02d7",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 5,
+      "new": 3,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1736
+      "new_7d": 1710
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1966
+      "new_7d": 1957
     },
     {
       "source": "md:lilguy Live Feed",
@@ -403,16 +403,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:LorenzoLaCorte EU Internships 2026",
       "rows": 0,
       "new": 0,
@@ -461,6 +451,16 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
@@ -468,7 +468,7 @@
     "dead": 12,
     "days": 14
   },
-  "linkless": 22681,
+  "linkless": 22650,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "66.6h since last data"
+      "detail": "67.6h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "59.1h since last data"
+      "detail": "60.1h since last data"
     }
   ],
   "healthy": false

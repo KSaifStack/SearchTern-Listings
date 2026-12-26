@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 5,
+      "new": 3,
       "new_per_second": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5189,
+      "discovered": 5188,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -93,7 +93,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2599,
+      "discovered": 2598,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1608,
+      "discovered": 1606,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -382,16 +382,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 170,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:LorenzoLaCorte EU Internships 2026",
       "discovered": 168,
       "valid": 0,
@@ -433,10 +423,20 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 81,
+      "discovered": 78,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 59,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 70444,
+    "discovered": 70326,
     "valid": 38347,
-    "new": 5,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 30,
+    "closed": 86,
     "dead_links": 5
   },
   "notes": [],
-  "generated_at": "2026-12-26T06:13:14Z",
-  "elapsed_seconds": 273.9,
+  "generated_at": "2026-12-26T07:11:57Z",
+  "elapsed_seconds": 192.9,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28324,
-      "searchtern": 86705
+      "listings": 28121,
+      "searchtern": 86735
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261226T061435Z-717db02c09a4",
+    "generation": "20261226T071318Z-737ce72b02d7",
     "publication_status": "published"
   }
 }
