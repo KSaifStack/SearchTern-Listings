@@ -4,7 +4,7 @@
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 11686,
+   "count": 10844,
    "kind": "ats_identity_split"
   },
   {
@@ -621,37 +621,37 @@
   }
  ],
  "base": {
-  "identities": 88308,
+  "identities": 86935,
   "path": "pages/searchtern.json",
-  "rows": 88308
+  "rows": 86935
  },
  "dropped_at_write": {
   "by_reason": {
    "blocked_company": 36,
-   "duplicate_url": 205,
+   "duplicate_url": 201,
    "empty_company": 1,
-   "inactive": 1002,
-   "no_apply_link": 160,
-   "non_english": 130
+   "inactive": 954,
+   "no_apply_link": 129,
+   "non_english": 113
   },
   "by_source": {
-   "ats_new": 199,
-   "breadth": 5,
-   "heavy": 1090,
-   "medium": 160,
+   "ats_new": 136,
+   "breadth": 3,
+   "heavy": 1086,
+   "medium": 129,
    "priority": 80
   },
-  "count": 1534,
+  "count": 1434,
   "reason": "rows readme_generation._build_json_records refuses: no apply link, non-English text, inactive posting date, or a canonical URL already published"
  },
  "duplicates": {
   "by_source": {
-   "ats_new": 369,
-   "breadth": 16,
-   "heavy": 786,
+   "ats_new": 324,
+   "breadth": 17,
+   "heavy": 790,
    "priority": 223
   },
-  "count": 1394
+  "count": 1354
  },
  "expired": [
   {
@@ -662,29 +662,36 @@
    "ttl_hours": 168
   },
   {
-   "age_hours": 619.69,
+   "age_hours": 621.33,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.05,
-   "rows": 102,
+   "age_hours": -0.01,
+   "rows": 90160,
+   "source": "jobhive",
+   "status": "ok",
+   "ttl_hours": 24
+  },
+  {
+   "age_hours": -0.08,
+   "rows": 321,
    "source": "jobspy",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.01,
-   "rows": 49221,
+   "age_hours": -0.02,
+   "rows": 47059,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48
   },
   {
-   "age_hours": -0.02,
-   "rows": 7,
+   "age_hours": -0.03,
+   "rows": 8,
    "source": "skill",
    "status": "ok",
    "ttl_hours": 168
@@ -705,7 +712,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2026-12-26T19:09:18.797323+00:00",
+ "generated_at": "2026-12-26T20:48:05.746911+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -733,29 +740,29 @@
  "source_contributions": [
   {
    "added": 0,
-   "age_hours": 1.35,
+   "age_hours": 0.64,
    "class": "direct_ats",
-   "duplicates": 369,
-   "rows": 667,
-   "rows_after_scope": 568,
-   "rows_publishable": 369,
+   "duplicates": 324,
+   "rows": 559,
+   "rows_after_scope": 460,
+   "rows_publishable": 324,
    "source": "ats_new",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 2.41,
+   "age_hours": 0.34,
    "class": "direct_ats",
-   "duplicates": 786,
+   "duplicates": 790,
    "rows": 4297,
    "rows_after_scope": 1876,
-   "rows_publishable": 786,
+   "rows_publishable": 790,
    "source": "heavy",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 4.17,
+   "age_hours": 0.6,
    "class": "priority_ats",
    "duplicates": 223,
    "rows": 310,
@@ -766,22 +773,22 @@
   },
   {
    "added": 0,
-   "age_hours": 1.37,
+   "age_hours": 0.65,
    "class": "aggregators",
-   "duplicates": 16,
-   "rows": 24,
-   "rows_after_scope": 21,
-   "rows_publishable": 16,
+   "duplicates": 17,
+   "rows": 23,
+   "rows_after_scope": 20,
+   "rows_publishable": 17,
    "source": "breadth",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 1.37,
+   "age_hours": 0.66,
    "class": "aggregators",
    "duplicates": 0,
-   "rows": 163,
-   "rows_after_scope": 160,
+   "rows": 135,
+   "rows_after_scope": 129,
    "rows_publishable": 0,
    "source": "medium",
    "stale": false
@@ -790,13 +797,13 @@
  "summary": {
   "added": 0,
   "ats_conflicts": 69,
-  "dropped_at_write": 1534,
-  "duplicates": 1394,
-  "expired_snapshots": 5,
-  "production_rows": 88308,
+  "dropped_at_write": 1434,
+  "duplicates": 1354,
+  "expired_snapshots": 6,
+  "production_rows": 86935,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 88308,
+  "shadow_rows": 86935,
   "unexplained_removed": 0
  }
 }
