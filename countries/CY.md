@@ -1,6 +1,6 @@
 # 🇨🇾 Cyprus — SearchTern Listings
 
-**2 listings** as of December 26, 2026
+**3 listings** as of December 26, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -25,6 +25,14 @@
 </thead>
 <tbody>
 <tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.sumsub.com/jobs/8780931-senior-product-manager-reusable-kyc-gateway"><strong>Sumsub</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Senior Product Manager Reusable KYC Gateway</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Limassol<br>Cyprus</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.sumsub.com/jobs/8780931-senior-product-manager-reusable-kyc-gateway" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Playtech/744000164540149-cloud-security-engineer?oga=true"><strong>Playtech</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Cloud Security Engineer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Nicosia<br>Cyprus</td>
@@ -34,4 +42,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261226T150358Z-370b67597f2d -->
+<!-- searchtern:generation 20261226T151434Z-638072e9b5e7 -->

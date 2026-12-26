@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-26T15:02:27Z",
+ "built_at": "2026-12-26T15:12:48Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -8050,6 +8050,92 @@
      "count": 4,
      "median_salary": 147262,
      "title": "AVP, SENIOR APP SUPPORT SPECIALIST"
+    }
+   ]
+  },
+  "barnes noble education": {
+   "fetched_at": "2026-12-26T15:12:45Z",
+   "label": "Barnes & Noble Education",
+   "titles": [
+    {
+     "count": 4,
+     "median_salary": 75889,
+     "title": "PHYSICIAN - PGY3 - INTERNAL MEDICINE"
+    },
+    {
+     "count": 3,
+     "median_salary": 79309,
+     "title": "PHYSICIAN - PGY4 - NEUROLOGICAL SURGERY"
+    },
+    {
+     "count": 1,
+     "median_salary": 235000,
+     "title": "ASSOCIATE-INVESTMENT FUNDS"
+    },
+    {
+     "count": 1,
+     "median_salary": 96000,
+     "title": "CLINICAL NEUROPHYSIOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 99341,
+     "title": "DIRECTOR, PAPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 50000,
+     "title": "MEDICAL LABORATORY SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 50000,
+     "title": "MEDICAL TECHNOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 64771,
+     "title": "MEDICAL TECHNOLOGIST II"
+    },
+    {
+     "count": 1,
+     "median_salary": 72940,
+     "title": "PHYSICIAN - PGY2 - ANESTHESIOLOGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 72940,
+     "title": "PHYSICIAN - PGY2 - DIAGNOSTIC RADIOLOGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 72940,
+     "title": "PHYSICIAN - PGY2 - NUCLEAR MEDICINE"
+    },
+    {
+     "count": 1,
+     "median_salary": 72940,
+     "title": "PHYSICIAN - PGY2 - ORTHOPAEDIC SURGERY"
+    },
+    {
+     "count": 1,
+     "median_salary": 75889,
+     "title": "PHYSICIAN - PGY3 - GENERAL SURGERY"
+    },
+    {
+     "count": 1,
+     "median_salary": 75889,
+     "title": "PHYSICIAN - PGY3 - NUCLEAR MEDICINE"
+    },
+    {
+     "count": 1,
+     "median_salary": 79309,
+     "title": "PHYSICIAN - PGY4 - DIAGNOSTIC RADIOLOGY"
+    },
+    {
+     "count": 1,
+     "median_salary": 79309,
+     "title": "PHYSICIAN- PGY4-DIAGNOSTIC RADIOLOGY"
     }
    ]
   },
@@ -21366,6 +21452,57 @@
    "fetched_at": "2026-10-25T05:38:12Z",
    "label": "enapply-danone",
    "titles": []
+  },
+  "energy transfer": {
+   "fetched_at": "2026-12-26T15:12:46Z",
+   "label": "Energy Transfer",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 128000,
+     "title": "LEAD ANALYST - RISK MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 150000,
+     "title": "LEAD SPECIALIST - IT NETWORKS"
+    },
+    {
+     "count": 1,
+     "median_salary": 152780,
+     "title": "PRINCIPAL SPECIALIST - IT CLIENT MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 165000,
+     "title": "PRINCIPAL SPECIALIST - IT ETRM SYSTEMS"
+    },
+    {
+     "count": 1,
+     "median_salary": 166400,
+     "title": "PRINCIPAL SPECIALIST - IT SAP"
+    },
+    {
+     "count": 1,
+     "median_salary": 207500,
+     "title": "PROJECT DIRECTOR - ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 140000,
+     "title": "SR ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 135000,
+     "title": "SR SPECIALIST - IT SAP PLANT MAINTENANCE PM"
+    },
+    {
+     "count": 1,
+     "median_salary": 138000,
+     "title": "SR. SPECIALIST - IT APPS DEV"
+    }
+   ]
   },
   "enfra": {
    "fetched_at": "2026-10-25T08:51:11Z",
@@ -48334,6 +48471,11 @@
   "respecinc": {
    "fetched_at": "2026-11-01T10:55:49Z",
    "label": "respecinc",
+   "titles": []
+  },
+  "rfa engineering": {
+   "fetched_at": "2026-12-26T15:12:47Z",
+   "label": "RFA Engineering",
    "titles": []
   },
   "rgb webtech": {
