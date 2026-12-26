@@ -1,6 +1,6 @@
 # 🇷🇴 Romania — SearchTern Listings
 
-**23 listings** as of December 25, 2026
+**23 listings** as of December 26, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -29,7 +29,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">BorgWarner IT Student Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Bucharest - Romania</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://borgwarner.wd5.myworkdayjobs.com/borgwarner_careers/job/Bucharest---Romania/BorgWarner-IT-Student-Intern_R2026-4924-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">9d</td>
+<td style="white-space:nowrap;">10d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <td title="Early Careers: Rotational Program - FPGA Engineer" style="word-break:break-word; overflow-wrap:anywhere;">Early Careers: Rotational Program - FPGA Engi...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Bucharest<br>ROU</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bucharest-ROU/Early-Careers--Rotational-Program---FPGA-Engineer-Engineer_260004985-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">17d</td>
+<td style="white-space:nowrap;">18d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
@@ -186,4 +186,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261225T231347Z-836004ee6226 -->
+<!-- searchtern:generation 20261226T001404Z-adc5bcb17941 -->

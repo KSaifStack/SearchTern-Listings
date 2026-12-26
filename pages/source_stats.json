@@ -1,9 +1,29 @@
 {
   "sources": [
     {
+      "source": "md",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 4,
+      "new_per_second": null
+    },
+    {
+      "source": "ats",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 3,
+      "new_per_second": null
+    },
+    {
       "source": "jobhive",
       "discovered": 0,
-      "valid": 38953,
+      "valid": 38347,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
@@ -23,7 +43,7 @@
     },
     {
       "source": "md:aprameyak Summer 2027",
-      "discovered": 8373,
+      "discovered": 8375,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -83,17 +103,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2598,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2414,
+      "discovered": 2599,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -103,6 +113,16 @@
     },
     {
       "source": "md:cvrve New Grad",
+      "discovered": 2414,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2414,
       "valid": 0,
       "seconds": 0.0,
@@ -143,7 +163,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1621,
+      "discovered": 1619,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -173,7 +193,7 @@
     },
     {
       "source": "md:vanshb03 Off-Season",
-      "discovered": 1117,
+      "discovered": 1118,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -303,7 +323,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 500,
+      "discovered": 501,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 185,
+      "discovered": 182,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -403,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 98,
+      "discovered": 94,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +443,7 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 49,
+      "discovered": 40,
       "valid": 0,
       "seconds": 0.0,
       "calls": 2,
@@ -433,18 +453,18 @@
     }
   ],
   "totals": {
-    "sources": 43,
-    "discovered": 70398,
-    "valid": 38953,
-    "new": 0,
+    "sources": 45,
+    "discovered": 70385,
+    "valid": 38347,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 18,
-    "dead_links": 12
+    "closed": 77,
+    "dead_links": 9
   },
   "notes": [],
-  "generated_at": "2026-12-25T23:12:24Z",
-  "elapsed_seconds": 203.9,
+  "generated_at": "2026-12-26T00:12:22Z",
+  "elapsed_seconds": 216.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -452,11 +472,11 @@
       "light"
     ],
     "published": {
-      "listings": 28995,
-      "searchtern": 87841
+      "listings": 29002,
+      "searchtern": 87778
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261225T231347Z-836004ee6226",
+    "generation": "20261226T001404Z-adc5bcb17941",
     "publication_status": "published"
   }
 }
