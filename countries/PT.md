@@ -1,6 +1,6 @@
 # 🇵🇹 Portugal — SearchTern Listings
 
-**26 listings** as of December 26, 2026
+**25 listings** as of December 26, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -37,7 +37,7 @@
 <td title="Academic Internship in Industrial Engineering/Economics/International Relations (f/m/div.)" style="word-break:break-word; overflow-wrap:anywhere;">Academic Internship in Industrial Engineering...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Braga<br>Braga<br>Portugal</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/BoschGroup/744000168209124" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
+<td style="white-space:nowrap;">5d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -186,4 +186,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261226T101405Z-12148eb83bc7 -->
+<!-- searchtern:generation 20261226T111256Z-5056ff954afe -->

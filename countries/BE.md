@@ -69,7 +69,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Cybersecurity - Consultant Internship 6 months</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Brussels<br>Brussels Hoofdstedelijk Gewest<br>Belgium</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/wavestone1/744000167636264" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">8d</td>
+<td style="white-space:nowrap;">9d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -93,7 +93,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Investment Analyst Intern - Spring 2027</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Ghent<br>Flanders<br>Belgium</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://apply.workable.com/j/E9482CBB97" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">11d</td>
+<td style="white-space:nowrap;">12d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -354,4 +354,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261226T101405Z-12148eb83bc7 -->
+<!-- searchtern:generation 20261226T111256Z-5056ff954afe -->

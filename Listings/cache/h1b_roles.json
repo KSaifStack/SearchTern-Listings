@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-26T05:54:59Z",
+ "built_at": "2026-12-26T11:10:25Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -30359,6 +30359,92 @@
      "count": 1,
      "median_salary": 64999,
      "title": "SPECIAL EDUCATION RISE TEACHER"
+    }
+   ]
+  },
+  "iheartmedia": {
+   "fetched_at": "2026-12-26T11:10:24Z",
+   "label": "iHeartMedia",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 120000,
+     "title": "SENIOR PRODUCT MANAGER"
+    },
+    {
+     "count": 3,
+     "median_salary": 130000,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 106700,
+     "title": "ITSM DEVELOPER"
+    },
+    {
+     "count": 2,
+     "median_salary": 99000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 150000,
+     "title": "CLOUD SOLUTION ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 130000,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 90000,
+     "title": "DIGITAL DATA OPERATIONS MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 160000,
+     "title": "DIRECTOR OF PRODUCT"
+    },
+    {
+     "count": 1,
+     "median_salary": 165000,
+     "title": "LEAD SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 90000,
+     "title": "PROJECT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 140435,
+     "title": "SALESFORCE DEVELOPER, MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 110000,
+     "title": "SENIOR ACCOUNT EXECUTIVE"
+    },
+    {
+     "count": 1,
+     "median_salary": 110000,
+     "title": "SENIOR TEST ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 145000,
+     "title": "SOFTWARE ENGINEER, SCALA"
+    },
+    {
+     "count": 1,
+     "median_salary": 85000,
+     "title": "UX DESIGNER"
+    },
+    {
+     "count": 1,
+     "median_salary": 85000,
+     "title": "UX RESEARCHER"
     }
    ]
   },
