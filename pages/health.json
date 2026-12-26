@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-26T19:13:33Z",
+  "generated_at": "2026-12-26T20:14:33Z",
   "totals": {
     "sources": 44,
-    "discovered": 71087,
+    "discovered": 65565,
     "valid": 38883,
-    "new": 8,
+    "new": 156,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 74,
-    "dead_links": 3
+    "closed": 1682,
+    "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28471,
-      "searchtern": 88308
+      "listings": 27664,
+      "searchtern": 86933
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261226T191520Z-c5607bbdd40b",
+    "generation": "20261226T201642Z-57c8f9e550a5",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 8,
+      "new": 156,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1865
+      "new_7d": 2010
     },
     {
       "source": "jobhive",
@@ -54,16 +54,6 @@
     },
     {
       "source": "md:aprameyak Summer 2027",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -184,16 +174,6 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -343,6 +323,26 @@
       "new_7d": 0
     },
     {
+      "source": "md:GodlyDonuts keryx New Grad",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:GodlyDonuts keryx Internships",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:speedyapply AI New Grad USA",
       "rows": 0,
       "new": 0,
@@ -383,7 +383,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -403,7 +403,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 18,
-    "dead": 11,
+    "checked": 27,
+    "dead": 10,
     "days": 14
   },
-  "linkless": 22395,
+  "linkless": 22432,
   "alerts": [
     {
       "kind": "failing",
@@ -508,12 +508,12 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "79.6h since last data"
+      "detail": "80.7h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "72.1h since last data"
+      "detail": "73.1h since last data"
     }
   ],
   "healthy": false

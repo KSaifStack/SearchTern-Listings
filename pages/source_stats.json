@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 8,
+      "new": 156,
       "new_per_second": null
     },
     {
@@ -42,18 +42,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 5394,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5215,
+      "discovered": 5216,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -143,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1762,
+      "discovered": 1767,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -172,16 +162,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 1190,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:vanshb03 Off-Season",
       "discovered": 1128,
       "valid": 0,
@@ -193,7 +173,7 @@
     },
     {
       "source": "md:zshah101 Summer 2027 US",
-      "discovered": 1107,
+      "discovered": 1114,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -322,6 +302,26 @@
       "new_per_second": null
     },
     {
+      "source": "md:GodlyDonuts keryx New Grad",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:GodlyDonuts keryx Internships",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:speedyapply AI New Grad USA",
       "discovered": 474,
       "valid": 0,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:zshah101 Automated List",
-      "discovered": 450,
+      "discovered": 451,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -362,11 +362,11 @@
       "new_per_second": null
     },
     {
-      "source": "md:ApplyGuy New Grad",
-      "discovered": 181,
+      "source": "jobspy (linkedin)",
+      "discovered": 222,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 4,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -382,11 +382,11 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 171,
+      "source": "md:ApplyGuy New Grad",
+      "discovered": 179,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 1,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -433,7 +433,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 56,
+      "discovered": 55,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 71087,
+    "discovered": 65565,
     "valid": 38883,
-    "new": 8,
+    "new": 156,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 74,
-    "dead_links": 3
+    "closed": 1682,
+    "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-26T19:13:33Z",
-  "elapsed_seconds": 291.6,
+  "generated_at": "2026-12-26T20:14:33Z",
+  "elapsed_seconds": 356.6,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28471,
-      "searchtern": 88308
+      "listings": 27664,
+      "searchtern": 86933
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261226T191520Z-c5607bbdd40b",
+    "generation": "20261226T201642Z-57c8f9e550a5",
     "publication_status": "published"
   }
 }
