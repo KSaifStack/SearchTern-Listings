@@ -1,6 +1,6 @@
 #  SearchTern Internship Listings — Page 29
 
-**Page 29 of 35 — 16,649 total listings** | [← Back to main listing](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
+**Page 29 of 35 — 16,741 total listings** | [← Back to main listing](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
 [← Previous page](https://github.com/KSaifStack/SearchTern-Listings/blob/main/pages/README-28.md) | [Next page →](https://github.com/KSaifStack/SearchTern-Listings/blob/main/pages/README-30.md)
 
@@ -3948,4 +3948,4 @@
 </table>
 
 [← Previous page](https://github.com/KSaifStack/SearchTern-Listings/blob/main/pages/README-28.md) | [Next page →](https://github.com/KSaifStack/SearchTern-Listings/blob/main/pages/README-30.md)
-<!-- searchtern:generation 20261226T030133Z-8f604af50fa4 -->
+<!-- searchtern:generation 20261226T031540Z-53645fcc72fd -->

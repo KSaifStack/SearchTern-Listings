@@ -4,7 +4,7 @@
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 10636,
+   "count": 11281,
    "kind": "ats_identity_split"
   },
   {
@@ -603,63 +603,63 @@
   }
  ],
  "base": {
-  "identities": 87766,
+  "identities": 86972,
   "path": "pages/searchtern.json",
-  "rows": 87766
+  "rows": 86972
  },
  "dropped_at_write": {
   "by_reason": {
-   "duplicate_id": 59,
-   "duplicate_url": 115,
+   "blocked_company": 36,
+   "duplicate_url": 201,
    "empty_company": 1,
-   "inactive": 1032,
-   "no_apply_link": 154,
-   "non_english": 319
+   "inactive": 947,
+   "no_apply_link": 164,
+   "non_english": 117
   },
   "by_source": {
-   "ats_new": 199,
-   "breadth": 8,
-   "heavy": 1065,
-   "medium": 154,
-   "priority": 254
+   "ats_new": 136,
+   "breadth": 7,
+   "heavy": 1079,
+   "medium": 164,
+   "priority": 80
   },
-  "count": 1680,
+  "count": 1466,
   "reason": "rows readme_generation._build_json_records refuses: no apply link, non-English text, inactive posting date, or a canonical URL already published"
  },
  "duplicates": {
   "by_source": {
-   "ats_new": 368,
-   "breadth": 17,
-   "heavy": 3571,
-   "priority": 49
+   "ats_new": 324,
+   "breadth": 11,
+   "heavy": 784,
+   "priority": 223
   },
-  "count": 4005
+  "count": 1342
  },
  "expired": [
   {
-   "age_hours": -0.03,
+   "age_hours": -0.02,
    "rows": 92,
    "source": "echo",
    "status": "rejected:empty",
    "ttl_hours": 168
   },
   {
-   "age_hours": 602.69,
+   "age_hours": 603.69,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.04,
-   "rows": 86,
+   "age_hours": -0.06,
+   "rows": 220,
    "source": "jobspy",
    "status": "ok",
    "ttl_hours": 72
   },
   {
    "age_hours": -0.01,
-   "rows": 48802,
+   "rows": 48803,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48
@@ -687,7 +687,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2026-12-26T02:09:21.547207+00:00",
+ "generated_at": "2026-12-26T03:09:43.343545+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -715,55 +715,55 @@
  "source_contributions": [
   {
    "added": 0,
-   "age_hours": 4.72,
+   "age_hours": 0.67,
    "class": "direct_ats",
-   "duplicates": 368,
-   "rows": 666,
-   "rows_after_scope": 567,
-   "rows_publishable": 368,
+   "duplicates": 324,
+   "rows": 559,
+   "rows_after_scope": 460,
+   "rows_publishable": 324,
    "source": "ats_new",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 4.69,
+   "age_hours": 0.44,
    "class": "direct_ats",
-   "duplicates": 3571,
-   "rows": 5609,
-   "rows_after_scope": 4636,
-   "rows_publishable": 3571,
+   "duplicates": 784,
+   "rows": 4272,
+   "rows_after_scope": 1863,
+   "rows_publishable": 784,
    "source": "heavy",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 4.68,
+   "age_hours": 5.69,
    "class": "priority_ats",
-   "duplicates": 49,
+   "duplicates": 223,
    "rows": 310,
    "rows_after_scope": 303,
-   "rows_publishable": 49,
+   "rows_publishable": 223,
    "source": "priority",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 4.73,
+   "age_hours": 0.69,
    "class": "aggregators",
-   "duplicates": 17,
-   "rows": 27,
-   "rows_after_scope": 25,
-   "rows_publishable": 17,
+   "duplicates": 11,
+   "rows": 21,
+   "rows_after_scope": 18,
+   "rows_publishable": 11,
    "source": "breadth",
    "stale": false
   },
   {
    "added": 0,
-   "age_hours": 4.74,
+   "age_hours": 0.69,
    "class": "aggregators",
    "duplicates": 0,
-   "rows": 158,
-   "rows_after_scope": 154,
+   "rows": 165,
+   "rows_after_scope": 164,
    "rows_publishable": 0,
    "source": "medium",
    "stale": false
@@ -772,13 +772,13 @@
  "summary": {
   "added": 0,
   "ats_conflicts": 67,
-  "dropped_at_write": 1680,
-  "duplicates": 4005,
+  "dropped_at_write": 1466,
+  "duplicates": 1342,
   "expired_snapshots": 5,
-  "production_rows": 87766,
+  "production_rows": 86972,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 87766,
+  "shadow_rows": 86972,
   "unexplained_removed": 0
  }
 }
