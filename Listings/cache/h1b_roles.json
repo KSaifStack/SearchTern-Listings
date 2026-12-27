@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T01:45:34Z",
+ "built_at": "2026-12-27T04:13:59Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -7551,7 +7551,7 @@
    ]
   },
   "bae systems": {
-   "fetched_at": "2026-11-12T03:45:45Z",
+   "fetched_at": "2026-12-27T04:13:58Z",
    "label": "BAE Systems",
    "titles": [
     {
@@ -41711,7 +41711,7 @@
    "titles": []
   },
   "nbcuniversal": {
-   "fetched_at": "2026-11-12T03:45:46Z",
+   "fetched_at": "2026-12-27T04:13:58Z",
    "label": "NBCUniversal",
    "titles": [
     {
