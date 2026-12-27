@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T19:12:07Z",
+ "built_at": "2026-12-27T20:45:57Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -23417,7 +23417,7 @@
    "titles": []
   },
   "fehr peers": {
-   "fetched_at": "2026-11-12T17:25:39Z",
+   "fetched_at": "2026-12-27T20:45:56Z",
    "label": "Fehr & Peers",
    "titles": [
     {
