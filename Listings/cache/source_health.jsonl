@@ -1,6 +1,3 @@
-{"ts": 1798058391.838283, "source": "md:zapplyjobs New Grad Data Science 2027", "discovered": 306, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798058391.838283, "source": "md:SuryaHarikrishnan Product", "discovered": 262, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798058391.838283, "source": "md:ApplyGuy New Grad", "discovered": 198, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798058391.838283, "source": "md:SuryaHarikrishnan Quant", "discovered": 171, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798058391.838283, "source": "md:LorenzoLaCorte EU Internships 2026", "discovered": 168, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798058391.838283, "source": "md:sndsh404 Summer 2027", "discovered": 124, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4995,6 @@
 {"ts": 1798351931.9993672, "source": "md:zapplyjobs New Grad Data Science 2027", "discovered": 71, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798351931.9993672, "source": "jobspy (linkedin)", "discovered": 65, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798351931.9993672, "source": "jobspy (indeed)", "discovered": 25, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798353282.856281, "source": "jobhive-closure", "discovered": 132958, "valid": 132958, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798353282.856281, "source": "jobhive", "discovered": 0, "valid": 38405, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798353282.856281, "source": "ats-probe", "discovered": 61590, "valid": 4306, "new": 0, "seconds": 286.67, "status": "ok"}

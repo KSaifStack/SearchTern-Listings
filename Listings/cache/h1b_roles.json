@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T04:13:59Z",
+ "built_at": "2026-12-27T06:34:18Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -55787,6 +55787,77 @@
   "stmicroelectronics": {
    "fetched_at": "2026-12-11T06:39:34Z",
    "label": "STMicroelectronics",
+   "titles": [
+    {
+     "count": 5,
+     "median_salary": 141700,
+     "title": "APPLICATIONS ENGINEER IV"
+    },
+    {
+     "count": 3,
+     "median_salary": 207552,
+     "title": "ALGORITHM DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 136250,
+     "title": "APPLICATION ENGINEER III"
+    },
+    {
+     "count": 2,
+     "median_salary": 187384,
+     "title": "CUSTOMER QUALITY STAFF ENGINEER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 167078,
+     "title": "ACCOUNT EXECUTIVE III"
+    },
+    {
+     "count": 1,
+     "median_salary": 96945,
+     "title": "BUSINESS INTELLIGENCE ANALYST III"
+    },
+    {
+     "count": 1,
+     "median_salary": 114000,
+     "title": "FA RELIABILITY ENGINEER IV"
+    },
+    {
+     "count": 1,
+     "median_salary": 155550,
+     "title": "PRODUCT MARKETING ENGINEER III"
+    },
+    {
+     "count": 1,
+     "median_salary": 136874,
+     "title": "PRODUCT MARKETING ENGINEER IV"
+    },
+    {
+     "count": 1,
+     "median_salary": 166420,
+     "title": "SOLUTION DOMAIN MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 148418,
+     "title": "SUPPLY CHAIN COORDINATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 112479,
+     "title": "SUPPLY CHAIN COORDINATOR II"
+    },
+    {
+     "count": 1,
+     "median_salary": 140500,
+     "title": "TEST STAFF ENGINEER I"
+    }
+   ]
+  },
+  "stmicroelectronics https stmicroelectronics eightfold ai careers job 563637173820832": {
+   "fetched_at": "2026-12-27T06:34:17Z",
+   "label": "[STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173820832)",
    "titles": [
     {
      "count": 5,
