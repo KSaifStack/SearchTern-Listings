@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T15:25:46Z",
+ "built_at": "2026-12-27T17:11:49Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -25405,12 +25405,12 @@
    "titles": []
   },
   "genentech": {
-   "fetched_at": "2026-11-12T03:45:45Z",
+   "fetched_at": "2026-12-27T17:11:49Z",
    "label": "Genentech",
    "titles": [
     {
-     "count": 15,
-     "median_salary": 88670,
+     "count": 16,
+     "median_salary": 91197,
      "title": "POSTDOCTORAL FELLOW"
     },
     {
@@ -25419,7 +25419,7 @@
      "title": "SCIENTIST"
     },
     {
-     "count": 7,
+     "count": 8,
      "median_salary": 128398,
      "title": "DATA SCIENTIST"
     },
@@ -25427,6 +25427,16 @@
      "count": 3,
      "median_salary": 197616,
      "title": "INTEGRATED INSIGHTS LEAD"
+    },
+    {
+     "count": 3,
+     "median_salary": 167306,
+     "title": "SENIOR BUSINESS SYSTEMS ANALYST"
+    },
+    {
+     "count": 3,
+     "median_salary": 117500,
+     "title": "TECHNICAL DEVELOPMENT SCIENTIST"
     },
     {
      "count": 2,
@@ -25490,11 +25500,6 @@
     },
     {
      "count": 2,
-     "median_salary": 181049,
-     "title": "SENIOR BUSINESS SYSTEMS ANALYST"
-    },
-    {
-     "count": 2,
      "median_salary": 165600,
      "title": "SENIOR DATA SCIENTIST"
     },
@@ -25502,11 +25507,6 @@
      "count": 2,
      "median_salary": 123000,
      "title": "SENIOR ENGINEER"
-    },
-    {
-     "count": 2,
-     "median_salary": 181205,
-     "title": "SENIOR IAM ENGINEER"
     }
    ]
   },
