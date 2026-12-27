@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T18:13:44Z",
+ "built_at": "2026-12-27T19:12:07Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -8273,7 +8273,7 @@
    ]
   },
   "bask health": {
-   "fetched_at": "2026-11-12T18:25:02Z",
+   "fetched_at": "2026-12-27T19:12:00Z",
    "label": "Bask Health",
    "titles": [
     {
@@ -30343,7 +30343,7 @@
    "titles": []
   },
   "hpe": {
-   "fetched_at": "2026-11-12T18:25:04Z",
+   "fetched_at": "2026-12-27T19:12:00Z",
    "label": "HPE",
    "titles": []
   },
@@ -30945,7 +30945,7 @@
    ]
   },
   "ima financial": {
-   "fetched_at": "2026-11-12T18:25:05Z",
+   "fetched_at": "2026-12-27T19:12:02Z",
    "label": "IMA Financial Group",
    "titles": []
   },
@@ -32860,7 +32860,7 @@
    ]
   },
   "itw": {
-   "fetched_at": "2026-11-12T18:25:05Z",
+   "fetched_at": "2026-12-27T19:12:02Z",
    "label": "ITW",
    "titles": []
   },
@@ -37412,7 +37412,7 @@
    ]
   },
   "marsh": {
-   "fetched_at": "2026-11-12T18:25:08Z",
+   "fetched_at": "2026-12-27T19:12:03Z",
    "label": "Marsh",
    "titles": [
     {
@@ -51689,7 +51689,7 @@
    ]
   },
   "sargent lundy": {
-   "fetched_at": "2026-11-12T18:25:11Z",
+   "fetched_at": "2026-12-27T19:12:04Z",
    "label": "Sargent & Lundy",
    "titles": [
     {
@@ -54745,7 +54745,7 @@
    ]
   },
   "spieldenner financial": {
-   "fetched_at": "2026-11-12T18:25:12Z",
+   "fetched_at": "2026-12-27T19:12:05Z",
    "label": "Spieldenner Financial Group",
    "titles": []
   },
@@ -58829,7 +58829,7 @@
    "titles": []
   },
   "thermo fisher": {
-   "fetched_at": "2026-11-12T18:25:14Z",
+   "fetched_at": "2026-12-27T19:12:06Z",
    "label": "Thermo Fisher",
    "titles": [
     {
