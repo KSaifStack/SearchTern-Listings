@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-27T19:12:36Z",
+  "generated_at": "2026-12-27T19:42:12Z",
   "totals": {
     "sources": 44,
-    "discovered": 64969,
+    "discovered": 64963,
     "valid": 38356,
-    "new": 3,
+    "new": 4,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 55,
-    "dead_links": 6
+    "closed": 86,
+    "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27538,
-      "searchtern": 87074
+      "listings": 28260,
+      "searchtern": 88654
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261227T191421Z-19c7517ddf35",
+    "generation": "20261227T194344Z-4514aa256cdb",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
+      "source": "ats",
       "rows": 0,
-      "new": 3,
+      "new": 4,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1782
+      "new_7d": 242
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1394
+      "new_7d": 1393
     },
     {
       "source": "md:lilguy Live Feed",
@@ -313,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -323,7 +323,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -373,7 +373,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,7 +383,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:SuryaHarikrishnan Quant",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 10,
-    "dead": 10,
+    "checked": 18,
+    "dead": 14,
     "days": 14
   },
-  "linkless": 22405,
+  "linkless": 22413,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "60.7h since last data"
+      "detail": "61.2h since last data"
     }
   ],
   "healthy": false
