@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:09:05.478571+00:00",
+  "generated_at": "2026-12-27T22:29:22.389154+00:00",
   "count": 49,
   "sources": [
     {
@@ -7,7 +7,7 @@
       "url": "https://storage.stapply.ai/jobhive/v1/manifest.json",
       "type": "internship/newgrad",
       "season": "",
-      "count": 23598
+      "count": 23602
     },
     {
       "name": "vanshb03 Summer 2027",
@@ -21,7 +21,7 @@
       "url": "https://raw.githubusercontent.com/aprameyak/2027-tech-jobs/main/SUMMER.md",
       "type": "internship",
       "season": "2027",
-      "count": 4152
+      "count": 4154
     },
     {
       "name": "SimplifyJobs Off-Season 2027",
@@ -35,21 +35,21 @@
       "url": "",
       "type": "internship/newgrad",
       "season": "",
-      "count": 3119
+      "count": 3120
     },
     {
       "name": "New ATS boards (Eightfold/Oracle/iCIMS/ADP/BambooHR/WorkforceNow)",
       "url": "https://github.com/KSaifStack/SearchTern-Listings/blob/main/Listings/ats_new_sources.py",
       "type": "internship/newgrad",
       "season": "",
-      "count": 3119
+      "count": 3120
     },
     {
       "name": "aprameyak New Grad 2027",
       "url": "https://raw.githubusercontent.com/aprameyak/2027-tech-jobs/main/NEWGRAD.md",
       "type": "newgrad",
       "season": "2027",
-      "count": 2755
+      "count": 2754
     },
     {
       "name": "vanshb03 New Grad 2027",
@@ -105,7 +105,7 @@
       "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md",
       "type": "newgrad",
       "season": "2027",
-      "count": 766
+      "count": 765
     },
     {
       "name": "SuryaHarikrishnan SWE Track",
@@ -133,7 +133,7 @@
       "url": "https://raw.githubusercontent.com/SuryaHarikrishnan/2027-internship-tracker/master/listings/hardware-engineering.md",
       "type": "internship",
       "season": "2027",
-      "count": 497
+      "count": 493
     },
     {
       "name": "speedyapply AI New Grad USA",
@@ -161,7 +161,7 @@
       "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/README.md",
       "type": "internship",
       "season": "2027",
-      "count": 365
+      "count": 363
     },
     {
       "name": "speedyapply SWE 2027",
@@ -175,21 +175,21 @@
       "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/INTERN_INTL.md",
       "type": "internship",
       "season": "2027",
-      "count": 208
+      "count": 206
     },
     {
       "name": "speedyapply SWE 2027 Intern Intl",
       "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/INTERN_INTL.md",
       "type": "internship",
       "season": "2027",
-      "count": 191
+      "count": 189
     },
     {
       "name": "zapplyjobs New Grad 2027",
       "url": "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Jobs-2027/main/README.md",
       "type": "newgrad",
       "season": "2027",
-      "count": 186
+      "count": 185
     },
     {
       "name": "GodlyDonuts keryx Internships",
@@ -206,13 +206,6 @@
       "count": 160
     },
     {
-      "name": "freehire.me",
-      "url": "https://freehire.me",
-      "type": "internship/newgrad",
-      "season": "",
-      "count": 150
-    },
-    {
       "name": "zapplyjobs New Grad SWE 2027",
       "url": "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Software-Engineering-Jobs-2027/main/README.md",
       "type": "newgrad",
@@ -224,7 +217,7 @@
       "url": "https://raw.githubusercontent.com/SuryaHarikrishnan/2027-internship-tracker/master/listings/product-management.md",
       "type": "internship",
       "season": "2027",
-      "count": 148
+      "count": 147
     },
     {
       "name": "zshah101 Automated List",
@@ -232,6 +225,13 @@
       "type": "internship",
       "season": "2027",
       "count": 133
+    },
+    {
+      "name": "freehire.me",
+      "url": "https://freehire.me",
+      "type": "internship/newgrad",
+      "season": "",
+      "count": 123
     },
     {
       "name": "GodlyDonuts keryx New Grad",
@@ -245,14 +245,7 @@
       "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md",
       "type": "internship",
       "season": "2027",
-      "count": 112
-    },
-    {
-      "name": "zapplyjobs Internships 2027",
-      "url": "https://raw.githubusercontent.com/zapplyjobs/Internships-2027/main/README.md",
-      "type": "internship",
-      "season": "2027",
-      "count": 95
+      "count": 111
     },
     {
       "name": "sndsh404 Summer 2027",
@@ -260,6 +253,13 @@
       "type": "internship",
       "season": "2027",
       "count": 95
+    },
+    {
+      "name": "zapplyjobs Internships 2027",
+      "url": "https://raw.githubusercontent.com/zapplyjobs/Internships-2027/main/README.md",
+      "type": "internship",
+      "season": "2027",
+      "count": 94
     },
     {
       "name": "SuryaHarikrishnan Quant",
@@ -294,7 +294,7 @@
       "url": "https://raw.githubusercontent.com/ApplyGuy/2027-New-Grad-Jobs/main/data/new-grad-jobs.json",
       "type": "newgrad",
       "season": "2027",
-      "count": 50
+      "count": 49
     },
     {
       "name": "zapplyjobs Canada 2027",
