@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-27T14:12:30Z",
+  "generated_at": "2026-12-27T14:30:18Z",
   "totals": {
     "sources": 43,
-    "discovered": 64879,
+    "discovered": 64801,
     "valid": 38405,
     "new": 0,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 97,
+    "closed": 47,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27572,
-      "searchtern": 87013
+      "listings": 27769,
+      "searchtern": 87100
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261227T141404Z-f0ad00085df5",
+    "generation": "20261227T143151Z-910ba60a3d86",
     "publication_status": "published"
   },
   "sources": [
@@ -293,7 +293,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -303,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -403,16 +403,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -443,6 +433,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -454,11 +454,11 @@
     }
   ],
   "stale": {
-    "checked": 12,
+    "checked": 10,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22345,
+  "linkless": 22346,
   "alerts": [
     {
       "kind": "failing",
@@ -498,7 +498,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "55.7h since last data"
+      "detail": "56.0h since last data"
     }
   ],
   "healthy": false

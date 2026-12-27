@@ -272,7 +272,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -282,7 +282,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -382,16 +382,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 107,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:summer2026internships",
       "discovered": 100,
       "valid": 0,
@@ -422,6 +412,16 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 29,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "jobspy (indeed)",
       "discovered": 16,
       "valid": 0,
@@ -434,17 +434,17 @@
   ],
   "totals": {
     "sources": 43,
-    "discovered": 64879,
+    "discovered": 64801,
     "valid": 38405,
     "new": 0,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 97,
+    "closed": 47,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-27T14:12:30Z",
-  "elapsed_seconds": 223.7,
+  "generated_at": "2026-12-27T14:30:18Z",
+  "elapsed_seconds": 196.6,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -452,11 +452,11 @@
       "light"
     ],
     "published": {
-      "listings": 27572,
-      "searchtern": 87013
+      "listings": 27769,
+      "searchtern": 87100
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261227T141404Z-f0ad00085df5",
+    "generation": "20261227T143151Z-910ba60a3d86",
     "publication_status": "published"
   }
 }
