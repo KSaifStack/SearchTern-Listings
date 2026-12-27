@@ -1,7 +1,3 @@
-{"ts": 1798078323.5958073, "source": "md:speedyapply SWE 2027 Intern Intl", "discovered": 506, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798078323.5958073, "source": "md:zapplyjobs New Grad SWE 2027", "discovered": 500, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798078323.5958073, "source": "md:speedyapply AI New Grad Intl", "discovered": 495, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798078323.5958073, "source": "md:speedyapply AI New Grad USA", "discovered": 486, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798078323.5958073, "source": "md:zshah101 Automated List", "discovered": 465, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798078323.5958073, "source": "md:zapplyjobs New Grad Data Science 2027", "discovered": 304, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798078323.5958073, "source": "md:SuryaHarikrishnan Product", "discovered": 261, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1798377107.4896297, "source": "md:zapplyjobs Canada 2027", "discovered": 86, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798377107.4896297, "source": "md:zapplyjobs New Grad Data Science 2027", "discovered": 70, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798377107.4896297, "source": "jobspy (indeed)", "discovered": 20, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798380033.8972476, "source": "ats", "discovered": 0, "valid": 0, "new": 10, "seconds": 0.0, "status": "ok"}
+{"ts": 1798380033.8972476, "source": "jobhive-closure", "discovered": 128932, "valid": 128659, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798380033.8972476, "source": "jobhive", "discovered": 0, "valid": 38405, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798380033.8972476, "source": "ats-probe", "discovered": 16662, "valid": 1174, "new": 0, "seconds": 191.515, "status": "ok"}

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T11:11:50Z",
+ "built_at": "2026-12-27T14:00:09Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -19445,7 +19445,7 @@
    "titles": []
   },
   "dow": {
-   "fetched_at": "2026-11-12T01:17:45Z",
+   "fetched_at": "2026-12-27T14:00:08Z",
    "label": "Dow",
    "titles": []
   },
@@ -52984,7 +52984,7 @@
    ]
   },
   "seven retail": {
-   "fetched_at": "2026-11-10T20:24:06Z",
+   "fetched_at": "2026-12-27T14:00:09Z",
    "label": "Seven Retail",
    "titles": [
     {
@@ -53026,6 +53026,11 @@
      "count": 2,
      "median_salary": 126500,
      "title": "QUANTITATIVE DATA ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 69000,
+     "title": "RESEARCH SCIENTIST"
     },
     {
      "count": 2,
@@ -53081,11 +53086,6 @@
      "count": 1,
      "median_salary": 77000,
      "title": "FILM PRODUCER"
-    },
-    {
-     "count": 1,
-     "median_salary": 100000,
-     "title": "FOOD SAFETY AND QUALITY ASSURANCE MANAGER"
     }
    ]
   },
