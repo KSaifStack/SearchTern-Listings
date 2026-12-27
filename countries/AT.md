@@ -1,6 +1,6 @@
 # 🇦🇹 Austria — SearchTern Listings
 
-**26 listings** as of December 26, 2026
+**26 listings** as of December 27, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -29,7 +29,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Intern (f/m/d) in Digital Security</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Vienna<br>Austria</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/AT-EXT-WP-Praktikum-UCBA-COO-Digital-Security-2027-DE-EN/124713" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">4d</td>
+<td style="white-space:nowrap;">5d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -37,7 +37,7 @@
 <td title="FY27 Intern - Machine Learning &amp; Embedded Systems Engineering Intern - 6 months, Salzburg" style="word-break:break-word; overflow-wrap:anywhere;">FY27 Intern - Machine Learning &amp; Embedded Sys...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Salzburg<br>Salzburg<br>Austria</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://qualcomm.eightfold.ai/careers/job/446722788318" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">8d</td>
+<td style="white-space:nowrap;">9d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <td title="FY27 Intern - Machine Learning &amp; Embedded Systems Engineering Intern - 6 months, Salzburg" style="word-break:break-word; overflow-wrap:anywhere;">FY27 Intern - Machine Learning &amp; Embedded Sys...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Salzburg<br>Austria</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://qualcomm.eightfold.ai/careers/job/446722788318" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">8d</td>
+<td style="white-space:nowrap;">9d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -210,4 +210,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261226T234850Z-3c26e833e59e -->
+<!-- searchtern:generation 20261227T000533Z-c780c2254846 -->

@@ -1,5 +1,3 @@
-{"ts": 1798031536.1636424, "source": "md:summer2026internships", "discovered": 100, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798031536.1636424, "source": "md:zapplyjobs Canada 2027", "discovered": 89, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798031536.1636424, "source": "jobspy (indeed)", "discovered": 89, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798031536.1636424, "source": "jobspy (linkedin)", "discovered": 48, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798035227.5064712, "source": "md", "discovered": 0, "valid": 0, "new": 2, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4996,5 @@
 {"ts": 1798328821.5685205, "source": "icims:Peraton", "discovered": 0, "valid": 0, "new": 0, "seconds": 3.22, "status": "unreachable"}
 {"ts": 1798328821.5685205, "source": "icims:Novelis", "discovered": 0, "valid": 0, "new": 0, "seconds": 2.915, "status": "unreachable"}
 {"ts": 1798328821.5685205, "source": "wfn:Canaccord Genuity", "discovered": 0, "valid": 0, "new": 0, "seconds": 0.227, "status": "ok"}
+{"ts": 1798329865.6622486, "source": "jobhive", "discovered": 0, "valid": 38883, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798329865.6622486, "source": "ats-probe", "discovered": 362, "valid": 195, "new": 0, "seconds": 190.986, "status": "ok"}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "run_id": "20261226T234850Z-3c26e833e59e",
-  "generated_at": "2026-12-26T23:48:50.515812+00:00",
+  "run_id": "20261227T000533Z-c780c2254846",
+  "generated_at": "2026-12-27T00:05:33.407704+00:00",
   "status": "degraded",
   "status_reasons": [
     "expired:ecr",
@@ -30,56 +30,56 @@
   "published": {
     "listings": {
       "path": "pages/listings.json",
-      "rows": 27709,
-      "bytes": 109625071,
-      "sha256": "90f9befebb1f25a9845696de9ee1e93f3e00ba6a7e02e77b98db6dbfc034d158",
-      "url": "https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/listings-90f9befebb1f25a9.json"
+      "rows": 27612,
+      "bytes": 109004177,
+      "sha256": "06e07c09b2c2c2f9cca679e94d249b30149774f678de81c111934e7732ce43aa",
+      "url": "https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/listings-06e07c09b2c2c2f9.json"
     },
     "searchtern": {
       "path": "pages/searchtern.json",
-      "rows": 87035,
-      "bytes": 440031604,
-      "sha256": "3c26e833e59ee6833e236db90df628f667758ad151087719d5b7beb7a5800172",
-      "url": "https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/searchtern-3c26e833e59ee683.json"
+      "rows": 87109,
+      "bytes": 440146878,
+      "sha256": "c780c22548463180c7d494082ad11fcb37efe8b5fd1039019ce81345ba59e9a0",
+      "url": "https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/searchtern-c780c22548463180.json"
     },
     "readme": {
       "path": "README.md",
       "window_days": 60,
-      "rows": 15964,
+      "rows": 15782,
       "pages": 33,
-      "generation": "20261226T234850Z-3c26e833e59e"
+      "generation": "20261227T000533Z-c780c2254846"
     }
   },
   "required_sources": [
     "jobhive"
   ],
   "last_known_good": {
-    "generated_at": "2026-12-26T23:16:59.598981+00:00",
-    "run_id": "20261226T231659Z-6bb1f89230d3",
+    "generated_at": "2026-12-26T23:48:50.515812+00:00",
+    "run_id": "20261226T234850Z-3c26e833e59e",
     "published": {
       "listings": {
         "path": "pages/listings.json",
-        "rows": 27697,
-        "bytes": 109464652,
-        "sha256": "4a62a0973185098db480338d482f24955de1312f4df311127d04ef08b9d342ee",
-        "url": "https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/listings-4a62a0973185098d.json"
+        "rows": 27709,
+        "bytes": 109625071,
+        "sha256": "90f9befebb1f25a9845696de9ee1e93f3e00ba6a7e02e77b98db6dbfc034d158",
+        "url": "https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/listings-90f9befebb1f25a9.json"
       },
       "searchtern": {
         "path": "pages/searchtern.json",
-        "rows": 87028,
-        "bytes": 439876799,
-        "sha256": "6bb1f89230d35dd45e94d1706629d28fda681e07f0d53a602eca196b124773cb",
-        "url": "https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/searchtern-6bb1f89230d35dd4.json"
+        "rows": 87035,
+        "bytes": 440031604,
+        "sha256": "3c26e833e59ee6833e236db90df628f667758ad151087719d5b7beb7a5800172",
+        "url": "https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/searchtern-3c26e833e59ee683.json"
       },
       "readme": {
         "path": "README.md",
         "window_days": 60,
-        "rows": 16757,
-        "pages": 35,
-        "generation": "20261226T231659Z-6bb1f89230d3"
+        "rows": 15964,
+        "pages": 33,
+        "generation": "20261226T234850Z-3c26e833e59e"
       }
     },
-    "path": "pages/last-known-good/gen-20261226T234850-353117622",
+    "path": "pages/last-known-good/gen-20261227T000533-256253290",
     "manifest": "pages/last-known-good/current.json",
     "available": true
   },
@@ -93,44 +93,44 @@
     "GodlyDonuts keryx Internships": 60,
     "GodlyDonuts keryx New Grad": 71,
     "SimplifyJobs New Grad": 352,
-    "SimplifyJobs Off-Season 2027": 22,
-    "SimplifyJobs Summer 2027": 106,
-    "SuryaHarikrishnan DS/AI": 1121,
-    "SuryaHarikrishnan Hardware": 561,
-    "SuryaHarikrishnan Product": 150,
-    "SuryaHarikrishnan Quant": 134,
-    "SuryaHarikrishnan SWE Track": 809,
-    "aprameyak New Grad 2027": 2762,
-    "aprameyak Off-Cycle/Co-op": 1200,
-    "aprameyak Summer 2027": 4402,
-    "ats": 2017,
+    "SimplifyJobs Off-Season 2027": 23,
+    "SimplifyJobs Summer 2027": 105,
+    "SuryaHarikrishnan DS/AI": 1124,
+    "SuryaHarikrishnan Hardware": 578,
+    "SuryaHarikrishnan Product": 151,
+    "SuryaHarikrishnan Quant": 135,
+    "SuryaHarikrishnan SWE Track": 807,
+    "aprameyak New Grad 2027": 2770,
+    "aprameyak Off-Cycle/Co-op": 1203,
+    "aprameyak Summer 2027": 4435,
+    "ats": 2029,
     "breadth": 19,
-    "jobhive": 65542,
-    "lilguy Live Feed": 3004,
+    "jobhive": 65519,
+    "lilguy Live Feed": 3014,
     "negarprh Canada 2027": 1,
     "priority": 301,
     "skillexchange": 8,
-    "sndsh404 Summer 2027": 80,
-    "speedyapply AI 2027": 347,
-    "speedyapply AI Intern Intl": 184,
+    "sndsh404 Summer 2027": 81,
+    "speedyapply AI 2027": 349,
+    "speedyapply AI Intern Intl": 185,
     "speedyapply AI New Grad Intl": 396,
     "speedyapply AI New Grad USA": 429,
-    "speedyapply SWE 2027": 272,
-    "speedyapply SWE 2027 Intern Intl": 173,
-    "speedyapply SWE New Grad Intl": 566,
-    "speedyapply SWE New Grad USA": 731,
+    "speedyapply SWE 2027": 274,
+    "speedyapply SWE 2027 Intern Intl": 176,
+    "speedyapply SWE New Grad Intl": 567,
+    "speedyapply SWE New Grad USA": 732,
     "summer2026internships": 13,
     "zapplyjobs Canada 2027": 39,
     "zapplyjobs Internships 2027": 140,
-    "zapplyjobs New Grad 2027": 362,
-    "zapplyjobs New Grad Data Science 2027": 48,
+    "zapplyjobs New Grad 2027": 361,
+    "zapplyjobs New Grad Data Science 2027": 49,
     "zapplyjobs New Grad SWE 2027": 108,
     "zshah101 Automated List": 89,
     "zshah101 Summer 2027 US": 374
   },
   "inputs": {
     "snapshots": {
-      "generated_at": "2026-12-26T23:46:33.693949+00:00",
+      "generated_at": "2026-12-27T00:04:03.500322+00:00",
       "count": 11,
       "expected": [
         "jobhive",
@@ -173,21 +173,21 @@
     "scheme": "career-family-v1"
   },
   "career_families": {
-    "Software Engineering & Technology": 27375,
+    "Software Engineering & Technology": 27431,
     "Other Professional": 20763,
-    "Healthcare, Clinical & Public Health": 8602,
-    "Engineering (Mechanical, Electrical, Civil, Industrial, Aerospace)": 7888,
-    "Sales & Customer Success": 5717,
-    "Finance, Accounting & Banking": 5048,
-    "Supply Chain, Procurement & Logistics": 3405,
-    "Design, UX/UI & Creative": 3137,
-    "Operations & Project Management": 3120,
-    "Marketing, Communications & PR": 2526,
+    "Healthcare, Clinical & Public Health": 8597,
+    "Engineering (Mechanical, Electrical, Civil, Industrial, Aerospace)": 7904,
+    "Sales & Customer Success": 5716,
+    "Finance, Accounting & Banking": 5056,
+    "Supply Chain, Procurement & Logistics": 3404,
+    "Design, UX/UI & Creative": 3144,
+    "Operations & Project Management": 3119,
+    "Marketing, Communications & PR": 2531,
     "Business Analysis, Consulting & Administration": 2258,
-    "Scientific Research, Lab & Biotech": 2043,
-    "Legal & Compliance": 1229,
-    "Human Resources & Recruiting": 1012,
-    "Education & Teaching": 981,
-    "Government & Public Service": 271
+    "Scientific Research, Lab & Biotech": 2039,
+    "Legal & Compliance": 1232,
+    "Human Resources & Recruiting": 1013,
+    "Education & Teaching": 977,
+    "Government & Public Service": 274
   }
 }

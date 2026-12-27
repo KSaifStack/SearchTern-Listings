@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-26T20:15:03Z",
+ "built_at": "2026-12-27T00:04:05Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -9467,8 +9467,8 @@
    ]
   },
   "bohler": {
-   "fetched_at": "2026-11-07T20:37:16Z",
-   "label": "bohler-",
+   "fetched_at": "2026-12-27T00:04:03Z",
+   "label": "Bohler",
    "titles": [
     {
      "count": 1,
@@ -13343,6 +13343,67 @@
      "count": 3,
      "median_salary": 750000,
      "title": "PEDIATRIC ANESTHESIOLOGIST"
+    }
+   ]
+  },
+  "childrens guild": {
+   "fetched_at": "2026-12-27T00:04:04Z",
+   "label": "CHILDRENS GUILD INC",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 650000,
+     "title": "PHYSICIAN - DIV. CHIEF, PEDIATRIC INTERVENTIONAL RADIOLOGY"
+    },
+    {
+     "count": 2,
+     "median_salary": 60000,
+     "title": "LAW CLERK"
+    },
+    {
+     "count": 2,
+     "median_salary": 750000,
+     "title": "PEDIATRIC ANESTHESIOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 273603,
+     "title": "CHILD AND ADOLESCENT PSYCHIATRIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 105760,
+     "title": "CLINICAL FELLOW"
+    },
+    {
+     "count": 1,
+     "median_salary": 228000,
+     "title": "PEDIATRIC ENDOCRINOLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 300000,
+     "title": "PEDIATRIC GASTROENTEROLOGIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 230000,
+     "title": "PEDIATRIC GENETICIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 94120,
+     "title": "PEDIATRIC OCCUPATIONAL THERAPIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 45000,
+     "title": "SOCIAL WORKER"
+    },
+    {
+     "count": 1,
+     "median_salary": 78000,
+     "title": "TECHNICAL PROJECT MANAGER II"
     }
    ]
   },
