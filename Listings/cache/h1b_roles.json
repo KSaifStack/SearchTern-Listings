@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T06:34:18Z",
+ "built_at": "2026-12-27T08:14:33Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -9620,7 +9620,7 @@
    ]
   },
   "borgwarner": {
-   "fetched_at": "2026-11-12T08:07:03Z",
+   "fetched_at": "2026-12-27T08:14:31Z",
    "label": "BorgWarner",
    "titles": [
     {
@@ -9647,6 +9647,11 @@
      "count": 2,
      "median_salary": 89918,
      "title": "ECU ELECTRICAL DESIGN ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 91499,
+     "title": "EHW POWER MODULE MECHANICAL ENGINEER"
     },
     {
      "count": 2,
@@ -9685,6 +9690,11 @@
     },
     {
      "count": 2,
+     "median_salary": 107661,
+     "title": "SR. ELECTRICAL DESIGN ENGINEER"
+    },
+    {
+     "count": 2,
      "median_salary": 122148,
      "title": "SR. ELECTRIFICATION CONTROLS ENGINEER"
     },
@@ -9712,16 +9722,6 @@
      "count": 1,
      "median_salary": 89128,
      "title": "ADVANCED QUALITY ENGINEER"
-    },
-    {
-     "count": 1,
-     "median_salary": 117853,
-     "title": "APPLICATION ENGINEER"
-    },
-    {
-     "count": 1,
-     "median_salary": 117083,
-     "title": "COST DRIVING ENGINEER"
     }
    ]
   },
@@ -45028,7 +45028,7 @@
    ]
   },
   "penn state": {
-   "fetched_at": "2026-11-12T08:07:14Z",
+   "fetched_at": "2026-12-27T08:14:31Z",
    "label": "Penn State",
    "titles": [
     {
@@ -63218,7 +63218,7 @@
    ]
   },
   "vertex pharmaceuticals": {
-   "fetched_at": "2026-11-12T08:07:25Z",
+   "fetched_at": "2026-12-27T08:14:32Z",
    "label": "Vertex Pharmaceuticals",
    "titles": [
     {

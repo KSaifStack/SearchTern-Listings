@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 14,
+      "new": 20,
       "new_per_second": null
     },
     {
@@ -72,8 +72,28 @@
       "new_per_second": null
     },
     {
+      "source": "md:aprameyak New Grad 2027",
+      "discovered": 3557,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:SimplifyJobs New Grad",
       "discovered": 2615,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:cvrve New Grad",
+      "discovered": 2422,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -102,8 +122,18 @@
       "new_per_second": null
     },
     {
+      "source": "md:SuryaHarikrishnan DS/AI",
+      "discovered": 2165,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1757,
+      "discovered": 1753,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -252,8 +282,28 @@
       "new_per_second": null
     },
     {
+      "source": "md:GodlyDonuts keryx New Grad",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:zapplyjobs New Grad 2027",
+      "discovered": 497,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -283,10 +333,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 299,
+      "discovered": 306,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 3,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -352,6 +402,16 @@
       "new_per_second": null
     },
     {
+      "source": "md:summer2026internships",
+      "discovered": 100,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs Canada 2027",
       "discovered": 86,
       "valid": 0,
@@ -363,7 +423,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 71,
+      "discovered": 70,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,67 +433,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 24,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:cvrve New Grad",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:summer2026internships",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:aprameyak New Grad 2027",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 0,
+      "discovered": 19,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 55786,
+    "discovered": 65024,
     "valid": 38405,
-    "new": 14,
+    "new": 20,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 2852,
-    "dead_links": 3
+    "closed": 107,
+    "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-27T07:09:30Z",
-  "elapsed_seconds": 373.9,
+  "generated_at": "2026-12-27T08:15:11Z",
+  "elapsed_seconds": 394.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 24905,
-      "searchtern": 83461
+      "listings": 27598,
+      "searchtern": 87012
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261227T071101Z-a647653577b1",
+    "generation": "20261227T081721Z-c17a566c2b24",
     "publication_status": "published"
   }
 }
