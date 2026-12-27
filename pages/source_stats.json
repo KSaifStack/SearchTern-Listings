@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 9,
+      "new": 3,
       "new_per_second": null
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5211,
+      "discovered": 5217,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -83,17 +83,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2615,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:cvrve New Grad",
-      "discovered": 2423,
+      "discovered": 2617,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -103,6 +93,16 @@
     },
     {
       "source": "md:vanshb03 New Grad 2027",
+      "discovered": 2423,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:cvrve New Grad",
       "discovered": 2423,
       "valid": 0,
       "seconds": 0.0,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1754,
+      "discovered": 1757,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -173,7 +173,7 @@
     },
     {
       "source": "md:zshah101 Summer 2027 US",
-      "discovered": 1086,
+      "discovered": 1095,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -243,7 +243,7 @@
     },
     {
       "source": "md:zapplyjobs Internships 2027",
-      "discovered": 599,
+      "discovered": 600,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -303,7 +303,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 496,
+      "discovered": 497,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 178,
+      "discovered": 177,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 69,
+      "discovered": 73,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 60,
+      "discovered": 40,
       "valid": 0,
       "seconds": 0.0,
       "calls": 2,
@@ -433,7 +433,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 19,
+      "discovered": 20,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 64789,
+    "discovered": 64795,
     "valid": 38405,
-    "new": 9,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 81,
+    "closed": 35,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-27T10:12:00Z",
-  "elapsed_seconds": 195.1,
+  "generated_at": "2026-12-27T11:12:19Z",
+  "elapsed_seconds": 218.5,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27611,
-      "searchtern": 87023
+      "listings": 27603,
+      "searchtern": 87044
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261227T101320Z-9728ec9f3928",
+    "generation": "20261227T111409Z-03e0e75e5a55",
     "publication_status": "published"
   }
 }

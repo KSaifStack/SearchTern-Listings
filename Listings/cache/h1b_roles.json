@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-27T08:14:33Z",
+ "built_at": "2026-12-27T11:11:50Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -9188,7 +9188,7 @@
    ]
   },
   "bloom energy": {
-   "fetched_at": "2026-11-12T10:35:52Z",
+   "fetched_at": "2026-12-27T11:11:49Z",
    "label": "Bloom Energy",
    "titles": [
     {
@@ -48621,7 +48621,7 @@
    ]
   },
   "riot games": {
-   "fetched_at": "2026-11-12T10:35:57Z",
+   "fetched_at": "2026-12-27T11:11:50Z",
    "label": "Riot Games",
    "titles": [
     {
