@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-27T00:40:10Z",
+  "generated_at": "2026-12-27T01:13:25Z",
   "totals": {
     "sources": 44,
-    "discovered": 64821,
+    "discovered": 64898,
     "valid": 38405,
-    "new": 11,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 92,
+    "closed": 42,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27593,
-      "searchtern": 86978
+      "listings": 27582,
+      "searchtern": 86977
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261227T004220Z-244b2366e9c9",
+    "generation": "20261227T011537Z-0df05aa005da",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 11,
+      "new": 7,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2065
+      "new_7d": 2057
     },
     {
       "source": "jobhive",
@@ -413,6 +413,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 14,
+    "checked": 13,
     "dead": 10,
     "days": 14
   },
-  "linkless": 22332,
+  "linkless": 22392,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "77.5h since last data"
+      "detail": "78.1h since last data"
     }
   ],
   "healthy": false
