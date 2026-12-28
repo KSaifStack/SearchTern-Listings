@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 19,
+      "new": 3,
       "new_per_second": null
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5198,
+      "discovered": 5199,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1759,
+      "discovered": 1761,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -292,16 +292,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 500,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
@@ -312,8 +302,18 @@
       "new_per_second": null
     },
     {
+      "source": "md:GodlyDonuts keryx New Grad",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 497,
+      "discovered": 495,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 253,
+      "discovered": 251,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 174,
+      "discovered": 178,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -377,6 +377,16 @@
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 140,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -422,16 +432,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 49,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "jobspy (indeed)",
       "discovered": 12,
       "valid": 0,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 64914,
+    "discovered": 65008,
     "valid": 37953,
-    "new": 19,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 232,
+    "closed": 34,
     "dead_links": 11
   },
   "notes": [],
-  "generated_at": "2026-12-28T00:11:46Z",
-  "elapsed_seconds": 200.4,
+  "generated_at": "2026-12-28T01:12:48Z",
+  "elapsed_seconds": 248.8,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28137,
-      "searchtern": 88289
+      "listings": 28132,
+      "searchtern": 88302
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T001300Z-01323c00c26e",
+    "generation": "20261228T011411Z-777569837209",
     "publication_status": "published"
   }
 }

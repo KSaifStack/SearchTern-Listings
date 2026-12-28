@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-28T00:11:46Z",
+  "generated_at": "2026-12-28T01:12:48Z",
   "totals": {
     "sources": 44,
-    "discovered": 64914,
+    "discovered": 65008,
     "valid": 37953,
-    "new": 19,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 232,
+    "closed": 34,
     "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28137,
-      "searchtern": 88289
+      "listings": 28132,
+      "searchtern": 88302
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T001300Z-01323c00c26e",
+    "generation": "20261228T011411Z-777569837209",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 19,
+      "new": 3,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1739
+      "new_7d": 1726
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 795
+      "new_7d": 794
     },
     {
       "source": "md:lilguy Live Feed",
@@ -313,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -323,7 +323,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -403,6 +403,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -443,16 +453,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 27,
+    "checked": 14,
     "dead": 14,
     "days": 14
   },
-  "linkless": 22294,
+  "linkless": 22375,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "65.7h since last data"
+      "detail": "66.7h since last data"
     }
   ],
   "healthy": false

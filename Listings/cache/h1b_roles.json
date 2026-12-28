@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28T00:18:32Z",
+ "built_at": "2026-12-28T01:12:23Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -12,7 +12,7 @@
    "titles": []
   },
   "3 day blinds sales": {
-   "fetched_at": "2026-11-13T00:19:44Z",
+   "fetched_at": "2026-12-28T01:12:21Z",
    "label": "3 Day Blinds (Sales)",
    "titles": []
   },
@@ -4030,7 +4030,7 @@
    ]
   },
   "ao garcia agency": {
-   "fetched_at": "2026-11-13T00:19:45Z",
+   "fetched_at": "2026-12-28T01:12:21Z",
    "label": "AO Garcia Agency",
    "titles": []
   },
@@ -18925,7 +18925,7 @@
    ]
   },
   "dh pace": {
-   "fetched_at": "2026-11-13T00:19:46Z",
+   "fetched_at": "2026-12-28T01:12:22Z",
    "label": "DH Pace",
    "titles": []
   },
@@ -65165,7 +65165,7 @@
    ]
   },
   "western veterinary partners": {
-   "fetched_at": "2026-11-13T00:19:48Z",
+   "fetched_at": "2026-12-28T01:12:23Z",
    "label": "Western Veterinary Partners, LLC",
    "titles": [
     {
@@ -65189,8 +65189,8 @@
      "title": "SENIOR SOFTWARE ENGINEER"
     },
     {
-     "count": 13,
-     "median_salary": 66500,
+     "count": 14,
+     "median_salary": 65250,
      "title": "ASSISTANT PROFESSOR"
     },
     {
@@ -65220,6 +65220,11 @@
     },
     {
      "count": 7,
+     "median_salary": 155709,
+     "title": "APPLICATION ARCHITECT"
+    },
+    {
+     "count": 7,
      "median_salary": 87500,
      "title": "BUSINESS ANALYST"
     },
@@ -65245,8 +65250,8 @@
     },
     {
      "count": 6,
-     "median_salary": 155709,
-     "title": "APPLICATION ARCHITECT"
+     "median_salary": 128100,
+     "title": "INVESTMENT RISK ANALYST"
     },
     {
      "count": 6,
@@ -65257,11 +65262,6 @@
      "count": 5,
      "median_salary": 182160,
      "title": "DIRECTOR, SOFTWARE ENGINEERING"
-    },
-    {
-     "count": 5,
-     "median_salary": 128100,
-     "title": "INVESTMENT RISK ANALYST"
     },
     {
      "count": 5,
