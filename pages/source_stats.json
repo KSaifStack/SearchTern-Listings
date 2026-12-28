@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 15,
+      "new": 1,
       "new_per_second": null
     },
     {
@@ -243,7 +243,7 @@
     },
     {
       "source": "md:zapplyjobs Internships 2027",
-      "discovered": 599,
+      "discovered": 600,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -313,7 +313,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 495,
+      "discovered": 492,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 249,
+      "discovered": 243,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,10 +353,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 220,
+      "discovered": 224,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -373,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 174,
+      "discovered": 178,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 87,
+      "discovered": 86,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65073,
+    "discovered": 65072,
     "valid": 37953,
-    "new": 15,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 27,
+    "closed": 61,
     "dead_links": 11
   },
   "notes": [],
-  "generated_at": "2026-12-28T02:13:45Z",
-  "elapsed_seconds": 304.2,
+  "generated_at": "2026-12-28T03:12:57Z",
+  "elapsed_seconds": 271.6,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28125,
-      "searchtern": 88285
+      "listings": 28294,
+      "searchtern": 88316
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T021507Z-5bc267f639e5",
+    "generation": "20261228T031410Z-5f62b188dca7",
     "publication_status": "published"
   }
 }
