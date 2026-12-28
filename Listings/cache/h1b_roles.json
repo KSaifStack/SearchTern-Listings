@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28T01:12:23Z",
+ "built_at": "2026-12-28T07:30:04Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -33917,7 +33917,7 @@
    "titles": []
   },
   "jpmorgan chase": {
-   "fetched_at": "2026-11-04T11:51:45Z",
+   "fetched_at": "2026-12-28T07:30:04Z",
    "label": "JPMorgan Chase",
    "titles": [
     {
@@ -33987,6 +33987,11 @@
     },
     {
      "count": 24,
+     "median_salary": 150000,
+     "title": "ASSOCIATE"
+    },
+    {
+     "count": 24,
      "median_salary": 170000,
      "title": "VICE PRESIDENT, ANALYTICS SOLUTIONS MANAGER"
     },
@@ -33999,11 +34004,6 @@
      "count": 24,
      "median_salary": 164100,
      "title": "VICE PRESIDENT, LEAD INFRASTRUCTURE ENGINEER"
-    },
-    {
-     "count": 23,
-     "median_salary": 150000,
-     "title": "ASSOCIATE"
     },
     {
      "count": 23,

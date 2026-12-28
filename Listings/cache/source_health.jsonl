@@ -1,7 +1,3 @@
-{"ts": 1798149737.8487422, "source": "md:SimplifyJobs Summer 2027", "discovered": 1507, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798149737.8487422, "source": "md:SuryaHarikrishnan SWE Track", "discovered": 1281, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798149737.8487422, "source": "md:GodlyDonuts keryx New Grad", "discovered": 1211, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798149737.8487422, "source": "md:zshah101 Summer 2027 US", "discovered": 1117, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798149737.8487422, "source": "md:vanshb03 Off-Season", "discovered": 1111, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798149737.8487422, "source": "md:negarprh Canada 2027", "discovered": 962, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798149737.8487422, "source": "md:SuryaHarikrishnan Hardware", "discovered": 851, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4994,7 @@
 {"ts": 1798441962.1328187, "source": "md:zapplyjobs Canada 2027", "discovered": 90, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798441962.1328187, "source": "md:zapplyjobs New Grad Data Science 2027", "discovered": 69, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798441962.1328187, "source": "jobspy (indeed)", "discovered": 10, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798443042.694402, "source": "ats", "discovered": 0, "valid": 0, "new": 2, "seconds": 0.0, "status": "ok"}
+{"ts": 1798443042.694402, "source": "jobhive-closure", "discovered": 136565, "valid": 136099, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798443042.694402, "source": "jobhive", "discovered": 0, "valid": 37953, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798443042.694402, "source": "ats-probe", "discovered": 168104, "valid": 9309, "new": 0, "seconds": 408.872, "status": "ok"}
