@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 1,
+      "new": 10,
       "new_per_second": null
     },
     {
@@ -92,7 +92,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2426,
       "valid": 0,
       "seconds": 0.0,
@@ -102,7 +102,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2426,
       "valid": 0,
       "seconds": 0.0,
@@ -243,7 +243,7 @@
     },
     {
       "source": "md:zapplyjobs Internships 2027",
-      "discovered": 600,
+      "discovered": 599,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +363,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 178,
+      "discovered": 174,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -403,20 +403,10 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 85,
+      "discovered": 90,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 83,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -440,21 +430,31 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 10,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
     }
   ],
   "totals": {
     "sources": 44,
-    "discovered": 64928,
+    "discovered": 64855,
     "valid": 37953,
-    "new": 1,
+    "new": 10,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 89,
+    "closed": 40,
     "dead_links": 11
   },
   "notes": [],
-  "generated_at": "2026-12-28T05:12:10Z",
-  "elapsed_seconds": 214.8,
+  "generated_at": "2026-12-28T06:03:41Z",
+  "elapsed_seconds": 172.9,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28107,
-      "searchtern": 88258
+      "listings": 28109,
+      "searchtern": 88282
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T051328Z-e747ec62bea9",
+    "generation": "20261228T060504Z-0c95fc83c0ce",
     "publication_status": "published"
   }
 }
