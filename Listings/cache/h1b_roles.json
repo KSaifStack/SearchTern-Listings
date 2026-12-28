@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28T08:12:39Z",
+ "built_at": "2026-12-28T16:13:40Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -9409,6 +9409,11 @@
      "title": "ENTERPRISE COUNSEL, COMMERCIAL LAUNCH AND INTERNATIONAL"
     }
    ]
+  },
+  "bmo": {
+   "fetched_at": "2026-12-28T16:13:39Z",
+   "label": "BMO",
+   "titles": []
   },
   "bmo financial": {
    "fetched_at": "2026-11-12T17:25:32Z",
