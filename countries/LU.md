@@ -45,7 +45,7 @@
 <td title="Internship Wavestone Luxembourg - Cybersecurity &amp; Artificial Intelligence Consulting" style="word-break:break-word; overflow-wrap:anywhere;">Internship Wavestone Luxembourg - Cybersecuri...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Leideleng<br>Distrikt Luxemburg<br>Luxembourg</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/wavestone1/744000166418879" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">17d</td>
+<td style="white-space:nowrap;">18d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -106,4 +106,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261228T101346Z-ed83336e0040 -->
+<!-- searchtern:generation 20261228T111418Z-5a2641f2d00c -->

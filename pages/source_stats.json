@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 4,
+      "new": 10,
       "new_per_second": null
     },
     {
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1741,
+      "discovered": 1752,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -292,7 +292,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -302,7 +302,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -382,6 +382,16 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 149,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "discovered": 124,
       "valid": 0,
@@ -422,18 +432,8 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 58,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "jobspy (indeed)",
-      "discovered": 9,
+      "discovered": 8,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 64909,
+    "discovered": 65010,
     "valid": 37953,
-    "new": 4,
+    "new": 10,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 70,
+    "closed": 58,
     "dead_links": 11
   },
   "notes": [],
-  "generated_at": "2026-12-28T10:12:23Z",
-  "elapsed_seconds": 197.6,
+  "generated_at": "2026-12-28T11:12:56Z",
+  "elapsed_seconds": 250.6,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28299,
-      "searchtern": 88356
+      "listings": 28139,
+      "searchtern": 88320
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T101346Z-ed83336e0040",
+    "generation": "20261228T111418Z-5a2641f2d00c",
     "publication_status": "published"
   }
 }
