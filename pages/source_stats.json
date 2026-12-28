@@ -92,7 +92,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2426,
       "valid": 0,
       "seconds": 0.0,
@@ -102,7 +102,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2426,
       "valid": 0,
       "seconds": 0.0,
@@ -313,7 +313,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 492,
+      "discovered": 491,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,20 +343,10 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 243,
+      "discovered": 242,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 224,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -387,6 +377,16 @@
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 159,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -423,7 +423,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 69,
+      "discovered": 68,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65072,
+    "discovered": 65004,
     "valid": 37953,
     "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 61,
+    "closed": 53,
     "dead_links": 11
   },
   "notes": [],
-  "generated_at": "2026-12-28T03:12:57Z",
-  "elapsed_seconds": 271.6,
+  "generated_at": "2026-12-28T04:12:52Z",
+  "elapsed_seconds": 244.7,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28294,
-      "searchtern": 88316
+      "listings": 28269,
+      "searchtern": 88297
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T031410Z-5f62b188dca7",
+    "generation": "20261228T041414Z-a69b2a665b6b",
     "publication_status": "published"
   }
 }

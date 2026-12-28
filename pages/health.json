@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-28T03:12:57Z",
+  "generated_at": "2026-12-28T04:12:52Z",
   "totals": {
     "sources": 44,
-    "discovered": 65072,
+    "discovered": 65004,
     "valid": 37953,
     "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 61,
+    "closed": 53,
     "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28294,
-      "searchtern": 88316
+      "listings": 28269,
+      "searchtern": 88297
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T031410Z-5f62b188dca7",
+    "generation": "20261228T041414Z-a69b2a665b6b",
     "publication_status": "published"
   },
   "sources": [
@@ -30,7 +30,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1726
+      "new_7d": 1719
     },
     {
       "source": "jobhive",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -373,16 +373,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
@@ -404,6 +394,16 @@
     },
     {
       "source": "md:LorenzoLaCorte EU Internships 2026",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 15,
+    "checked": 14,
     "dead": 14,
     "days": 14
   },
-  "linkless": 22454,
+  "linkless": 22404,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "68.7h since last data"
+      "detail": "69.7h since last data"
     }
   ],
   "healthy": false
