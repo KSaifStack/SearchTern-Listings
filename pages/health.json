@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-28T20:11:28Z",
+  "generated_at": "2026-12-28T21:16:35Z",
   "totals": {
     "sources": 44,
-    "discovered": 64917,
+    "discovered": 65470,
     "valid": 38518,
     "new": 48,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 42,
+    "closed": 91,
     "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28189,
-      "searchtern": 89081
+      "listings": 28386,
+      "searchtern": 89190
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T201251Z-282f28ff0e56",
+    "generation": "20261228T211827Z-d386acd723e1",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 46,
-      "share_of_new_pct": 95.83,
+      "new": 48,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1697
+      "new_7d": 1744
     },
     {
       "source": "jobhive",
       "rows": 38518,
-      "new": 2,
-      "share_of_new_pct": 4.17,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
@@ -343,6 +343,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:zshah101 Automated List",
       "rows": 0,
       "new": 0,
@@ -443,16 +453,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 18,
+    "checked": 22,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22545,
+  "linkless": 22592,
   "alerts": [
     {
       "kind": "failing",
