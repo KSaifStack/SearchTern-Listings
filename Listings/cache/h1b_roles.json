@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28T17:11:17Z",
+ "built_at": "2026-12-28T19:06:18Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -65894,6 +65894,112 @@
      "count": 1,
      "median_salary": 106850,
      "title": "SUBSEA SYSTEMS ENGINEER"
+    }
+   ]
+  },
+  "woven by toyota": {
+   "fetched_at": "2026-12-28T19:06:17Z",
+   "label": "Woven by Toyota",
+   "titles": [
+    {
+     "count": 9,
+     "median_salary": 200000,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 5,
+     "median_salary": 220698,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 227500,
+     "title": "SENIOR MACHINE LEARNING ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 155000,
+     "title": "SOFTWARE QUALITY AND COMPLIANCE ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 180000,
+     "title": "APPLICATION SOFTWARE ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 230000,
+     "title": "SENIOR PRODUCT MANAGER, AUTONOMY"
+    },
+    {
+     "count": 3,
+     "median_salary": 209100,
+     "title": "TECHNICAL PROGRAM MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 208000,
+     "title": "PERCEPTION SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 210094,
+     "title": "PRODUCT MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 184127,
+     "title": "SECURITY OPERATIONS ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 190000,
+     "title": "SENIOR PROJECT MANAGER, QUALITY"
+    },
+    {
+     "count": 2,
+     "median_salary": 180000,
+     "title": "SENIOR SAFETY ARCHITECT"
+    },
+    {
+     "count": 2,
+     "median_salary": 236627,
+     "title": "SENIOR SOFTWARE ENGINEER, VEHICLE PLATFORMS"
+    },
+    {
+     "count": 2,
+     "median_salary": 186370,
+     "title": "SOFTWARE ENGINEER II"
+    },
+    {
+     "count": 2,
+     "median_salary": 175310,
+     "title": "SOFTWARE ENGINEER, MOTION PLANNING"
+    },
+    {
+     "count": 2,
+     "median_salary": 225000,
+     "title": "STAFF PROGRAM MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 74800,
+     "title": "VALIDATION ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 175000,
+     "title": "AUTONOMOUS SYSTEMS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 188466,
+     "title": "DEEP LEARNING ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 159908,
+     "title": "DEVOPS ENGINEER"
     }
    ]
   },
