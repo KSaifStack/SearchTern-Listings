@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-28T08:13:02Z",
+  "generated_at": "2026-12-28T09:13:25Z",
   "totals": {
     "sources": 44,
-    "discovered": 65043,
+    "discovered": 64995,
     "valid": 37953,
-    "new": 5,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 61,
+    "closed": 75,
     "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28130,
-      "searchtern": 88326
+      "listings": 28123,
+      "searchtern": 88303
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T081429Z-b378c2d77274",
+    "generation": "20261228T091538Z-6527f8c7be95",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 4,
-      "share_of_new_pct": 80.0,
+      "new": 3,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1593
+      "new_7d": 1596
     },
     {
       "source": "jobhive",
       "rows": 37953,
-      "new": 1,
-      "share_of_new_pct": 20.0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -373,16 +373,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
@@ -404,6 +394,16 @@
     },
     {
       "source": "md:LorenzoLaCorte EU Internships 2026",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 13,
+    "checked": 14,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22398,
+  "linkless": 22338,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "73.7h since last data"
+      "detail": "74.7h since last data"
     }
   ],
   "healthy": false
