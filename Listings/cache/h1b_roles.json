@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28T16:13:40Z",
+ "built_at": "2026-12-28T17:11:17Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -9413,6 +9413,11 @@
   "bmo": {
    "fetched_at": "2026-12-28T16:13:39Z",
    "label": "BMO",
+   "titles": []
+  },
+  "bmo campus": {
+   "fetched_at": "2026-12-28T17:11:16Z",
+   "label": "BMO (Campus)",
    "titles": []
   },
   "bmo financial": {
