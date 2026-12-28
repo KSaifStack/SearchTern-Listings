@@ -1,16 +1,6 @@
 {
   "sources": [
     {
-      "source": "md",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 2,
-      "new_per_second": null
-    },
-    {
       "source": "jobhive",
       "discovered": 0,
       "valid": 37953,
@@ -92,7 +82,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2426,
       "valid": 0,
       "seconds": 0.0,
@@ -102,7 +92,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2426,
       "valid": 0,
       "seconds": 0.0,
@@ -292,7 +282,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -302,7 +292,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -343,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 243,
+      "discovered": 242,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -362,8 +352,18 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 174,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 3,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 177,
+      "discovered": 173,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -422,16 +422,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 60,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "jobspy (indeed)",
       "discovered": 8,
       "valid": 0,
@@ -443,18 +433,18 @@
     }
   ],
   "totals": {
-    "sources": 44,
-    "discovered": 64938,
+    "sources": 43,
+    "discovered": 65047,
     "valid": 37953,
-    "new": 2,
+    "new": 0,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 56,
+    "closed": 54,
     "dead_links": 11
   },
   "notes": [],
-  "generated_at": "2026-12-28T12:11:29Z",
-  "elapsed_seconds": 174.6,
+  "generated_at": "2026-12-28T13:13:24Z",
+  "elapsed_seconds": 272.6,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +452,11 @@
       "light"
     ],
     "published": {
-      "listings": 28138,
-      "searchtern": 88340
+      "listings": 28284,
+      "searchtern": 88351
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T121239Z-916fa9d334a8",
+    "generation": "20261228T131458Z-b45f416a64ee",
     "publication_status": "published"
   }
 }
