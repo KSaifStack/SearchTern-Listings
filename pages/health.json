@@ -1,56 +1,46 @@
 {
-  "generated_at": "2026-12-28T16:14:19Z",
+  "generated_at": "2026-12-28T16:23:06Z",
   "totals": {
-    "sources": 45,
-    "discovered": 65135,
+    "sources": 44,
+    "discovered": 64879,
     "valid": 38518,
-    "new": 282,
+    "new": 26,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 301,
+    "closed": 24,
     "dead_links": 8
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28203,
-      "searchtern": 89127
+      "listings": 28210,
+      "searchtern": 89122
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T161554Z-93736a4c27d2",
+    "generation": "20261228T162420Z-a17691c45104",
     "publication_status": "published"
   },
   "sources": [
     {
+      "source": "md",
+      "rows": 0,
+      "new": 26,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 1617
+    },
+    {
       "source": "jobhive",
       "rows": 38518,
-      "new": 241,
-      "share_of_new_pct": 85.46,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 1048
-    },
-    {
-      "source": "md",
-      "rows": 0,
-      "new": 39,
-      "share_of_new_pct": 13.83,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 1591
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 2,
-      "share_of_new_pct": 0.71,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 231
     },
     {
       "source": "md:lilguy Live Feed",
@@ -123,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -373,16 +363,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:zapplyjobs New Grad SWE 2027",
       "rows": 0,
       "new": 0,
@@ -471,14 +451,24 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 33,
+    "checked": 13,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22404,
+  "linkless": 22421,
   "alerts": [
     {
       "kind": "failing",
@@ -518,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "81.7h since last data"
+      "detail": "81.9h since last data"
     }
   ],
   "healthy": false
