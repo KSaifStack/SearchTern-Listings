@@ -1,6 +1,16 @@
 {
   "sources": [
     {
+      "source": "md",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 6,
+      "new_per_second": null
+    },
+    {
       "source": "jobhive",
       "discovered": 0,
       "valid": 37953,
@@ -43,7 +53,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4616,
+      "discovered": 4617,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -53,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4616,
+      "discovered": 4617,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -282,16 +292,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 500,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 500,
       "valid": 0,
@@ -302,8 +302,18 @@
       "new_per_second": null
     },
     {
+      "source": "md:GodlyDonuts keryx Internships",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 494,
+      "discovered": 493,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 242,
+      "discovered": 238,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -352,18 +362,8 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 174,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 173,
+      "discovered": 177,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -403,7 +403,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 90,
+      "discovered": 89,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -422,8 +422,18 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 48,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 3,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "jobspy (indeed)",
-      "discovered": 8,
+      "discovered": 9,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,18 +443,18 @@
     }
   ],
   "totals": {
-    "sources": 43,
-    "discovered": 65047,
+    "sources": 44,
+    "discovered": 64922,
     "valid": 37953,
-    "new": 0,
+    "new": 6,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 54,
+    "closed": 71,
     "dead_links": 11
   },
   "notes": [],
-  "generated_at": "2026-12-28T13:13:24Z",
-  "elapsed_seconds": 272.6,
+  "generated_at": "2026-12-28T14:12:45Z",
+  "elapsed_seconds": 248.7,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -452,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28284,
-      "searchtern": 88351
+      "listings": 28313,
+      "searchtern": 88391
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T131458Z-b45f416a64ee",
+    "generation": "20261228T141444Z-2c701d5750db",
     "publication_status": "published"
   }
 }

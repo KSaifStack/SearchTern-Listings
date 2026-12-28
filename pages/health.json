@@ -1,27 +1,37 @@
 {
-  "generated_at": "2026-12-28T13:13:24Z",
+  "generated_at": "2026-12-28T14:12:46Z",
   "totals": {
-    "sources": 43,
-    "discovered": 65047,
+    "sources": 44,
+    "discovered": 64922,
     "valid": 37953,
-    "new": 0,
+    "new": 6,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 54,
+    "closed": 71,
     "dead_links": 11
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28284,
-      "searchtern": 88351
+      "listings": 28313,
+      "searchtern": 88391
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T131458Z-b45f416a64ee",
+    "generation": "20261228T141444Z-2c701d5750db",
     "publication_status": "published"
   },
   "sources": [
+    {
+      "source": "md",
+      "rows": 0,
+      "new": 6,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 1555
+    },
     {
       "source": "jobhive",
       "rows": 37953,
@@ -303,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -313,7 +323,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -364,16 +374,6 @@
     },
     {
       "source": "md:SuryaHarikrishnan Quant",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -443,6 +443,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -454,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 15,
+    "checked": 14,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22366,
+  "linkless": 22382,
   "alerts": [
     {
       "kind": "failing",
@@ -498,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "78.7h since last data"
+      "detail": "79.7h since last data"
     }
   ],
   "healthy": false
