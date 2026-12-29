@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T21:24:22Z",
+ "built_at": "2026-12-29T21:36:19Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -8146,6 +8146,47 @@
      "count": 1,
      "median_salary": 79309,
      "title": "PHYSICIAN- PGY4-DIAGNOSTIC RADIOLOGY"
+    }
+   ]
+  },
+  "barracuda networks": {
+   "fetched_at": "2026-12-29T21:36:17Z",
+   "label": "Barracuda Networks Inc.",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 137800,
+     "title": "BUSINESS SYSTEMS APPLICATION LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 192507,
+     "title": "DIRECTOR, BUSINESS SYSTEMS OPERATIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 157000,
+     "title": "MANAGER, BUSINESS SYSTEMS APPLICATIONS"
+    },
+    {
+     "count": 1,
+     "median_salary": 238500,
+     "title": "MANAGER, SOFTWARE ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 197000,
+     "title": "PRINCIPAL CLOUD SITE RELIABILITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 156700,
+     "title": "PRINCIPAL SOFTWARE ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 143860,
+     "title": "SALESFORCE DEVELOPER"
     }
    ]
   },
@@ -30996,7 +31037,7 @@
    ]
   },
   "illinois tool works": {
-   "fetched_at": "2026-11-13T16:55:40Z",
+   "fetched_at": "2026-12-29T21:36:17Z",
    "label": "Illinois Tool Works",
    "titles": [
     {
@@ -63226,6 +63267,11 @@
   "us internships public careers site": {
    "fetched_at": "2026-11-03T17:29:28Z",
    "label": "US Internships Public Careers Site",
+   "titles": []
+  },
+  "us kraft heinz": {
+   "fetched_at": "2026-12-29T21:36:18Z",
+   "label": "US Kraft Heinz",
    "titles": []
   },
   "uscampus pepsico": {
