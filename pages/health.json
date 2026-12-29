@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-29T09:13:30Z",
+  "generated_at": "2026-12-29T10:14:24Z",
   "totals": {
     "sources": 44,
-    "discovered": 65375,
+    "discovered": 65648,
     "valid": 38077,
-    "new": 11,
+    "new": 19,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 101,
+    "closed": 34,
     "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28060,
-      "searchtern": 88782
+      "listings": 28063,
+      "searchtern": 88781
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T091542Z-86a236f38464",
+    "generation": "20261229T101617Z-c205db6eded5",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 11,
+      "new": 19,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1946
+      "new_7d": 1857
     },
     {
       "source": "jobhive",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -283,6 +283,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:speedyapply SWE 2027 Intern Intl",
       "rows": 0,
       "new": 0,
@@ -354,16 +364,6 @@
     },
     {
       "source": "md:SuryaHarikrishnan Product",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 13,
+    "checked": 19,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22478,
+  "linkless": 22704,
   "alerts": [
     {
       "kind": "failing",
@@ -504,6 +504,11 @@
       "kind": "failing",
       "source": "oracle:WSP",
       "detail": "truncated"
+    },
+    {
+      "kind": "quiet",
+      "source": "breadth:TheMuse",
+      "detail": "49.2h since last data"
     }
   ],
   "healthy": false
