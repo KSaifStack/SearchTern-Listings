@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T16:12:26Z",
+ "built_at": "2026-12-29T17:12:01Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -23916,6 +23916,112 @@
      "count": 1,
      "median_salary": 116750,
      "title": "SENIOR CONTROLS ENGINEER"
+    }
+   ]
+  },
+  "fisher agencies": {
+   "fetched_at": "2026-12-29T17:12:01Z",
+   "label": "Fisher Agencies",
+   "titles": [
+    {
+     "count": 3,
+     "median_salary": 126131,
+     "title": "SENIOR QUALITY AUTOMATION ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 173500,
+     "title": "APPLICATIONS DEVELOPMENT TECHNICAL LEAD"
+    },
+    {
+     "count": 2,
+     "median_salary": 155324,
+     "title": "BUSINESS SYSTEMS ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 149781,
+     "title": "SENIOR APPLICATION DEVELOPER"
+    },
+    {
+     "count": 2,
+     "median_salary": 161250,
+     "title": "SENIOR DATABASE ADMINISTRATOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 157549,
+     "title": "SENIOR PRINCIPAL PRODUCT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 199680,
+     "title": "APPLICATION DEVELOPMENT TEAM LEADER"
+    },
+    {
+     "count": 1,
+     "median_salary": 76500,
+     "title": "ASSISTANT PROFESSOR, PROGRAM DIRECTOR GAME DEVELOPMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 136136,
+     "title": "AZURE TECHNICAL LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 173931,
+     "title": "CLINICAL AFFAIRS SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 147901,
+     "title": "CLOUD ENGINEER - AZURE"
+    },
+    {
+     "count": 1,
+     "median_salary": 135000,
+     "title": "DATA PLATFORM ADMINISTRATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 145000,
+     "title": "DATABASE DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 129000,
+     "title": "DEV OPS &AMP; TOOL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 58000,
+     "title": "ED AND CAREER COUNSELOR ESPORTS COUNSELOR, RECRUITMT ENROLL"
+    },
+    {
+     "count": 1,
+     "median_salary": 173495,
+     "title": "ELECTRICAL &AMP; INSTRUMENTATION E&AMP;I TECHNICAL CONSU"
+    },
+    {
+     "count": 1,
+     "median_salary": 158500,
+     "title": "ENGINEERING SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 40080,
+     "title": "GOLF DEVELOPMENT DIRECTOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 78000,
+     "title": "IT DATA ANALYST II"
+    },
+    {
+     "count": 1,
+     "median_salary": 124000,
+     "title": "LEAD ENGINEER"
     }
    ]
   },

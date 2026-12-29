@@ -1,56 +1,46 @@
 {
-  "generated_at": "2026-12-29T16:13:24Z",
+  "generated_at": "2026-12-29T17:12:27Z",
   "totals": {
-    "sources": 45,
-    "discovered": 65307,
+    "sources": 44,
+    "discovered": 65400,
     "valid": 34175,
-    "new": 536,
+    "new": 36,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 3279,
+    "closed": 63,
     "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27947,
-      "searchtern": 90531
+      "listings": 28125,
+      "searchtern": 90555
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T161531Z-7bc211696913",
+    "generation": "20261229T171358Z-67ddfbf51b0b",
     "publication_status": "published"
   },
   "sources": [
     {
+      "source": "md",
+      "rows": 0,
+      "new": 36,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 1958
+    },
+    {
       "source": "jobhive",
       "rows": 34175,
-      "new": 388,
-      "share_of_new_pct": 72.39,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 1026
-    },
-    {
-      "source": "md",
-      "rows": 0,
-      "new": 147,
-      "share_of_new_pct": 27.43,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 1926
-    },
-    {
-      "source": "freehire",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 0.19,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 60
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -123,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -413,6 +403,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:sndsh404 Summer 2027",
       "rows": 0,
       "new": 0,
@@ -443,16 +443,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:zapplyjobs New Grad Data Science 2027",
       "rows": 0,
       "new": 0,
@@ -474,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 150,
+    "checked": 6,
     "dead": 0,
     "days": 14
   },
-  "linkless": 18168,
+  "linkless": 18176,
   "alerts": [
     {
       "kind": "failing",
@@ -518,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "55.1h since last data"
+      "detail": "56.1h since last data"
     }
   ],
   "healthy": false
