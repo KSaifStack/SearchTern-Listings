@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T18:12:10Z",
+ "built_at": "2026-12-29T19:12:10Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -14636,7 +14636,7 @@
    "titles": []
   },
   "clarios": {
-   "fetched_at": "2026-11-14T18:50:33Z",
+   "fetched_at": "2026-12-29T19:12:08Z",
    "label": "Clarios",
    "titles": [
     {
@@ -59522,7 +59522,7 @@
    ]
   },
   "thermo fisher scientific": {
-   "fetched_at": "2026-11-14T18:50:35Z",
+   "fetched_at": "2026-12-29T19:12:09Z",
    "label": "Thermo Fisher Scientific",
    "titles": [
     {

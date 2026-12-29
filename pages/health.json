@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-29T18:12:48Z",
+  "generated_at": "2026-12-29T19:12:39Z",
   "totals": {
     "sources": 44,
-    "discovered": 65268,
+    "discovered": 65344,
     "valid": 34175,
-    "new": 16,
+    "new": 18,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 223,
+    "closed": 34,
     "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27962,
-      "searchtern": 90573
+      "listings": 27976,
+      "searchtern": 90589
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T181455Z-ef68c74a5c1d",
+    "generation": "20261229T191425Z-7f5c5add6ffd",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 15,
-      "share_of_new_pct": 93.75,
+      "new": 17,
+      "share_of_new_pct": 94.44,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1961
+      "new_7d": 1976
     },
     {
       "source": "jobhive",
       "rows": 34175,
       "new": 1,
-      "share_of_new_pct": 6.25,
+      "share_of_new_pct": 5.56,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1027
+      "new_7d": 1028
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -303,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -313,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -413,6 +413,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -451,24 +461,14 @@
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 1,
+    "checked": 5,
     "dead": 0,
     "days": 14
   },
-  "linkless": 17704,
+  "linkless": 17769,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "57.1h since last data"
+      "detail": "58.1h since last data"
     }
   ],
   "healthy": false
