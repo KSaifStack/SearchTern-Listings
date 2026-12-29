@@ -7,7 +7,17 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 34,
+      "new": 38,
+      "new_per_second": null
+    },
+    {
+      "source": "ats",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 3,
       "new_per_second": null
     },
     {
@@ -113,7 +123,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2258,
+      "discovered": 2253,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -123,7 +133,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 2218,
+      "discovered": 2217,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1796,
+      "discovered": 1793,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +163,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1442,
+      "discovered": 1438,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -262,16 +272,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 505,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:speedyapply AI New Grad USA",
       "discovered": 504,
       "valid": 0,
@@ -282,8 +282,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 500,
+      "source": "md:zapplyjobs New Grad 2027",
+      "discovered": 504,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -302,11 +302,31 @@
       "new_per_second": null
     },
     {
+      "source": "md:GodlyDonuts keryx Internships",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:speedyapply AI New Grad Intl",
       "discovered": 494,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 492,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 4,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -352,16 +372,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 192,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 4,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:SuryaHarikrishnan Quant",
       "discovered": 182,
       "valid": 0,
@@ -383,7 +393,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 161,
+      "discovered": 162,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,7 +443,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 45,
+      "discovered": 47,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -443,18 +453,18 @@
     }
   ],
   "totals": {
-    "sources": 44,
-    "discovered": 65440,
+    "sources": 45,
+    "discovered": 65729,
     "valid": 34175,
-    "new": 34,
+    "new": 41,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 87,
+    "closed": 115,
     "dead_links": 2
   },
   "notes": [],
-  "generated_at": "2026-12-29T22:12:15Z",
-  "elapsed_seconds": 228.7,
+  "generated_at": "2026-12-29T22:47:31Z",
+  "elapsed_seconds": 299.9,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +472,11 @@
       "light"
     ],
     "published": {
-      "listings": 28208,
-      "searchtern": 90600
+      "listings": 28004,
+      "searchtern": 90634
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T221336Z-42415a1d901e",
+    "generation": "20261229T224835Z-25626987b3f2",
     "publication_status": "published"
   }
 }

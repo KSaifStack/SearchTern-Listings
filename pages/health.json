@@ -1,36 +1,46 @@
 {
-  "generated_at": "2026-12-29T22:12:15Z",
+  "generated_at": "2026-12-29T22:47:31Z",
   "totals": {
-    "sources": 44,
-    "discovered": 65440,
+    "sources": 45,
+    "discovered": 65729,
     "valid": 34175,
-    "new": 34,
+    "new": 41,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 87,
+    "closed": 115,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28208,
-      "searchtern": 90600
+      "listings": 28004,
+      "searchtern": 90634
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T221336Z-42415a1d901e",
+    "generation": "20261229T224835Z-25626987b3f2",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 34,
-      "share_of_new_pct": 100.0,
+      "new": 38,
+      "share_of_new_pct": 92.68,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2187
+      "new_7d": 2111
+    },
+    {
+      "source": "ats",
+      "rows": 0,
+      "new": 3,
+      "share_of_new_pct": 7.32,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 162
     },
     {
       "source": "jobhive",
@@ -283,16 +293,6 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:speedyapply AI New Grad USA",
       "rows": 0,
       "new": 0,
@@ -303,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:zapplyjobs New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -323,7 +323,27 @@
       "new_7d": 0
     },
     {
+      "source": "md:GodlyDonuts keryx Internships",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:speedyapply AI New Grad Intl",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -364,16 +384,6 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +474,11 @@
     }
   ],
   "stale": {
-    "checked": 4,
+    "checked": 1,
     "dead": 0,
     "days": 14
   },
-  "linkless": 17871,
+  "linkless": 18009,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +518,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "61.1h since last data"
+      "detail": "61.7h since last data"
     }
   ],
   "healthy": false
