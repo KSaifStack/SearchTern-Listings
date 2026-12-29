@@ -1,46 +1,36 @@
 {
-  "generated_at": "2026-12-29T22:47:31Z",
+  "generated_at": "2026-12-29T23:12:41Z",
   "totals": {
-    "sources": 45,
-    "discovered": 65729,
+    "sources": 44,
+    "discovered": 65324,
     "valid": 34175,
-    "new": 41,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 115,
+    "closed": 24,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28004,
-      "searchtern": 90634
+      "listings": 27952,
+      "searchtern": 90575
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T224835Z-25626987b3f2",
+    "generation": "20261229T231448Z-5648c3217ae1",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 38,
-      "share_of_new_pct": 92.68,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 2111
-    },
-    {
-      "source": "ats",
-      "rows": 0,
       "new": 3,
-      "share_of_new_pct": 7.32,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 162
+      "new_7d": 2113
     },
     {
       "source": "jobhive",
@@ -293,16 +283,6 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad USA",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:zapplyjobs New Grad 2027",
       "rows": 0,
       "new": 0,
@@ -313,7 +293,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:speedyapply AI New Grad USA",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -333,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad Intl",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -343,7 +323,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:speedyapply AI New Grad Intl",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -443,7 +423,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs Canada 2027",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -454,6 +434,16 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -474,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 1,
+    "checked": 0,
     "dead": 0,
     "days": 14
   },
-  "linkless": 18009,
+  "linkless": 18012,
   "alerts": [
     {
       "kind": "failing",
@@ -518,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "61.7h since last data"
+      "detail": "62.1h since last data"
     }
   ],
   "healthy": false
