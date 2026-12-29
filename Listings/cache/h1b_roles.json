@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28T19:06:18Z",
+ "built_at": "2026-12-29T01:05:43Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -41824,6 +41824,112 @@
   "navy federal": {
    "fetched_at": "2026-10-25T14:47:34Z",
    "label": "Navy Federal",
+   "titles": [
+    {
+     "count": 20,
+     "median_salary": 173771,
+     "title": "SENIOR DATA ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 145666,
+     "title": "APPLICATION ENGINEER"
+    },
+    {
+     "count": 8,
+     "median_salary": 103266,
+     "title": "BUSINESS INTEL ANALYST"
+    },
+    {
+     "count": 7,
+     "median_salary": 168230,
+     "title": "AI ML ENGINEER"
+    },
+    {
+     "count": 7,
+     "median_salary": 111507,
+     "title": "DATA SCIENTIST"
+    },
+    {
+     "count": 7,
+     "median_salary": 132886,
+     "title": "SR. DATA SCIENTIST"
+    },
+    {
+     "count": 5,
+     "median_salary": 174598,
+     "title": "PRINCIPAL DATA SCIENTIST"
+    },
+    {
+     "count": 5,
+     "median_salary": 140000,
+     "title": "SENIOR DATA SCIENTIST"
+    },
+    {
+     "count": 5,
+     "median_salary": 165125,
+     "title": "SENIOR PLATFORM ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 127499,
+     "title": "DEV OPS ENGINEER"
+    },
+    {
+     "count": 4,
+     "median_salary": 172500,
+     "title": "DIGITAL ENGINEER IV"
+    },
+    {
+     "count": 4,
+     "median_salary": 169953,
+     "title": "SENIOR APPLICATION ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 120826,
+     "title": "BUSINESS SOLUTIONS DEVELOPER III"
+    },
+    {
+     "count": 3,
+     "median_salary": 154000,
+     "title": "BUSINESS SOLUTIONS DEVELOPER IV"
+    },
+    {
+     "count": 3,
+     "median_salary": 125000,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 145105,
+     "title": "DEVOPS ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 195337,
+     "title": "PRINCIPAL APPLICATION ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 189046,
+     "title": "PRINCIPAL DATA ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 162505,
+     "title": "SR SYSTEMS ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 131373,
+     "title": "SR. DATA ANALYST"
+    }
+   ]
+  },
+  "navy federal credit union": {
+   "fetched_at": "2026-12-29T01:05:43Z",
+   "label": "Navy Federal Credit Union",
    "titles": [
     {
      "count": 20,

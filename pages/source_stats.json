@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 22,
+      "new": 54,
       "new_per_second": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4647,
+      "discovered": 4649,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4647,
+      "discovered": 4649,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -93,7 +93,7 @@
     },
     {
       "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2433,
+      "discovered": 2434,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -103,7 +103,7 @@
     },
     {
       "source": "md:cvrve New Grad",
-      "discovered": 2433,
+      "discovered": 2434,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -113,7 +113,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2243,
+      "discovered": 2246,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -123,7 +123,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 2211,
+      "discovered": 2214,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -193,7 +193,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 969,
+      "discovered": 966,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -242,6 +242,16 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 663,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 4,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs Internships 2027",
       "discovered": 600,
       "valid": 0,
@@ -272,7 +282,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -282,7 +292,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -332,18 +342,8 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 401,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 3,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:SuryaHarikrishnan Product",
-      "discovered": 288,
+      "discovered": 287,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +353,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 230,
+      "discovered": 226,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -383,7 +383,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 168,
+      "discovered": 167,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65444,
+    "discovered": 65709,
     "valid": 38077,
-    "new": 22,
+    "new": 54,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 210,
+    "closed": 104,
     "dead_links": 10
   },
   "notes": [],
-  "generated_at": "2026-12-29T00:14:54Z",
-  "elapsed_seconds": 358.0,
+  "generated_at": "2026-12-29T01:06:13Z",
+  "elapsed_seconds": 386.5,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28198,
-      "searchtern": 88745
+      "listings": 27986,
+      "searchtern": 88696
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T001710Z-f98c6ae1aec0",
+    "generation": "20261229T010756Z-b25ca9cc027e",
     "publication_status": "published"
   }
 }
