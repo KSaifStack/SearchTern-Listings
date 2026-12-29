@@ -1,27 +1,37 @@
 {
-  "generated_at": "2026-12-29T05:12:21Z",
+  "generated_at": "2026-12-29T06:16:06Z",
   "totals": {
-    "sources": 43,
-    "discovered": 65289,
+    "sources": 44,
+    "discovered": 66029,
     "valid": 38077,
-    "new": 0,
+    "new": 16,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 68,
+    "closed": 44,
     "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28071,
-      "searchtern": 88768
+      "listings": 28084,
+      "searchtern": 88796
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T051355Z-2f2a743a02da",
+    "generation": "20261229T061730Z-3a90eaf66a00",
     "publication_status": "published"
   },
   "sources": [
+    {
+      "source": "md",
+      "rows": 0,
+      "new": 16,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 1936
+    },
     {
       "source": "jobhive",
       "rows": 38077,
@@ -30,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 619
+      "new_7d": 618
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -103,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -113,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -204,6 +214,16 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,16 +403,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
@@ -454,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 13,
+    "checked": 15,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22761,
+  "linkless": 22917,
   "alerts": [
     {
       "kind": "failing",
