@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T19:12:10Z",
+ "built_at": "2026-12-29T21:24:22Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -25146,6 +25146,112 @@
    "fetched_at": "2026-11-29T20:04:40Z",
    "label": "Freseniusmedicalcare",
    "titles": []
+  },
+  "freudenberg": {
+   "fetched_at": "2026-12-29T21:24:22Z",
+   "label": "Freudenberg",
+   "titles": [
+    {
+     "count": 6,
+     "median_salary": 105321,
+     "title": "SENIOR APPLICATION ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 123649,
+     "title": "EMBEDDED SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 85121,
+     "title": "MANUFACTURING ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 140000,
+     "title": "PRODUCT DESIGN AND AI SCIENTIST"
+    },
+    {
+     "count": 2,
+     "median_salary": 99190,
+     "title": "PRODUCT DEVELOPMENT ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 101699,
+     "title": "QUALITY ENGINEER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 102731,
+     "title": "BATTERY SYSTEMS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 90000,
+     "title": "BATTERY SYSTEMS VALIDATION ENGINEER I"
+    },
+    {
+     "count": 1,
+     "median_salary": 90000,
+     "title": "BATTERY SYSTEMS VALIDATION ENGINEER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 151770,
+     "title": "CORPORATE QUALITY ENGINEER LEAD"
+    },
+    {
+     "count": 1,
+     "median_salary": 108000,
+     "title": "DATA ARCHITECT"
+    },
+    {
+     "count": 1,
+     "median_salary": 95375,
+     "title": "ELECTRICAL ENGINEER 1"
+    },
+    {
+     "count": 1,
+     "median_salary": 96690,
+     "title": "ELECTROCHEMICAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 96690,
+     "title": "ELECTROMECHANICAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 90034,
+     "title": "ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 70040,
+     "title": "HEALTH SAFETY AND ENVIRONMENT SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 160000,
+     "title": "MANAGER, CAE ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 175000,
+     "title": "MANAGER, SYSTEM INTEGRATION ENGINEERING"
+    },
+    {
+     "count": 1,
+     "median_salary": 105422,
+     "title": "MATERIALS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 125000,
+     "title": "MATERIALS INFOMATICS SCIENTIST"
+    }
+   ]
   },
   "fuku": {
    "fetched_at": "2026-12-15T16:12:11Z",
