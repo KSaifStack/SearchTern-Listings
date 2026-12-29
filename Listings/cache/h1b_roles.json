@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T01:05:43Z",
+ "built_at": "2026-12-29T03:04:50Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -23874,6 +23874,17 @@
      "count": 1,
      "median_salary": 275000,
      "title": "STAFF MECHANICAL ENGINEER - HANDS"
+    }
+   ]
+  },
+  "first financial bank": {
+   "fetched_at": "2026-12-29T03:04:49Z",
+   "label": "First Financial Bank",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 60000,
+     "title": "CREDIT ANALYST"
     }
    ]
   },
