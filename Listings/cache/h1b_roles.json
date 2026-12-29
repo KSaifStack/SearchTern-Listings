@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T17:12:01Z",
+ "built_at": "2026-12-29T18:12:10Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -62917,6 +62917,77 @@
      "count": 59,
      "median_salary": 68141,
      "title": "MEDICAL RESIDENT"
+    }
+   ]
+  },
+  "university of virginia": {
+   "fetched_at": "2026-12-29T18:12:09Z",
+   "label": "University of Virginia",
+   "titles": [
+    {
+     "count": 12,
+     "median_salary": 133950,
+     "title": "ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 5,
+     "median_salary": 80100,
+     "title": "CLINICAL INSTRUCTOR"
+    },
+    {
+     "count": 4,
+     "median_salary": 200950,
+     "title": "ASSOCIATE PROFESSOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 80100,
+     "title": "CLINICAL INSTRUCOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 235000,
+     "title": "SENIOR INVESTMENT ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 103000,
+     "title": "ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 95680,
+     "title": "BI DATABASE DEVELOPER"
+    },
+    {
+     "count": 1,
+     "median_salary": 74720,
+     "title": "CLINICAL INSTRUCTOR FELLOW"
+    },
+    {
+     "count": 1,
+     "median_salary": 750000,
+     "title": "CLINICAL PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 222500,
+     "title": "CLINICIAN PHYSICIAN"
+    },
+    {
+     "count": 1,
+     "median_salary": 100000,
+     "title": "OPERATIONS ASSOCIATE"
+    },
+    {
+     "count": 1,
+     "median_salary": 50000,
+     "title": "ORTHOTICS AND PROSTHETICS RESIDENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 225000,
+     "title": "SENIOR INVESTMENT ASSOCIATE CHINA FOCUS"
     }
    ]
   },
