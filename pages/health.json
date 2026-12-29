@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-29T01:06:13Z",
+  "generated_at": "2026-12-29T02:15:40Z",
   "totals": {
     "sources": 44,
-    "discovered": 65709,
+    "discovered": 65873,
     "valid": 38077,
-    "new": 54,
+    "new": 39,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 104,
+    "closed": 57,
     "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27986,
-      "searchtern": 88696
+      "listings": 28080,
+      "searchtern": 88810
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T010756Z-b25ca9cc027e",
+    "generation": "20261229T021714Z-afd787988b93",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 54,
+      "new": 39,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1932
+      "new_7d": 1969
     },
     {
       "source": "jobhive",
@@ -253,7 +253,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply SWE 2027",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -263,7 +263,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:speedyapply SWE 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 15,
+    "checked": 14,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22676,
+  "linkless": 22806,
   "alerts": [
     {
       "kind": "failing",
