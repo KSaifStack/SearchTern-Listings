@@ -1,46 +1,56 @@
 {
-  "generated_at": "2026-12-29T14:15:08Z",
+  "generated_at": "2026-12-29T16:13:24Z",
   "totals": {
-    "sources": 44,
-    "discovered": 65880,
-    "valid": 38077,
-    "new": 19,
+    "sources": 45,
+    "discovered": 65307,
+    "valid": 34175,
+    "new": 536,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 53,
-    "dead_links": 8
+    "closed": 3279,
+    "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27358,
-      "searchtern": 87266
+      "listings": 27947,
+      "searchtern": 90531
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T141642Z-d6d7cd6979c3",
+    "generation": "20261229T161531Z-7bc211696913",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
-      "rows": 0,
-      "new": 19,
-      "share_of_new_pct": 100.0,
+      "source": "jobhive",
+      "rows": 34175,
+      "new": 388,
+      "share_of_new_pct": 72.39,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1779
+      "new_7d": 1026
     },
     {
-      "source": "jobhive",
-      "rows": 38077,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "source": "md",
+      "rows": 0,
+      "new": 147,
+      "share_of_new_pct": 27.43,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 638
+      "new_7d": 1926
+    },
+    {
+      "source": "freehire",
+      "rows": 0,
+      "new": 1,
+      "share_of_new_pct": 0.19,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 60
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -253,16 +263,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:speedyapply SWE 2027",
       "rows": 0,
       "new": 0,
@@ -303,6 +303,16 @@
       "new_7d": 0
     },
     {
+      "source": "md:zapplyjobs New Grad 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
@@ -334,16 +344,6 @@
     },
     {
       "source": "md:speedyapply AI New Grad USA",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "md:zapplyjobs New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -443,6 +443,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:zapplyjobs New Grad Data Science 2027",
       "rows": 0,
       "new": 0,
@@ -464,11 +474,11 @@
     }
   ],
   "stale": {
-    "checked": 16,
-    "dead": 10,
+    "checked": 150,
+    "dead": 0,
     "days": 14
   },
-  "linkless": 22845,
+  "linkless": 18168,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +518,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "53.2h since last data"
+      "detail": "55.1h since last data"
     }
   ],
   "healthy": false

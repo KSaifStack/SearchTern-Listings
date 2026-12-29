@@ -1,29 +1,39 @@
 {
   "sources": [
     {
+      "source": "jobhive",
+      "discovered": 0,
+      "valid": 34175,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "note": "60d README window / 90d listings window, age is its only liveness signal",
+      "new": 388,
+      "new_per_second": null
+    },
+    {
       "source": "md",
       "discovered": 0,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 19,
+      "new": 147,
       "new_per_second": null
     },
     {
-      "source": "jobhive",
+      "source": "freehire",
       "discovered": 0,
-      "valid": 38077,
+      "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 0,
+      "new": 1,
       "new_per_second": null
     },
     {
       "source": "md:aprameyak Summer 2027",
-      "discovered": 8415,
+      "discovered": 8418,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +143,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1792,
+      "discovered": 1794,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -232,16 +242,6 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 779,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 4,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:speedyapply SWE 2027",
       "discovered": 684,
       "valid": 0,
@@ -274,6 +274,16 @@
     {
       "source": "md:speedyapply SWE 2027 Intern Intl",
       "discovered": 517,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:zapplyjobs New Grad 2027",
+      "discovered": 502,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -322,16 +332,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 475,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:zshah101 Automated List",
       "discovered": 422,
       "valid": 0,
@@ -353,7 +353,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 208,
+      "discovered": 271,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -422,8 +422,18 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 88,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 59,
+      "discovered": 82,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -443,18 +453,18 @@
     }
   ],
   "totals": {
-    "sources": 44,
-    "discovered": 65880,
-    "valid": 38077,
-    "new": 19,
+    "sources": 45,
+    "discovered": 65307,
+    "valid": 34175,
+    "new": 536,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 53,
-    "dead_links": 8
+    "closed": 3279,
+    "dead_links": 3
   },
   "notes": [],
-  "generated_at": "2026-12-29T14:15:08Z",
-  "elapsed_seconds": 373.8,
+  "generated_at": "2026-12-29T16:13:24Z",
+  "elapsed_seconds": 282.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +472,11 @@
       "light"
     ],
     "published": {
-      "listings": 27358,
-      "searchtern": 87266
+      "listings": 27947,
+      "searchtern": 90531
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T141642Z-d6d7cd6979c3",
+    "generation": "20261229T161531Z-7bc211696913",
     "publication_status": "published"
   }
 }

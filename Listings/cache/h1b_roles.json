@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T12:37:00Z",
+ "built_at": "2026-12-29T16:12:26Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -3728,6 +3728,11 @@
     }
    ]
   },
+  "amh": {
+   "fetched_at": "2026-12-29T16:12:19Z",
+   "label": "AMH",
+   "titles": []
+  },
   "amplify": {
    "fetched_at": "2026-12-09T21:59:04Z",
    "label": "Amplify",
@@ -4028,6 +4033,11 @@
      "title": "VICE PRESIDENT, SQL DEVELOPMENT"
     }
    ]
+  },
+  "ao central": {
+   "fetched_at": "2026-12-29T16:12:20Z",
+   "label": "AO Central",
+   "titles": []
   },
   "ao garcia agency": {
    "fetched_at": "2026-12-28T01:12:21Z",
@@ -24721,7 +24731,7 @@
    ]
   },
   "four seasons": {
-   "fetched_at": "2026-11-06T00:34:10Z",
+   "fetched_at": "2026-12-29T16:12:21Z",
    "label": "Four Seasons",
    "titles": [
     {
@@ -50057,6 +50067,112 @@
    "label": "rolandberger",
    "titles": []
   },
+  "rolls royce intern graduate": {
+   "fetched_at": "2026-12-29T16:12:22Z",
+   "label": "Rolls-Royce (Intern Graduate)",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 111036,
+     "title": "SR. ELECTRICAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 74160,
+     "title": "ASSOCIATE APPLICATIONS ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 74000,
+     "title": "ASSOCIATE BUYER"
+    },
+    {
+     "count": 1,
+     "median_salary": 72875,
+     "title": "ASSOCIATE QUALITY CONTROL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 69530,
+     "title": "ASSOCIATE QUALITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 68000,
+     "title": "ASSOCIATE QUALITY ENGINEER - SITE CALL MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 202679,
+     "title": "DIRECTOR NETWORK AND DISTRIBUTION"
+    },
+    {
+     "count": 1,
+     "median_salary": 97434,
+     "title": "INDUSTRIAL ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 93642,
+     "title": "LEAN MANUFACTURING ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 98325,
+     "title": "PROCESS IMPROVEMENT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 98325,
+     "title": "QUALITY CONTROL ENGINEER-FMEA MODERATOR"
+    },
+    {
+     "count": 1,
+     "median_salary": 80904,
+     "title": "QUALITY ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 104000,
+     "title": "QUALITY IMPROVEMENT ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 156695,
+     "title": "SENIOR CERTIFICATION SPECIALIST"
+    },
+    {
+     "count": 1,
+     "median_salary": 98856,
+     "title": "SERVICE ENGINEER - ELECTRONICS"
+    },
+    {
+     "count": 1,
+     "median_salary": 109000,
+     "title": "SR BUYER - STRATEGIC PURCHASING REMANUFACTURING &AMP; OVERHAUL"
+    },
+    {
+     "count": 1,
+     "median_salary": 125861,
+     "title": "SR PROJECT ENGINEER- ENGINEERING CHANGES MANAGEMENT"
+    },
+    {
+     "count": 1,
+     "median_salary": 115000,
+     "title": "SR. APPLICATIONS ENGINEER - MECHANICAL"
+    },
+    {
+     "count": 1,
+     "median_salary": 122535,
+     "title": "SR. CALIBRATION ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 142475,
+     "title": "SR. MANAGER SUSTAINABLE SOLUTIONS"
+    }
+   ]
+  },
   "rollsroyce intern graduate": {
    "fetched_at": "2026-12-01T18:50:31Z",
    "label": "Rollsroyce (Intern Graduate)",
@@ -51579,6 +51695,112 @@
      "count": 1,
      "median_salary": 92914,
      "title": "MARKETING ANALYTICS MANAGER"
+    }
+   ]
+  },
+  "samsung electronics": {
+   "fetched_at": "2026-12-29T16:12:23Z",
+   "label": "Samsung Electronics",
+   "titles": [
+    {
+     "count": 7,
+     "median_salary": 167727,
+     "title": "ENGINEER III, SYSTEM STRUCTURE DESIGN"
+    },
+    {
+     "count": 6,
+     "median_salary": 139224,
+     "title": "ENGINEER II, SOFTWARE ANALYSIS ENGINEERING"
+    },
+    {
+     "count": 5,
+     "median_salary": 190000,
+     "title": "ENGINEER II, MACHINE LEARNING SOFTWARE"
+    },
+    {
+     "count": 5,
+     "median_salary": 222600,
+     "title": "ENGINEER III, MACHINE LEARNING SOFTWARE"
+    },
+    {
+     "count": 5,
+     "median_salary": 215000,
+     "title": "SENIOR PROFESSIONAL I, PRODUCT MANAGEMENT"
+    },
+    {
+     "count": 5,
+     "median_salary": 190000,
+     "title": "STAFF ENGINEER I, SYSTEM STRUCTURE DESIGN"
+    },
+    {
+     "count": 4,
+     "median_salary": 187649,
+     "title": "ENGINEER III, DATA ENGINEERING"
+    },
+    {
+     "count": 4,
+     "median_salary": 161000,
+     "title": "ENGINEER III, SOFTWARE ANALYSIS ENGINEERING"
+    },
+    {
+     "count": 4,
+     "median_salary": 118830,
+     "title": "PROFESSIONAL I, SOFTWARE QUALITY ASSURANCE"
+    },
+    {
+     "count": 4,
+     "median_salary": 140019,
+     "title": "PROFESSIONAL II, R&AMP;D PROJECT MANAGEMENT"
+    },
+    {
+     "count": 4,
+     "median_salary": 159500,
+     "title": "SENIOR PROFESSIONAL I, BUSINESS PERFORMANCE MANAGEMENT"
+    },
+    {
+     "count": 3,
+     "median_salary": 117000,
+     "title": "DESIGNER I, INTERACTION DESIGN"
+    },
+    {
+     "count": 3,
+     "median_salary": 136000,
+     "title": "ENGINEER II, SYSTEM STRUCTURE DESIGN"
+    },
+    {
+     "count": 3,
+     "median_salary": 108000,
+     "title": "PROFESSIONAL II, BUSINESS PERFORMANCE MANAGEMENT"
+    },
+    {
+     "count": 3,
+     "median_salary": 180843,
+     "title": "PROFESSIONAL III, R&AMP;D PROJECT MANAGEMENT"
+    },
+    {
+     "count": 3,
+     "median_salary": 184000,
+     "title": "SENIOR PROFESSIONAL I, B2B PRE POST SALES"
+    },
+    {
+     "count": 3,
+     "median_salary": 200000,
+     "title": "STAFF ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 162000,
+     "title": "4G 5G CALL PROCESSING RAN SME"
+    },
+    {
+     "count": 2,
+     "median_salary": 134000,
+     "title": "DESIGNER, PRODUCT DESIGN"
+    },
+    {
+     "count": 2,
+     "median_salary": 313000,
+     "title": "DIRECTOR OF SOFTWARE ENGINEERING, ECOMMERCE UPPER FUNNEL"
     }
    ]
   },
@@ -54816,8 +55038,8 @@
    ]
   },
   "som": {
-   "fetched_at": "2026-11-06T00:34:17Z",
-   "label": "som",
+   "fetched_at": "2026-12-29T16:12:24Z",
+   "label": "SOM",
    "titles": []
   },
   "sompo": {
@@ -54976,6 +55198,11 @@
      "title": "SPECIALIST, BENEFITS"
     }
    ]
+  },
+  "spgi": {
+   "fetched_at": "2026-12-29T16:12:24Z",
+   "label": "SPGI",
+   "titles": []
   },
   "spieldenner financial": {
    "fetched_at": "2026-12-27T19:12:05Z",
@@ -56675,6 +56902,27 @@
      "count": 1,
      "median_salary": 252000,
      "title": "VICE PRESIDENT, TREASURER AND HEAD OF CAPITAL PLANNING"
+    }
+   ]
+  },
+  "sunoco": {
+   "fetched_at": "2026-12-29T16:12:25Z",
+   "label": "Sunoco",
+   "titles": [
+    {
+     "count": 1,
+     "median_salary": 151200,
+     "title": "LEAD SPECIALIST - IT APPS DEV"
+    },
+    {
+     "count": 1,
+     "median_salary": 184035,
+     "title": "MANAGER - IT SAP"
+    },
+    {
+     "count": 1,
+     "median_salary": 81000,
+     "title": "SPECIALIST - UNBRANDED SALES"
     }
    ]
   },

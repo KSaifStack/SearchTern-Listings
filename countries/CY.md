@@ -1,6 +1,6 @@
 # 🇨🇾 Cyprus — SearchTern Listings
 
-**3 listings** as of December 29, 2026
+**2 listings** as of December 29, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -42,4 +42,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261229T141642Z-d6d7cd6979c3 -->
+<!-- searchtern:generation 20261229T161531Z-7bc211696913 -->
