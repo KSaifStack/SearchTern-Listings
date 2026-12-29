@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-29T06:16:06Z",
+  "generated_at": "2026-12-29T07:16:30Z",
   "totals": {
     "sources": 44,
-    "discovered": 66029,
+    "discovered": 65956,
     "valid": 38077,
-    "new": 16,
+    "new": 12,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 44,
+    "closed": 73,
     "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28084,
-      "searchtern": 88796
+      "listings": 28225,
+      "searchtern": 88785
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T061730Z-3a90eaf66a00",
+    "generation": "20261229T071844Z-1622ab5678df",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 16,
+      "new": 12,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1936
+      "new_7d": 1929
     },
     {
       "source": "jobhive",
@@ -223,16 +223,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:speedyapply SWE New Grad USA",
       "rows": 0,
       "new": 0,
@@ -244,6 +234,16 @@
     },
     {
       "source": "md:speedyapply AI 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 15,
+    "checked": 14,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22917,
+  "linkless": 22860,
   "alerts": [
     {
       "kind": "failing",
