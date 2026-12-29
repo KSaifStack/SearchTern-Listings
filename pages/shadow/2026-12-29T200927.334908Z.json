@@ -4,7 +4,7 @@
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 11174,
+   "count": 11198,
    "kind": "ats_identity_split"
   },
   {
@@ -603,9 +603,9 @@
   }
  ],
  "base": {
-  "identities": 90555,
+  "identities": 90625,
   "path": "pages/searchtern.json",
-  "rows": 90555
+  "rows": 90625
  },
  "dropped_at_write": {
   "by_reason": {
@@ -643,7 +643,7 @@
    "ttl_hours": 168
   },
   {
-   "age_hours": 689.68,
+   "age_hours": 692.69,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
@@ -651,21 +651,21 @@
   },
   {
    "age_hours": -0.04,
-   "rows": 662,
+   "rows": 125,
    "source": "jobspy",
-   "status": "rejected:shrunken",
+   "status": "ok",
    "ttl_hours": 72
   },
   {
    "age_hours": -0.01,
-   "rows": 47589,
+   "rows": 47580,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48
   },
   {
    "age_hours": -0.02,
-   "rows": 7,
+   "rows": 6,
    "source": "skill",
    "status": "ok",
    "ttl_hours": 168
@@ -686,7 +686,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2026-12-29T17:09:08.383964+00:00",
+ "generated_at": "2026-12-29T20:09:27.334908+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -714,7 +714,7 @@
  "source_contributions": [
   {
    "added": 0,
-   "age_hours": 4.67,
+   "age_hours": 7.68,
    "class": "direct_ats",
    "duplicates": 353,
    "rows": 671,
@@ -725,7 +725,7 @@
   },
   {
    "added": 0,
-   "age_hours": 4.04,
+   "age_hours": 7.05,
    "class": "direct_ats",
    "duplicates": 962,
    "rows": 4531,
@@ -736,7 +736,7 @@
   },
   {
    "added": 0,
-   "age_hours": 4.59,
+   "age_hours": 7.6,
    "class": "priority_ats",
    "duplicates": 213,
    "rows": 305,
@@ -747,7 +747,7 @@
   },
   {
    "added": 0,
-   "age_hours": 4.69,
+   "age_hours": 7.69,
    "class": "aggregators",
    "duplicates": 11,
    "rows": 15,
@@ -758,7 +758,7 @@
   },
   {
    "added": 0,
-   "age_hours": 4.69,
+   "age_hours": 7.7,
    "class": "aggregators",
    "duplicates": 0,
    "rows": 126,
@@ -774,10 +774,10 @@
   "dropped_at_write": 1629,
   "duplicates": 1539,
   "expired_snapshots": 5,
-  "production_rows": 90555,
+  "production_rows": 90625,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 90555,
+  "shadow_rows": 90625,
   "unexplained_removed": 0
  }
 }

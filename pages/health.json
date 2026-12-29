@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-29T19:12:39Z",
+  "generated_at": "2026-12-29T20:12:32Z",
   "totals": {
     "sources": 44,
-    "discovered": 65344,
+    "discovered": 65319,
     "valid": 34175,
-    "new": 18,
+    "new": 154,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 34,
-    "dead_links": 3
+    "closed": 183,
+    "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27976,
-      "searchtern": 90589
+      "listings": 28182,
+      "searchtern": 90625
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T191425Z-7f5c5add6ffd",
+    "generation": "20261229T201351Z-499977d0eda2",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 17,
-      "share_of_new_pct": 94.44,
+      "new": 154,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1976
+      "new_7d": 2130
     },
     {
       "source": "jobhive",
       "rows": 34175,
-      "new": 1,
-      "share_of_new_pct": 5.56,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
@@ -283,7 +283,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply SWE 2027 Intern Intl",
+      "source": "md:speedyapply AI New Grad USA",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -333,7 +333,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad USA",
+      "source": "md:speedyapply SWE 2027 Intern Intl",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 5,
+    "checked": 13,
     "dead": 0,
     "days": 14
   },
-  "linkless": 17769,
+  "linkless": 17779,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "58.1h since last data"
+      "detail": "59.1h since last data"
     }
   ],
   "healthy": false

@@ -1,10 +1,10 @@
 {
  "class": "aggregators",
  "etag": "",
- "fetched_at": "2026-12-29T19:11:37.736529+00:00",
+ "fetched_at": "2026-12-29T20:11:38.238510+00:00",
  "provenance": "fetch",
  "rejections": 0,
- "rows": 100,
+ "rows": 125,
  "source": "jobspy",
  "status": "ok",
  "ttl_hours": 72
