@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-28T23:14:32Z",
+  "generated_at": "2026-12-29T00:14:54Z",
   "totals": {
     "sources": 44,
-    "discovered": 65492,
-    "valid": 38518,
-    "new": 110,
+    "discovered": 65444,
+    "valid": 38077,
+    "new": 22,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 175,
+    "closed": 210,
     "dead_links": 10
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28149,
-      "searchtern": 89141
+      "listings": 28198,
+      "searchtern": 88745
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261228T231645Z-e44e90c21308",
+    "generation": "20261229T001710Z-f98c6ae1aec0",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 110,
+      "new": 22,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1865
+      "new_7d": 1884
     },
     {
       "source": "jobhive",
-      "rows": 38518,
+      "rows": 38077,
       "new": 0,
       "share_of_new_pct": 0.0,
       "new_per_second": null,
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -293,7 +293,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -303,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -343,7 +343,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "md:zshah101 Automated List",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -353,7 +353,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zshah101 Automated List",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,7 +393,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:ApplyGuy New Grad",
+      "source": "md:LorenzoLaCorte EU Internships 2026",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -403,7 +403,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:LorenzoLaCorte EU Internships 2026",
+      "source": "md:ApplyGuy New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 32,
+    "checked": 20,
     "dead": 13,
     "days": 14
   },
-  "linkless": 22627,
+  "linkless": 22584,
   "alerts": [
     {
       "kind": "failing",
