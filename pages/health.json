@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-30T10:12:31Z",
+  "generated_at": "2026-12-30T11:12:23Z",
   "totals": {
     "sources": 44,
-    "discovered": 65340,
+    "discovered": 65318,
     "valid": 33821,
-    "new": 7,
+    "new": 15,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 91,
+    "closed": 80,
     "dead_links": 5
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28549,
-      "searchtern": 91843
+      "listings": 28753,
+      "searchtern": 91922
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261230T101441Z-a27083ed74b4",
+    "generation": "20261230T111413Z-3e6d191519f2",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 7,
+      "new": 15,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1925
+      "new_7d": 1930
     },
     {
       "source": "jobhive",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1034
+      "new_7d": 719
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -293,7 +293,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -303,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -443,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -453,7 +453,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 2,
+    "checked": 3,
     "dead": 2,
     "days": 14
   },
-  "linkless": 17767,
+  "linkless": 17736,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "73.1h since last data"
+      "detail": "74.1h since last data"
     }
   ],
   "healthy": false
