@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-30T05:12:34Z",
+  "generated_at": "2026-12-30T06:12:51Z",
   "totals": {
     "sources": 44,
-    "discovered": 65483,
+    "discovered": 65505,
     "valid": 33821,
-    "new": 3,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 42,
+    "closed": 67,
     "dead_links": 5
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28686,
-      "searchtern": 91811
+      "listings": 28572,
+      "searchtern": 91814
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261230T051356Z-f73c81154f3f",
+    "generation": "20261230T061423Z-c48dc5569899",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 3,
-      "share_of_new_pct": 100.0,
+      "new": 5,
+      "share_of_new_pct": 71.43,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2195
+      "new_7d": 2019
     },
     {
       "source": "jobhive",
       "rows": 33821,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "new": 2,
+      "share_of_new_pct": 28.57,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1031
+      "new_7d": 1033
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -293,7 +293,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -313,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:zapplyjobs New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -433,7 +433,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs New Grad Data Science 2027",
+      "source": "md:zapplyjobs Canada 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -443,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs Canada 2027",
+      "source": "md:zapplyjobs New Grad Data Science 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 3,
+    "checked": 2,
     "dead": 2,
     "days": 14
   },
-  "linkless": 17913,
+  "linkless": 17927,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "68.1h since last data"
+      "detail": "69.1h since last data"
     }
   ],
   "healthy": false
