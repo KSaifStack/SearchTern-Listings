@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 34,
+      "new": 20,
       "new_per_second": null
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2253,
+      "discovered": 2257,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -123,7 +123,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 2217,
+      "discovered": 2216,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1438,
+      "discovered": 1442,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -173,7 +173,7 @@
     },
     {
       "source": "md:zshah101 Summer 2027 US",
-      "discovered": 1078,
+      "discovered": 1086,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -193,7 +193,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 977,
+      "discovered": 976,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 263,
+      "discovered": 267,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -412,8 +412,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs Canada 2027",
-      "discovered": 86,
+      "source": "md:zapplyjobs New Grad Data Science 2027",
+      "discovered": 88,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -422,8 +422,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 82,
+      "source": "md:zapplyjobs Canada 2027",
+      "discovered": 86,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65374,
+    "discovered": 65398,
     "valid": 33821,
-    "new": 34,
+    "new": 20,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 114,
+    "closed": 75,
     "dead_links": 2
   },
   "notes": [],
-  "generated_at": "2026-12-30T01:12:20Z",
-  "elapsed_seconds": 215.9,
+  "generated_at": "2026-12-30T02:12:48Z",
+  "elapsed_seconds": 244.9,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27893,
-      "searchtern": 90180
+      "listings": 27867,
+      "searchtern": 90138
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261230T011351Z-3dfe80c0f9d4",
+    "generation": "20261230T021456Z-f203cf3d2053",
     "publication_status": "published"
   }
 }
