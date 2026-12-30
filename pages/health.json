@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-30T00:12:14Z",
+  "generated_at": "2026-12-30T01:12:20Z",
   "totals": {
     "sources": 44,
-    "discovered": 65289,
+    "discovered": 65374,
     "valid": 33821,
-    "new": 16,
+    "new": 34,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 255,
+    "closed": 114,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27854,
-      "searchtern": 90137
+      "listings": 27893,
+      "searchtern": 90180
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261230T001357Z-55dca556f62c",
+    "generation": "20261230T011351Z-3dfe80c0f9d4",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 16,
+      "new": 34,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2129
+      "new_7d": 2158
     },
     {
       "source": "jobhive",
@@ -303,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -313,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -413,6 +413,16 @@
       "new_7d": 0
     },
     {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:summer2026internships",
       "rows": 0,
       "new": 0,
@@ -443,16 +453,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 20,
+    "checked": 2,
     "dead": 0,
     "days": 14
   },
-  "linkless": 18011,
+  "linkless": 17834,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "63.1h since last data"
+      "detail": "64.1h since last data"
     }
   ],
   "healthy": false
