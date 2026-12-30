@@ -1,6 +1,6 @@
 # 🇱🇺 Luxembourg — SearchTern Listings
 
-**11 listings** as of December 29, 2026
+**11 listings** as of December 30, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -29,7 +29,7 @@
 <td title="PGIM | Real Estate Private Equity Risk &amp; Data Intern" style="word-break:break-word; overflow-wrap:anywhere;">PGIM | Real Estate Private Equity Risk &amp; Data...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Luxembourg City<br>Luxembourg</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://pru.wd5.myworkdayjobs.com/careers/job/Luxembourg-City-Luxembourg/PGIM---Real-Estate-Private-Equity-Risk---Data-Intern_R-125692-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">Today</td>
+<td style="white-space:nowrap;">1d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -37,7 +37,7 @@
 <td title="Compliance Analyst Intern - July 2027 | Luxembourg (M/F)" style="word-break:break-word; overflow-wrap:anywhere;">Compliance Analyst Intern - July 2027 | Luxem...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Luxembourg</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ardian.wd103.myworkdayjobs.com/ardiancareers/job/Luxembourg/Compliance-Analyst-Intern---July-2027---Luxembourg--M-F-_JR1002297" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">11d</td>
+<td style="white-space:nowrap;">12d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Intern Global Product Management</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Luxembourg</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cargolux-iajigs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cargoluxpilots/job/529" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">12d</td>
+<td style="white-space:nowrap;">13d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -61,7 +61,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Cybersecurity GTM &amp; AI Automation Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Capellen<br>Luxembourg<br>Luxembourg</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.nttdata.com/global/en/job/R-153599" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">21d</td>
+<td style="white-space:nowrap;">22d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
@@ -69,7 +69,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Cybersecurity GTM &amp; AI Automation Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Capellen<br>Luxembourg</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://nttlimited.wd3.myworkdayjobs.com/ntt_careers/job/Capellen-Luxembourg/Cybersecurity-GTM---AI-Automation-Intern_R-153599" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">21d</td>
+<td style="white-space:nowrap;">22d</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
 </tr>
 <tr>
@@ -77,15 +77,7 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">CAMO Engineering Intern - Start April 2027</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Senningerberg<br>Luxembourg</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jetfly.bamboohr.com/careers/265" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">26d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Wavestone1/744000166418215-cybersecurity-and-ai-junior-consultant-wavestone-luxembourg-?oga=true"><strong>Wavestone</strong></a></td>
-<td title="Cybersecurity and AI junior Consultant - Wavestone Luxembourg" style="word-break:break-word; overflow-wrap:anywhere;">Cybersecurity and AI junior Consultant - Wave...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Luxembourg</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Wavestone1/744000166418215-cybersecurity-and-ai-junior-consultant-wavestone-luxembourg-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">19d</td>
+<td style="white-space:nowrap;">27d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -112,6 +104,14 @@
 <td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Wavestone1/744000166418215-cybersecurity-and-ai-junior-consultant-wavestone-luxembourg-?oga=true"><strong>Wavestone</strong></a></td>
+<td title="Cybersecurity and AI junior Consultant - Wavestone Luxembourg" style="word-break:break-word; overflow-wrap:anywhere;">Cybersecurity and AI junior Consultant - Wave...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Luxembourg</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Wavestone1/744000166418215-cybersecurity-and-ai-junior-consultant-wavestone-luxembourg-?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">19d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261229T231448Z-5648c3217ae1 -->
+<!-- searchtern:generation 20261230T001357Z-55dca556f62c -->

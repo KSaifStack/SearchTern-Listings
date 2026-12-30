@@ -7,13 +7,13 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 3,
+      "new": 16,
       "new_per_second": null
     },
     {
       "source": "jobhive",
       "discovered": 0,
-      "valid": 34175,
+      "valid": 33821,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
@@ -43,7 +43,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5217,
+      "discovered": 5219,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -93,7 +93,7 @@
     },
     {
       "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2439,
+      "discovered": 2440,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -103,7 +103,7 @@
     },
     {
       "source": "md:cvrve New Grad",
-      "discovered": 2439,
+      "discovered": 2440,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1791,
+      "discovered": 1787,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -262,16 +262,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 505,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:speedyapply AI New Grad USA",
       "discovered": 504,
       "valid": 0,
@@ -282,8 +272,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 500,
+      "source": "md:zapplyjobs New Grad 2027",
+      "discovered": 504,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -293,6 +283,16 @@
     },
     {
       "source": "md:GodlyDonuts keryx New Grad",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -402,18 +402,18 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 90,
+      "source": "md:zapplyjobs Canada 2027",
+      "discovered": 86,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 4,
+      "calls": 1,
       "status": "ok",
       "new": 0,
       "new_per_second": null
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 87,
+      "discovered": 85,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -422,18 +422,18 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs Canada 2027",
-      "discovered": 87,
+      "source": "jobspy (linkedin)",
+      "discovered": 60,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 47,
+      "discovered": 46,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65324,
-    "valid": 34175,
-    "new": 3,
+    "discovered": 65289,
+    "valid": 33821,
+    "new": 16,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 24,
+    "closed": 255,
     "dead_links": 2
   },
   "notes": [],
-  "generated_at": "2026-12-29T23:12:41Z",
-  "elapsed_seconds": 243.2,
+  "generated_at": "2026-12-30T00:12:14Z",
+  "elapsed_seconds": 215.9,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27952,
-      "searchtern": 90575
+      "listings": 27854,
+      "searchtern": 90137
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261229T231448Z-5648c3217ae1",
+    "generation": "20261230T001357Z-55dca556f62c",
     "publication_status": "published"
   }
 }

@@ -1,6 +1,6 @@
 # 🇳🇴 Norway — SearchTern Listings
 
-**3 listings** as of December 29, 2026
+**3 listings** as of December 30, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -50,4 +50,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261229T231448Z-5648c3217ae1 -->
+<!-- searchtern:generation 20261230T001357Z-55dca556f62c -->
