@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 18,
+      "new": 85,
       "new_per_second": null
     },
     {
@@ -15,10 +15,10 @@
       "discovered": 0,
       "valid": 33954,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 2,
       "status": "ok",
       "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 0,
+      "new": 2,
       "new_per_second": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4692,
+      "discovered": 4695,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4692,
+      "discovered": 4695,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -203,7 +203,7 @@
     },
     {
       "source": "md:speedyapply SWE New Grad USA",
-      "discovered": 844,
+      "discovered": 842,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -213,7 +213,7 @@
     },
     {
       "source": "md:speedyapply AI 2027",
-      "discovered": 812,
+      "discovered": 809,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -223,7 +223,7 @@
     },
     {
       "source": "md:speedyapply SWE New Grad Intl",
-      "discovered": 796,
+      "discovered": 786,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -233,7 +233,7 @@
     },
     {
       "source": "md:speedyapply SWE 2027",
-      "discovered": 686,
+      "discovered": 669,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -253,7 +253,7 @@
     },
     {
       "source": "md:speedyapply AI Intern Intl",
-      "discovered": 531,
+      "discovered": 539,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -263,7 +263,17 @@
     },
     {
       "source": "md:speedyapply AI New Grad USA",
-      "discovered": 504,
+      "discovered": 512,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:speedyapply AI New Grad Intl",
+      "discovered": 510,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -292,18 +302,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:speedyapply AI New Grad Intl",
-      "discovered": 494,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 492,
+      "discovered": 493,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -313,7 +313,7 @@
     },
     {
       "source": "md:speedyapply SWE 2027 Intern Intl",
-      "discovered": 480,
+      "discovered": 475,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 272,
+      "discovered": 271,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 75,
+      "discovered": 76,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 55,
+      "discovered": 56,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65323,
+    "discovered": 65326,
     "valid": 33954,
-    "new": 18,
+    "new": 87,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 73,
+    "closed": 177,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-30T19:12:00Z",
-  "elapsed_seconds": 177.8,
+  "generated_at": "2026-12-30T19:29:29Z",
+  "elapsed_seconds": 196.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28635,
-      "searchtern": 90927
+      "listings": 28467,
+      "searchtern": 90925
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261230T191319Z-194b5c9cd20e",
+    "generation": "20261230T193101Z-6b74ec4e0bb9",
     "publication_status": "published"
   }
 }

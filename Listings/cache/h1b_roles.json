@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-30T18:11:58Z",
+ "built_at": "2026-12-30T19:28:57Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -24699,6 +24699,11 @@
      "title": "TECHNICAL PRODUCT MANAGER"
     }
    ]
+  },
+  "forj medical": {
+   "fetched_at": "2026-12-30T19:28:56Z",
+   "label": "Forj Medical",
+   "titles": []
   },
   "formlabs": {
    "fetched_at": "2026-12-09T21:59:19Z",
