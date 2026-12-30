@@ -1,6 +1,6 @@
 # 🇧🇪 Belgium — SearchTern Listings
 
-**37 listings** as of December 30, 2026
+**33 listings** as of December 30, 2026
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -290,4 +290,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261230T021456Z-f203cf3d2053 -->
+<!-- searchtern:generation 20261230T025255Z-12f4372aeaab -->
