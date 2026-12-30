@@ -1,11 +1,11 @@
 {
  "class": "direct_ats",
  "etag": "",
- "fetched_at": "2026-12-30T16:08:48.633962+00:00",
+ "fetched_at": "2026-12-30T19:59:05.711554+00:00",
  "provenance": "fetch",
  "rejections": 0,
- "rows": 5381,
+ "rows": 4905,
  "source": "heavy",
- "status": "ok:recovered",
+ "status": "ok",
  "ttl_hours": 48
 }
