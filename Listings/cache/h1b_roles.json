@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-30T16:10:43Z",
+ "built_at": "2026-12-30T18:11:58Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -518,7 +518,7 @@
    "titles": []
   },
   "actalent": {
-   "fetched_at": "2026-11-15T17:16:43Z",
+   "fetched_at": "2026-12-30T18:11:51Z",
    "label": "Actalent",
    "titles": [
     {
@@ -13328,7 +13328,7 @@
    ]
   },
   "children s healthcare of atlanta": {
-   "fetched_at": "2026-11-15T17:31:53Z",
+   "fetched_at": "2026-12-30T18:11:52Z",
    "label": "Children's Healthcare of Atlanta",
    "titles": [
     {
@@ -13337,7 +13337,7 @@
      "title": "RESEARCH FELLOW"
     },
     {
-     "count": 36,
+     "count": 38,
      "median_salary": 105268,
      "title": "CLINICAL FELLOW"
     },
@@ -13347,14 +13347,19 @@
      "title": "PHYSICIAN"
     },
     {
-     "count": 9,
-     "median_salary": 75712,
+     "count": 10,
+     "median_salary": 78811,
      "title": "POST DOCTORAL RESEARCH FELLOW"
     },
     {
      "count": 8,
      "median_salary": 100070,
      "title": "SCIENTIST"
+    },
+    {
+     "count": 8,
+     "median_salary": 69815,
+     "title": "STAFF SCIENTIST I"
     },
     {
      "count": 7,
@@ -13370,11 +13375,6 @@
      "count": 7,
      "median_salary": 81090,
      "title": "RESIDENT"
-    },
-    {
-     "count": 7,
-     "median_salary": 69659,
-     "title": "STAFF SCIENTIST I"
     },
     {
      "count": 6,
@@ -13393,6 +13393,11 @@
     },
     {
      "count": 4,
+     "median_salary": 410000,
+     "title": "ANESTHESIOLOGIST"
+    },
+    {
+     "count": 4,
      "median_salary": 65198,
      "title": "RESEARCH POSTDOCTORAL FELLOW"
     },
@@ -13400,11 +13405,6 @@
      "count": 4,
      "median_salary": 215399,
      "title": "STAFF PHYSICIAN"
-    },
-    {
-     "count": 3,
-     "median_salary": 410000,
-     "title": "ANESTHESIOLOGIST"
     },
     {
      "count": 3,
@@ -26488,7 +26488,7 @@
    "titles": []
   },
   "genesis global": {
-   "fetched_at": "2026-11-15T17:16:47Z",
+   "fetched_at": "2026-12-30T18:11:53Z",
    "label": "Genesis Global Group",
    "titles": [
     {
@@ -26504,7 +26504,7 @@
    ]
   },
   "genmab": {
-   "fetched_at": "2026-11-15T17:16:47Z",
+   "fetched_at": "2026-12-30T18:11:53Z",
    "label": "Genmab",
    "titles": [
     {
@@ -35666,7 +35666,7 @@
    "titles": []
   },
   "lcmc health": {
-   "fetched_at": "2026-11-15T17:16:49Z",
+   "fetched_at": "2026-12-30T18:11:54Z",
    "label": "LCMC Health",
    "titles": []
   },
@@ -42797,7 +42797,7 @@
    "titles": []
   },
   "niagara bottling": {
-   "fetched_at": "2026-11-15T17:16:50Z",
+   "fetched_at": "2026-12-30T18:11:55Z",
    "label": "Niagara Bottling",
    "titles": [
     {
@@ -47625,7 +47625,7 @@
    ]
   },
   "red bull": {
-   "fetched_at": "2026-11-15T17:31:56Z",
+   "fetched_at": "2026-12-30T18:11:56Z",
    "label": "Red Bull",
    "titles": [
     {
@@ -52412,7 +52412,7 @@
    ]
   },
   "sap it business systeme": {
-   "fetched_at": "2026-11-15T17:16:53Z",
+   "fetched_at": "2026-12-30T18:11:57Z",
    "label": "SAP IT Business Systeme",
    "titles": []
   },
@@ -58131,7 +58131,7 @@
    "titles": []
   },
   "teksystems": {
-   "fetched_at": "2026-11-15T17:16:54Z",
+   "fetched_at": "2026-12-30T18:11:58Z",
    "label": "TEKsystems",
    "titles": [
     {
