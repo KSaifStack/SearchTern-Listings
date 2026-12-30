@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-30T06:12:51Z",
+  "generated_at": "2026-12-30T07:12:03Z",
   "totals": {
     "sources": 44,
-    "discovered": 65505,
+    "discovered": 65397,
     "valid": 33821,
-    "new": 7,
+    "new": 4,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 67,
+    "closed": 111,
     "dead_links": 5
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28572,
-      "searchtern": 91814
+      "listings": 28561,
+      "searchtern": 91815
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261230T061423Z-c48dc5569899",
+    "generation": "20261230T071335Z-3272b010a15e",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 5,
-      "share_of_new_pct": 71.43,
+      "new": 3,
+      "share_of_new_pct": 75.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2019
+      "new_7d": 2021
     },
     {
       "source": "jobhive",
       "rows": 33821,
-      "new": 2,
-      "share_of_new_pct": 28.57,
+      "new": 1,
+      "share_of_new_pct": 25.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1033
+      "new_7d": 1034
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -293,7 +293,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -303,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -373,16 +373,6 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:SuryaHarikrishnan Quant",
       "rows": 0,
       "new": 0,
@@ -404,6 +394,16 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -468,7 +468,7 @@
     "dead": 2,
     "days": 14
   },
-  "linkless": 17927,
+  "linkless": 17805,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "69.1h since last data"
+      "detail": "70.1h since last data"
     }
   ],
   "healthy": false
