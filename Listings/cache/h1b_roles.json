@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-30T03:08:41Z",
+ "built_at": "2026-12-30T12:17:48Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -13181,6 +13181,27 @@
      "count": 1,
      "median_salary": 76875,
      "title": "ASSOCIATE - WEALTH MANAGEMENT"
+    }
+   ]
+  },
+  "cern": {
+   "fetched_at": "2026-12-30T12:17:47Z",
+   "label": "CERN",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 65520,
+     "title": "BUSINESS ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 89294,
+     "title": "PARKING VALIDATION ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 89294,
+     "title": "AUTONOMOUS VEHICLE TEST ENGINEER"
     }
    ]
   },
@@ -47100,7 +47121,7 @@
    "titles": []
   },
   "ptc": {
-   "fetched_at": "2026-11-15T07:31:54Z",
+   "fetched_at": "2026-12-30T12:17:48Z",
    "label": "PTC",
    "titles": []
   },
