@@ -1,52 +1,42 @@
 {
-  "generated_at": "2026-12-30T20:12:47Z",
+  "generated_at": "2026-12-30T21:11:35Z",
   "totals": {
-    "sources": 45,
-    "discovered": 65310,
+    "sources": 44,
+    "discovered": 65375,
     "valid": 33954,
     "new": 23,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 530,
+    "closed": 42,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28080,
-      "searchtern": 90319
+      "listings": 27916,
+      "searchtern": 90293
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261230T201453Z-e2c7c3939c53",
+    "generation": "20261230T211238Z-19055f0c047a",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 12,
-      "share_of_new_pct": 52.17,
+      "new": 23,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1842
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 8,
-      "share_of_new_pct": 34.78,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 170
+      "new_7d": 1854
     },
     {
       "source": "jobhive",
       "rows": 33954,
-      "new": 3,
-      "share_of_new_pct": 13.04,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
@@ -123,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -453,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -463,7 +453,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -474,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 2,
+    "checked": 4,
     "dead": 0,
     "days": 14
   },
-  "linkless": 17717,
+  "linkless": 17732,
   "alerts": [
     {
       "kind": "failing",
@@ -518,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "83.1h since last data"
+      "detail": "84.1h since last data"
     }
   ],
   "healthy": false
