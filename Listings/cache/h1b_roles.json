@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T21:36:19Z",
+ "built_at": "2026-12-30T03:08:41Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -40,6 +40,11 @@
   "7 eleven": {
    "fetched_at": "2026-12-19T05:11:31Z",
    "label": "7-Eleven",
+   "titles": []
+  },
+  "7 eleven canada": {
+   "fetched_at": "2026-12-30T03:08:40Z",
+   "label": "7-Eleven Canada",
    "titles": []
   },
   "7 eleven https my7elevenhr wd12 myworkdayjobs com careers job ssc irving tx development analyst intern r26 6319": {
