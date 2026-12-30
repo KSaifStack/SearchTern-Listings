@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 2,
+      "new": 75,
       "new_per_second": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4689,
+      "discovered": 4690,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4689,
+      "discovered": 4690,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -113,7 +113,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2257,
+      "discovered": 2261,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -123,7 +123,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 2216,
+      "discovered": 2217,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1442,
+      "discovered": 1441,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -193,7 +193,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 976,
+      "discovered": 977,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -243,7 +243,7 @@
     },
     {
       "source": "md:zapplyjobs Internships 2027",
-      "discovered": 600,
+      "discovered": 599,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -293,7 +293,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 497,
+      "discovered": 495,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Product",
-      "discovered": 285,
+      "discovered": 283,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 259,
+      "discovered": 274,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -352,8 +352,18 @@
       "new_per_second": null
     },
     {
+      "source": "jobspy (linkedin)",
+      "discovered": 198,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 3,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:SuryaHarikrishnan Quant",
-      "discovered": 182,
+      "discovered": 181,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +383,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 161,
+      "discovered": 164,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,20 +423,10 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 76,
+      "discovered": 80,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 58,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 4,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65338,
+    "discovered": 65501,
     "valid": 33821,
-    "new": 2,
+    "new": 75,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 40,
+    "closed": 52,
     "dead_links": 5
   },
   "notes": [],
-  "generated_at": "2026-12-30T13:13:01Z",
-  "elapsed_seconds": 247.2,
+  "generated_at": "2026-12-30T14:13:37Z",
+  "elapsed_seconds": 285.1,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28569,
-      "searchtern": 91877
+      "listings": 28575,
+      "searchtern": 91834
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261230T131513Z-9356339e2fd3",
+    "generation": "20261230T141545Z-6c3b7b1b3938",
     "publication_status": "published"
   }
 }
