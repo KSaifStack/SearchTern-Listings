@@ -1,0 +1,67 @@
+{
+  "assets": {
+    "listings-2be917ebafd5d0b2.json": {
+      "bytes": 112873043,
+      "sha256": "2be917ebafd5d0b27c1c87daf3bf0ed7e489b211a32bb662ae5bedc40d3c73b7"
+    },
+    "searchtern-00000-ccc7b8e8fbabb253.json.gz": {
+      "bytes": 8630532,
+      "sha256": "ccc7b8e8fbabb2533d6745baba92d5e42b39554f14fb1920f59d0dc6b7f5674e"
+    },
+    "searchtern-00001-0f09eaec951f3967.json.gz": {
+      "bytes": 27614296,
+      "sha256": "0f09eaec951f39670af7cf926045411e113f6300fd3e01f46b59423b28236bf1"
+    },
+    "searchtern-00002-ad644a72cad21845.json.gz": {
+      "bytes": 26594637,
+      "sha256": "ad644a72cad21845d58efb509c4bd39df65bc786778dd70a6840cd44892e6071"
+    },
+    "searchtern-00003-06683d76935e7159.json.gz": {
+      "bytes": 26507263,
+      "sha256": "06683d76935e71591e3a1527d7601af3ea81e391eb783c27c484e1856beb9df2"
+    },
+    "searchtern-00004-7832e67a0e4f1fda.json.gz": {
+      "bytes": 23962005,
+      "sha256": "7832e67a0e4f1fda41541b103670bfe476c3e4ba98f148c2fa582a72fae2addd"
+    },
+    "searchtern-00005-6162e675a4b5a0e5.json.gz": {
+      "bytes": 5265648,
+      "sha256": "6162e675a4b5a0e51be87502df63a0ff6e367248ac76fef87e382f7c78963844"
+    },
+    "searchtern-00006-d5745aba0dd48d5c.json.gz": {
+      "bytes": 880870,
+      "sha256": "d5745aba0dd48d5c68d244b8c27f71a5dadaca61b7afa6786aaec9c1b6fedf9b"
+    },
+    "searchtern-43129e6d0ecfbcb3.json": {
+      "bytes": 447347174,
+      "sha256": "43129e6d0ecfbcb3635ee98c47cbcbfd5e5fad1e6a02f61391178777040e360f"
+    }
+  },
+  "created_at": "2026-12-17T13:55:27Z",
+  "generated_at": "2026-12-17T13:54:11Z",
+  "local_names": {
+    "listings.json": "listings-2be917ebafd5d0b2.json",
+    "searchtern-00000-ccc7b8e8fbabb253.json.gz": "searchtern-00000-ccc7b8e8fbabb253.json.gz",
+    "searchtern-00001-0f09eaec951f3967.json.gz": "searchtern-00001-0f09eaec951f3967.json.gz",
+    "searchtern-00002-ad644a72cad21845.json.gz": "searchtern-00002-ad644a72cad21845.json.gz",
+    "searchtern-00003-06683d76935e7159.json.gz": "searchtern-00003-06683d76935e7159.json.gz",
+    "searchtern-00004-7832e67a0e4f1fda.json.gz": "searchtern-00004-7832e67a0e4f1fda.json.gz",
+    "searchtern-00005-6162e675a4b5a0e5.json.gz": "searchtern-00005-6162e675a4b5a0e5.json.gz",
+    "searchtern-00006-d5745aba0dd48d5c.json.gz": "searchtern-00006-d5745aba0dd48d5c.json.gz",
+    "searchtern.json": "searchtern-43129e6d0ecfbcb3.json"
+  },
+  "manifests": {
+    "feed-manifest.json": {
+      "bytes": 5673,
+      "sha256": "59de935c4c91c8234dfbbd3206eca952b153834d2b4c5e5b1c87bd5f7302fbd9",
+      "text": "{\n  \"schema_version\": 1,\n  \"run_id\": \"20261217T135323Z-43129e6d0ecf\",\n  \"generated_at\": \"2026-12-17T13:53:23.066281+00:00\",\n  \"status\": \"degraded\",\n  \"status_reasons\": [\n    \"expired:breadth\",\n    \"expired:ecr\",\n    \"rejected:echo\"\n  ],\n  \"degradation\": {\n    \"never_fetched\": [],\n    \"snapshot_missing\": [],\n    \"snapshot_expired\": [\n      \"breadth\",\n      \"ecr\"\n    ],\n    \"snapshot_rejected\": [\n      \"echo\"\n    ],\n    \"snapshot_invalid\": [],\n    \"snapshot_empty\": []\n  },\n  \"publication_status\": \"published\",\n  \"delivery\": {\n    \"mode\": \"release\",\n    \"repository\": \"KSaifStack/SearchTern-Listings\",\n    \"tag\": \"feed-latest\"\n  },\n  \"published\": {\n    \"listings\": {\n      \"path\": \"pages/listings.json\",\n      \"rows\": 26539,\n      \"bytes\": 112873043,\n      \"sha256\": \"2be917ebafd5d0b27c1c87daf3bf0ed7e489b211a32bb662ae5bedc40d3c73b7\",\n      \"url\": \"https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/listings-2be917ebafd5d0b2.json\"\n    },\n    \"searchtern\": {\n      \"path\": \"pages/searchtern.json\",\n      \"rows\": 86351,\n      \"bytes\": 447347174,\n      \"sha256\": \"43129e6d0ecfbcb3635ee98c47cbcbfd5e5fad1e6a02f61391178777040e360f\",\n      \"url\": \"https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/searchtern-43129e6d0ecfbcb3.json\"\n    },\n    \"readme\": {\n      \"path\": \"README.md\",\n      \"window_days\": 60,\n      \"rows\": 15742,\n      \"pages\": 33,\n      \"generation\": \"20261217T135323Z-43129e6d0ecf\"\n    }\n  },\n  \"required_sources\": [\n    \"jobhive\"\n  ],\n  \"last_known_good\": {\n    \"generated_at\": \"2026-12-17T13:32:49.198398+00:00\",\n    \"run_id\": \"20261217T133249Z-8ce14e44286e\",\n    \"published\": {\n      \"listings\": {\n        \"path\": \"pages/listings.json\",\n        \"rows\": 26389,\n        \"bytes\": 109621828,\n        \"sha256\": \"e3bb384335d3c04a5065911b727d01d68b901a6bfd4c58904735a3abe3676caa\",\n        \"url\": \"https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/listings-e3bb384335d3c04a.json\"\n      },\n      \"searchtern\": {\n        \"path\": \"pages/searchtern.json\",\n        \"rows\": 87172,\n        \"bytes\": 446337152,\n        \"sha256\": \"8ce14e44286e69fe4c75077d5b0ffa48c3614320a3acb6b011dd7dc2d9f79fbf\",\n        \"url\": \"https://github.com/KSaifStack/SearchTern-Listings/releases/download/feed-latest/searchtern-8ce14e44286e69fe.json\"\n      },\n      \"readme\": {\n        \"path\": \"README.md\",\n        \"window_days\": 60,\n        \"rows\": 15835,\n        \"pages\": 33,\n        \"generation\": \"20261217T133249Z-8ce14e44286e\"\n      }\n    },\n    \"path\": \"pages/last-known-good/gen-20261217T135323-020110960\",\n    \"manifest\": \"pages/last-known-good/current.json\",\n    \"available\": true\n  },\n  \"recovery\": {\n    \"path\": \"pages/last-known-good\",\n    \"manifest\": \"pages/last-known-good/current.json\",\n    \"available\": true\n  },\n  \"source_counts\": {\n    \"ApplyGuy New Grad\": 48,\n    \"GodlyDonuts keryx Internships\": 1217,\n    \"GodlyDonuts keryx New Grad\": 124,\n    \"SimplifyJobs New Grad\": 330,\n    \"SimplifyJobs Off-Season 2027\": 12,\n    \"SimplifyJobs Summer 2027\": 87,\n    \"SuryaHarikrishnan DS/AI\": 934,\n    \"SuryaHarikrishnan Hardware\": 507,\n    \"SuryaHarikrishnan Product\": 143,\n    \"SuryaHarikrishnan Quant\": 123,\n    \"SuryaHarikrishnan SWE Track\": 716,\n    \"aprameyak New Grad 2027\": 1573,\n    \"aprameyak Off-Cycle/Co-op\": 942,\n    \"aprameyak Summer 2027\": 3264,\n    \"ats\": 5292,\n    \"jobhive\": 64763,\n    \"lilguy Live Feed\": 2412,\n    \"negarprh Canada 2027\": 1,\n    \"priority\": 56,\n    \"skillexchange\": 20,\n    \"sndsh404 Summer 2027\": 70,\n    \"speedyapply AI 2027\": 336,\n    \"speedyapply AI Intern Intl\": 179,\n    \"speedyapply AI New Grad Intl\": 365,\n    \"speedyapply AI New Grad USA\": 446,\n    \"speedyapply SWE 2027\": 248,\n    \"speedyapply SWE 2027 Intern Intl\": 166,\n    \"speedyapply SWE New Grad Intl\": 528,\n    \"speedyapply SWE New Grad USA\": 707,\n    \"summer2026internships\": 12,\n    \"zapplyjobs Canada 2027\": 38,\n    \"zapplyjobs Internships 2027\": 41,\n    \"zapplyjobs New Grad 2027\": 73,\n    \"zapplyjobs New Grad Data Science 2027\": 49,\n    \"zapplyjobs New Grad SWE 2027\": 78,\n    \"zshah101 Automated List\": 100,\n    \"zshah101 Summer 2027 US\": 351\n  },\n  \"inputs\": {\n    \"snapshots\": {\n      \"generated_at\": \"2026-12-17T13:50:48.283296+00:00\",\n      \"count\": 11,\n      \"expected\": [\n        \"jobhive\",\n        \"heavy\",\n        \"ats_new\",\n        \"priority\",\n        \"light\",\n        \"medium\",\n        \"breadth\",\n        \"ecr\",\n        \"echo\",\n        \"skill\",\n        \"jobspy\"\n      ],\n      \"fresh\": [\n        \"ats_new\",\n        \"heavy\",\n        \"jobhive\",\n        \"jobspy\",\n        \"light\",\n        \"medium\",\n        \"priority\",\n        \"skill\"\n      ],\n      \"expired\": [\n        \"breadth\",\n        \"ecr\"\n      ],\n      \"empty\": [],\n      \"missing\": [],\n      \"rejected\": [\n        \"echo\"\n      ],\n      \"invalid\": [],\n      \"seeded\": []\n    }\n  },\n  \"coverage\": {\n    \"path\": \"pages/coverage.json\",\n    \"scheme\": \"career-family-v1\"\n  },\n  \"career_families\": {\n    \"Software Engineering & Technology\": 26082,\n    \"Other Professional\": 20369,\n    \"Healthcare, Clinical & Public Health\": 9375,\n    \"Engineering (Mechanical, Electrical, Civil, Industrial, Aerospace)\": 8348,\n    \"Sales & Customer Success\": 6235,\n    \"Finance, Accounting & Banking\": 5087,\n    \"Supply Chain, Procurement & Logistics\": 3355,\n    \"Operations & Project Management\": 3172,\n    \"Design, UX/UI & Creative\": 3044,\n    \"Marketing, Communications & PR\": 2507,\n    \"Business Analysis, Consulting & Administration\": 2270,\n    \"Scientific Research, Lab & Biotech\": 1889,\n    \"Legal & Compliance\": 1189,\n    \"Human Resources & Recruiting\": 998,\n    \"Education & Teaching\": 901,\n    \"Government & Public Service\": 267\n  }\n}\n"
+    },
+    "manifest.json": {
+      "bytes": 2212,
+      "sha256": "287bc7d33bbe3dc9d96ed6f7f720bf7a64c8404e806e27ee8e1a2160e1992e67",
+      "text": "{\n  \"name\": \"searchtern\",\n  \"generated_at\": \"2026-12-17T13:54:11Z\",\n  \"rows\": 132367,\n  \"shard_rows\": 20000,\n  \"shards\": [\n    {\n      \"path\": \"shards/searchtern-00000-ccc7b8e8fbabb253.json.gz\",\n      \"rows\": 20000,\n      \"bytes\": 8630532,\n      \"sha256_16\": \"aaa65cbb13438a24\"\n    },\n    {\n      \"path\": \"shards/searchtern-00001-0f09eaec951f3967.json.gz\",\n      \"rows\": 20000,\n      \"bytes\": 27614296,\n      \"sha256_16\": \"66722d4bb3670b40\"\n    },\n    {\n      \"path\": \"shards/searchtern-00002-ad644a72cad21845.json.gz\",\n      \"rows\": 20000,\n      \"bytes\": 26594637,\n      \"sha256_16\": \"963f02548ec75f04\"\n    },\n    {\n      \"path\": \"shards/searchtern-00003-06683d76935e7159.json.gz\",\n      \"rows\": 20000,\n      \"bytes\": 26507263,\n      \"sha256_16\": \"54c0087bdda78d4e\"\n    },\n    {\n      \"path\": \"shards/searchtern-00004-7832e67a0e4f1fda.json.gz\",\n      \"rows\": 20000,\n      \"bytes\": 23962005,\n      \"sha256_16\": \"a395006e0573829d\"\n    },\n    {\n      \"path\": \"shards/searchtern-00005-6162e675a4b5a0e5.json.gz\",\n      \"rows\": 20000,\n      \"bytes\": 5265648,\n      \"sha256_16\": \"e7e4b61b89329584\"\n    },\n    {\n      \"path\": \"shards/searchtern-00006-d5745aba0dd48d5c.json.gz\",\n      \"rows\": 12367,\n      \"bytes\": 880870,\n      \"sha256_16\": \"8e490fd301df1598\"\n    }\n  ],\n  \"bytes\": 119455251,\n  \"field_coverage\": [\n    {\n      \"field\": \"company\",\n      \"filled\": 132365,\n      \"pct\": 100.0\n    },\n    {\n      \"field\": \"role\",\n      \"filled\": 132367,\n      \"pct\": 100.0\n    },\n    {\n      \"field\": \"location\",\n      \"filled\": 132367,\n      \"pct\": 100.0\n    },\n    {\n      \"field\": \"date\",\n      \"filled\": 116688,\n      \"pct\": 88.15\n    },\n    {\n      \"field\": \"link\",\n      \"filled\": 121867,\n      \"pct\": 92.07\n    },\n    {\n      \"field\": \"description\",\n      \"filled\": 132367,\n      \"pct\": 100.0\n    },\n    {\n      \"field\": \"salary_min\",\n      \"filled\": 5913,\n      \"pct\": 4.47\n    },\n    {\n      \"field\": \"seniority\",\n      \"filled\": 130,\n      \"pct\": 0.1\n    },\n    {\n      \"field\": \"employment_type\",\n      \"filled\": 132,\n      \"pct\": 0.1\n    },\n    {\n      \"field\": \"ats_id\",\n      \"filled\": 99738,\n      \"pct\": 75.35\n    },\n    {\n      \"field\": \"country_iso\",\n      \"filled\": 131343,\n      \"pct\": 99.23\n    }\n  ]\n}"
+    }
+  },
+  "rows": 132367,
+  "tier": "heavy"
+}

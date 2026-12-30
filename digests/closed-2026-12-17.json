@@ -1,0 +1,446 @@
+[
+  {
+    "key": "md|Daimler Truck|Systems Engineering Process Owner|Portland, OR US",
+    "first_seen": "2026-12-15T17:08:40.003061+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Thomson Reuters|Research Scientist Intern|MN",
+    "first_seen": "2026-11-05T00:11:33.145645+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Equinix|Data Center Critical Facilities VI|Dallas",
+    "first_seen": "2026-12-17T17:09:43.307765+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Equinix|Data Center Critical Facilities V|Ashburn",
+    "first_seen": "2026-12-17T19:09:42.138722+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Spacex|Prefabrication Technician (Starship Launch Hardware)|Cape Canaveral, FL",
+    "first_seen": "2026-12-17T23:09:19.685563+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Northrop Grumman|Hardware Test Technician (Level 2 or 3)|United States-California-Oxnard",
+    "first_seen": "2026-12-17T22:00:33.356503+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Carnegie Mellon University|Postdoctoral Research Associate - Kenneth C. Griffin School of Computer Science - LTI|Pittsburgh, PA",
+    "first_seen": "2026-12-17T20:09:48.381051+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Carnegie Mellon University|Academic Advisor - College of Engineering - Department of Electrical and Computer Engineering|Pittsburgh, PA",
+    "first_seen": "2026-12-17T19:09:42.138722+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Ttm Technologies|Production Operator - Soldermask - 2nd Shift - 90-Day Increase Eligible|Santa Ana, CA",
+    "first_seen": "2026-12-17T23:09:19.685563+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Jabil|Tester|Memphis, TN",
+    "first_seen": "2026-12-08T21:53:54.245839+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Crowdstrike|Cloud Incident Response Consultant (Remote)|USA - Remote",
+    "first_seen": "2026-12-15T17:08:40.003061+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Crane Co|Production Operator- Small Elbows 1st Shift|Marion, North Carolina",
+    "first_seen": "2026-12-17T15:08:51.139173+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Crane Co|Production Operator- ISO Fittings 1st Shift|Marion, North Carolina",
+    "first_seen": "2026-12-17T14:08:39.992319+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Becton Dickinson|Integrated Creative Designer|USA CA - San Diego Bldg A&B",
+    "first_seen": "2026-12-17T23:09:19.685563+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Moderna|2027 Co-Op, mRNA Design Engineering|Cambridge, Massachusetts,...",
+    "first_seen": "2026-11-03T23:45:38.281627+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Microsoft|Research Intern - Multiple Teams|Cambridge, UK",
+    "first_seen": "2026-12-16T22:08:38.909119+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Rockwell Automation|Robotics Research Co-op - Computer Vision|Waterloo, ON, Canada",
+    "first_seen": "2026-12-11T05:26:59.395194+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Mackenzie Investments|Data Engineer Intern - Pod Data Enablement|Toronto, ON, Canada",
+    "first_seen": "2026-12-11T05:26:59.395194+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "icims",
+    "ats_id": "careersen-mackenzieinvestments/6750",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Tiktok|Data Analyst Intern|London, UK",
+    "first_seen": "2026-12-10T11:11:13.382143+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|SAS|AI and Data Science Intern|Marlow, UK",
+    "first_seen": "2026-12-05T20:58:06.154695+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "icims",
+    "ats_id": "global-sas/43372",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Microsoft|Research Intern - Distributed AI systems for agentic workflows|Cambridge, UK",
+    "first_seen": "2026-11-28T04:35:18.367225+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Microsoft|Research Intern - AI Serving Systems and Hardware|Vancouver, BC, Canada",
+    "first_seen": "2026-11-20T17:14:42.644240+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|META|Research Scientist Intern - Audio|Cambridge, UK",
+    "first_seen": "2026-11-12T17:03:21.770866+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|META|Research Scientist Intern - AI Core Machine Learning|London, UK",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|META|Research Scientist Intern|London, UK",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|META|Research Scientist Intern - Robotics - World Models & Embodied AI|London, UK",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|C|Forward Deployed Engineer New Grad - 2027|Redwood City, CA",
+    "first_seen": "2026-11-30T08:57:30.256396+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|CACI|Software Engineering Co-op/Intern - Spring 2027|Rochester, NY",
+    "first_seen": "2026-10-29T22:10:02.061984+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Philips|Intern - AI & Analytics Analyst - Nashville, TN - Spring 2027|Nashville, TN",
+    "first_seen": "2026-11-18T03:22:42.514718+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Marvell Technology|Applied AI/ML Research Scientist Intern, MS - Summer 2027|Santa Clara, CA, USA",
+    "first_seen": "2026-12-01T01:17:48.055728+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Genentech|2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD)|South San Francisco, CA, USA",
+    "first_seen": "2026-12-15T06:32:03.304575+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Tiktok Usds Joint Venture|Machine Learning Engineer Intern (Recommendations and Search) - 2027 Start (PhD)|San Jose, CA, USA",
+    "first_seen": "2026-10-31T14:37:11.719997+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Tiktok Usds Joint Venture|Machine Learning Engineer Intern (E-Commerce) - 2027 Start (PhD)|Seattle, WA, USA",
+    "first_seen": "2026-10-31T14:37:11.719997+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Atlassian|Machine Learning Intern, 2027 Summer U.S.|San Francisco, CA, USA",
+    "first_seen": "2026-10-31T14:37:11.719997+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Acr Amercareroyal|AI & Machine Learning Engineering Intern|Exton, PA, USA",
+    "first_seen": "2026-12-12T12:12:21.856405+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Aspen Technology|Data Science Intern - Summer 2027 - Bedford, MA|Bedford, MA, USA",
+    "first_seen": "2026-10-28T19:58:25.443121+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "freehire|Woven|Machine Learning Platform Engineer (Internship)|Palo Alto, Santa Clara County",
+    "first_seen": "2026-12-17T13:27:55.783702+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "freehire|Mast J Germeister Se|Werkstudent IT Service Desk (m/w/d)|Deutschland",
+    "first_seen": "2026-12-17T13:27:55.783702+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "freehire|Mercedes Benz Ag|Praktikant*in UI Navigation Data Scientist für Kundendaten|Deutschland",
+    "first_seen": "2026-12-17T13:27:55.783702+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "freehire|Mercedes Benz Ag|Praktikant*in Software Engineering und Development|Sindelfingen, Böblingen (Kreis)",
+    "first_seen": "2026-12-17T13:27:55.783702+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "freehire|K S Aktiengesellschaft|Werkstudent:in Data Analytics & Prozessoptimierung im Grubenbetrieb (m|w|d)|Deutschland",
+    "first_seen": "2026-12-15T07:47:05.178843+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "freehire|Virtua|IS Application Analyst – Corporate|Marlton, Burlington County",
+    "first_seen": "2026-12-15T07:47:05.178843+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "freehire|State Of Iowa|Data Analytics & Visualization Intern|Des Moines, Polk County",
+    "first_seen": "2026-12-15T07:47:05.178843+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "freehire|Stem Diverse Talent Solutions|Systems Test Engineer|San Francisco, California",
+    "first_seen": "2026-12-15T07:47:05.178843+00:00",
+    "last_seen": "2026-12-17T23:09:19.685563+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Genentech|2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD)|South San Francisco",
+    "first_seen": "2026-12-14T22:44:01.406083+00:00",
+    "last_seen": "2026-12-17T22:09:26.795603+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Optiver|Quantitative Research Intern (PhD, Austin)|Austin, TX",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-29T23:38:51.107543+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Amplify|Summer 2027: AI Scientist Intern|Remote - United States",
+    "first_seen": "2026-10-19T23:27:29.985376+00:00",
+    "last_seen": "2026-10-20T14:26:03.790341+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Optiver|Software Engineer Intern (Chicago)|Chicago, IL",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-25T23:15:01.511388+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Dedalus Labs|Systems Engineer / Product Manager Intern (Summer 2027)|San Francisco, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-25T23:15:01.511388+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Amplify|Summer 2027: IT Services Intern|Remote - United States",
+    "first_seen": "2026-10-20T10:33:59.324518+00:00",
+    "last_seen": "2026-10-20T14:26:03.790341+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Saronic|Manufacturing Engineer Intern (Summer 2027)|Franklin, LA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-02T20:59:05.933972+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Antares|Multiphysics Software Intern - Summer 2027|Los Angeles, CA",
+    "first_seen": "2026-11-07T19:06:05.491661+00:00",
+    "last_seen": "2026-11-07T20:28:33.695300+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|XAI|Spring 2027 Software Engineering Internship/Co-op|Palo Alto, CA",
+    "first_seen": "2026-10-02T22:39:31.799853+00:00",
+    "last_seen": "2026-10-29T10:32:12.213773+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|XAI|Summer 2027 Software Engineering Internship/Co-op|Palo Alto, CA",
+    "first_seen": "2026-10-02T22:39:31.799853+00:00",
+    "last_seen": "2026-10-28T23:51:26.450021+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "freehire|Grainset Data|Junior Data Platform Engineer|Hamburg-Altstadt, Hamburg",
+    "first_seen": "2026-11-20T12:56:18.821209+00:00",
+    "last_seen": "2026-11-29T11:37:22.933488+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Optiver|Software Engineer Intern (Austin)|Austin, TX",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-25T23:15:01.511388+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  },
+  {
+    "key": "md|Optiver|Quantitative Research Intern (PhD, Chicago)|Chicago, IL",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-29T23:38:51.107543+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-12-17T23:38:20.934976+00:00"
+  }
+]

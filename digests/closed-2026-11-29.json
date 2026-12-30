@@ -1,0 +1,1073 @@
+[
+  {
+    "key": "md|AXON|Software Engineer 1 - Android|Boston, MA Seattle, WA Scottsdale, AZ Atlanta, GA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Navan|New College Grad Software Engineer - Backend|Palo Alto, CA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Nvidia|Deep Learning Software Engineer – New College Grad - TensorRT Performance|Santa Clara, CA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Brain Corp|Software Engineer 1|San Diego, CA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Berkshire Grey|Software Intern/Co-op|Bedford, MA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Berkshire Grey|Hardware Quality Co-op|Bedford, MA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "jobhive|Copart|AV Engineer Intern|US Tech Infra/Ops 729",
+    "first_seen": "2026-11-27T19:41:40.579797+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "copart.wd12.myworkdayjobs.com/job/US-Tech-InfraOps-729/AV-Engineer-Intern_JR112638",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "jobhive|Copart|Network Engineering Intern|US Tech Infra/Ops 729",
+    "first_seen": "2026-11-28T21:36:30.012824+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "copart.wd12.myworkdayjobs.com/job/US-Tech-InfraOps-729/Network-Engineering-Intern_JR110653",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Nvidia|Power Methodology and Modeling Engineer - New College Grad 2026|US, TX, Austin",
+    "first_seen": "2026-10-31T18:11:38.894082+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Expedia Group|Applied Science Intern - Masters - 2027 - Austin, San Jose, Seattle|Austin Domain 11 HomeAway",
+    "first_seen": "2026-10-05T22:58:16.395532+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|HNTB|New Grad GIS Analyst I (For Current/Previous HNTB Interns ONLY)|Tallahassee, FL",
+    "first_seen": "2026-10-23T19:52:41.937475+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Nvidia|ASIC Physical Design and Timing Engineer - New College Grad 2026|US, CA, Santa Clara",
+    "first_seen": "2026-10-31T22:00:54.695449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Boeing|Facilities Controls Engineer (Associate or Experienced)|USA - Hazelwood, MO",
+    "first_seen": "2026-11-17T23:39:41.554300+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Brunswick|Electrical Engineer I - Technology Center|Edgewater, FL",
+    "first_seen": "2026-11-23T19:01:30.572010+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Vantage Point Solutions|Construction Design Technician|Mitchell, South Dakota",
+    "first_seen": "2026-11-26T00:39:36.196263+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Boeing|Facilities Analyst (Experienced or Senior)|Berkeley, MO",
+    "first_seen": "2026-11-25T19:49:13.012028+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Leidos|SharePoint & Systems Engineering Intern|6314 Remote/Teleworker US",
+    "first_seen": "2026-10-27T22:44:30.770886+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Hp Inc|Technology & Innovation Organization Electrical Engineering Internship|Corvallis, Oregon, United...",
+    "first_seen": "2026-10-03T01:31:46.643555+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Nvidia|NVIDIA 2027 Internships: Mixed Signal Design|US, CA, Santa Clara",
+    "first_seen": "2026-10-13T04:19:34.254667+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Riot Games|Technical Game Design Intern - Summer 2027|Los Angeles, USA",
+    "first_seen": "2026-11-12T07:40:52.178924+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Nvidia|NVIDIA 2027 Internships: Hardware Verification|US, CA, Santa Clara",
+    "first_seen": "2026-10-13T01:54:10.106426+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Manulife|Associate Backend Software Engineer|Kuala Lumpur, Malaysia",
+    "first_seen": "2026-11-27T22:31:44.002747+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "manulife/JR26100675",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Raydar|Full-Stack Software Engineer|Toronto, Canada",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "5CFE2097E4",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Rockwell Automation|Firmware Engineer - Communication Protocol - Fresh Graduate|Singapore, Singapore",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Qualcomm|Associate Engineer - WLAN Firmware|Bengaluru, India",
+    "first_seen": "2026-11-27T22:31:44.002747+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Leonardo|Graduate Test Software Engineer|Edinburgh, United Kingdom",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "leonardocompany/R0034203-1",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Engineering Ingegneria Informatica|Mulesoft Developer Junior|Milan, Italy +3",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "eng/JR105349",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|GPC|Cloud SRE Intern|Birmingham, AL",
+    "first_seen": "2026-09-24T02:00:13.113378+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Roche|Data Analyst|Indianapolis, IN",
+    "first_seen": "2026-11-25T00:25:14.942736+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Billings, MT +4",
+    "first_seen": "2026-11-27T00:47:52.595574+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "4266FB4EAA",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|New York City, NY +4",
+    "first_seen": "2026-11-22T23:20:05.702211+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "265D49A1C4",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Phoenix, AZ +4",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "72886BE20F",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|USA",
+    "first_seen": "2026-11-25T00:25:14.942736+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "7A588E32E2",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Sioux Falls, SD +4",
+    "first_seen": "2026-11-28T21:36:30.012824+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "7B38DC648D",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Walmart|USA Operations Manager - Roc - transportation - Operations Manager - Data - Analytics & AI|USA",
+    "first_seen": "2026-11-22T23:20:05.702211+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "walmart/R-2717673",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Guidehouse|Neuroscience Research Scientist|Baltimore, MD",
+    "first_seen": "2026-11-13T20:02:43.611672+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Computer Task Group|Data Analyst 2|Fort Worth, TX",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "icims",
+    "ats_id": "usjobs-ctg/17894",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|United Media|AI Workflow Specialist|London, United Kingdom",
+    "first_seen": "2026-11-19T23:12:52.789073+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8217966003",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|United Media|AI Growth Transformation Analyst|London, United Kingdom",
+    "first_seen": "2026-11-27T22:31:44.002747+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8217941003",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|United Media|AI Commercial Strategy Associate|London, United Kingdom",
+    "first_seen": "2026-11-21T21:33:39.510066+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8217974003",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|United Media|AI Growth Solutions Associate|London, United Kingdom",
+    "first_seen": "2026-11-25T00:25:14.942736+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8217946003",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|United Media|AI Business Strategy Associate|London, United Kingdom",
+    "first_seen": "2026-11-19T23:12:52.789073+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8217970003",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Pune, India +5",
+    "first_seen": "2026-11-28T21:36:30.012824+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "B5F32A5440",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Amsterdam, The Netherlands +4",
+    "first_seen": "2026-11-18T21:08:54.337153+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "5A162C4D43",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Mexico City, Mexico +4",
+    "first_seen": "2026-11-22T23:20:05.702211+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "1B33833851",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Frankfurt am Main, Germany +4",
+    "first_seen": "2026-11-28T21:36:30.012824+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "3B0B4DDCC4",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Brussels, Belgium +4",
+    "first_seen": "2026-11-21T21:33:39.510066+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workable",
+    "ats_id": "3A67E0D860",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Airbus|STAGE 2027 Machine Learning pour la cybersécurité|Toulouse, France",
+    "first_seen": "2026-11-12T17:03:21.770866+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "ag/JR10445650",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Lloyds Banking Group|Data Science & AI Graduate Scheme - Leeds|Leeds, United Kingdom",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|META|Research Scientist Intern - Robotics - World Models & Embodied AI - PhD|London, United Kingdom",
+    "first_seen": "2026-11-04T03:43:29.056798+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|META|Research Scientist Intern - FAIR - World Model Foundations - PhD - Stagiaire chercheur·se scientifique - FAIR - World Model Foundations - Doctorat|Montréal, Canada",
+    "first_seen": "2026-11-04T03:43:29.056798+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Accenture|Praktikum AI & Data - all genders|Vienna, Austria",
+    "first_seen": "2026-11-26T00:39:36.196263+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "accenture/R00334035",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Genuine Parts Company|Software Developer Intern|Birmingham, AL",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Citadel|Sector Data Analyst - Intern - Europe|London, United Kingdom",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Applied AI Research Scientist - Graduate - TikTok Content Ecology - 2027 Start - PhD|San Jose, CA",
+    "first_seen": "2026-11-17T21:33:10.076909+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Machine Learning/Research Engineer Graduate - Monetization Technology-Ads Core Global - 2027 Start - PhD|San Jose, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Blue Origin|2026 Intern Conversion - Aerospace Software Apps Engineer I|Seattle, WA +8",
+    "first_seen": "2026-09-24T02:00:13.113378+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "blueorigin/R70306",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|New Era Technology|Junior Developer|Remote",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8662227002",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Software Engineer Graduate- Ads Infrastructure - 2027 Start|San Jose, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Software Engineer Graduate - Ads Interface - 2027 Start|San Jose, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Research Scientist/Software Engineer - Neural Graphics and World Models - Global Frontier Tech Recruitment Program - 2027 Start - PhD|San Jose, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Backend Software Engineer Graduate - TikTok-PGC-Digital Content Center - 2027 Start|San Jose, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Neural Graphics and World Models Research Scientist/Software Engineer Graduate - TikTok - Engine&Tools - 2027 Start - PhD|San Jose, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Fullstack Software Engineer Graduate - Global E-commerce - 2027 Start|Seattle, WA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Backend Software Engineer Graduate - Global E-commerce - 2027 Start|Seattle, WA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Tiktok|Backend Software Engineer Graduate - Global E-commerce - 2027 Start|San Jose, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Philips|Intern - AI & Analytics Analyst - Nashville, TN - Summer 2027|Nashville, Tennessee, United States",
+    "first_seen": "2026-11-12T17:03:21.770866+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|CACI|Software Engineering Co-op/Intern - Summer 2027|Rochester, NY, US",
+    "first_seen": "2026-11-05T00:11:33.145645+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Veracity Insurance Solutions Llc|Junior Financial Analyst Intern|Pleasant Grove, UT, USA",
+    "first_seen": "2026-10-16T23:31:21.886708+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Georgia Pacific Llc|Georgia-Pacific Analyst Intern - Darlington, SC (Summer 2027)|Darlington, SC, USA",
+    "first_seen": "2026-10-16T12:48:15.559425+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Jack Henry|Enterprise Pricing & Data Analytics Intern - Summer 2027|Lenexa, KS, USA",
+    "first_seen": "2026-11-26T00:39:36.196263+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Jack Henry|Enterprise Pricing & Data Analytics Intern - Summer 2027|Allen, TX, USA",
+    "first_seen": "2026-11-26T00:39:36.196263+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Metlife|METx Global Technology Finance Intern|Cary, NC, USA",
+    "first_seen": "2026-11-21T01:43:48.907316+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Allianz Partners|Financial Analyst Intern|Richmond, VA, USA",
+    "first_seen": "2026-11-24T03:02:21.048784+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|General Dynamics Information Technology|Summer 2027 Sales Engineering Internship|US VA Falls Church",
+    "first_seen": "2026-11-03T17:26:53.156175+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "gdit/RQ230979",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|General Dynamics Information Technology|Summer 2027 Quality Assurance Associate  Intern|US VA Falls Church",
+    "first_seen": "2026-10-19T18:31:36.561671+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "gdit/RQ230889",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Sierra Nevada Corporation|Security Specialist Intern (Summer 2027)|Arlington, VA · 2 Locations",
+    "first_seen": "2026-11-03T17:26:53.156175+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "snc/R0031250",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Motorola Solutions|Presales Engineering Intern- Summer 2027 Internship|Chicago, IL",
+    "first_seen": "2026-10-29T14:47:10.144026+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "motorolasolutions/R69922",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Motorola Solutions|Mechanical Engineering Intern - Summer 2027|Schaumburg, IL",
+    "first_seen": "2026-10-28T01:53:58.625012+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "motorolasolutions/R69727",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Insomniac Games|Audio Design Intern- Undergraduate or Master's|CA, Burbank, States",
+    "first_seen": "2026-10-21T14:46:08.102398+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "6226346004",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Insomniac Games|Animation Intern (Gameplay)- Undergraduate|CA, Burbank, States",
+    "first_seen": "2026-10-20T04:05:18.295809+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "6226213004",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Motorola Solutions|Electrical Engineer / PCB Designer Intern - Summer 2027|Plantation, FL",
+    "first_seen": "2026-11-05T09:42:21.852061+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "motorolasolutions/R69679",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Dv Trading|Database Engineer Intern - Summer 2027|Chicago",
+    "first_seen": "2026-10-07T14:51:21.155158+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "4741016005",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Motorola Solutions|Prototype Engineer Intern - Summer 2027|Plantation, FL",
+    "first_seen": "2026-11-05T09:42:21.852061+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "motorolasolutions/R69267-1",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "breadth|Gethr|Medical Research & Content Marketing (m/w/d) Praktikum|Berlin",
+    "first_seen": "2026-11-28T23:42:36.661723+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "breadth|Playnvoice|Business Developer Junior Romandie – Healthtech|Zürich",
+    "first_seen": "2026-11-28T16:55:24.443923+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "breadth|Playnvoice|Junior Business Developer Romandie – Healthtech|Zürich",
+    "first_seen": "2026-11-28T16:55:24.443923+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "breadth|Thermeleon B V|Marketing & AI Intern|Rotterdam",
+    "first_seen": "2026-11-27T22:44:26.844818+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "breadth|Act|Stage AI Developer|Amsterdam",
+    "first_seen": "2026-11-27T13:55:59.278750+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Helion Energy|Materials Engineering Summer 2027 Intern|Everett, WA, United States",
+    "first_seen": "2026-11-03T17:26:53.156175+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Motorola Solutions|FPGA Design Engineering Intern - Summer 2027|Schaumburg, IL",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "motorolasolutions/R68401",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Syska Hennessy Group|Electrical Engineering Summer Interns|New York, NY",
+    "first_seen": "2026-11-03T17:26:53.156175+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8177745",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|3m|Internship - 2027 PhD Research & Development Intern|US Minnesota, MAPLEWOOD · 2 Locations",
+    "first_seen": "2026-11-11T17:56:15.539367+00:00",
+    "last_seen": "2026-11-29T21:57:45.335250+00:00",
+    "ats_type": "workday",
+    "ats_id": "3m/R01170406",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Thermo Fisher Scientific|Intern Software Scientist - Theoretical Spectroscopy|Eindhoven, The Netherlands",
+    "first_seen": "2026-11-19T23:12:52.789073+00:00",
+    "last_seen": "2026-11-29T16:58:08.932666+00:00",
+    "ats_type": "workday",
+    "ats_id": "thermofisher/R-01374093-1",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Coca Cola|Artificial Intelligence Intern|Singapore",
+    "first_seen": "2026-11-17T21:33:10.076909+00:00",
+    "last_seen": "2026-11-29T16:58:08.932666+00:00",
+    "ats_type": "workday",
+    "ats_id": "coke/R-149043",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|State Street|AI Engineer Intern|Cambridge, MA",
+    "first_seen": "2026-11-19T23:12:52.789073+00:00",
+    "last_seen": "2026-11-29T16:58:08.932666+00:00",
+    "ats_type": "workday",
+    "ats_id": "statestreet/R-801273",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|SOTI|Software Developer Intern - SOTI MobiControl Apple HQ (January 2027 12 Months)|Mississauga, ON",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-11-29T16:58:08.932666+00:00",
+    "ats_type": "workday",
+    "ats_id": "soti/R10551-2",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Louisville, KY +4",
+    "first_seen": "2026-11-17T21:33:10.076909+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "03F3DF524C",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Virginia, MN +5",
+    "first_seen": "2026-11-19T23:12:52.789073+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "183275F571",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Florida, NY +5",
+    "first_seen": "2026-11-27T00:47:52.595574+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "16FF472A0C",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Charlotte, NC +4",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "E519AE7C12",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Fargo, ND +4",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "EBC0BE58E5",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Vienna, Austria +4",
+    "first_seen": "2026-11-25T00:25:14.942736+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "D036458EBF",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Mumbai, India +4",
+    "first_seen": "2026-11-24T03:02:21.048784+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "E88E10A552",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Warsaw, Poland +4",
+    "first_seen": "2026-11-24T03:02:21.048784+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "E8AA820CE4",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Athens, Greece +4",
+    "first_seen": "2026-11-27T22:31:44.002747+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "9586C6492F",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Bratislava, Slovakia +4",
+    "first_seen": "2026-11-22T23:20:05.702211+00:00",
+    "last_seen": "2026-11-28T17:10:37.330981+00:00",
+    "ats_type": "workable",
+    "ats_id": "EDFDA82864",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|British Columbia, Canada +3",
+    "first_seen": "2026-11-18T21:08:54.337153+00:00",
+    "last_seen": "2026-11-27T19:41:40.579797+00:00",
+    "ats_type": "workable",
+    "ats_id": "1B85FD22E9",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Lisbon, Portugal +4",
+    "first_seen": "2026-11-27T00:47:52.595574+00:00",
+    "last_seen": "2026-11-27T19:41:40.579797+00:00",
+    "ats_type": "workable",
+    "ats_id": "7501A067E4",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Prague, Czechia +4",
+    "first_seen": "2026-11-27T00:47:52.595574+00:00",
+    "last_seen": "2026-11-27T19:41:40.579797+00:00",
+    "ats_type": "workable",
+    "ats_id": "7F78ABDE12",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Philadelphia, PA +4",
+    "first_seen": "2026-11-26T00:39:36.196263+00:00",
+    "last_seen": "2026-11-26T23:23:27.116057+00:00",
+    "ats_type": "workable",
+    "ats_id": "D64479A6F4",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Detroit, MI +4",
+    "first_seen": "2026-11-13T20:02:43.611672+00:00",
+    "last_seen": "2026-11-26T23:23:27.116057+00:00",
+    "ats_type": "workable",
+    "ats_id": "D39C85D51D",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Jackson, MS +4",
+    "first_seen": "2026-11-12T20:41:14.033391+00:00",
+    "last_seen": "2026-11-26T23:23:27.116057+00:00",
+    "ats_type": "workable",
+    "ats_id": "CC5F5456A7",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Milwaukee, WI +4",
+    "first_seen": "2026-11-12T20:41:14.033391+00:00",
+    "last_seen": "2026-11-26T23:23:27.116057+00:00",
+    "ats_type": "workable",
+    "ats_id": "C7C958754E",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Kansas City, MO +4",
+    "first_seen": "2026-11-22T23:20:05.702211+00:00",
+    "last_seen": "2026-11-26T23:23:27.116057+00:00",
+    "ats_type": "workable",
+    "ats_id": "C685D18A9F",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Copenhagen, Denmark +4",
+    "first_seen": "2026-11-22T23:20:05.702211+00:00",
+    "last_seen": "2026-11-26T23:23:27.116057+00:00",
+    "ats_type": "workable",
+    "ats_id": "D1B7CB3655",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Rome, Italy +4",
+    "first_seen": "2026-11-24T03:02:21.048784+00:00",
+    "last_seen": "2026-11-26T23:23:27.116057+00:00",
+    "ats_type": "workable",
+    "ats_id": "DDDF435B17",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Dublin, Ireland +4",
+    "first_seen": "2026-11-22T23:20:05.702211+00:00",
+    "last_seen": "2026-11-26T23:23:27.116057+00:00",
+    "ats_type": "workable",
+    "ats_id": "25404D7AD4",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Madrid, Spain +3",
+    "first_seen": "2026-11-21T00:40:35.483232+00:00",
+    "last_seen": "2026-11-26T23:23:27.116057+00:00",
+    "ats_type": "workable",
+    "ats_id": "D3446FDFC1",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Providence, RI +4",
+    "first_seen": "2026-11-12T20:41:14.033391+00:00",
+    "last_seen": "2026-11-26T00:23:52.850105+00:00",
+    "ats_type": "workable",
+    "ats_id": "EF0A9CB4B6",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Marvell|Software/Firmware Engineering Intern|Petaẖ Tiqva, Israel",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-24T17:49:30.048181+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Wyoming, MI +5",
+    "first_seen": "2026-11-12T20:41:14.033391+00:00",
+    "last_seen": "2026-11-24T17:49:30.048181+00:00",
+    "ats_type": "workable",
+    "ats_id": "BE49B69565",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Stockholm, Sweden +4",
+    "first_seen": "2026-11-21T00:40:35.483232+00:00",
+    "last_seen": "2026-11-23T20:17:10.431447+00:00",
+    "ats_type": "workable",
+    "ats_id": "8449EE3927",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Bucharest, Romania +3",
+    "first_seen": "2026-11-21T21:33:39.510066+00:00",
+    "last_seen": "2026-11-22T22:10:54.878951+00:00",
+    "ats_type": "workable",
+    "ats_id": "4FF71F7E80",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Mindrift|Earn $70 Recording Videos at Home for AI|Boise, ID +4",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-17T03:39:37.547146+00:00",
+    "ats_type": "workable",
+    "ats_id": "21F042C1DE",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ats|Marvell|Software/Firmware Engineering - Intern|Cordoba, Argentina",
+    "first_seen": "2026-11-05T09:42:21.852061+00:00",
+    "last_seen": "2026-11-15T22:51:14.658265+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "freehire|ROKU|Software Engineering Internship Program (Summer 2027)|Cambridge, United Kingdom",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-05T11:59:27.243316+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Optiver|Quantitative Research Intern (PhD, Chicago)|Chicago, IL",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-29T23:38:51.107543+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Dedalus Labs|Systems Engineer / Product Manager Intern (Summer 2027)|San Francisco, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-25T23:15:01.511388+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Optiver|Quantitative Research Intern (PhD, Austin)|Austin, TX",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-29T23:38:51.107543+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Optiver|Software Engineer Intern (Austin)|Austin, TX",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-25T23:15:01.511388+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "ecr|Rosaiclabs|AI Accelerator Design Verification Engineer Intern|Austin, TX · Santa Clara, CA",
+    "first_seen": "2026-10-28T14:51:26.743349+00:00",
+    "last_seen": "2026-11-03T10:14:33.942746+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Anavation|Computer Science Internship Summer 2027|Chantilly, VA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-10-31T07:51:26.954833+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Optiver|Software Engineer Intern (Chicago)|Chicago, IL",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-25T23:15:01.511388+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  },
+  {
+    "key": "md|Megazone Cloud Us|Cloud Operations Co-op 2027|Rochester, NY",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-02T20:59:05.933972+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-29T22:51:59.074896+00:00"
+  }
+]

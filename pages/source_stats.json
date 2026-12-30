@@ -7,18 +7,28 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 19,
+      "new": 75,
       "new_per_second": null
     },
     {
       "source": "jobhive",
       "discovered": 0,
-      "valid": 18509,
+      "valid": 33821,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 1,
       "status": "ok",
       "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 1,
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:aprameyak Summer 2027",
+      "discovered": 8432,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
       "new_per_second": null
     },
     {
@@ -33,27 +43,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5193,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 5054,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:aprameyak Summer 2027",
-      "discovered": 4360,
+      "discovered": 5208,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -63,7 +53,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 2980,
+      "discovered": 4690,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -73,57 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 2980,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:SimplifyJobs New Grad",
-      "discovered": 2579,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:cvrve New Grad",
-      "discovered": 2073,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2073,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 1817,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 1751,
+      "discovered": 4690,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +73,7 @@
     },
     {
       "source": "md:aprameyak New Grad 2027",
-      "discovered": 1510,
+      "discovered": 3581,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -142,8 +82,48 @@
       "new_per_second": null
     },
     {
-      "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1421,
+      "source": "md:SimplifyJobs New Grad",
+      "discovered": 2622,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:cvrve New Grad",
+      "discovered": 2443,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:vanshb03 New Grad 2027",
+      "discovered": 2443,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:SuryaHarikrishnan Other 2027",
+      "discovered": 2261,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:SuryaHarikrishnan DS/AI",
+      "discovered": 2217,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,27 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1367,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:zshah101 Summer 2027 US",
-      "discovered": 1243,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 1231,
+      "discovered": 1796,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -183,7 +143,7 @@
     },
     {
       "source": "md:aprameyak Off-Cycle/Co-op",
-      "discovered": 1165,
+      "discovered": 1675,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -192,8 +152,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:speedyapply SWE New Grad USA",
-      "discovered": 912,
+      "source": "md:SuryaHarikrishnan SWE Track",
+      "discovered": 1441,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -203,7 +163,7 @@
     },
     {
       "source": "md:vanshb03 Off-Season",
-      "discovered": 904,
+      "discovered": 1151,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -212,38 +172,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 891,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:speedyapply SWE 2027",
-      "discovered": 848,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:speedyapply AI 2027",
-      "discovered": 831,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:speedyapply SWE New Grad Intl",
-      "discovered": 790,
+      "source": "md:zshah101 Summer 2027 US",
+      "discovered": 1086,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -253,7 +183,7 @@
     },
     {
       "source": "md:negarprh Canada 2027",
-      "discovered": 775,
+      "discovered": 1011,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -262,8 +192,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:speedyapply SWE 2027 Intern Intl",
-      "discovered": 631,
+      "source": "md:SuryaHarikrishnan Hardware",
+      "discovered": 977,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -272,8 +202,38 @@
       "new_per_second": null
     },
     {
-      "source": "md:speedyapply AI Intern Intl",
-      "discovered": 605,
+      "source": "md:speedyapply SWE New Grad USA",
+      "discovered": 844,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:speedyapply AI 2027",
+      "discovered": 812,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:speedyapply SWE New Grad Intl",
+      "discovered": 796,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:speedyapply SWE 2027",
+      "discovered": 686,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -283,16 +243,6 @@
     },
     {
       "source": "md:zapplyjobs Internships 2027",
-      "discovered": 600,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:zapplyjobs New Grad 2027",
       "discovered": 599,
       "valid": 0,
       "seconds": 0.0,
@@ -302,8 +252,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:speedyapply AI New Grad USA",
-      "discovered": 565,
+      "source": "md:speedyapply AI Intern Intl",
+      "discovered": 531,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -312,8 +262,38 @@
       "new_per_second": null
     },
     {
-      "source": "md:zshah101 Automated List",
-      "discovered": 558,
+      "source": "md:speedyapply AI New Grad USA",
+      "discovered": 504,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:GodlyDonuts keryx Internships",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:GodlyDonuts keryx New Grad",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:zapplyjobs New Grad 2027",
+      "discovered": 495,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -323,7 +303,7 @@
     },
     {
       "source": "md:speedyapply AI New Grad Intl",
-      "discovered": 502,
+      "discovered": 494,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -332,7 +312,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs New Grad SWE 2027",
+      "source": "md:speedyapply SWE 2027 Intern Intl",
       "discovered": 480,
       "valid": 0,
       "seconds": 0.0,
@@ -342,18 +322,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 354,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:ApplyGuy New Grad",
-      "discovered": 279,
+      "source": "md:zshah101 Automated List",
+      "discovered": 427,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -363,7 +333,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Product",
-      "discovered": 273,
+      "discovered": 283,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -372,8 +342,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:SuryaHarikrishnan Quant",
-      "discovered": 209,
+      "source": "md:zapplyjobs New Grad SWE 2027",
+      "discovered": 274,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -383,7 +353,7 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 200,
+      "discovered": 198,
       "valid": 0,
       "seconds": 0.0,
       "calls": 3,
@@ -392,8 +362,28 @@
       "new_per_second": null
     },
     {
+      "source": "md:SuryaHarikrishnan Quant",
+      "discovered": 181,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:LorenzoLaCorte EU Internships 2026",
       "discovered": 168,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:ApplyGuy New Grad",
+      "discovered": 164,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -412,16 +402,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs Canada 2027",
-      "discovered": 121,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:summer2026internships",
       "discovered": 100,
       "valid": 0,
@@ -432,8 +412,28 @@
       "new_per_second": null
     },
     {
+      "source": "md:zapplyjobs Canada 2027",
+      "discovered": 86,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:zapplyjobs New Grad Data Science 2027",
+      "discovered": 80,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "jobspy (indeed)",
-      "discovered": 71,
+      "discovered": 53,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 59585,
-    "valid": 18509,
-    "new": 20,
+    "discovered": 65501,
+    "valid": 33821,
+    "new": 75,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 85,
-    "dead_links": 2
+    "closed": 52,
+    "dead_links": 5
   },
   "notes": [],
-  "generated_at": "2026-11-17T03:43:35Z",
-  "elapsed_seconds": 238.2,
+  "generated_at": "2026-12-30T14:13:37Z",
+  "elapsed_seconds": 285.1,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 26869,
-      "searchtern": 64703
+      "listings": 28575,
+      "searchtern": 91834
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261117T034428Z-d40747d792e6",
+    "generation": "20261230T141545Z-6c3b7b1b3938",
     "publication_status": "published"
   }
 }

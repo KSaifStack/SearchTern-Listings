@@ -32,6 +32,9 @@ RELEASE_REPO_ENV = "SEARCHTERN_REPO"
 DEFAULT_RELEASE_TAG = "feed-latest"
 DEFAULT_RELEASE_REPO = "KSaifStack/SearchTern-Listings"
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
+# Length of the digest prefix a published asset name carries. 16 hex characters
+# is the same width the shard manifest already uses for ``sha256_16``.
+CONTENT_DIGEST_LEN = 16
 LKG_DIR = "last-known-good"
 LKG_CURRENT = "current.json"
 LKG_ARTIFACTS = (*[f"{name}.json" for name in PUBLISHED_ARTIFACTS], MANIFEST_NAME)
@@ -88,9 +91,40 @@ def release_repo():
     return os.environ.get(RELEASE_REPO_ENV, "").strip() or DEFAULT_RELEASE_REPO
 
 
-def asset_url(name):
-    """Stable public URL for one rolling feed asset."""
-    return f"https://github.com/{release_repo()}/releases/download/{release_tag()}/{name}"
+def content_name(name, digest, length=CONTENT_DIGEST_LEN):
+    """``searchtern.json`` + digest -> ``searchtern-<16hex>.json``.
+
+    Published asset names carry the digest of the bytes they hold, so a new
+    generation writes new names instead of replacing the bytes behind a URL an
+    older manifest still points at. ``.gz`` shards keep both suffixes:
+    ``listings-00000.json.gz`` -> ``listings-00000-<16hex>.json.gz``.
+    """
+    hex_digest = str(digest or "").lower()
+    if len(hex_digest) < length or any(c not in "0123456789abcdef" for c in hex_digest[:length]):
+        raise ValueError(f"a content-addressed name needs a {length}-char hex digest, got {digest!r}")
+    if name.endswith(".gz"):
+        return content_name(name[:-3], hex_digest) + ".gz"
+    stem, dot, suffix = name.rpartition(".")
+    if not dot:
+        return f"{name}-{hex_digest[:length]}"
+    return f"{stem}-{hex_digest[:length]}.{suffix}"
+
+
+def content_named(name, digest, length=CONTENT_DIGEST_LEN):
+    """True when ``name`` already carries ``digest`` in its suffix."""
+    return f"-{str(digest or '').lower()[:length]}." in name
+
+
+def asset_url(name, digest=None):
+    """Public URL for one feed asset, content-addressed when a digest is given.
+
+    Generation passes the digest it just computed, so the URL in the manifest
+    names immutable bytes. A newer run publishes new names and leaves the old
+    ones readable, which is what keeps an already-published manifest usable
+    while the next generation is being uploaded.
+    """
+    asset = content_name(name, digest) if digest else name
+    return f"https://github.com/{release_repo()}/releases/download/{release_tag()}/{asset}"
 
 
 def delivery_descriptor():
@@ -110,7 +144,7 @@ def _is_release(manifest):
 def _verify_release_artifact(name, entry):
     """Validate the metadata that the workflow verifies byte-for-byte after upload."""
     url = str(entry.get("url") or "").strip()
-    if not url.startswith("https://") or not url.endswith(f"/{name}.json"):
+    if not url.startswith("https://"):
         raise ManifestMismatch(f"published.{name}.url is not a feed asset URL")
     try:
         byte_count = int(entry.get("bytes"))
@@ -119,8 +153,15 @@ def _verify_release_artifact(name, entry):
         raise ManifestMismatch(f"published.{name} has invalid bytes/rows") from exc
     if byte_count <= 0 or rows < 0:
         raise ManifestMismatch(f"published.{name} has invalid bytes/rows")
-    if not SHA256_RE.fullmatch(str(entry.get("sha256") or "").lower()):
+    digest = str(entry.get("sha256") or "").lower()
+    if not SHA256_RE.fullmatch(digest):
         raise ManifestMismatch(f"published.{name} has an invalid sha256")
+    # The URL must name this asset. A content-addressed URL must also carry the
+    # digest of the bytes it advertises, so a manifest cannot point a readable
+    # name at different content.
+    asset = url.rsplit("/", 1)[-1]
+    if asset not in (f"{name}.json", content_name(f"{name}.json", digest)):
+        raise ManifestMismatch(f"published.{name}.url is not a feed asset URL")
 
 
 def _root_of(pages_dir):

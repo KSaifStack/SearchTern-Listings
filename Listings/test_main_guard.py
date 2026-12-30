@@ -49,8 +49,8 @@ def _exec_writer(name, tmpdir):
     tree = ast.parse(HERE.read_text())
     fn = next(n for n in tree.body
               if isinstance(n, ast.FunctionDef) and n.name == name)
-    import os as _os
     import json as _json
+    import os as _os
     target = os.path.join(tmpdir, "state.json")
     env = {"os": _os, "json": _json,
            "CACHE_DIR": tmpdir, "_seen_path": lambda: target,
@@ -64,7 +64,8 @@ def test_save_seen_atomic():
     with tempfile.TemporaryDirectory() as tmp:
         save_seen, target = _exec_writer("_save_seen", tmp)
         save_seen({"k": {"first": "2026-01-01", "last": "2026-11-03"}})
-        assert json.load(open(target))["k"]["last"] == "2026-11-03"
+        with open(target, encoding="utf-8") as handle:
+            assert json.load(handle)["k"]["last"] == "2026-11-03"
         assert os.listdir(tmp) == ["state.json"], os.listdir(tmp)
 
 
@@ -72,7 +73,8 @@ def test_save_last_hash_atomic():
     with tempfile.TemporaryDirectory() as tmp:
         save_hash, target = _exec_writer("_save_last_hash", tmp)
         save_hash("abc123")
-        assert json.load(open(target)) == {"hash": "abc123"}
+        with open(target, encoding="utf-8") as handle:
+            assert json.load(handle) == {"hash": "abc123"}
         assert os.listdir(tmp) == ["state.json"], os.listdir(tmp)
 
 

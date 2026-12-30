@@ -1,0 +1,2468 @@
+[
+  {
+    "key": "jobhive|Cardinal Technology Systems Corp|Junior Quality Assurance Specialist|Washington, DC",
+    "first_seen": "2026-11-04T19:00:01.743499+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "breezy",
+    "ats_id": "a5722ba2377a",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "jobhive|Formlabs|Electrical Engineer - Entry Level|Boston, MA",
+    "first_seen": "2026-10-30T15:07:23.468518+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8331686",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "jobhive|Bridgewater Associates|2028 Investment Associate Intern - Macro Research in Markets Immersion|New York City",
+    "first_seen": "2026-11-15T17:13:39.043505+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8916612002",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "jobhive|Formlabs|Technical Program Manager - Entry Level|Boston, MA",
+    "first_seen": "2026-10-30T15:07:23.468518+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8249069",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "jobhive|Formlabs|Industrial Designer - Entry Level|Boston, MA",
+    "first_seen": "2026-10-31T14:37:11.719997+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8249032",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "jobhive|Formlabs|Mechanical Engineer - Entry Level|Boston, MA",
+    "first_seen": "2026-10-30T15:07:23.468518+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8241493",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "jobhive|Formlabs|R&D Reliability/Test Engineer - Entry Level|Boston, MA",
+    "first_seen": "2026-10-31T14:37:11.719997+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8241461",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "jobhive|Formlabs|Robotic Systems Integration Engineer - Entry Level (SLA & SLS)|Boston, MA",
+    "first_seen": "2026-10-30T15:07:23.468518+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8241436",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Boeing|Software Engineer (Experienced or Senior), Phantom Works|Berkeley, MO",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|FIS|Mainframe Software Engineer I|GA CMH ONE RIVERFRONT",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Amazon Com Services Llc|Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2027, Amazon Dedicated...|Seattle, WA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Synechron|SDET with AI|Menlo Park, CA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Generac|Micro-Grid Systems Engineering Co-Op|USA - CO Fort Collins",
+    "first_seen": "2026-10-06T21:20:59.377821+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Carnegie Mellon University|Academic Program Coordinator - College of Engineering - Department of Materials Science and...|Pittsburgh, PA",
+    "first_seen": "2026-11-06T19:04:38.101109+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|ASML|Optical Fabrication Technician CWW Back End Nights, 6:00 PM – 6:00 AM (Wednesday, Thursday,...|Wilton, CT, USA",
+    "first_seen": "2026-11-15T02:27:15.959861+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|ASML|Optical Fabrication Technician Back End Nights, 6:00 PM – 6:00 AM (Wednesday, Thursday, Friday,...|Wilton, CT, USA",
+    "first_seen": "2026-11-14T05:18:32.584422+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|ABB|R&D Associate Engineer - Power Electronics|Richmond, Virginia, United...",
+    "first_seen": "2026-11-14T05:18:32.584422+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Entegris|Product Engineering Intern|Chaska, MN",
+    "first_seen": "2026-11-13T17:33:32.567589+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Amentum|Cleared Security Escort|CO-Denver",
+    "first_seen": "2026-11-15T02:27:15.959861+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Jabil|IT Programmer Analyst Spring Co-Op|Florence, KY",
+    "first_seen": "2026-11-13T01:28:02.581422+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Jabil|Manufacturing Engineering Intern - Medical Device Manufacturing|Monument, CO",
+    "first_seen": "2026-11-12T20:41:14.033391+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Cummins|Customer Engineering Product Specialist|Minneapolis, MN, United States",
+    "first_seen": "2026-11-13T23:20:19.209444+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Cummins|Chemical Systems Technical Specialist|United States",
+    "first_seen": "2026-11-15T02:27:15.959861+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Cisco|Machine Learning Engineer II (Intern) – United States|San Jose California US",
+    "first_seen": "2026-09-24T17:44:55.930263+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Ardian|Data Scientist Intern - February 2027 NYC|New York",
+    "first_seen": "2026-10-15T20:39:34.016042+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Applied Materials|2027 Data Analytics & Business Operations Spring Co-Op or Summer Intern- Bachelor's/Master's...|Austin,TX",
+    "first_seen": "2026-10-09T05:17:41.802617+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Hpe University|Networking MBA Product Manager Graduate|Roseville California",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Bristol Myers Squibb|Data & Quantitative Sciences Intern-Summer 2027|Princeton NJ US",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Northrop Grumman|2026 Associate Electrical Engineering/ Electrical Engineering - Wallops VA|United States-Virginia-New Church",
+    "first_seen": "2026-11-18T07:55:16.171078+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Boeing|Facilities Controls Engineer (Associate or Experienced)|USA - Hazelwood, MO",
+    "first_seen": "2026-11-17T23:39:41.554300+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Bae Systems|Systems Engineer - New Grad (2027)|Cedar Rapids, Iowa",
+    "first_seen": "2026-11-13T01:28:02.581422+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Nvidia|Thermal Engineering Program Manager|US, CA, Santa Clara",
+    "first_seen": "2026-11-13T20:02:43.611672+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Brunswick|Mercury Marine: Manufacturing Engineering Co-op|Fond du Lac, WI",
+    "first_seen": "2026-11-13T20:02:43.611672+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Leidos|Production Technician|Chesapeake, VA",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Spacex|Engineering Technician (Starlink/Akoustis)|Canandaigua, NY",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Eurofins|Sample Receiving Technician - Eurofins Environment Testing Northeast - Middleborough, MA|Middleborough, MA",
+    "first_seen": "2026-10-29T22:10:02.061984+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Coreweave|Facilities Technical Manager - Elk Grove, IL|Elk Grove, IL",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|The Travelers Companies|Technology & Life Sciences Underwriter, Account Executive|PA Blue Bell",
+    "first_seen": "2026-11-18T03:22:42.514718+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Coca Cola|Production Technician $26.96/hr (3rd Shift, Sun - Thurs, 10pm - 6:30am)|PA - Allentown",
+    "first_seen": "2026-11-17T23:39:41.554300+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|State Street|Information Services Data Operation NA, Assistant Vice President|Berwyn, Pennsylvania",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Arrow Electronics|Interim Product Support Specialist (m/w/d)|Neu Isenburg, DE",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Microsoft|AI Workforce Specialist - Netherlands|United States",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|GDIT|IT Client Services Team Lead|USA VA Arlington",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Boeing|Experienced or Senior Aerospace Systems Safety Engineer|USA - Tukwila, WA",
+    "first_seen": "2026-10-27T18:31:41.928384+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Apple|Engineering Program Specialist - R&D Source|San Jose",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Apple|Engineering Program Manager, Media Efficiency, Apple Services Engineering|Cupertino",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Spacex|Build Specialist (Booster Structures Engineering)|Starbase, TX",
+    "first_seen": "2026-11-18T03:22:42.514718+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Abbott|Instrumentation/Automation Service Engineer I - OS|United States > Madison : 650...",
+    "first_seen": "2026-10-09T00:46:54.248686+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Snowflake|Executive Assistant, Product|WA-Bellevue",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Vertiv|Project Controls Manager|Greenville, SC, United States",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Bae Systems|Program Quality Engineering Intern III (Summer 2027), Diego, CA|San Diego, California",
+    "first_seen": "2026-11-12T17:03:21.770866+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Illinois Tool Works|Quality Engineering Intern|Danvers, Massachusetts",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|General Atomics|Intern - Mechanical Engineering|Acton, Massachusetts",
+    "first_seen": "2026-11-17T21:33:10.076909+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|NIKE|NIKE, Inc. Apparel Design Internship|Beaverton, Oregon",
+    "first_seen": "2026-11-13T23:20:19.209444+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|ASML|Internship – EUV Optical Metrology Engineer|San Diego, CA, USA",
+    "first_seen": "2026-11-17T23:39:41.554300+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Northrop Grumman|2027 Intern - Human Factors Engineering|United States-Florida-Melbourne",
+    "first_seen": "2026-11-17T23:39:41.554300+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Lumentum|Internship - SW Developer Support - Program Management Office|USA - CA - San Jose",
+    "first_seen": "2026-11-17T23:39:41.554300+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Hpe University|HPE Labs - AI Enablement Intern|Milpitas, California, United...",
+    "first_seen": "2026-11-17T23:39:41.554300+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Entegris|Automation and Controls Intern|Rockrimmon, Colorado Springs, CO",
+    "first_seen": "2026-11-17T23:39:41.554300+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Micron Technology|Intern - DRAM Customer Enablement Engineering|Boise, ID - Main Site",
+    "first_seen": "2026-10-16T17:13:29.505679+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|General Dynamics Mission Systems|Hardware/Electrical Engineer Intern|Scottsdale, AZ",
+    "first_seen": "2026-11-05T15:54:06.121710+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "gdms/75776",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Meter|Hardware Engineer Intern|SF",
+    "first_seen": "2026-10-10T15:58:56.301156+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Marsh Mclennan|Data and Analytics Apprentice|Newcastle upon Tyne, UK",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Calamp|ntern, Engineer Software|Carlsbad, Ca",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "calamp/4326",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|T Rowe Price|Associate Software Engineer|Owings Mills, MD",
+    "first_seen": "2026-10-09T19:12:41.536705+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|CACI|Software Engineering Co-op/Intern - Spring 2027|Rochester, NY",
+    "first_seen": "2026-10-29T22:10:02.061984+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Philips|Intern - AI & Analytics Analyst - Nashville, TN - Spring 2027|Nashville, TN",
+    "first_seen": "2026-11-18T03:22:42.514718+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Boston Dynamics|Advanced Manufacturing Engineering Co-Op|Waltham",
+    "first_seen": "2026-11-13T23:20:19.209444+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Google|Product Technology Team Manager, gTech Ads Sellside|United States",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|True Rx Health Strategists|Software Engineer Intern|Washington, IN, USA",
+    "first_seen": "2026-11-18T03:22:42.514718+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Futurepillar|Software Engineer Intern, Backend (Summer 2027 - SF)|San Francisco, CA, USA",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Futurepillar|Full Stack Software Engineer Intern - Summer 2027|Seattle, WA, USA",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Imt Insurance|Software Developer Intern (C#)|West Des Moines, IA, USA",
+    "first_seen": "2026-11-18T07:55:16.171078+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Imt Insurance|Software Developer Intern (Python)|West Des Moines, IA, USA",
+    "first_seen": "2026-11-18T07:55:16.171078+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Lowe S Companies Inc|Exploratory Software Engineering - Undergrad Internship - Summer 2027|Charlotte, NC, USA",
+    "first_seen": "2026-10-27T12:57:59.700659+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Futurepillar|Full Stack Software Engineer Intern - Summer 2027|New York, NY, USA",
+    "first_seen": "2026-11-18T12:43:50.121077+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Booz Allen Hamilton|University - 2027 Summer Games Software Developer Intern - Dayton, OH|Dayton, OH, USA",
+    "first_seen": "2026-10-27T06:58:51.354244+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Booz Allen Hamilton|University - 2027 Summer Games Software Developer Intern - Royal Oaks, MI|Detroit, MI, USA",
+    "first_seen": "2026-10-27T06:58:51.354244+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Sallie Mae|Software Engineering Intern|Indianapolis, IN, USA",
+    "first_seen": "2026-11-17T21:33:10.076909+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Collins Aerospace|Software Engineering Intern (Summer 2027)|Cedar Rapids, IA, USA",
+    "first_seen": "2026-10-20T19:54:52.850437+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Bytedance|Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer|San Jose, CA, USA",
+    "first_seen": "2026-10-27T06:58:51.354244+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Echostar Corporation|Software Engineering Intern|Englewood, CO, USA",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Quest Analytics Llc|Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City|Overland Park, KS, USA",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|L3harris Technologies|Software Engineering Intern (Rochester, NY)|Rochester, NY, USA",
+    "first_seen": "2026-10-25T20:15:23.118185+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Bytedance|Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer|Seattle, WA, USA",
+    "first_seen": "2026-10-24T11:42:54.627001+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Dv Trading Llc|Software Developer Intern - Summer 2027 (DV Equities)|New York, NY, USA",
+    "first_seen": "2026-10-24T15:37:20.160192+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Palantir Technologies|Software Engineer, Internship - Infrastructure|New York, NY, USA",
+    "first_seen": "2026-10-24T15:37:20.160192+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Walmart Global Tech|Summer 2027 Intern:: Software Engineer II|Bentonville, AR, USA",
+    "first_seen": "2026-10-23T16:43:39.022273+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|ICE|Summer Internship Program 2027 - Software Developer Intern|Jacksonville, FL, USA",
+    "first_seen": "2026-10-24T15:37:20.160192+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Union Home Mortgage Corp|AI Software Engineering Intern|Strongsville, OH, USA",
+    "first_seen": "2026-10-23T09:15:44.832801+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|ICE|Summer Internship Program 2027 - Software Engineering Intern|Jacksonville, FL, USA",
+    "first_seen": "2026-10-24T15:37:20.160192+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Booz Allen Hamilton|University - 2027 Summer Games Software Developer Intern - Annapolis Junction, MD|Annapolis Junction, MD, USA",
+    "first_seen": "2026-10-23T09:15:44.832801+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Incomm Payments|Software Engineering Intern|Sandy, UT, USA",
+    "first_seen": "2026-10-23T22:57:55.338707+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|HDR|Software Development Intern (Summer 2027)|Salt Lake City, UT, USA",
+    "first_seen": "2026-10-23T03:58:14.891834+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Beckman Coulter Diagnostics|Software Engineering Intern|Chaska, MN, USA",
+    "first_seen": "2026-10-21T12:32:05.463209+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Idemia Public Security|Software Engineering Internship - Enrollment and Credentialing Services|Brentwood, TN, USA",
+    "first_seen": "2026-10-28T14:56:55.245999+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Hemlock Semiconductor|Manufacturing Systems Software Developer Intern|Hemlock, MI, USA",
+    "first_seen": "2026-11-14T01:01:05.709607+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Archer|College to Corporate IT Internship - Application Development  (TX)|Dallas, TX, USA",
+    "first_seen": "2026-11-13T09:12:13.423741+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Idemia Public Security|Full Stack Software Engineering Internship|Eden Prairie, MN, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|HDR|Software Development Intern (Summer 2027)|Boise, ID, USA",
+    "first_seen": "2026-10-23T03:58:14.891834+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Amazon Web Services Aws|Software Development Engineer Intern, AWS Database - 2027 (US)|Seattle, WA, USA",
+    "first_seen": "2026-10-22T16:52:23.194485+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Hidden Level|Embedded Software Engineering Intern – Summer 2027|Syracuse, NY, USA",
+    "first_seen": "2026-10-22T14:11:26.217379+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Climactic|Software Engineering Intern-Information Systems (Summer 2027)|San Jose, CA, USA",
+    "first_seen": "2026-11-13T12:35:19.326998+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Amazon Web Services Aws|Software Development Engineer Intern, AWS Database - 2027 (US)|East Palo Alto, CA, USA",
+    "first_seen": "2026-10-22T18:56:29.012996+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Shield|Summer 2027 - Software Engineer Intern|San Diego, CA, USA",
+    "first_seen": "2026-11-13T23:20:19.209444+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Tractian|Software Engineering Intern|Atlanta, GA, USA",
+    "first_seen": "2026-10-22T16:52:23.194485+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Tiktok Usds Joint Venture|Software Engineer Intern (Data Foundation) - 2027 Summer|Seattle, WA, USA",
+    "first_seen": "2026-10-21T12:32:05.463209+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Epsilon|Software Engineering Internship - Summer 2027|Chicago, IL, USA",
+    "first_seen": "2026-10-22T18:56:29.012996+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Modmed|Software Engineer Intern|Boca Raton, FL, USA",
+    "first_seen": "2026-11-12T17:03:21.770866+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Two Sigma|Software Engineering Internship (Summer 2027)|New York, USA",
+    "first_seen": "2026-10-21T18:03:50.492220+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Epsilon|Software Engineering Internship - Summer 2027|Irving, TX, USA",
+    "first_seen": "2026-10-22T16:52:23.194485+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|North Atlantic Industries|Intern - Embedded Software Engineer (Spring 2027)|Bohemia, NY, USA",
+    "first_seen": "2026-11-13T01:28:02.581422+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Acuity Insurance|Software Engineer Intern|Sheboygan, WI, USA",
+    "first_seen": "2026-10-22T00:12:25.321347+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Linde Gas Equipment|Software Developer Intern|Tonawanda, NY, USA",
+    "first_seen": "2026-10-22T00:12:25.321347+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Tiktok|Software Engineer Project Intern (Content AI Infrastructure) - 2026 Start (BS/MS)|San Jose, CA, USA",
+    "first_seen": "2026-10-21T12:32:05.463209+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Madison, WI, USA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Bellevue, NE, USA",
+    "first_seen": "2026-11-12T03:39:55.512355+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Shive Hattery|Internship - Software Development|Iowa City, IA, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Des Moines, IA, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Anduril Industries|2027 Finance Data Analyst Intern|Costa Mesa, CA, USA",
+    "first_seen": "2026-10-21T03:54:07.425827+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Cogniteh Technologies|Junior Software Developer – Entry Level (OPT/STEM OPT)|Remote, USA",
+    "first_seen": "2026-11-18T03:22:42.514718+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|MARK|Full Stack Engineer|Manchester",
+    "first_seen": "2026-11-03T17:26:53.156175+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Stripe|Backend/API Engineer, Money as a Service|US",
+    "first_seen": "2026-11-03T10:14:33.942746+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Valtech|Google Cloud Architect|Paris",
+    "first_seen": "2026-11-03T17:26:53.156175+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "4881192101",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Cummings Electrical|Electrical Assistant Project Manager - Traveler|US",
+    "first_seen": "2026-10-27T20:19:14.703353+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "cummingselec/5194",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Nova Founders Capital|Business Analyst Internship at Nova Founders|London, United Kingdom",
+    "first_seen": "2026-11-03T17:26:53.156175+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "5924542003",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|MPN|Associate Project Sales Engineer Intern|Las Vegas, NV",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "4908045008",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|GSK|Smart Manufacturing Systems Analyst|Marietta, Pennsylvania",
+    "first_seen": "2026-11-03T17:26:53.156175+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|BIP|Stage Junior Business Analyst - lauree STEM|Milano, Lombardia, Italy",
+    "first_seen": "2026-11-03T22:42:00.399985+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Wsp In Africa|Overhead Transmission Line Design Engineering Intern - Summer 2027|Birmingham, AL, United States",
+    "first_seen": "2026-11-03T22:42:00.399985+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Finpros|Data Science Intern (On-site)|Hồ Chí Minh, Hà Nội, Vietnam",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Dcs Card Centre Pte Ltd|Creative Design Intern|Singapore",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Bristol Myers Squibb|Data & AI Platform Engineer I, Commercialization|Hyderabad - TS - IN",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Groupe Edf|Stage Ingénieur / Master 2 Mathématiques Appliquées, Data Science ou Informatique Scientifique (H/F) F/H|Europe, France, Centre-Val-de-Loire, Indre et Loire (37)",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Groupe Edf|STAGE - Développeur/euse Full Stack - Java /Angular F/H|Europe, France, Ile-de-France, Seine Saint-Denis (93)",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Qodeworld|Software Engineer (Python)|Ho Chi Minh, Ho Chi Minh, Vietnam",
+    "first_seen": "2026-11-03T17:26:53.156175+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workable",
+    "ats_id": "C40C48190E",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Ing Bank|Praktikant Data Governance, Privacy & AI Regulation (w/m/d)|Frankfurt am Main, HE, DE",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Flow Flow Global Software Technologies Llc|Senior Back-End Engineer Intern|USA",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Datawise|Frontend Developer Intern|IND",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Sundayapp|Intern - Software Engineer|Bangkok, Bangkok, THA",
+    "first_seen": "2026-11-05T00:38:52.949199+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Guruschools|Junior Salesforce Developer|Ohio, IL, USA",
+    "first_seen": "2026-11-06T00:54:34.944352+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Avathon|AI Engineer|Pleasanton, California, United States",
+    "first_seen": "2026-09-28T07:57:53.579499+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Avathon|Forward AI Engineer - Agentic AI|Bengaluru, Karnataka, India",
+    "first_seen": "2026-11-17T22:27:32.369356+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Goto Group|Data Scientist Intern|Jakarta",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "lever",
+    "ats_id": "816f2d4c-5ff6-4e83-8697-9c25df599409",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Drivetrain|Quality Assurance Engineering (QAE) - Intern|India",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "lever",
+    "ats_id": "edb8a8f7-16ac-4177-bf2e-99c36ab47d5f",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Base Power|Hardware Engineering Intern|Austin, TX",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "ashby",
+    "ats_id": "f22cee0e-55d9-42cd-806e-1c1fc7217770",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Larian Studios|Gameplay Programmer Internship|Barcelona",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "lever",
+    "ats_id": "d546d9c3-ab0d-4c77-81d8-8b8388c158ff",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Sperasoft|Junior Functional Tester|Yerevan, Yerevan, Armenia",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workable",
+    "ats_id": "7411A608E4",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Reality Games|Junior QA - Intern|Kraków, Małopolskie, Poland",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Transperfect|Junior Frontend Engineer|Myrtle Beach, South Carolina, United States",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Transperfect|Litigation Support Analysts (eDiscovery Project Coordinator)|Riyadh, Riyadh Province, Saudi Arabia",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Epoch Games|Unreal Engine C++ Programmer|Winston-Salem, NC, us",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "743999979988243",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Gamecloud Technologies Pvt Ltd|Hiring Graduates for the position of Game Testing & Quality Assurance Engineer.|Pune, MH, in",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "106961508",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Evolution|Software Engineer - Backend Platform|Stockholm, Stockholm County, se",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "744000131915275",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Silicon Labs|Product Test Engineer|Singapore",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Devoteam|Cloud Engineer GCP - Stage de fin d'études H/F|Levallois-Perret, IDF, fr",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "744000029638630",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Miratech|Genesys Cloud Architect|Arizona City, AZ, us",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "744000119345002",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Tensorstax|Frontend Engineer Internship|San Francisco, USA",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Hacktron Ai|Member of Technical Staff Intern|San Francisco, USA",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Pricewaterhousecoopers Pwc|Tax - Digital Tax (Data Scientist) Off-Cycle Internship (Jul - Dec 26)|Singapore",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Pricewaterhousecoopers Pwc|RPA Developer Intern - Milano [DIG]|Milan",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Pricewaterhousecoopers Pwc|Tester Intern - Trento [DIG]|Trento",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Pricewaterhousecoopers Pwc|FY22 Junior Business Analyst temp intern  (ORCL&WD+temp BA intern+SH)|Shanghai",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Pricewaterhousecoopers Pwc|FY20 Junior Business Analyst Intern (TC+SFV+Intern+SH)|Shanghai",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Avanade|Stage ERP Developer|Perugia, Euroimpresa, Avanade",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "accenture/R00313548",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Merck|Intern, D&L Trade Compliance Data Analyst|SGP - Singapore - Singapore (Boulevard Towers)",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "msd/R400206",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|The Walt Disney Company|Intern-Creative Design|Shanghai, China",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|ASML|Machine Learning Algo Intern (internship)|Shenzhen, China",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "asml/J-00340492-1",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Micron Technology|Package Development Engineering – Product Integration Engineer (PDE PIE)|MSB, Singapore",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "micron/JR98268",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Nasdaq|Analyst—Information Developer / Technical Writer|India - Mumbai - Maharashtra",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "nasdaq/R0026109",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Expedia Group|Career Discovery Program 2026 – Software Development - Seattle|Washington - Seattle Campus",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "expedia/R-106372",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Member Solutions|Cybersecurity GRC Intern|India (Jonas Collections and Recovery Inc)",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "talentmanagementsolution/R47560",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Member Solutions|Security Operations Intern|India (Jonas Collections and Recovery Inc)",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "talentmanagementsolution/R47658",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Ghafari|ICT + Security Designer|Chicago, IL",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "ghafari/R-100187",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Ghafari|Architect|Istanbul, Turkey",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "ghafari/R-100092",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Marmon|Data Engineering Intern OR Student Co-Op|Milwaukee, WI",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "marmon/JR0000037453-2",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Silabs|Product Test Engineer|Singapore",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Sonyglobal|Internship - Researcher / Natural Language Processing (NLP) for Multimodal Machine Learning_CVPR|Tokyo - Osaki",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "sonyglobal/JR-116491",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Ghafari|Project Architect|Chicago, IL",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "ghafari/R-100324",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Ghafari|ICT + Security Designer D2|Chicago, IL",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "ghafari/R-100262",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Usfca|Adjunct Professor - Design Program|USF Hilltop Campus",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "usfca/R0005544",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Newfold Digital|Graphic Design Marketing Intern|Denmark - Remote",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "web/R1516",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Wisconsin|UC Marketing Design & Marketing Coordinator|Stevens Point, WI",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "wisconsin/JR10006241",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Wycokck|Intern- Planning and Urban Design|City Hall",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Arthur D Little Services S A S|Business Analyst|Milan, IT",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "adlittle/1458",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Dewberry|Entry Level Architect|Danville, VA, US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "dewberry/15851",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Dewberry|Entry Level Landscape Architect|Charlotte, NC, US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "dewberry/15461",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Rovisys|System Engineer Internship|Utrecht, NL",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "rovisyseurope/1272",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Rovisys Building Technologies|Entry Level Systems Engineer/Controls Specialist|Richmond, VA, US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "rovisysbuildingtechnologies/2050",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Rovisys Building Technologies|Entry Level Systems Engineer/Controls Specialist|Dublin, OH, US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "rovisysbuildingtechnologies/1958",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Phs Bio Medical Services|Business Analyst I|Ontario, CA, US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "primehealthcare/249171",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Teleperformance|IT Intern - KL|MY",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "teleperformance/57581",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Walter P Moore|Engineering Intern - Secure Design|Washington, DC, US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "walterpmoore/3587",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Fuzzland|Software Development Intern|Remote",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Mitoworld|IT Intern|Distributed",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Ownest|Blockchain Ethereum Cryptography Developer (Internship/Apprenticeship)|Paris, France",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Stratumn|Final Year Internship Full Stack Developer|21 rue de Berri, 75008, Paris, France",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Stratumn|Final year internship Back-end Developer|Paris, France",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Stratumn|Final Internship Front-end Developer|21 rue de Berri, 75008, Paris, France",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Immix|Software Engineering Internship|London, United Kingdom",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Iotex|Developer Relations Intern|US Remote",
+    "first_seen": "2026-11-17T21:33:10.076909+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "lever",
+    "ats_id": "8009f812-9a24-49d5-beb4-9f22a60db006",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Nirmata|AI Software Engineer Intern|San Jose, Hybrid",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "4606513008",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|GSK|Stage : Data Analyst - Optimisation des opérations de production, Belgique - 2026|Belgium-Wavre",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Micron|Package Development Engineering – Product Integration Engineer (PDE PIE)|Singapore, Singapore",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Watts Water|Product Manager|North Andover, MA",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|HUSH|Intern: Architectural Design|Brooklyn, NY",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "lever",
+    "ats_id": "eaa27df1-c9f2-43ee-9aab-94556d57ac8e",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|HUSH|Intern: Design|Brooklyn, NY",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "lever",
+    "ats_id": "6ca815d9-3477-4f62-82ab-6d2831b1bf0f",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|AMCA|Mechanical Test Engineer|El Segundo, CA",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "4227277009",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Sytac Openings|Data & AI Engineer|Rotterdam",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "4768832101",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Gen Digital Inc|Data Engineer, Intern - MoneyLion|MYS - Kuala Lumpur",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "ashby",
+    "ats_id": "ec9dc7d0-9ed2-4421-ad61-158462f59e27",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Overlap|Software Engineering Internship|US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Seeing Systems|Software Engineering Intern|GB",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Betterbasket|Software Engineering Intern|US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Windmill|Product Software Engineer|CH",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Thirdlayer|Summer 2026 Full-Stack Engineer Intern|US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Treblo|Summer 2026 ML Engineer/Research Intern|US",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Hewlett Packard Enterprise|Software Engineer Intern, Embedded Firmware|Singapore, Central Singapore",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Honda|Creative Design and Research Co-op/Intern - Spring 2027|Torrance, California",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Honda|Information Technology/Data Analytics Co-op/Intern - Spring 2027|Marysville, Ohio",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Hewlett Packard Enterprise|Hardware Test Automation Intern|Singapore, Central Singapore",
+    "first_seen": "2026-11-17T03:07:49.988234+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Sound Vision Studios|Dubbing Director/ Post Production Intern|Bangalore, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Sound Vision Studios|Post Production Intern|Hyderabad, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Techno Brain Group|Full Stack Developer Intern|Nairobi, Kenya",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Spikewell|Machine Learning Intern|Bhubaneswar, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Spikewell|Graphic Designer Intern (Immediate Joining)|Bhubaneswar, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Uav Marketplace|Full Stack Developer Intern|Pune City, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Innow|Embedded  System Intern|Mohali, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Innow|PCB and Firmware Design Intern|Mohali, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Asude Foundation|Internship - Visual Design|Thane, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Basecode|IT Intern (Onsite – Zoho Environment)|Lagos Nigeria, Nigeria",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Helios Tech Labs|Full Stack Developer Intern  (AI Focus)|Mohali, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Mediacent Africa|Full Stack Developer Intern|Nairobi, Kenya",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Srisattva Group|Software Engineer - Fresher|Chennai, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Uliza Group|Graphics Design  &  Print  Internship|Nairobi, Kenya",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Viga Entertainment Technology|Internship - UI/UX Designer|Bangalore South, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Wadhwani Ai|Security Engineer - I|Delhi, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Xiarch|Associate Infrastructure & Security Engineer|NA, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Total Automation Solutions|ReactJS Developer-Fresher|Pune, India",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Arka Group|Software Engineering Intern {S}|Ypsilanti, Michigan, United States",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Endios Gmbh|Werkstudent im Bereich IT-Administration/DevOps (m/w/d)|Hamburg, Germany",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Sargent Lundy|Associate Scheduler - Project Controls & Scheduling|Amarillo, TX, US",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "icims",
+    "ats_id": "sargentlundy/24986",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Incoretex Gmbh|Internship Electronics Engineering / Hardware Entwicklung (m/w/d)|Aachen, Germany",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Art Science Node Berlin Asn|Only for Erasmus/Turing Internship: AI/IT, Graphic Designer and/or Computer Science&Technologies on MA-Level|Berlin, Germany",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Maxine|Data Scientist Intern|Menara Maxis",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "workday",
+    "ats_id": "maxine/JR13443",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Purpleboxinc|Cybersecurity Analyst|Atlanta, GA, us",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "743999936212683",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Netatmo|INTERNSHIP - Android Developer|Boulogne-Billancourt, IDF, fr",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "744000094202232",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|DEV|Manager, Data Engineering (Python, AWS, Airflow, Snowflake) (Hybrid)|Paris, TEXAS, us",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "743999950785954",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|DEV|Program Manager - Technology|Seattle, Washington, us",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "743999950431063",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|DEV|Product Tester at Home. £14-£19/hr. No Experience Required. Part-time/Full-Time|Taunton, ENGLAND, gb",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "743999880022763",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|DEV|2022 Summer Intern: Business Analyst|Greenwood Village, us",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "743999785229578",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|DEV|Junior Software Engineer, Backend|Fabryczna 20A, us",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "743999785188550",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Stmicroelectronics|Intern – AI Agent Developer|Cornaredo, Italy",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Stmicroelectronics|Internship - Secure Sw Designer|Marcianise, Italy",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Freudenberg Group|Dual study bachelor's degree courses Business Information Systems - Software Engineering 2027 (m/f/d)|Weinheim",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Onebyzero|Software Development Engineer I|Paya Lebar Road, Singapore",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Inetum|Stagiaire PFE – Data Analyst / Reporting IT (ServiceNow & Support)|Casablanca, Casablanca-Settat, ma",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "744000116903752",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|QIMA|QA Intern|Shanghai, Shanghai, cn",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "744000115604927",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|QIMA|Lab Testing Intern-QA|Shanghai, Shanghai, cn",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "smartrecruiters",
+    "ats_id": "744000069733955",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Rimutee|Pasante de Aseguramiento de Calidad de Software (QA Intern)|Quito, Pichincha, Ecuador",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Emerson|Graduate Sales Engineer|Tokyo, Japan",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|The Depository Trust Clearing Corporation Dtcc|CFO Workplace Design and Services Intern|Chennai, India",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Quantiphi|Trainee- IT Helpdesk Technician|Telangana, India",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Unison Group|Intern, AI Engineer|Singapore",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Petronas|Intern for Process Design, GTS in KLCC Tower 3|Malaysia",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Petronas|Internship Graphic Designer | Communications Management|Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Brembo|Sensify Designer|China",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Opex Corporation|Technical Writing, Warehouse Automation Internship|Plano, TX, United States",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Texas Instruments|Analog Circuit Design Engineer - AI/ML methodology|Bengaluru, Karnataka, India",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Hutchinson|ALTERNANT PRODUCT OWNER H/F|Levallois-Perret, France",
+    "first_seen": "2026-11-18T17:17:39.357456+00:00",
+    "last_seen": "2026-11-18T17:17:39.357456+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "jobhive|Bae Systems|Systems Engineer - New Grad (2027)|Cedar Rapids, Iowa, United States",
+    "first_seen": "2026-11-11T15:55:18.288231+00:00",
+    "last_seen": "2026-11-18T13:31:19.400855+00:00",
+    "ats_type": "phenom",
+    "ats_id": "132559BR",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Booz Allen Hamilton|University - 2027 Summer Games Software Developer Intern - Dayton, OH|Dayton, OH, United States",
+    "first_seen": "2026-11-17T21:33:10.076909+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Booz Allen Hamilton|University - 2027 Summer Games Software Developer Intern - Royal Oaks, MI|Detroit, MI, United States",
+    "first_seen": "2026-11-17T21:33:10.076909+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Bytedance|Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer|San Jose, CA, United States",
+    "first_seen": "2026-09-29T16:11:55.607069+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|ICE|Summer Internship Program 2027 - Software Engineering Intern|New York, NY, USA",
+    "first_seen": "2026-10-24T15:37:20.160192+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Amazon Web Services Aws|Software Development Engineer Intern, AWS Database - 2027 (US)|Austin, TX, USA",
+    "first_seen": "2026-10-22T16:52:23.194485+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Idemia Public Security|Full Stack Software Engineering Internship|Reston, VA, USA",
+    "first_seen": "2026-11-13T17:33:32.567589+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Cedar Rapids, IA, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Fort Wayne, IN, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Rochester, MN, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Milwaukee, WI, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Bloomington, MN, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Evansville, IN, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Carmel, IN, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Boise, ID, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Cleveland, OH, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-18T07:55:16.171078+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|HDR|Software Development Intern (Summer 2027)|Anchorage, AK, USA",
+    "first_seen": "2026-10-23T03:58:14.891834+00:00",
+    "last_seen": "2026-11-18T07:32:35.152204+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Two Sigma|Software Engineering Internship (Summer 2027)|New York, NY, United States",
+    "first_seen": "2026-10-01T01:39:27.755526+00:00",
+    "last_seen": "2026-11-17T23:39:41.554300+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Cincinnati, OH, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-17T22:43:20.374663+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "ats|Toradex|Intern - Product Manager Software|Campinas, São Paulo, Brazil",
+    "first_seen": "2026-11-16T07:13:23.756291+00:00",
+    "last_seen": "2026-11-17T22:27:32.369356+00:00",
+    "ats_type": "greenhouse",
+    "ats_id": "8004517003",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "jobhive|Bristol Myers Squibb|Data & Quantitative Sciences Intern-Summer 2027|Princeton, NJ, US; Madison, NJ, US; San Diego, CA, US; Seattle, WA, US; Brisbane, CA, US; Cambridge, MA, US; MA,US",
+    "first_seen": "2026-11-12T17:03:21.770866+00:00",
+    "last_seen": "2026-11-17T03:39:37.547146+00:00",
+    "ats_type": "eightfold",
+    "ats_id": "R1608215",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Bristol Myers Squibb|Data & Quantitative Sciences Intern-Summer 2027|Princeton, NJ +5",
+    "first_seen": "2026-11-13T20:02:43.611672+00:00",
+    "last_seen": "2026-11-17T03:39:37.547146+00:00",
+    "ats_type": "workday",
+    "ats_id": "bristolmyerssquibb/R1608215",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Bytedance|Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer|Seattle, WA, United States",
+    "first_seen": "2026-09-29T16:11:55.607069+00:00",
+    "last_seen": "2026-11-17T03:39:37.547146+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "ats|Jabil|Manufacturing Engineering Intern - Medical Device Manufacturing|Monument, CO",
+    "first_seen": "2026-11-13T01:07:00.588569+00:00",
+    "last_seen": "2026-11-16T18:36:13.100556+00:00",
+    "ats_type": "workday",
+    "ats_id": "jabil/J2469027",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "ats|Bristol Myers Squibb|Data & Quantitative Sciences Intern-Summer 2027|Princeton - NJ - US",
+    "first_seen": "2026-11-12T10:23:49.142657+00:00",
+    "last_seen": "2026-11-16T18:36:13.100556+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Boston Consulting Group|Forward Deployed AI Scientist Intern|Boston, MA, LA, Chicago, IL, NYC",
+    "first_seen": "2026-10-14T02:31:01.152017+00:00",
+    "last_seen": "2026-11-16T10:44:21.681839+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "ats|Generac|Micro-Grid Systems Engineering Co-Op|USA - CO Fort Collins",
+    "first_seen": "2026-11-05T11:59:27.243316+00:00",
+    "last_seen": "2026-11-15T09:30:18.000903+00:00",
+    "ats_type": "workday",
+    "ats_id": "generac/JR17249",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Akron, OH, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-14T11:44:25.332209+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Bristol Myers Squibb|Data & Quantitative Sciences Intern-Summer 2027|Princeton, NJ, United States",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-14T02:44:48.318431+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Detroit, MI, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-13T17:33:32.567589+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|EPIC|Software Development Intern|Columbus, OH, USA",
+    "first_seen": "2026-11-12T12:16:50.760393+00:00",
+    "last_seen": "2026-11-12T18:38:28.975769+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "freehire|Dewberry|Entry Level Landscape Architect|Raleigh, NC, US",
+    "first_seen": "2026-09-29T17:16:11.907636+00:00",
+    "last_seen": "2026-09-30T14:24:53.936046+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Ardian|Data Scientist Intern - February 2027 NYC|New York · New York, NY, States",
+    "first_seen": "2026-10-16T03:46:57.771821+00:00",
+    "last_seen": "2026-10-18T02:07:53.038314+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Assyst|Full Stack Developer (Entry Level)|Sterling, VA, USA",
+    "first_seen": "2026-10-16T12:48:15.559425+00:00",
+    "last_seen": "2026-10-19T10:43:04.792348+00:00",
+    "ats_type": "",
+    "ats_id": "",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Optiver|Software Engineer Intern (Chicago)|Chicago, IL",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-25T23:15:01.511388+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Shield Ai|Software Development Engineer - New Graduate|San Diego, CA",
+    "first_seen": "2026-10-07T01:05:42.322980+00:00",
+    "last_seen": "2026-10-07T10:42:01.499821+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Optiver|Quantitative Research Intern (PhD, Austin)|Austin, TX",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-29T23:38:51.107543+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Optiver|Quantitative Research Intern (PhD, Chicago)|Chicago, IL",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-29T23:38:51.107543+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Optiver|Software Engineer Intern (Austin)|Austin, TX",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-25T23:15:01.511388+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  },
+  {
+    "key": "md|Dedalus Labs|Systems Engineer / Product Manager Intern (Summer 2027)|San Francisco, CA",
+    "first_seen": "2026-09-24T01:37:06.249449+00:00",
+    "last_seen": "2026-09-25T23:15:01.511388+00:00",
+    "reason": "link_dead",
+    "closed_at": "2026-11-18T17:31:22.704788+00:00"
+  }
+]

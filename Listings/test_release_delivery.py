@@ -47,8 +47,12 @@ def test_release_manifest_names_assets_and_ignores_stale_checkout_copy(tmp_path,
         "tag": "feed-test",
     }
     for name in ("searchtern", "listings"):
-        assert manifest["published"][name]["url"] == (
-            f"https://github.com/owner/repo/releases/download/feed-test/{name}.json"
+        entry = manifest["published"][name]
+        # The URL carries the digest of the bytes it names, so a newer
+        # publication can never change what this URL returns.
+        assert entry["url"] == (
+            "https://github.com/owner/repo/releases/download/feed-test/"
+            f"{name}-{entry['sha256'][:16]}.json"
         )
 
     # A fresh checkout has the previous compatibility files. They are not the
@@ -70,8 +74,21 @@ def test_release_manifest_requires_asset_metadata(tmp_path, monkeypatch):
         feed_manifest.verify(str(tmp_path / "pages"))
 
 
-def test_release_readme_links_the_asset(monkeypatch):
+def test_release_readme_links_the_immutable_asset(monkeypatch):
     _release_env(monkeypatch)
-    header = readme_rendering.build_header(1, 1, 2)
-    assert "https://github.com/owner/repo/releases/download/feed-test/searchtern.json" in header
+    digest = "a" * 64
+    header = readme_rendering.build_header(1, 1, 2, feed_digest=digest)
+    assert ("https://github.com/owner/repo/releases/download/feed-test/"
+            f"searchtern-{'a' * 16}.json") in header
     assert "raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/searchtern.json" not in header
+
+
+def test_release_manifest_url_must_match_its_digest(tmp_path, monkeypatch):
+    """A name carrying the wrong digest would serve different bytes."""
+    _release_env(monkeypatch)
+    readme_generation.write_listings_json(_frame(), output_dir=str(tmp_path))
+    manifest_path = tmp_path / "pages" / "feed-manifest.json"
+    manifest = json.loads(manifest_path.read_text())
+    manifest["published"]["searchtern"]["url"] = (
+        "https://github.com/owner/repo/releases/download/feed-test/"
+        "searchtern-0123456789abcdef.json")

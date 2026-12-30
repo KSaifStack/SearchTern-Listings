@@ -3,7 +3,6 @@
 Run: python test_source_health.py
 """
 
-import json
 import os
 import tempfile
 

@@ -1,0 +1,594 @@
+[
+  {
+    "company": "DataLab USA",
+    "role": "Production Programmer - Entry Level SQL Developer",
+    "location": "Germantown, MD",
+    "link": "https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "G-P",
+    "role": "Software Engineering Intern (6-Month Placement: January – June 2027)",
+    "location": "Ireland (Remote-First)",
+    "link": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "GITAI",
+    "role": "Field Test Operations Intern (January 2027 Start)",
+    "location": "Los Angeles, California, United States",
+    "link": "https://job-boards.greenhouse.io/gitai/jobs/5494154008",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "InterSystems",
+    "role": "Junior Product Specialist",
+    "location": "Milano",
+    "link": "https://job-boards.greenhouse.io/intersystems/jobs/8182235003",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "ms consultants, inc.",
+    "role": "Transportation Engineer Internship – Summer 2027",
+    "location": "Wilmington, NC",
+    "link": "https://jobs.lever.co/msconsultants/11bc185f-37f6-4f16-b442-3279e6094c89",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "mthree",
+    "role": "Développeur génie logiciel / Junior Software Developer  – Canada (Montreal)",
+    "location": "Montréal, Quebec, Canada",
+    "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374767006",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "mthree",
+    "role": "Junior Production Support/SRE Analyst",
+    "location": "Toronto, Ontario, Canada",
+    "link": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4595152006",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "National Life Group - Interns",
+    "role": "Graphic Design Intern – Summer 2027",
+    "location": "Addison, TX; Montpelier, VT",
+    "link": "https://job-boards.greenhouse.io/nlginterns/jobs/4404977009",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Omnicom Health Group",
+    "role": "Junior Financial Analyst",
+    "location": "Barcelona, ES",
+    "link": "https://job-boards.greenhouse.io/omnicomhealth/jobs/5251959008",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Plmrcareers",
+    "role": "2027 Summer Internship (Technical)",
+    "location": "Edina, MN",
+    "link": "https://ats.rippling.com/plmrcareers/jobs/d49be92b-8999-4f38-a39c-81500baadec7",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Socialpoint",
+    "role": "AI Artist Intern (UI)",
+    "location": "Barcelona, Spain",
+    "link": "https://job-boards.greenhouse.io/spcareers/jobs/6270180004",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Stantec",
+    "role": "Entry Level Civil/Geological/Geotechnical Engineer",
+    "location": "Fargo, ND, United States",
+    "link": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009006",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Toyota Research Institute",
+    "role": "Automated Driving Advanced Development Intern, Machine Learning Research",
+    "location": "Los Altos, CA",
+    "link": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Zynga",
+    "role": "AI Artist Intern (UI) - Socialpoint",
+    "location": "Barcelona, Spain",
+    "link": "https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004",
+    "source": "ats",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Generac",
+    "role": "Consumer Experience Data Analyst Intern",
+    "location": "Pewaukee, WI - US",
+    "link": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Pewaukee-WI---USA/Consumer-Experience-Data-Analyst-Intern_JR17206",
+    "source": "ecr",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "betclic-group",
+    "role": "Stage - Applied Research in GenAI / NLP F/M",
+    "location": "Bordeaux, France",
+    "link": "https://betclic-group.breezy.hr/p/49b5ad0ec42901-stage-applied-research-in-genai-nlp-f-m?utm_source=freehire.me",
+    "source": "freehire",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "4AG Robotics",
+    "role": "AI Co-op Student",
+    "location": "Salmon Arm, BC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "4AG Robotics",
+    "role": "Robotics Software Co-op",
+    "location": "Salmon Arm, BC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Aerospace Corporation",
+    "role": "2027 Mechanical Systems Graduate Intern",
+    "location": "El Segundo, CA",
+    "link": "https://zapply.jobs/l/d/workday-aero-external-R017301?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Aerospace Corporation",
+    "role": "Embedded Software Engineering Undergrad Intern 🇺🇸",
+    "location": "El Segundo, CA",
+    "link": "https://go.vansh.nyc/1J8?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Amazon ✓",
+    "role": "Front-End Engineer Internship – 2027 (US) 🆕",
+    "location": "Seattle, Washington, USA",
+    "link": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
+    "source": "zshah101 Automated List",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Anaplan",
+    "role": "Anaplan Solution Architect",
+    "location": "Minneapolis, United States",
+    "link": "https://zapply.jobs/l/d/greenhouse-anaplan-8949486002?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Applied Materials",
+    "role": "Software Engineer II (Master's)",
+    "location": "Chandler, AZ",
+    "link": "https://go.vansh.nyc/1J6?s=A",
+    "source": "vanshb03 New Grad 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Artefact",
+    "role": "AI Builder Intern",
+    "location": "New York, NY",
+    "link": "https://go.vansh.nyc/1J4?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "BAE Systems",
+    "role": "Engineer I - Mechanical - Process and Software Support",
+    "location": "Boulder, Colorado",
+    "link": "https://zapply.jobs/l/d/phenom-bae-systems-133210BR?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Bandwidth Inc.",
+    "role": "Software Engineer Intern - Summer 2027",
+    "location": "Raleigh, NC, USA",
+    "link": "https://www.linkedin.com/jobs/view/4494763610",
+    "source": "jobspy",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Bandwidth ✓",
+    "role": "Software Engineer Intern - Summer 2027 🆕 _(7 openings)_",
+    "location": "Raleigh, NC",
+    "link": "https://job-boards.greenhouse.io/bandwidth/jobs/8414426",
+    "source": "zshah101 Automated List",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Booz Allen Hamilton",
+    "role": "IT Project Manager",
+    "location": "San Diego, CA",
+    "link": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254192?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Botpress Technologies",
+    "role": "Software Developer Intern (Winter 2027)",
+    "location": "Montreal, QC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "CIBC",
+    "role": "AI Scientist Co-op (Winter 2027)",
+    "location": "Toronto, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "CIBC",
+    "role": "Business Analyst Co-op (Winter 2027)",
+    "location": "Toronto, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "CIBC",
+    "role": "Machine Learning Engineer Co-op (Winter 2027)",
+    "location": "Toronto, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Ciena",
+    "role": "Embedded Software Engineer Co-op (Winter 2027)",
+    "location": "Ottawa, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Collins Aerospace",
+    "role": "Software Engineering Intern (Summer 2027)",
+    "location": "Fort Wayne, IN, USA",
+    "link": "https://www.linkedin.com/jobs/view/4494168766",
+    "source": "jobspy",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "ConnectPrep",
+    "role": "Data Analyst Intern",
+    "location": "Washington, DC",
+    "link": "https://go.vansh.nyc/1J5?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Dialogue",
+    "role": "Full Stack Developer Intern",
+    "location": "Montreal, QC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Domino Data Lab",
+    "role": "Software Engineer, Intern - Campus Recruiting 2027",
+    "location": "New York, NY, USA",
+    "link": "https://www.linkedin.com/jobs/view/4464134225",
+    "source": "jobspy",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Draper",
+    "role": "Simulation Engineering Intern",
+    "location": "Cambridge, MA",
+    "link": "https://go.vansh.nyc/1J9?s=y",
+    "source": "vanshb03 Summer 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Eurofins",
+    "role": "Laboratory Analyst I, Eurofins Environment Testing Northern California - Air Toxics, Folsom, CA",
+    "location": "Folsom, CA",
+    "link": "https://zapply.jobs/l/d/sr-Eurofins-744000163558000?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "HDR",
+    "role": "Structural Engineering Intern (Summer 2027)",
+    "location": "Arlington, VA, United States",
+    "link": "https://jobright.ai/jobs/info/6ab15867d2a93d5a97eba040?utm_campaign=1048&utm_source=git",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "HDR",
+    "role": "Structural Engineering Intern (Summer 2027)",
+    "location": "Virginia Beach, VA, United States",
+    "link": "https://jobright.ai/jobs/info/6aa1865eef23570cae2443e8?utm_campaign=1048&utm_source=git",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Helcim",
+    "role": "Data Intern (Summer 2027)",
+    "location": "Calgary, AB",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Hitachi",
+    "role": "Software Analyst Intern (Winter 2027)",
+    "location": "Toronto, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Illinois Tool Works",
+    "role": "Buyer (Industrial Products)",
+    "location": "Hatfield, Pennsylvania",
+    "link": "https://zapply.jobs/l/d/phenom-illinois-tool-works-JR11301?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Keurig Dr Pepper Inc.",
+    "role": "Summer 2027 Intern - Product Development (R&D)",
+    "location": "Frisco, TX, United States",
+    "link": "https://jobright.ai/jobs/info/6b04dd172d88b678f117a42e?utm_campaign=1048&utm_source=git",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Kimball International",
+    "role": "IT Intern: Integration Engineer",
+    "location": "Jasper, IN, USA",
+    "link": "https://www.linkedin.com/jobs/view/4494182666",
+    "source": "jobspy",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Kinaxis",
+    "role": "AI/ML Researcher Intern (Winter 2027)",
+    "location": "Remote, Canada",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "L3Harris Technologies",
+    "role": "FPGA Software Tool Developer Co-op",
+    "location": "Waterdown, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "L3Harris Technologies",
+    "role": "Software Engineering Co-op",
+    "location": "Waterdown, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "LLNL",
+    "role": "Research Compliance Specialist",
+    "location": "Livermore, CA",
+    "link": "https://zapply.jobs/l/d/sr-llnl-3743990017079376?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Lendable",
+    "role": "Credit Analyst Intern",
+    "location": "London, UK",
+    "link": "https://jobs.ashbyhq.com/lendable/eabb1e2a-86c3-48e6-836c-af967e0e71d2/application?embed=true&utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs Off-Season 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Mila",
+    "role": "AI Safety Research Intern",
+    "location": "Montreal, QC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Moment Energy",
+    "role": "Data Scientist Co-op (Winter 2027)",
+    "location": "Surrey, BC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Motorola Solutions",
+    "role": "Software Engineering Intern - 2027 Internship Program",
+    "location": "Salt Lake City, UT, USA",
+    "link": "https://www.linkedin.com/jobs/view/4494166257",
+    "source": "jobspy",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Nimble Storage",
+    "role": "Embedded Software Developer",
+    "location": "Spring, TX",
+    "link": "https://go.vansh.nyc/1J7?s=A",
+    "source": "vanshb03 New Grad 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Northrop Grumman",
+    "role": "2027 Configuration Management Data Analyst Intern - Falls Church VA",
+    "location": "United States-Virginia-Falls Church",
+    "link": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262117?s=gh-internships-2027",
+    "source": "zapplyjobs Internships 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Nuovo Photography",
+    "role": "Software Developer Intern (Winter 2027)",
+    "location": "Montreal, QC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "AI and Quant DevTech Engineering Intern – Summer 2027",
+    "location": "Santa Clara, CA, United States",
+    "link": "https://jobright.ai/jobs/info/6b064182460ce5352ae3f3c4?utm_campaign=1079&utm_source=git",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Philips",
+    "role": "Intern – Marketing Operations Analyst - Cambridge, MA – Summer 2027",
+    "location": "Cambridge, Massachusetts, United States",
+    "link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Intern---Marketing-Operations---Cambridge--MA---Summer-2027_593642",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Profound Medical",
+    "role": "Software Development Co-op",
+    "location": "Mississauga, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Ralliant",
+    "role": "Applications Engineering Intern (Summer 2027)",
+    "location": "Beaverton, OR, United States",
+    "link": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11249",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Rooms To Go",
+    "role": "Financial Analyst Intern",
+    "location": "Seffner, FL, USA",
+    "link": "https://www.linkedin.com/jobs/view/4493086577",
+    "source": "jobspy",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "role": "Summer 2027 US Wealth Management Technology Internship",
+    "location": "Minneapolis, Minnesota, United States of America",
+    "link": "https://rbc.wd3.myworkdayjobs.com/externalprivatepostingstudents/job/Minneapolis-Minnesota-United-States-of-America/Summer-2027-US-Wealth-Management-Technology-Internship_R-0000187852",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Synerga Partners",
+    "role": "Business Analyst Intern",
+    "location": "New York, USA",
+    "link": "https://www.linkedin.com/jobs/view/4493427144",
+    "source": "jobspy",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "T-Mobile",
+    "role": "Summer 2027 Software Engineering Internship",
+    "location": "Overland Park, KS, United States",
+    "link": "https://jobright.ai/jobs/info/6b067a50f28b07596ee7276d?utm_campaign=1079&utm_source=git",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "T-Mobile",
+    "role": "Summer 2027 Software Engineering Intern",
+    "location": "Overland Park, KS, United States",
+    "link": "https://jobright.ai/jobs/info/6b04d88c2d88b678f117a23e?utm_campaign=1079&utm_source=git",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Target",
+    "role": "Financial Analyst Intern - Minneapolis, MN (Starting Summer, 2027)",
+    "location": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
+    "link": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Financial-Analyst-Intern----Minneapolis--MN--Starting-Summer--2027-_R0000450574",
+    "source": "GodlyDonuts keryx Internships",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Tecsys",
+    "role": "Developer Intern",
+    "location": "Montreal, QC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "The Semios Group",
+    "role": "Software Developer Co-op (Winter 2027)",
+    "location": "Vancouver, BC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Trimble",
+    "role": "Software Engineer Intern (Summer 2027)",
+    "location": "Richmond Hill, ON",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Visa",
+    "role": "Associate Data Engineer, AI Studio",
+    "location": "Austin, TX",
+    "link": "https://visa.wd5.myworkdayjobs.com/visa/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W",
+    "source": "ApplyGuy New Grad",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Vertiv",
+    "role": "Presales Engineering Supervisor",
+    "location": "Greenville, SC, United States",
+    "link": "https://zapply.jobs/l/d/oracle-vertiv-20287723?s=gh-new-grad-jobs-2027",
+    "source": "zapplyjobs New Grad 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Waterworth",
+    "role": "Computer Science Co-op (Winter 2027)",
+    "location": "Victoria, BC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  },
+  {
+    "company": "Zaber Technologies",
+    "role": "Embedded Software Co-op",
+    "location": "Vancouver, BC",
+    "link": "",
+    "source": "negarprh Canada 2027",
+    "observed_at": "2026-11-25T14:53:40.192521+00:00"
+  }
+]

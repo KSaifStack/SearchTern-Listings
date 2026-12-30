@@ -1,0 +1,108 @@
+{
+  "name": "searchtern",
+  "generated_at": "2026-12-17T13:54:11Z",
+  "rows": 132367,
+  "shard_rows": 20000,
+  "shards": [
+    {
+      "path": "shards/searchtern-00000-ccc7b8e8fbabb253.json.gz",
+      "rows": 20000,
+      "bytes": 8630532,
+      "sha256_16": "aaa65cbb13438a24"
+    },
+    {
+      "path": "shards/searchtern-00001-0f09eaec951f3967.json.gz",
+      "rows": 20000,
+      "bytes": 27614296,
+      "sha256_16": "66722d4bb3670b40"
+    },
+    {
+      "path": "shards/searchtern-00002-ad644a72cad21845.json.gz",
+      "rows": 20000,
+      "bytes": 26594637,
+      "sha256_16": "963f02548ec75f04"
+    },
+    {
+      "path": "shards/searchtern-00003-06683d76935e7159.json.gz",
+      "rows": 20000,
+      "bytes": 26507263,
+      "sha256_16": "54c0087bdda78d4e"
+    },
+    {
+      "path": "shards/searchtern-00004-7832e67a0e4f1fda.json.gz",
+      "rows": 20000,
+      "bytes": 23962005,
+      "sha256_16": "a395006e0573829d"
+    },
+    {
+      "path": "shards/searchtern-00005-6162e675a4b5a0e5.json.gz",
+      "rows": 20000,
+      "bytes": 5265648,
+      "sha256_16": "e7e4b61b89329584"
+    },
+    {
+      "path": "shards/searchtern-00006-d5745aba0dd48d5c.json.gz",
+      "rows": 12367,
+      "bytes": 880870,
+      "sha256_16": "8e490fd301df1598"
+    }
+  ],
+  "bytes": 119455251,
+  "field_coverage": [
+    {
+      "field": "company",
+      "filled": 132365,
+      "pct": 100.0
+    },
+    {
+      "field": "role",
+      "filled": 132367,
+      "pct": 100.0
+    },
+    {
+      "field": "location",
+      "filled": 132367,
+      "pct": 100.0
+    },
+    {
+      "field": "date",
+      "filled": 116688,
+      "pct": 88.15
+    },
+    {
+      "field": "link",
+      "filled": 121867,
+      "pct": 92.07
+    },
+    {
+      "field": "description",
+      "filled": 132367,
+      "pct": 100.0
+    },
+    {
+      "field": "salary_min",
+      "filled": 5913,
+      "pct": 4.47
+    },
+    {
+      "field": "seniority",
+      "filled": 130,
+      "pct": 0.1
+    },
+    {
+      "field": "employment_type",
+      "filled": 132,
+      "pct": 0.1
+    },
+    {
+      "field": "ats_id",
+      "filled": 99738,
+      "pct": 75.35
+    },
+    {
+      "field": "country_iso",
+      "filled": 131343,
+      "pct": 99.23
+    }
+  ]
+}

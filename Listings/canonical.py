@@ -101,10 +101,7 @@ def coerce_text(value):
         return None
     if isinstance(value, float) and math.isnan(value):
         return None
-    if not isinstance(value, str):
-        text = str(value).strip()
-    else:
-        text = value
+    text = value if isinstance(value, str) else str(value).strip()
     return None if text.lower() in ("nan", "nat") else text
 
 

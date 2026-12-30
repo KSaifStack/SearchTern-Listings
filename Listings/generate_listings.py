@@ -50,7 +50,6 @@ import rss_source
 import runway_source
 import seen_index
 import shadow_publish
-import shards
 import sitemap_sources
 import skillexchange
 import snapshots
@@ -66,6 +65,8 @@ from readme_utils import (
     clean_location,
     http_get,
 )
+
+import countries as _countries
 
 TIER_LIGHT = "light"
 TIER_MEDIUM = "medium"
@@ -90,6 +91,13 @@ WORKDAY_MAX_JOBS = int(os.environ.get("SEARCHTERN_WORKDAY_MAX_JOBS", "1000"))
 SMARTRECRUITERS_MAX_JOBS = int(os.environ.get("SEARCHTERN_SMARTRECRUITERS_MAX_JOBS", "1000"))
 GREENHOUSE_MAX_JOBS = int(os.environ.get("SEARCHTERN_GREENHOUSE_MAX_JOBS", "500"))
 TEAMTAILOR_MAX_PAGES = int(os.environ.get("SEARCHTERN_TEAMTAILOR_MAX_PAGES", "5"))
+JOBHIVE_MANIFEST_URL = "https://storage.stapply.ai/jobhive/v1/manifest.json"
+JOBHIVE_RETRY_ATTEMPTS = max(
+    1, int(os.environ.get("SEARCHTERN_JOBHIVE_RETRY_ATTEMPTS", "4"))
+)
+JOBHIVE_RETRY_SECS = max(
+    0.0, float(os.environ.get("SEARCHTERN_JOBHIVE_RETRY_SECS", "20"))
+)
 
 
 class _TextExtractor(HTMLParser):
@@ -156,7 +164,7 @@ def parse_args(argv=None):
     parser.add_argument(
         "--ecr",
         action="store_true",
-        help="Include Early Career Radar postings in the light tier (the medium tier always includes them)",
+        help="Also crawl Early Career Radar (light/medium/all); other tiers reuse the cache",
     )
     parser.add_argument(
         "--ecr-limit",
@@ -397,12 +405,7 @@ LISTINGS_NEWGRAD_COND = f"""
             OR commitment ILIKE '%entry%'
 """
 
-COUNTRY_EXCLUSIONS = """
-        AND country_iso NOT IN (
-            'DE', 'AT', 'CH', 'FR', 'PL', 'NO', 'SE', 'DK',
-            'NL', 'IT', 'ES', 'PT', 'RO', 'HU', 'CZ', 'SK',
-            'HR', 'BG', 'FI', 'LU', 'BE', 'MT', 'CY'
-        )"""
+COUNTRY_EXCLUSIONS = ""
 
 
 def build_job_query(intern_cond, newgrad_cond, title_exclusions, lookback_days, extra_where=""):
@@ -462,6 +465,69 @@ def build_job_query(intern_cond, newgrad_cond, title_exclusions, lookback_days, 
 """
 
 
+def _is_transient_jobhive_error(exc):
+    """True when a jobhive read was interrupted by an upstream rewrite/5xx."""
+    message = f"{type(exc).__name__}: {exc}".lower()
+    if "etag" in message and ("changed" in message or "rejected" in message):
+        return True
+    markers = (
+        "http 408", "http 425", "http 429", "http 500", "http 502",
+        "http 503", "http 504", "unreachable", "timed out", "timeout",
+        "connection reset", "connection refused", "could not connect",
+    )
+    return any(marker in message for marker in markers)
+
+
+def load_jobhive_frames(readme_query, listings_query, *, attempts=None, sleep=None):
+    """Fetch jobhive manifest and both query frames, retrying upstream races.
+
+    Stapply overwrites `/jobs/v1/<ats>/jobs.parquet` in place, and DuckDB rejects
+    a query when an opened object's ETag changes mid-read (priority run
+    50083869207, 2026-12-17). Retry the whole manifest+query pair so both frames
+    come from one coherent upstream generation; only transient failures retry.
+    """
+    max_attempts = max(
+        1, int(JOBHIVE_RETRY_ATTEMPTS if attempts is None else attempts)
+    )
+    delay = JOBHIVE_RETRY_SECS
+    sleep_fn = _time.sleep if sleep is None else sleep
+    last_error = None
+    for attempt in range(1, max_attempts + 1):
+        try:
+            resp = http_get(JOBHIVE_MANIFEST_URL)
+            if resp is None or resp.status_code != 200:
+                status = getattr(resp, "status_code", "unreachable")
+                raise RuntimeError(f"could not fetch jobhive manifest (HTTP {status})")
+            manifest = resp.json()
+            parquet_urls = [
+                manifest["by_ats"][ats]["parquet"]
+                for ats in ALLOWED_ATS
+                if ats in manifest["by_ats"]
+            ]
+            if not parquet_urls:
+                raise RuntimeError("jobhive manifest has no allowed ATS parquet files")
+            manifest_hash = str(
+                manifest.get("parquet_sha256", manifest.get("sha256", ""))
+            )[:16]
+            readme_result = duckdb.execute(readme_query, [parquet_urls]).df()
+            readme_result = readme_result[readme_result["job_type"] != "other"]
+            listings_result = duckdb.execute(listings_query, [parquet_urls]).df()
+            listings_result = listings_result[listings_result["job_type"] != "other"]
+            return manifest, parquet_urls, manifest_hash, readme_result, listings_result
+        except Exception as exc:
+            last_error = exc
+            if attempt >= max_attempts or not _is_transient_jobhive_error(exc):
+                raise
+            print(
+                f"  jobhive read raced upstream (attempt {attempt}/{max_attempts}): "
+                f"{exc}; retrying in {delay:.0f}s..."
+            )
+            if delay > 0:
+                sleep_fn(delay)
+            delay *= 2
+    raise last_error  # pragma: no cover
+
+
 FREEHIRE_INTERN_API = "https://freehire.me/api/v1/jobs/search?employment_type=internship&is_tech=tech"
 FREEHIRE_NEWGRAD_API = "https://freehire.me/api/v1/jobs/search?employment_type=full_time&is_tech=tech&seniority=junior&q=new+grad+OR+entry+level+OR+early+career+OR+campus+OR+rotational"
 FREEHIRE_PAGE_DELAY_SECS = float(os.environ.get("SEARCHTERN_FREEHIRE_PAGE_DELAY", "0.05"))
@@ -516,6 +582,9 @@ def _infer_country(location):
     if not location or not isinstance(location, str):
         return ''
     loc_lower = location.lower().strip()
+    inferred = _countries.infer_country(loc_lower)
+    if inferred:
+        return inferred
     for name, code in sorted(_LOC_TO_COUNTRY.items(), key=lambda x: -len(x[0])):
         if name in loc_lower:
             return code
@@ -526,7 +595,10 @@ def _infer_country(location):
             return 'US'
         if upper in _CA_PROVS and upper not in _AU_STATES:
             return 'CA'
-    code = _CITY_MAP.get(loc_lower.split(',')[0].strip())
+    city = loc_lower.split(',')[0].strip()
+    if city == 'remote':
+        return ''
+    code = _CITY_MAP.get(city)
     if code:
         return code
     return ''
@@ -755,42 +827,28 @@ def main(argv=None):
     print(f"Running tier(s): {', '.join(RUN_TIERS)}")
 
     print("Fetching jobhive manifest...")
-    manifest_resp = http_get("https://storage.stapply.ai/jobhive/v1/manifest.json")
-    if manifest_resp is None or manifest_resp.status_code != 200:
-        print("  FATAL: could not fetch jobhive manifest — aborting to avoid wiping listings")
-        sys.exit(1)
-    manifest = manifest_resp.json()
-    parquet_urls = [
-        manifest["by_ats"][ats]["parquet"]
-        for ats in ALLOWED_ATS
-        if ats in manifest["by_ats"]
-    ]
-    MANIFEST_HASH = manifest.get("parquet_sha256", manifest.get("sha256", ""))[:16]
-    print(f"  Manifest hash: {MANIFEST_HASH} — {len(parquet_urls)} ATS sources")
-
-    now = pd.Timestamp.now('UTC')
 
     # --- README pipeline (pasted code filters) ---
     # Country exclusions, ASCII-only titles, 60-day lookback, narrow patterns
     readme_query = build_job_query(
         README_INTERN_COND, README_NEWGRAD_COND, README_TITLE_EXCLUSIONS,
         lookback_days=60,
-        extra_where=f"""
-            AND title ~ '^[[:ascii:]]+$'{COUNTRY_EXCLUSIONS}""",
+        extra_where="""
+            AND title ~ '^[[:ascii:]]+$'""",
     )
-    readme_result = duckdb.execute(readme_query, [parquet_urls]).df()
-    readme_result = readme_result[readme_result["job_type"] != "other"]
-    ingest_stats.record("jobhive", valid=len(readme_result),
-                        note="60d README window / 90d listings window, age is its only liveness signal")
-
     # --- Listings.json pipeline (current generate_listings.py filters) ---
     # Broader patterns, 90-day lookback, tech keyword filter, no country exclusions
     listings_query = build_job_query(
         LISTINGS_INTERN_COND, LISTINGS_NEWGRAD_COND, LISTINGS_TITLE_EXCLUSIONS,
         lookback_days=90,
     )
-    listings_result = duckdb.execute(listings_query, [parquet_urls]).df()
-    listings_result = listings_result[listings_result["job_type"] != "other"]
+    manifest, parquet_urls, MANIFEST_HASH, readme_result, listings_result = (
+        load_jobhive_frames(readme_query, listings_query)
+    )
+    print(f"  Manifest hash: {MANIFEST_HASH} — {len(parquet_urls)} ATS sources")
+    now = pd.Timestamp.now('UTC')
+    ingest_stats.record("jobhive", valid=len(readme_result),
+                        note="60d README window / 90d listings window, age is its only liveness signal")
     jobhive_live_count = len(listings_result)
     if "description" in listings_result.columns:
         listings_result["description"] = listings_result["description"].map(
@@ -888,7 +946,12 @@ def main(argv=None):
     # filtered for geography by ecr_source._country_backstop, which matters here:
     # ~43% of their pages omit addressCountry, so the usual ISO check would wave
     # them through.
-    if ARGS.ecr or TIER_MEDIUM in RUN_TIERS:
+    # Only --ecr pays the Early Career Radar crawl (~30 minutes). This used to
+    # be `ARGS.ecr or TIER_MEDIUM in RUN_TIERS`, so every 2-hourly medium run and
+    # the 4-hourly all run crawled it too: medium was cancelled at its 40-minute
+    # timeout in every run after 2026-11-30, and all at its 90-minute timeout.
+    # The committed cache is what every other tier reuses.
+    if ARGS.ecr and ARGS.tier in (TIER_LIGHT, TIER_MEDIUM, TIER_ALL):
         print("Fetching Early Career Radar...")
         ecr_raw = ecr_source.harvest_listing(limit=ARGS.ecr_limit or None)
         if ecr_raw.empty:
@@ -1026,6 +1089,9 @@ def main(argv=None):
     # Workday slug is the CXS base path: {host}/wday/cxs/{tenant}/{site}
     EXTRA_BOARDS = [
         ("Ally", "Workday", "ally.wd1.myworkdayjobs.com/wday/cxs/ally/Ally"),
+        # Markdown sources carry direct Workday links for this board; crawling
+        # it lets closure drop rows the employer has already taken down.
+        ("Advance Auto Parts", "Workday", "advanceauto.wd5.myworkdayjobs.com/wday/cxs/advanceauto/advanceexternalcareers"),
         ("Open (Personio)", "Personio", "open"),
         ("Personio", "Personio", "personio"),
     ]
@@ -1793,10 +1859,7 @@ def main(argv=None):
 
         # Split freehire data — README (with country/ASCII filters), listings (broader)
         fh_for_readme = fh_df[
-            ~fh_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                         'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                         'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(fh_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(fh_df["date"]) >= now - pd.Timedelta(days=60))
             & fh_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         fh_for_listings = fh_df[
@@ -1844,10 +1907,7 @@ def main(argv=None):
     if not breadth_df.empty:
         breadth_df = _dedup_across(readme_result, breadth_df)
         b_for_readme = breadth_df[
-            ~breadth_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                             'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                             'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(breadth_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(breadth_df["date"]) >= now - pd.Timedelta(days=60))
             & breadth_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         b_for_listings = breadth_df[
@@ -1878,10 +1938,7 @@ def main(argv=None):
             rss_df = _stamp(rss_df, "rss", now)
             rss_df = _dedup_across(readme_result, rss_df)
             r_for_readme = rss_df[
-                ~rss_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                             'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                             'HR','BG','FI','LU','BE','MT','CY'])
-                & (_to_dt(rss_df["date"]) >= now - pd.Timedelta(days=60))
+                (_to_dt(rss_df["date"]) >= now - pd.Timedelta(days=60))
                 & rss_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
             ].copy()
             r_for_listings = rss_df[
@@ -1923,10 +1980,7 @@ def main(argv=None):
     if not ats_new_df.empty:
         ats_new_df = _dedup_across(readme_result, ats_new_df)
         n_for_readme = ats_new_df[
-            ~ats_new_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                         'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                         'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(ats_new_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(ats_new_df["date"]) >= now - pd.Timedelta(days=60))
             & ats_new_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         n_for_listings = ats_new_df[
@@ -1969,10 +2023,7 @@ def main(argv=None):
     if not ats_df.empty:
         ats_df = _dedup_across(readme_result, ats_df)
         ats_for_readme = ats_df[
-            ~ats_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                         'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                         'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(ats_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(ats_df["date"]) >= now - pd.Timedelta(days=60))
             & ats_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         ats_for_listings = ats_df[
@@ -2014,10 +2065,7 @@ def main(argv=None):
 
     if not priority_df.empty:
         pri_for_readme = priority_df[
-            ~priority_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                              'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                              'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(priority_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(priority_df["date"]) >= now - pd.Timedelta(days=60))
             & priority_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         pri_for_listings = priority_df[
@@ -2093,10 +2141,7 @@ def main(argv=None):
         md_df = _dedup_across(readme_result, md_df)
         print(f"  After dedup vs existing sources: {len(md_df):,}")
         md_for_readme = md_df[
-            ~md_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                        'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                        'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(md_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(md_df["date"]) >= now - pd.Timedelta(days=60))
             & md_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         md_for_listings = md_df[
@@ -2143,10 +2188,7 @@ def main(argv=None):
         sx_df = _dedup_across(readme_result, sx_df)
         print(f"  SkillExchange after dedup vs existing sources: {len(sx_df):,}")
         sx_for_readme = sx_df[
-            ~sx_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                        'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                        'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(sx_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(sx_df["date"]) >= now - pd.Timedelta(days=60))
             & sx_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         sx_for_listings = sx_df[
@@ -2209,10 +2251,7 @@ def main(argv=None):
         ej_df = _dedup_across(readme_result, ej_df)
         print(f"  EchoJobs after dedup vs existing sources: {len(ej_df):,}")
         ej_for_readme = ej_df[
-            ~ej_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                        'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                        'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(ej_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(ej_df["date"]) >= now - pd.Timedelta(days=60))
             & ej_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         ej_for_listings = ej_df[
@@ -2249,10 +2288,7 @@ def main(argv=None):
         js_df = _dedup_across(readme_result, js_df)
         print(f"  JobSpy after dedup vs existing sources: {len(js_df):,}")
         js_for_readme = js_df[
-            ~js_df["country_iso"].isin(['DE','AT','CH','FR','PL','NO','SE','DK',
-                                        'NL','IT','ES','PT','RO','HU','CZ','SK',
-                                        'HR','BG','FI','LU','BE','MT','CY'])
-            & (_to_dt(js_df["date"]) >= now - pd.Timedelta(days=60))
+            (_to_dt(js_df["date"]) >= now - pd.Timedelta(days=60))
             & js_df["role"].str.match(r'^[^\x80-\xFF]+$', na=False)
         ].copy()
         js_for_listings = js_df[
@@ -2852,6 +2888,20 @@ def main(argv=None):
     if not priority_df.empty:
         priority_df = identity.fill(priority_df)
 
+    # Markdown and supplementary rows join after the first closure pass, so
+    # their ATS identity is only available here. Run closure again now that
+    # every row carries ats_type/ats_id; otherwise a direct Workday link that
+    # the employer has taken down survives because its board voted before the
+    # row existed.
+    if closure.covered()["boards"]:
+        readme_result, _rd_post, _ = closure.filter_closed(readme_result)
+        listings_result, _ld_post, _ = closure.filter_closed(listings_result)
+        searchtern_result, _sd_post, _ = closure.filter_closed(searchtern_result)
+        _post_dropped = _rd_post + _ld_post + _sd_post
+        if _post_dropped:
+            print(f"  Closure after identity fill: dropped {_post_dropped:,} rows "
+                  f"({_rd_post:,} README + {_ld_post:,} listings + {_sd_post:,} searchtern)")
+
     # One dtype per column before anything is published — the JSON writer,
     # README tables and every downstream consumer get floats/strings, never a
     # mix, so a single odd adapter value cannot fail the run at write time.
@@ -2879,6 +2929,7 @@ def main(argv=None):
             snapshots_report=_snap_report,
             required_sources=publication.CRITICAL_SOURCES,
             liveness=_liveness,
+            shard_name=("searchtern" if os.environ.get("SEARCHTERN_SHARDS", "1") == "1" else None),
         )
         try:
             feed_manifest.preserve(_pages)
@@ -2899,18 +2950,6 @@ def main(argv=None):
         })
         print(f"  PUBLICATION BLOCKED: {_pub_exc}; previous feed left intact")
         sys.exit(1)
-    # Compressed, streamable parts + manifest: clients can fetch one shard and
-    # read counts/coverage/timestamps without downloading the whole feed.
-    # On by default now that the feed leaves git (P1-3): the parts ship as
-    # release assets and never add repository churn. SEARCHTERN_SHARDS=0 turns
-    # them off for a local run.
-    if os.environ.get("SEARCHTERN_SHARDS", "1") == "1":
-        _pages = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pages")
-        _manifest = shards.publish(searchtern_result, _pages, name="searchtern")
-        if _manifest:
-            print(f"  Shards: {len(_manifest['shards'])} parts, {_manifest['rows']:,} rows, "
-                  f"{_manifest['bytes'] / 1e6:.1f} MB gz, manifest.json")
-
     _d_new, _d_total = discover_boards.update_state(searchtern_result)
     if _d_new:
         print(f"  Board discovery: +{_d_new} new employer ATS boards ({_d_total} tracked)")
@@ -2989,10 +3028,6 @@ def main(argv=None):
         md_final["location"] = md_final["location"].map(clean_location)
         md_final = md_final[md_final["company"].notna() & (md_final["company"] != "")]
 
-        md_final = md_final[
-            (md_final["country_iso"] == "US")
-            | ((md_final["country_iso"] == "") & md_final["location"].str.contains(_us_loc_re, na=False))
-        ]
         md_final = md_final[
             md_final["role"].str.lower().str.contains(TECH_KEYWORDS_RE, regex=True, na=False)
         ]

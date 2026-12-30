@@ -131,6 +131,25 @@ def test_workday_snapshot_votes_and_closes():
     assert unverified == 0, unverified
 
 
+def test_workday_hyphenated_ids_and_tenant_scope():
+    assert closure.workday_req_id(
+        "https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/Data-Science-Intern_R-0620261-1"
+    ) == "R-0620261-1"
+    closure.reset()
+    assert closure.record_snapshot("Workday", "Advance Auto Parts", ["R-0621868"]) == 1
+    df = frame([
+        ["Advance Auto Parts", "workday", "advanceauto/R-0621868", "open-tenant"],
+        ["Advance Auto Parts", "workday",
+         "https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Hyderabad-India/Junior-Data-Engineer_R-0621868",
+         "open-url"],
+        ["Advance Auto Parts", "workday",
+         "https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Hyderabad-India/Junior-Data-Engineer_R-0621869",
+         "closed"],
+    ])
+    kept, dropped, _ = closure.filter_closed(df)
+    assert dropped == 1 and list(kept["role"]) == ["open-tenant", "open-url"], kept
+
+
 def test_drop_internal_columns_keeps_identity():
     closure.reset()
     df = frame([["Acme", "greenhouse", "1", "x"]])

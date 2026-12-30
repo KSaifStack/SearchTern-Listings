@@ -173,13 +173,16 @@ def build_nav(current_page: int, total_pages: int) -> str:
     return " | ".join(links)
 
 
-def _full_feed_url():
+def _full_feed_url(digest=None):
     if feed_manifest.delivery_mode() == "release":
-        return feed_manifest.asset_url("searchtern.json")
+        # With the generation's digest the link names immutable bytes; without
+        # one it falls back to the legacy stable name (an older, frozen asset).
+        return feed_manifest.asset_url("searchtern.json", digest)
     return "https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/searchtern.json"
 
 
-def build_header(current_page: int, total_pages: int, total_rows: int, dataframe=None) -> str:
+def build_header(current_page: int, total_pages: int, total_rows: int, dataframe=None,
+                 feed_digest=None) -> str:
     today = datetime.now(UTC).strftime("%B %d, %Y")
     nav = build_nav(current_page, total_pages)
 
@@ -193,17 +196,17 @@ def build_header(current_page: int, total_pages: int, total_rows: int, dataframe
 
 ### The all-in-one internship platform for college students
 
-[![Website](https://img.shields.io/badge/Visit-SearchTern.com-1D9E75?style=for-the-badge)](https://searchtern.ksaif.dev/)
-[![Listings](https://img.shields.io/badge/Internships-{total_rows:,}-blue?style=for-the-badge)](https://github.com/KSaifStack/jobscraper)
-[![Updated](https://img.shields.io/badge/Updated-{today.replace(' ', '%20')}-orange?style=for-the-badge)](https://github.com/KSaifStack/jobscraper)
+[![Website](https://img.shields.io/badge/Visit-SearchTern.com-1D9E75?style=for-the-badge)](https://searchtern.net/)
+[![Listings](https://img.shields.io/badge/Internships-{total_rows:,}-blue?style=for-the-badge)](https://github.com/KSaifStack/SearchTern-Listings)
+[![Updated](https://img.shields.io/badge/Updated-{today.replace(' ', '%20')}-orange?style=for-the-badge)](https://github.com/KSaifStack/SearchTern-Listings)
 
 </div>
 
 ---
 
-> 🎓 **{total_rows:,} internships & new grad roles** refreshed every 4 hours from 45 ATS platforms and community job boards worldwide.
+> 🎓 **{total_rows:,} internships & new grad roles** refreshed on a schedule from public ATS job boards and community sources.
 > Finding an internship has never been harder — students are sending 500–1000+ applications just to land one.
-> SearchTern breaks that cycle. [**Start your search →**](https://searchtern.ksaif.dev/)
+> SearchTern breaks that cycle. [**Start your search →**](https://searchtern.net/)
 
 ---
 
@@ -231,7 +234,7 @@ labor-condition applications for this job title, `company` means it sponsors H-1
 this exact title, and blank means no signal. Full employer and job-title data lives in
 [pages/h1b.json](https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/h1b.json).
 
-**Machine-readable feeds:** [full feed]({_full_feed_url()}) ·
+**Machine-readable feeds:** [full feed]({_full_feed_url(feed_digest)}) ·
 [15-minute fast lane](https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/priority.json) ·
 [H-1B sponsorship data](https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/h1b.json) ·
 [RSS (newest 200)](https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/feed.xml).
@@ -252,6 +255,6 @@ search over descriptions, structured filters, and paginated results).
     return (
         f"#  SearchTern Internship Listings — Page {current_page}\n\n"
         f"**Page {current_page} of {total_pages} — {total_rows:,} total listings** | "
-        f"[← Back to main listing](https://github.com/KSaifStack/jobscraper/blob/main/README.md)\n\n"
+        f"[← Back to main listing](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)\n\n"
         f"{nav}\n\n"
     )
