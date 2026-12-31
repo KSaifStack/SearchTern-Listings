@@ -1,32 +1,42 @@
 {
-  "generated_at": "2026-12-31T10:12:01Z",
+  "generated_at": "2026-12-31T11:10:51Z",
   "totals": {
-    "sources": 43,
-    "discovered": 65402,
+    "sources": 44,
+    "discovered": 65384,
     "valid": 33912,
-    "new": 14,
+    "new": 4,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 15,
+    "closed": 54,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27950,
-      "searchtern": 89824
+      "listings": 28116,
+      "searchtern": 89798
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T101319Z-76e9a62942b1",
+    "generation": "20261231T111154Z-d847f2e23ab7",
     "publication_status": "published"
   },
   "sources": [
     {
+      "source": "md",
+      "rows": 0,
+      "new": 4,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 1951
+    },
+    {
       "source": "jobhive",
       "rows": 33912,
-      "new": 14,
-      "share_of_new_pct": 100.0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
@@ -103,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -113,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -293,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -303,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -458,7 +468,7 @@
     "dead": 0,
     "days": 14
   },
-  "linkless": 17718,
+  "linkless": 17707,
   "alerts": [
     {
       "kind": "failing",
