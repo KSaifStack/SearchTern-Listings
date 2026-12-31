@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-31T19:10:55Z",
+  "generated_at": "2026-12-31T20:11:37Z",
   "totals": {
     "sources": 44,
-    "discovered": 65343,
+    "discovered": 65654,
     "valid": 33877,
-    "new": 35,
+    "new": 250,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 64,
-    "dead_links": 4
+    "closed": 204,
+    "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27872,
-      "searchtern": 89304
+      "listings": 27937,
+      "searchtern": 89419
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T191159Z-4557a0c8fbd8",
+    "generation": "20261231T201307Z-ada44e357172",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 35,
+      "new": 250,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1927
+      "new_7d": 2177
     },
     {
       "source": "jobhive",
@@ -113,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -283,7 +283,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad USA",
+      "source": "md:speedyapply AI New Grad Intl",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -293,7 +293,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI New Grad Intl",
+      "source": "md:speedyapply AI New Grad USA",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 2,
+    "checked": 17,
     "dead": 0,
     "days": 14
   },
-  "linkless": 17700,
+  "linkless": 17702,
   "alerts": [
     {
       "kind": "failing",
