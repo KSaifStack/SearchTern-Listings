@@ -1,24 +1,24 @@
 {
   "sources": [
     {
-      "source": "jobhive",
-      "discovered": 0,
-      "valid": 33877,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 214,
-      "new_per_second": null
-    },
-    {
       "source": "md",
       "discovered": 0,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 26,
+      "new": 2,
+      "new_per_second": null
+    },
+    {
+      "source": "jobhive",
+      "discovered": 0,
+      "valid": 33877,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "note": "60d README window / 90d listings window, age is its only liveness signal",
+      "new": 0,
       "new_per_second": null
     },
     {
@@ -282,7 +282,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -292,7 +292,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -373,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 162,
+      "discovered": 159,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 40,
+      "discovered": 30,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 4,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65359,
+    "discovered": 65346,
     "valid": 33877,
-    "new": 240,
+    "new": 2,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 524,
+    "closed": 40,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-31T16:11:55Z",
-  "elapsed_seconds": 207.0,
+  "generated_at": "2026-12-31T16:22:54Z",
+  "elapsed_seconds": 218.8,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28022,
-      "searchtern": 89320
+      "listings": 27866,
+      "searchtern": 89356
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T161325Z-ccdc566323ba",
+    "generation": "20261231T162450Z-50c9f72da9b6",
     "publication_status": "published"
   }
 }

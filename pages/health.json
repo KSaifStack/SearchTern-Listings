@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-31T16:11:55Z",
+  "generated_at": "2026-12-31T16:22:54Z",
   "totals": {
     "sources": 44,
-    "discovered": 65359,
+    "discovered": 65346,
     "valid": 33877,
-    "new": 240,
+    "new": 2,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 524,
+    "closed": 40,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28022,
-      "searchtern": 89320
+      "listings": 27866,
+      "searchtern": 89356
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T161325Z-ccdc566323ba",
+    "generation": "20261231T162450Z-50c9f72da9b6",
     "publication_status": "published"
   },
   "sources": [
     {
+      "source": "md",
+      "rows": 0,
+      "new": 2,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 1972
+    },
+    {
       "source": "jobhive",
       "rows": 33877,
-      "new": 214,
-      "share_of_new_pct": 89.17,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 1234
-    },
-    {
-      "source": "md",
-      "rows": 0,
-      "new": 26,
-      "share_of_new_pct": 10.83,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 1970
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -303,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -313,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 40,
+    "checked": 0,
     "dead": 0,
     "days": 14
   },
-  "linkless": 17704,
+  "linkless": 17696,
   "alerts": [
     {
       "kind": "failing",
