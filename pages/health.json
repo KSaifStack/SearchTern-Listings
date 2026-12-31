@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-31T21:11:44Z",
+  "generated_at": "2026-12-31T22:11:48Z",
   "totals": {
     "sources": 44,
-    "discovered": 65668,
+    "discovered": 65670,
     "valid": 33877,
-    "new": 12,
+    "new": 4,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 61,
+    "closed": 39,
     "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28124,
-      "searchtern": 89456
+      "listings": 27994,
+      "searchtern": 89510
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T211314Z-14e755b8640d",
+    "generation": "20261231T221319Z-386f0a847c0d",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 12,
+      "new": 4,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2174
+      "new_7d": 2178
     },
     {
       "source": "jobhive",
@@ -303,16 +303,6 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
@@ -323,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -334,6 +324,16 @@
     },
     {
       "source": "md:speedyapply SWE 2027 Intern Intl",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:zapplyjobs New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 3,
+    "checked": 0,
     "dead": 0,
     "days": 14
   },
-  "linkless": 17714,
+  "linkless": 17717,
   "alerts": [
     {
       "kind": "failing",

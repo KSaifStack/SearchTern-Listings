@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 12,
+      "new": 4,
       "new_per_second": null
     },
     {
@@ -282,16 +282,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 500,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
@@ -302,8 +292,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 483,
+      "source": "md:GodlyDonuts keryx New Grad",
+      "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -314,6 +304,16 @@
     {
       "source": "md:speedyapply SWE 2027 Intern Intl",
       "discovered": 483,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:zapplyjobs New Grad 2027",
+      "discovered": 482,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 236,
+      "discovered": 232,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 160,
+      "discovered": 163,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 72,
+      "discovered": 71,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 62,
+      "discovered": 57,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 20,
+      "discovered": 30,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65668,
+    "discovered": 65670,
     "valid": 33877,
-    "new": 12,
+    "new": 4,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 61,
+    "closed": 39,
     "dead_links": 3
   },
   "notes": [],
-  "generated_at": "2026-12-31T21:11:44Z",
-  "elapsed_seconds": 183.7,
+  "generated_at": "2026-12-31T22:11:48Z",
+  "elapsed_seconds": 186.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28124,
-      "searchtern": 89456
+      "listings": 27994,
+      "searchtern": 89510
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T211314Z-14e755b8640d",
+    "generation": "20261231T221319Z-386f0a847c0d",
     "publication_status": "published"
   }
 }
