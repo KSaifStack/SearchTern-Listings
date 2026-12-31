@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 250,
+      "new": 12,
       "new_per_second": null
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5169,
+      "discovered": 5170,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4728,
+      "discovered": 4731,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4728,
+      "discovered": 4731,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -92,16 +92,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
-      "discovered": 2451,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:vanshb03 New Grad 2027",
       "discovered": 2451,
       "valid": 0,
@@ -112,8 +102,18 @@
       "new_per_second": null
     },
     {
+      "source": "md:cvrve New Grad",
+      "discovered": 2451,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2245,
+      "discovered": 2249,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -123,7 +123,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 2226,
+      "discovered": 2228,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1810,
+      "discovered": 1813,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -173,7 +173,7 @@
     },
     {
       "source": "md:zshah101 Summer 2027 US",
-      "discovered": 1083,
+      "discovered": 1085,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -193,7 +193,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 975,
+      "discovered": 976,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -282,7 +282,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -292,7 +292,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Product",
-      "discovered": 286,
+      "discovered": 285,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +353,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Quant",
-      "discovered": 174,
+      "discovered": 173,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 159,
+      "discovered": 160,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 66,
+      "discovered": 62,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65654,
+    "discovered": 65668,
     "valid": 33877,
-    "new": 250,
+    "new": 12,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 204,
+    "closed": 61,
     "dead_links": 3
   },
   "notes": [],
-  "generated_at": "2026-12-31T20:11:37Z",
-  "elapsed_seconds": 183.8,
+  "generated_at": "2026-12-31T21:11:44Z",
+  "elapsed_seconds": 183.7,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27937,
-      "searchtern": 89419
+      "listings": 28124,
+      "searchtern": 89456
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T201307Z-ada44e357172",
+    "generation": "20261231T211314Z-14e755b8640d",
     "publication_status": "published"
   }
 }
