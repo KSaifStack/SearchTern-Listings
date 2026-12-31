@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 22,
+      "new": 2,
       "new_per_second": null
     },
     {
@@ -92,7 +92,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2449,
       "valid": 0,
       "seconds": 0.0,
@@ -102,7 +102,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2449,
       "valid": 0,
       "seconds": 0.0,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 253,
+      "discovered": 250,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 63,
+      "discovered": 62,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 30,
+      "discovered": 40,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 3,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65442,
+    "discovered": 65448,
     "valid": 33912,
-    "new": 22,
+    "new": 2,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 53,
+    "closed": 24,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-31T04:11:58Z",
-  "elapsed_seconds": 188.3,
+  "generated_at": "2026-12-31T05:12:02Z",
+  "elapsed_seconds": 209.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27928,
-      "searchtern": 89779
+      "listings": 27925,
+      "searchtern": 89747
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T041332Z-c5be967fbb49",
+    "generation": "20261231T051347Z-8875718656c0",
     "publication_status": "published"
   }
 }
