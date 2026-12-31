@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-31T09:56:35Z",
+ "built_at": "2026-12-31T16:11:17Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -30991,6 +30991,11 @@
     }
    ]
   },
+  "ig wealth management": {
+   "fetched_at": "2026-12-31T16:11:16Z",
+   "label": "IG Wealth Management",
+   "titles": []
+  },
   "iheartmedia": {
    "fetched_at": "2026-12-26T11:10:24Z",
    "label": "iHeartMedia",
@@ -53999,6 +54004,37 @@
    "fetched_at": "2026-10-28T15:08:13Z",
    "label": "sgs",
    "titles": []
+  },
+  "shamrock foods": {
+   "fetched_at": "2026-12-31T16:11:17Z",
+   "label": "Shamrock Foods",
+   "titles": [
+    {
+     "count": 2,
+     "median_salary": 135000,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 100000,
+     "title": "SOFTWARE ENGINEER II"
+    },
+    {
+     "count": 1,
+     "median_salary": 150000,
+     "title": "IT MANAGER"
+    },
+    {
+     "count": 1,
+     "median_salary": 65000,
+     "title": "PRICING ANALYST"
+    },
+    {
+     "count": 1,
+     "median_salary": 86572,
+     "title": "SENIOR ACCOUNT MANAGER"
+    }
+   ]
   },
   "sharkninja": {
    "fetched_at": "2026-12-11T05:29:57Z",

@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-31T14:12:12Z",
+  "generated_at": "2026-12-31T16:11:55Z",
   "totals": {
     "sources": 44,
-    "discovered": 65351,
-    "valid": 33912,
-    "new": 9,
+    "discovered": 65359,
+    "valid": 33877,
+    "new": 240,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 43,
+    "closed": 524,
     "dead_links": 4
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27908,
-      "searchtern": 89818
+      "listings": 28022,
+      "searchtern": 89320
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T141409Z-6f8b3731b6cd",
+    "generation": "20261231T161325Z-ccdc566323ba",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
-      "rows": 0,
-      "new": 9,
-      "share_of_new_pct": 100.0,
+      "source": "jobhive",
+      "rows": 33877,
+      "new": 214,
+      "share_of_new_pct": 89.17,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1976
+      "new_7d": 1234
     },
     {
-      "source": "jobhive",
-      "rows": 33912,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "source": "md",
+      "rows": 0,
+      "new": 26,
+      "share_of_new_pct": 10.83,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1020
+      "new_7d": 1970
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 2,
+    "checked": 40,
     "dead": 0,
     "days": 14
   },
-  "linkless": 17697,
+  "linkless": 17704,
   "alerts": [
     {
       "kind": "failing",
