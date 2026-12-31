@@ -1,6 +1,3 @@
-{"ts": 1798344873.1751797, "source": "md:zapplyjobs Canada 2027", "discovered": 85, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798344873.1751797, "source": "md:zapplyjobs New Grad Data Science 2027", "discovered": 71, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
-{"ts": 1798344873.1751797, "source": "jobspy (indeed)", "discovered": 25, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798348401.9416912, "source": "md", "discovered": 0, "valid": 0, "new": 4, "seconds": 0.0, "status": "ok"}
 {"ts": 1798348401.9416912, "source": "jobhive", "discovered": 0, "valid": 38405, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798348401.9416912, "source": "md:lilguy Live Feed", "discovered": 8398, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
@@ -4998,3 +4995,6 @@
 {"ts": 1798679090.5555522, "source": "md:zapplyjobs New Grad Data Science 2027", "discovered": 77, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798679090.5555522, "source": "jobspy (indeed)", "discovered": 61, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
 {"ts": 1798679090.5555522, "source": "jobspy (linkedin)", "discovered": 10, "valid": 0, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798680217.974218, "source": "jobhive-closure", "discovered": 115076, "valid": 113851, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798680217.974218, "source": "jobhive", "discovered": 0, "valid": 33912, "new": 0, "seconds": 0.0, "status": "ok"}
+{"ts": 1798680217.974218, "source": "ats-probe", "discovered": 3146, "valid": 542, "new": 0, "seconds": 214.434, "status": "ok"}

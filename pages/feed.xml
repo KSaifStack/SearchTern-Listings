@@ -1,1412 +1,1412 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <!-- searchtern:generation 20261231T010655Z-184f624daad8 -->
+  <!-- searchtern:generation 20261231T012445Z-407ce923a83b -->
   <channel>
     <title>SearchTern — new internships and new-grad roles</title>
     <link>https://searchtern.net</link>
     <description>Fresh software engineering internships and entry-level roles, posting by posting.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:07:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:24:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/KSaifStack/SearchTern-Listings/main/pages/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Emerging Technology &amp; AI Internship at Northwell Health</title>
-      <link>https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203746</link>
-      <guid isPermaLink="true">https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203746</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>New Hyde Park, Nassau, United States | Data/ML/AI | internship</description>
-    </item>
     <item>
       <title>Software Engineering Intern at Emerson Electric</title>
       <link>https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013632</link>
       <guid isPermaLink="true">https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013632</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Austin, TX, United States | Software Engineering | internship</description>
+    </item>
+    <item>
+      <title>Emerging Technology &amp; AI Internship at Northwell Health</title>
+      <link>https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203746</link>
+      <guid isPermaLink="true">https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203746</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>New Hyde Park, Nassau, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Systems Engineering Intern (Robotics and AI) at Kilby Labs at Texas Instruments</title>
       <link>https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016336</link>
       <guid isPermaLink="true">https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016336</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Dallas, TX, United States | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>Systems Engineering Intern - Edge AI at Texas Instruments</title>
+      <link>https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332</link>
+      <guid isPermaLink="true">https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Dallas, TX, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>IAM Cybersecurity Intern (Las Vegas) at Caesars Entertainm Ent</title>
       <link>https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/92135</link>
       <guid isPermaLink="true">https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/92135</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Las Vegas, NV, United States | Cybersecurity | internship</description>
-    </item>
-    <item>
-      <title>Systems Engineering Intern - Edge AI at Texas Instruments</title>
-      <link>https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332</link>
-      <guid isPermaLink="true">https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Dallas, TX, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Machine Learning Research Engineering Intern - Kilby Labs at Texas Instruments</title>
       <link>https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328</link>
       <guid isPermaLink="true">https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Dallas, TX, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Software Engineering Intern- Mukilteo, WA at Pacific Defense</title>
       <link>https://apply.workable.com/pacific-defense/j/C5EDC22A89/</link>
       <guid isPermaLink="true">https://apply.workable.com/pacific-defense/j/C5EDC22A89/</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Mukilteo, Washington, United States | Software Engineering | internship</description>
-    </item>
-    <item>
-      <title>Intern Conversion - Platform Software Engineer at Oracle</title>
-      <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768</link>
-      <guid isPermaLink="true">https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>United States | Software Engineering | internship</description>
     </item>
     <item>
       <title>Software Engineer Intern, Urology at Northwell Health</title>
       <link>https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157</link>
       <guid isPermaLink="true">https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Lake Success, Nassau, United States | Software Engineering | internship</description>
+    </item>
+    <item>
+      <title>Intern Conversion - Platform Software Engineer at Oracle</title>
+      <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768</link>
+      <guid isPermaLink="true">https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>United States | Software Engineering | internship</description>
     </item>
     <item>
       <title>Applied Research Intern, NLP - Fall 2026 at Nvidia</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Intern--NLP---Fall-2026_JR2010488</link>
       <guid isPermaLink="true">https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Intern--NLP---Fall-2026_JR2010488</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>US, CA, Santa Clara | Data/ML/AI | internship</description>
-    </item>
-    <item>
-      <title>Fall 2026 - AI &amp; Data Analytics Intern at Onsemi</title>
-      <link>https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2505878</link>
-      <guid isPermaLink="true">https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2505878</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Scottsdale, AZ, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>2026 Internship, Fall - Data Science at Red Bull</title>
       <link>https://jobs.smartrecruiters.com/RedBull/744000139168339</link>
       <guid isPermaLink="true">https://jobs.smartrecruiters.com/RedBull/744000139168339</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Morristown, NJ, United States | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>Fall 2026 - AI &amp; Data Analytics Intern at Onsemi</title>
+      <link>https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2505878</link>
+      <guid isPermaLink="true">https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2505878</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Scottsdale, AZ, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Software Engineering Intern, Dynamo - Fall 2026 at Nvidia</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Dynamo---Fall-2026_JR2022295</link>
       <guid isPermaLink="true">https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Dynamo---Fall-2026_JR2022295</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>US, CA, Santa Clara | Software Engineering | internship</description>
     </item>
     <item>
       <title>Fall 2026 - Tax AI and Automation Intern at Onsemi</title>
       <link>https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506307</link>
       <guid isPermaLink="true">https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506307</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Scottsdale, AZ, United States | Data/ML/AI | internship</description>
-    </item>
-    <item>
-      <title>Intern, IT Computer Science at MOOG</title>
-      <link>https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science_R-26-19378</link>
-      <guid isPermaLink="true">https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science_R-26-19378</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Buffalo, NY | Software Engineering | internship</description>
     </item>
     <item>
       <title>Software Engineering Intern at Phoebe</title>
       <link>https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca</link>
       <guid isPermaLink="true">https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>New York City | Software Engineering | internship</description>
+    </item>
+    <item>
+      <title>Intern, IT Computer Science at MOOG</title>
+      <link>https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science_R-26-19378</link>
+      <guid isPermaLink="true">https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science_R-26-19378</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Buffalo, NY | Software Engineering | internship</description>
     </item>
     <item>
       <title>Physical AI Robotics Simulation Intern- Fall 2026 at ABB</title>
       <link>https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/Physical-AI-Robotics-Simulation-Intern--Fall-2026_JR00044848-1</link>
       <guid isPermaLink="true">https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/Physical-AI-Robotics-Simulation-Intern--Fall-2026_JR00044848-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Milpitas, California, USA | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>AI Robotics UI/UX Intern- Fall 2026 at ABB</title>
       <link>https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/AI-Robotics-UI-UX-Intern--Fall-2026_JR00044847-1</link>
       <guid isPermaLink="true">https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/AI-Robotics-UI-UX-Intern--Fall-2026_JR00044847-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Milpitas, California, USA | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Software Engineering Co-op - Fall 2026 at CACI</title>
       <link>https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/Software-Engineering-Co-op---Fall-2026_331472</link>
       <guid isPermaLink="true">https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/Software-Engineering-Co-op---Fall-2026_331472</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>King of Prussia, PA, States | Software Engineering | internship</description>
-    </item>
-    <item>
-      <title>AI &amp; Automation Intern _(2 openings)_ at Eurofins</title>
-      <link>https://jobs.smartrecruiters.com/Eurofins/744000147214369</link>
-      <guid isPermaLink="true">https://jobs.smartrecruiters.com/Eurofins/744000147214369</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Barcelona, CT, Internatio​nal | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>6-month paid internship - AI &amp; Automation _(2 openings)_ at Eurofins</title>
       <link>https://jobs.smartrecruiters.com/Eurofins/744000148712379</link>
       <guid isPermaLink="true">https://jobs.smartrecruiters.com/Eurofins/744000148712379</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Barcelona, CT, Internatio​nal | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>AI &amp; Automation Intern _(2 openings)_ at Eurofins</title>
+      <link>https://jobs.smartrecruiters.com/Eurofins/744000147214369</link>
+      <guid isPermaLink="true">https://jobs.smartrecruiters.com/Eurofins/744000147214369</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Barcelona, CT, Internatio​nal | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Intern, Embedded Design Engineering at MOOG</title>
       <link>https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Embedded-Design-Engineering_R-26-20053</link>
       <guid isPermaLink="true">https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Embedded-Design-Engineering_R-26-20053</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Blacksburg, VA | Hardware/Embedded | internship</description>
     </item>
     <item>
       <title>Transportation Engineering Co-op - Infrastructure (Fall 2026/Spring 2027) at Stantec</title>
       <link>https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007850</link>
       <guid isPermaLink="true">https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007850</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Louisville, KY, United States | DevOps/SRE | internship</description>
     </item>
     <item>
       <title>Co-op, Data Science at Biogen</title>
       <link>https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Co-op--Data-Science_REQ24211</link>
       <guid isPermaLink="true">https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Co-op--Data-Science_REQ24211</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Remote, USA | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Intern, Artificial Intelligence at MOOG</title>
       <link>https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Artificial-Intelligence_R-26-20288</link>
       <guid isPermaLink="true">https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Artificial-Intelligence_R-26-20288</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Buffalo, NY | Data/ML/AI | internship</description>
-    </item>
-    <item>
-      <title>Internship and Entry-Level Graduate Opportunities - Fall 2026 SU Engineering &amp; Computer Science, iSchool, and Architecture Career Fair at Aecom</title>
-      <link>https://jobs.smartrecruiters.com/AECOM2/744000152725659</link>
-      <guid isPermaLink="true">https://jobs.smartrecruiters.com/AECOM2/744000152725659</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Syracuse, NY, United States | Construction/Trades | internship</description>
     </item>
     <item>
       <title>Co-op, Machine Learning Engineering at Biogen</title>
       <link>https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Co-op--Machine-Learning-Engineering_REQ24310</link>
       <guid isPermaLink="true">https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Co-op--Machine-Learning-Engineering_REQ24310</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Remote, USA | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>Internship and Entry-Level Graduate Opportunities - Fall 2026 SU Engineering &amp; Computer Science, iSchool, and Architecture Career Fair at Aecom</title>
+      <link>https://jobs.smartrecruiters.com/AECOM2/744000152725659</link>
+      <guid isPermaLink="true">https://jobs.smartrecruiters.com/AECOM2/744000152725659</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Syracuse, NY, United States | Construction/Trades | internship</description>
     </item>
     <item>
       <title>AI Robotics Intern- Fall 2026 at ABB</title>
       <link>https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/AI-Robotics-Intern--Fall-2026_JR00044846</link>
       <guid isPermaLink="true">https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/AI-Robotics-Intern--Fall-2026_JR00044846</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Milpitas, California, USA | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Software Engineer Intern (Summer 2027) at Notion</title>
       <link>https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c</link>
       <guid isPermaLink="true">https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Francisco, California | Software Engineering | internship</description>
-    </item>
-    <item>
-      <title>AI Transformation Intern at Jabil</title>
-      <link>https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/AI-Transformation-Intern_J2466044</link>
-      <guid isPermaLink="true">https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/AI-Transformation-Intern_J2466044</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Austin, TX | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Software Engineering Co-op (Spring/Summer 2027) _(3 openings)_ at RTX</title>
       <link>https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineering-Co-op--Spring-Summer-2027-_01879726</link>
       <guid isPermaLink="true">https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineering-Co-op--Spring-Summer-2027-_01879726</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE… | Software Engineering | internship</description>
+    </item>
+    <item>
+      <title>AI Transformation Intern at Jabil</title>
+      <link>https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/AI-Transformation-Intern_J2466044</link>
+      <guid isPermaLink="true">https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/AI-Transformation-Intern_J2466044</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Austin, TX | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Software Developer Intern - Summer 2027 at Atkinsr Alis</title>
       <link>https://slihrms.wd3.myworkdayjobs.com/careers/job/USCODenver/Software-Developer-Intern---Summer-2027_R-161580-1</link>
       <guid isPermaLink="true">https://slihrms.wd3.myworkdayjobs.com/careers/job/USCODenver/Software-Developer-Intern---Summer-2027_R-161580-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>US.CO.Denver | Software Engineering | internship</description>
     </item>
     <item>
       <title>2027 AI Research Associate Program - Internship at Jpmorgan Chase</title>
       <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354</link>
       <guid isPermaLink="true">https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>New York, NY, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Intern - Software Engineer at LSEG</title>
       <link>https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Software-Engineer_R0124266-1</link>
       <guid isPermaLink="true">https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Software-Engineer_R0124266-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>New York City, United States | Software Engineering | internship</description>
-    </item>
-    <item>
-      <title>Underwriting Intern, Cyber at Howden</title>
-      <link>https://hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External/job/New-York--1350-Avenue-Of-The-Americas/Underwriting-Intern_R0019772-1</link>
-      <guid isPermaLink="true">https://hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External/job/New-York--1350-Avenue-Of-The-Americas/Underwriting-Intern_R0019772-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>New York – 1350 Avenue Of The Americas | Cybersecurity | internship</description>
     </item>
     <item>
       <title>Summer 2027 Intern, Software Development at RYAN</title>
       <link>https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Summer-2027-Intern--Software-Development_R0020822-1</link>
       <guid isPermaLink="true">https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Summer-2027-Intern--Software-Development_R0020822-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Plano TX | Software Engineering | internship</description>
+    </item>
+    <item>
+      <title>Underwriting Intern, Cyber at Howden</title>
+      <link>https://hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External/job/New-York--1350-Avenue-Of-The-Americas/Underwriting-Intern_R0019772-1</link>
+      <guid isPermaLink="true">https://hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External/job/New-York--1350-Avenue-Of-The-Americas/Underwriting-Intern_R0019772-1</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>New York – 1350 Avenue Of The Americas | Cybersecurity | internship</description>
     </item>
     <item>
       <title>Summer 2027 Intern, Software Engineering at RYAN</title>
       <link>https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Summer-2027-Intern--Software-Engineering_R0020843-1</link>
       <guid isPermaLink="true">https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Summer-2027-Intern--Software-Engineering_R0020843-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Plano TX | Software Engineering | internship</description>
     </item>
     <item>
       <title>AI Data Science Intern, MS - Summer 2027 at Marvell</title>
       <link>https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846-1</link>
       <guid isPermaLink="true">https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Santa Clara, CA | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>AI/ML Systems Engineering Intern (Summer 2027) at Global Foundries</title>
       <link>https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-ML-Systems-Engineering-Intern--Summer-2027-_JR-2604051</link>
       <guid isPermaLink="true">https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-ML-Systems-Engineering-Intern--Summer-2027-_JR-2604051</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>USA - Texas - Richardson | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Verizon Consumer Group: Data Science Summer 2027 Internship at Verizon Communicat Ions</title>
       <link>https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102419</link>
       <guid isPermaLink="true">https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102419</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Basking Ridge, New Jersey | Data/ML/AI | internship</description>
-    </item>
-    <item>
-      <title>Basking Ridge, NJ: VTeamer for a Day: Verizon Consumer Group: Data Science Summer 2027 Internship at Verizon Communicat Ions</title>
-      <link>https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Basking-Ridge--NJ--VTeamer-for-a-Day--Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102417</link>
-      <guid isPermaLink="true">https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Basking-Ridge--NJ--VTeamer-for-a-Day--Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102417</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Basking Ridge, New Jersey | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Intern Agentic AI Software Engineering at Smith Nephew</title>
       <link>https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Agentic-AI-Software-Engineering_R92953</link>
       <guid isPermaLink="true">https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Agentic-AI-Software-Engineering_R92953</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Andover, MA | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>Basking Ridge, NJ: VTeamer for a Day: Verizon Consumer Group: Data Science Summer 2027 Internship at Verizon Communicat Ions</title>
+      <link>https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Basking-Ridge--NJ--VTeamer-for-a-Day--Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102417</link>
+      <guid isPermaLink="true">https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Basking-Ridge--NJ--VTeamer-for-a-Day--Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102417</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Basking Ridge, New Jersey | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Intern Computer Vision Software Engineering at Smith Nephew</title>
       <link>https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Computer-Vision-Software-Engineering_R92964</link>
       <guid isPermaLink="true">https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Computer-Vision-Software-Engineering_R92964</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Andover, MA | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Software Engineering Intern, Cloud Platform (Summer 2027) at Global Foundries</title>
       <link>https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Software-Engineering-Intern--Cloud-Platform--Summer-2027-_JR-2604034</link>
       <guid isPermaLink="true">https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Software-Engineering-Intern--Cloud-Platform--Summer-2027-_JR-2604034</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>USA - California - Santa Clara | DevOps/SRE | internship</description>
-    </item>
-    <item>
-      <title>Summer 2027 - AI &amp; Data Science Intern at Onsemi</title>
-      <link>https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506468</link>
-      <guid isPermaLink="true">https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506468</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>San Jose, CA, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Full Stack Engineer Intern - Summer 2027 at Greystone</title>
       <link>https://greyco.wd108.myworkdayjobs.com/GTI/job/Warrenton-VA/Summer-2027---Full-Stack-Engineer-Internship_JR0000145</link>
       <guid isPermaLink="true">https://greyco.wd108.myworkdayjobs.com/GTI/job/Warrenton-VA/Summer-2027---Full-Stack-Engineer-Internship_JR0000145</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Warrenton, VA | Software Engineering | internship</description>
+    </item>
+    <item>
+      <title>Summer 2027 - AI &amp; Data Science Intern at Onsemi</title>
+      <link>https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506468</link>
+      <guid isPermaLink="true">https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506468</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>San Jose, CA, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Software &amp; Field Technology Intern IS / Summer 2027 at Clean Harbors</title>
       <link>https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167672</link>
       <guid isPermaLink="true">https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167672</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Deer Park, TX, United States | Software Engineering | internship</description>
     </item>
     <item>
       <title>Summer 2027 Data Science Intern- Bachelor&#x27;s/Master&#x27;s (Santa Clara, CA) at Applied Materials</title>
       <link>https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Science-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627525</link>
       <guid isPermaLink="true">https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Science-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2627525</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Santa Clara, CA | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Summer 2027 Data Scientist Intern -Bachelor&#x27;s (Austin, TX) at Applied Materials</title>
       <link>https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Data-Scientist-Intern--Bachelor-s--Austin--TX-_R2627409</link>
       <guid isPermaLink="true">https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Data-Scientist-Intern--Bachelor-s--Austin--TX-_R2627409</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Austin, TX | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>DevOps Developer Intern - Summer 2027 at Great American Insurance Company</title>
       <link>https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/DevOps-Developer-Intern---Summer-2027_R9826</link>
       <guid isPermaLink="true">https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/DevOps-Developer-Intern---Summer-2027_R9826</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Cincinnati, OH | DevOps/SRE | internship</description>
-    </item>
-    <item>
-      <title>Content Publishing Developer Intern - Summer 2027 at Great American Insurance Company</title>
-      <link>https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Content-Publishing-Developer-Intern---Summer-2027_R9813</link>
-      <guid isPermaLink="true">https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Content-Publishing-Developer-Intern---Summer-2027_R9813</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Cincinnati, OH | Marketing/Comms | internship</description>
     </item>
     <item>
       <title>AI Engineer Intern (Undergraduate - Summer 2027) at Centene</title>
       <link>https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/AI-Engineer-Intern--Undergraduate---Summer-2027-_1667739</link>
       <guid isPermaLink="true">https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/AI-Engineer-Intern--Undergraduate---Summer-2027-_1667739</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Remote-MO | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>Content Publishing Developer Intern - Summer 2027 at Great American Insurance Company</title>
+      <link>https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Content-Publishing-Developer-Intern---Summer-2027_R9813</link>
+      <guid isPermaLink="true">https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Content-Publishing-Developer-Intern---Summer-2027_R9813</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Cincinnati, OH | Marketing/Comms | internship</description>
     </item>
     <item>
       <title>Portfolio Data Analyst Intern (Undergraduate - Summer 2027) at Centene</title>
       <link>https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Portfolio-Data-Analyst-Intern--Undergraduate---Summer-2027-_1667733-1</link>
       <guid isPermaLink="true">https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Portfolio-Data-Analyst-Intern--Undergraduate---Summer-2027-_1667733-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Remote-MO | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Software Engineering Intern at KLA</title>
       <link>https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineering-Intern_2642004-1</link>
       <guid isPermaLink="true">https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineering-Intern_2642004-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Austin, TX | Software Engineering | internship</description>
     </item>
     <item>
       <title>Summer 2027 Software Engineer Intern- Bachelor&#x27;s/Master&#x27;s (Santa Clara, CA) at Applied Materials</title>
       <link>https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Software-Engineer-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2630003</link>
       <guid isPermaLink="true">https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Software-Engineer-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2630003</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Santa Clara, CA | Software Engineering | internship</description>
-    </item>
-    <item>
-      <title>Artificial Intelligence Co-Op/Intern - Summer 2027 at Mosaic</title>
-      <link>https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420</link>
-      <guid isPermaLink="true">https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>US - Tampa, FL | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>US Medical Affairs, AI &amp; Knowledge Experience Intern at Astrazeneca</title>
       <link>https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/US-Medical-Affairs--AI---Knowledge-Experience-Intern_R-263260</link>
       <guid isPermaLink="true">https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/US-Medical-Affairs--AI---Knowledge-Experience-Intern_R-263260</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>US - Gaithersburg - MD | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>Artificial Intelligence Co-Op/Intern - Summer 2027 at Mosaic</title>
+      <link>https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420</link>
+      <guid isPermaLink="true">https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>US - Tampa, FL | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Intern AI Engineer R&amp;D at Smith Nephew</title>
       <link>https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-AI-Engineer-R-D_R92966</link>
       <guid isPermaLink="true">https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-AI-Engineer-R-D_R92966</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Andover, MA | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>AI Business Strategy Intern (Undergraduate Summer 2027) at Centene</title>
       <link>https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/AI-Business-Strategy-Intern--Undergraduate-Summer-2027-_1667703-1</link>
       <guid isPermaLink="true">https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/AI-Business-Strategy-Intern--Undergraduate-Summer-2027-_1667703-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Remote-MO | Data/ML/AI | internship</description>
-    </item>
-    <item>
-      <title>Software Engineering Co-op/Intern - Summer 2027 at CACI</title>
-      <link>https://caci.wd1.myworkdayjobs.com/external/job/Rochester-NY-US/Software-Engineering-Co-op-Intern---Spring-2027_334160</link>
-      <guid isPermaLink="true">https://caci.wd1.myworkdayjobs.com/external/job/Rochester-NY-US/Software-Engineering-Co-op-Intern---Spring-2027_334160</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Rochester, NY, States | Software Engineering | internship</description>
     </item>
     <item>
       <title>Summer 2027 Internship - Dallas, TX - Platform Engineering at Western Alliance</title>
       <link>https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Dallas-TX/Summer-2027-Internship---Dallas--TX---Platform-Engineering_R14020</link>
       <guid isPermaLink="true">https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Dallas-TX/Summer-2027-Internship---Dallas--TX---Platform-Engineering_R14020</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Dallas, TX | DevOps/SRE | internship</description>
+    </item>
+    <item>
+      <title>Software Engineering Co-op/Intern - Summer 2027 at CACI</title>
+      <link>https://caci.wd1.myworkdayjobs.com/external/job/Rochester-NY-US/Software-Engineering-Co-op-Intern---Spring-2027_334160</link>
+      <guid isPermaLink="true">https://caci.wd1.myworkdayjobs.com/external/job/Rochester-NY-US/Software-Engineering-Co-op-Intern---Spring-2027_334160</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Rochester, NY, States | Software Engineering | internship</description>
     </item>
     <item>
       <title>Summer 2027 Internship - Columbus, OH - Platform Engineering at Western Alliance</title>
       <link>https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Platform-Engineering_R14024</link>
       <guid isPermaLink="true">https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Platform-Engineering_R14024</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Columbus, OH | DevOps/SRE | internship</description>
     </item>
     <item>
       <title>Summer 2027 Software Engineer HR Data Products Internship _(2 openings)_ at T Mobile</title>
       <link>https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineer-HR-Data-Products-Internship_REQ380766</link>
       <guid isPermaLink="true">https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineer-HR-Data-Products-Internship_REQ380766</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Bellevue, Washington | Data/ML/AI | internship</description>
-    </item>
-    <item>
-      <title>Summer 2027 AI Engineering Internship _(3 openings)_ at T Mobile</title>
-      <link>https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ380765</link>
-      <guid isPermaLink="true">https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ380765</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Bellevue, Washington | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Summer 2027 AI Strategist Internship at T Mobile</title>
       <link>https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Strategist-Internship_REQ381279</link>
       <guid isPermaLink="true">https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Strategist-Internship_REQ381279</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Bellevue, Washington | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>Summer 2027 AI Engineering Internship _(3 openings)_ at T Mobile</title>
+      <link>https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ380765</link>
+      <guid isPermaLink="true">https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ380765</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Bellevue, Washington | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Intern - AI Technology Solutions at Marmon Holdings</title>
       <link>https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/Intern---AI-Technology-Solutions_JR0000046903</link>
       <guid isPermaLink="true">https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/Intern---AI-Technology-Solutions_JR0000046903</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Chicago, IL | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Early Career Intern - Real Estate (Data Science) at Invesco</title>
       <link>https://invesco.wd1.myworkdayjobs.com/IVZ/job/Dallas-Texas/Early-Career-Intern---Real-Estate--Data-Science-_R-15091-1</link>
       <guid isPermaLink="true">https://invesco.wd1.myworkdayjobs.com/IVZ/job/Dallas-Texas/Early-Career-Intern---Real-Estate--Data-Science-_R-15091-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Dallas, Texas | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Cyber Security Intern - Summer 2027 at CACI</title>
       <link>https://caci.wd1.myworkdayjobs.com/external/job/Sterling-VA-US/Cyber-Security-Intern---Summer-2027_334812</link>
       <guid isPermaLink="true">https://caci.wd1.myworkdayjobs.com/external/job/Sterling-VA-US/Cyber-Security-Intern---Summer-2027_334812</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Sterling, VA, States | Cybersecurity | internship</description>
     </item>
     <item>
       <title>2027 Summer Intern - Machine Learning Engineer, Embodied AI at General Motors</title>
       <link>https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--Embodied-AI_JR-202624034</link>
       <guid isPermaLink="true">https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--Embodied-AI_JR-202624034</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Sunnyvale +2 more | Data/ML/AI | internship</description>
-    </item>
-    <item>
-      <title>AI Operations Intern, AI Clouds - Summer 2027 at Nvidia</title>
-      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Operations-Intern--AI-Clouds---Summer-2027_JR2029119-1</link>
-      <guid isPermaLink="true">https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Operations-Intern--AI-Clouds---Summer-2027_JR2029119-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>US, CA, Santa Clara | Operations/Supply | internship</description>
     </item>
     <item>
       <title>AI Processor Hardware/Software Integration Engineer Intern (Summer 2027) at Global Foundries</title>
       <link>https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-Processor-Hardware-Software-Integration-Engineer-Intern--Summer-2027-_JR-2604028</link>
       <guid isPermaLink="true">https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-Processor-Hardware-Software-Integration-Engineer-Intern--Summer-2027-_JR-2604028</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>USA - Texas - Richardson | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>AI Operations Intern, AI Clouds - Summer 2027 at Nvidia</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Operations-Intern--AI-Clouds---Summer-2027_JR2029119-1</link>
+      <guid isPermaLink="true">https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Operations-Intern--AI-Clouds---Summer-2027_JR2029119-1</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>US, CA, Santa Clara | Operations/Supply | internship</description>
     </item>
     <item>
       <title>Software Engineering Intern - 2027 Summer Internship at Motorola</title>
       <link>https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Software-Engineering-Intern---2027-Summer-Internship_R70179</link>
       <guid isPermaLink="true">https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Software-Engineering-Intern---2027-Summer-Internship_R70179</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Schaumburg, IL | Software Engineering | internship</description>
     </item>
     <item>
       <title>Internal Audit and Risk Management - Data Analytics &amp; AI (Summer 2027 Internship - Washington, D.C.) at Huron</title>
       <link>https://huron.wd1.myworkdayjobs.com/huroncareers/job/Washington-DC---1800-M-Street-NW/Internal-Audit-and-Risk-Management---Data-Analytics---AI--Summer-2027-Internship-_JR-0017165</link>
       <guid isPermaLink="true">https://huron.wd1.myworkdayjobs.com/huroncareers/job/Washington-DC---1800-M-Street-NW/Internal-Audit-and-Risk-Management---Data-Analytics---AI--Summer-2027-Internship-_JR-0017165</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Washington DC - 1800 M Street, NW | Data/ML/AI | internship</description>
-    </item>
-    <item>
-      <title>Intern - AI &amp; Analytics Analyst - Nashville, TN - Summer 2027 at Philips</title>
-      <link>https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Nashville-Tennessee-United-States/Intern---AI---Analytics-Analyst---Nashville--TN---Spring-2027_593012</link>
-      <guid isPermaLink="true">https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Nashville-Tennessee-United-States/Intern---AI---Analytics-Analyst---Nashville--TN---Spring-2027_593012</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Nashville, Tennessee, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Computer Science/CAD Intern at Johnson Controls</title>
       <link>https://jci.wd5.myworkdayjobs.com/JCI/job/Waynesboro-Pennsylvania-United-States-of-America/Computer-Science-CAD-Intern_WD30285046</link>
       <guid isPermaLink="true">https://jci.wd5.myworkdayjobs.com/JCI/job/Waynesboro-Pennsylvania-United-States-of-America/Computer-Science-CAD-Intern_WD30285046</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Waynesboro-Pennsylvania-United States o… | Software Engineering | internship</description>
+    </item>
+    <item>
+      <title>Intern - AI &amp; Analytics Analyst - Nashville, TN - Summer 2027 at Philips</title>
+      <link>https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Nashville-Tennessee-United-States/Intern---AI---Analytics-Analyst---Nashville--TN---Spring-2027_593012</link>
+      <guid isPermaLink="true">https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Nashville-Tennessee-United-States/Intern---AI---Analytics-Analyst---Nashville--TN---Spring-2027_593012</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Nashville, Tennessee, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Embedded Software Engineering Intern at Entegris</title>
       <link>https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Bloomington-MN/Embedded-Software-Engineering-Intern_REQ-15870</link>
       <guid isPermaLink="true">https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Bloomington-MN/Embedded-Software-Engineering-Intern_REQ-15870</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Bloomington, MN | Hardware/Embedded | internship</description>
     </item>
     <item>
       <title>Embedded Software Development Intern - Summer 2027 at CACI</title>
       <link>https://caci.wd1.myworkdayjobs.com/external/job/Denver-CO-US/Embedded-Software-Development-Intern---Summer-2027_333147</link>
       <guid isPermaLink="true">https://caci.wd1.myworkdayjobs.com/external/job/Denver-CO-US/Embedded-Software-Development-Intern---Summer-2027_333147</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Denver, CO, States | Hardware/Embedded | internship</description>
     </item>
     <item>
       <title>Summer 2027 Innovation and AI Transformation Intern at Astrazeneca</title>
       <link>https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Summer-2027-Innovation-and-AI-Transformation-Intern_R-264282-1</link>
       <guid isPermaLink="true">https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Summer-2027-Innovation-and-AI-Transformation-Intern_R-264282-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>US - Boston - MA | Data/ML/AI | internship</description>
-    </item>
-    <item>
-      <title>Data Analyst Intern - Summer 2027 at Rocket Companies</title>
-      <link>https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Data-Analyst-Intern---Summer-2027_R-083832</link>
-      <guid isPermaLink="true">https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Data-Analyst-Intern---Summer-2027_R-083832</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Detroit, MI | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Data Scientist Intern - Water (Summer 2027) at Stantec</title>
       <link>https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009005</link>
       <guid isPermaLink="true">https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009005</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Diego +8 more | Data/ML/AI | internship</description>
+    </item>
+    <item>
+      <title>Data Analyst Intern - Summer 2027 at Rocket Companies</title>
+      <link>https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Data-Analyst-Intern---Summer-2027_R-083832</link>
+      <guid isPermaLink="true">https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Data-Analyst-Intern---Summer-2027_R-083832</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Detroit, MI | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Video Production Intern - AI &amp; Automation - Summer 2027 - Diablo Tools at Bosch</title>
       <link>https://jobs.smartrecruiters.com/BoschGroup/744000164350259</link>
       <guid isPermaLink="true">https://jobs.smartrecruiters.com/BoschGroup/744000164350259</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Atlanta, GA, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Creative Intern - AI + Automation - Summer 2027 - Diablo Tools at Bosch</title>
       <link>https://jobs.smartrecruiters.com/BoschGroup/744000164346496</link>
       <guid isPermaLink="true">https://jobs.smartrecruiters.com/BoschGroup/744000164346496</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Atlanta, GA, United States | Data/ML/AI | internship</description>
     </item>
     <item>
       <title>Edged Energy - 2027 Summer Infrastructure Engineering Intern at Endeavour</title>
       <link>https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009</link>
       <guid isPermaLink="true">https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>United States | DevOps/SRE | internship</description>
     </item>
     <item>
       <title>Paint Prepper at Tesla</title>
       <link>https://www.tesla.com/careers/search/job/293017</link>
       <guid isPermaLink="true">https://www.tesla.com/careers/search/job/293017</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Pinellas Park, FL, United States | Other | new_grad</description>
     </item>
     <item>
       <title>Production System Engineer Graduate (Server Management) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7667619321477515573</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7667619321477515573</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Product/Design | new_grad</description>
     </item>
     <item>
       <title>System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7668461589331642677</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7668461589331642677</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Backend Inference Runtime Engineer Graduate (AML Inference) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7669789046777940229</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7669789046777940229</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Integration Engineer (Early Career, Exceptional Talent) at Boom Supersonic</title>
       <link>https://ats.rippling.com/boom-supersonic/jobs/545823c3-76b5-4a95-bbfc-3b3c07f65129</link>
       <guid isPermaLink="true">https://ats.rippling.com/boom-supersonic/jobs/545823c3-76b5-4a95-bbfc-3b3c07f65129</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Denver, CO | Human Resources | new_grad</description>
-    </item>
-    <item>
-      <title>All Positions in Systems at D E Shaw</title>
-      <link>https://www.deshaw.com/careers/all-positions-in-systems-3480</link>
-      <guid isPermaLink="true">https://www.deshaw.com/careers/all-positions-in-systems-3480</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>New York | Other | new_grad</description>
     </item>
     <item>
       <title>Founder&#x27;s Office: InfoSec Generalist at D E Shaw</title>
       <link>https://www.deshaw.com/careers/founder-s-office-infosec-generalist-5766</link>
       <guid isPermaLink="true">https://www.deshaw.com/careers/founder-s-office-infosec-generalist-5766</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>New York | Cybersecurity | new_grad</description>
+    </item>
+    <item>
+      <title>All Positions in Systems at D E Shaw</title>
+      <link>https://www.deshaw.com/careers/all-positions-in-systems-3480</link>
+      <guid isPermaLink="true">https://www.deshaw.com/careers/all-positions-in-systems-3480</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>New York | Other | new_grad</description>
     </item>
     <item>
       <title>Junior Level CNO Developer at Tap Engineering</title>
       <link>https://tapengineering.applytojob.com/apply/5p6ZgiFgjL/Junior-Level-CNO-Developer</link>
       <guid isPermaLink="true">https://tapengineering.applytojob.com/apply/5p6ZgiFgjL/Junior-Level-CNO-Developer</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Hanover, MD | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Entry Level CNO Developer at Tap Engineering</title>
       <link>https://tapengineering.applytojob.com/apply/0O2AeCZSpf/Entry-Level-CNO-Developer</link>
       <guid isPermaLink="true">https://tapengineering.applytojob.com/apply/0O2AeCZSpf/Entry-Level-CNO-Developer</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Hanover, MD | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Cleared Junior Front-End Developer at Bestgate Engineering</title>
       <link>https://bestgateengineering.applytojob.com/apply/ocwo5M153U/Cleared-Junior-FrontEnd-Developer</link>
       <guid isPermaLink="true">https://bestgateengineering.applytojob.com/apply/ocwo5M153U/Cleared-Junior-FrontEnd-Developer</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Annapolis Junction, MD | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7670773781477394741</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7670773781477394741</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Operations/Supply | new_grad</description>
     </item>
     <item>
       <title>Systems Engineering 1 at Wyetech</title>
       <link>https://wyetech.applytojob.com/apply/ZgzS8AJXKp/Systems-Engineering-1</link>
       <guid isPermaLink="true">https://wyetech.applytojob.com/apply/ZgzS8AJXKp/Systems-Engineering-1</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Annapolis Junction, MD | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Product Security Engineer Graduate (Security BP) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7668636404159858997</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7668636404159858997</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Cybersecurity | new_grad</description>
-    </item>
-    <item>
-      <title>Site Reliability Graduate (Data Infrastructure) - 2027 Start at Bytedance</title>
-      <link>https://joinbytedance.com/search/7675096204766054709</link>
-      <guid isPermaLink="true">https://joinbytedance.com/search/7675096204766054709</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>San Jose, California | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>DevOps at Trace</title>
       <link>https://job-boards.greenhouse.io/trace3/jobs/596239?gh_jid=596239</link>
       <guid isPermaLink="true">https://job-boards.greenhouse.io/trace3/jobs/596239?gh_jid=596239</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>United States | DevOps/SRE | new_grad</description>
+    </item>
+    <item>
+      <title>Site Reliability Graduate (Data Infrastructure) - 2027 Start at Bytedance</title>
+      <link>https://joinbytedance.com/search/7675096204766054709</link>
+      <guid isPermaLink="true">https://joinbytedance.com/search/7675096204766054709</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>San Jose, California | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Wing Information Security Support (Located in Qatar) at Parsons</title>
       <link>https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/Wing-Information-Security-Support--Located-in-Qatar-_R185875</link>
       <guid isPermaLink="true">https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/Wing-Information-Security-Support--Located-in-Qatar-_R185875</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Remote, R185875 | Cybersecurity | new_grad</description>
     </item>
     <item>
       <title>Software Quality Assurance Engineer - Entry Level at Eai Technologies</title>
       <link>https://eaiti.applytojob.com/apply/9fZhMKFkIW/Software-Quality-Assurance-Engineer-Entry-Level</link>
       <guid isPermaLink="true">https://eaiti.applytojob.com/apply/9fZhMKFkIW/Software-Quality-Assurance-Engineer-Entry-Level</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Vienna, VA | Operations/Supply | new_grad</description>
     </item>
     <item>
       <title>Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD) at Bytedance</title>
       <link>https://joinbytedance.com/search/7675472998912051461</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7675472998912051461</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Seattle, Washington | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Research Engineer Graduate - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7673268418623293749</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7673268418623293749</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) at Bytedance</title>
       <link>https://joinbytedance.com/search/7623550778255165701</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7623550778255165701</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Seattle, Washington | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Atlas Controls Reliability, Data Engineer at Boston Dynamics</title>
       <link>https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-Controls-Reliability--Senior-Data-Engineer_R3241</link>
       <guid isPermaLink="true">https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-Controls-Reliability--Senior-Data-Engineer_R3241</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Waltham | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Data Engineer at Tesla</title>
       <link>https://www.tesla.com/careers/search/job/289873</link>
       <guid isPermaLink="true">https://www.tesla.com/careers/search/job/289873</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Austin, TX, United States | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Software Engineer Graduate (AI Compute) - 2027 Start (PhD) at Bytedance</title>
       <link>https://joinbytedance.com/search/7686732729746950405</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7686732729746950405</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Seattle, Washington | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>GPU Application Platform Engineer Graduate (Server Research and Development) - 2027 Start (PhD) at Bytedance</title>
       <link>https://joinbytedance.com/search/7668473918173284661</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7668473918173284661</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | DevOps/SRE | new_grad</description>
     </item>
     <item>
       <title>AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD) at Bytedance</title>
       <link>https://joinbytedance.com/search/7668862426676775173</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7668862426676775173</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Software Engineer, Systems Research, PhD, Early Career at Google</title>
       <link>https://www.google.com/about/careers/applications/jobs/results/76908711519363782</link>
       <guid isPermaLink="true">https://www.google.com/about/careers/applications/jobs/results/76908711519363782</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>United States | Research/Science | new_grad</description>
-    </item>
-    <item>
-      <title>Software Engineer, Infrastructure, PhD, Early Career, 2027 Start at Google</title>
-      <link>https://www.google.com/about/careers/applications/jobs/results/84680705375642310</link>
-      <guid isPermaLink="true">https://www.google.com/about/careers/applications/jobs/results/84680705375642310</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>United States | DevOps/SRE | new_grad</description>
     </item>
     <item>
       <title>Software Engineer (Early Career, Exceptional Talent) at Boom Supersonic</title>
       <link>https://ats.rippling.com/boom-supersonic/jobs/a6ea239b-70a4-4d72-b7d8-3ab1312568dc</link>
       <guid isPermaLink="true">https://ats.rippling.com/boom-supersonic/jobs/a6ea239b-70a4-4d72-b7d8-3ab1312568dc</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Denver, CO | Human Resources | new_grad</description>
+    </item>
+    <item>
+      <title>Software Engineer, Infrastructure, PhD, Early Career, 2027 Start at Google</title>
+      <link>https://www.google.com/about/careers/applications/jobs/results/84680705375642310</link>
+      <guid isPermaLink="true">https://www.google.com/about/careers/applications/jobs/results/84680705375642310</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>United States | DevOps/SRE | new_grad</description>
     </item>
     <item>
       <title>Junior Software Developer - TS/SCI at Parsons</title>
       <link>https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Herndon/Junior-Software-Developer---TS-SCI_R182648</link>
       <guid isPermaLink="true">https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Herndon/Junior-Software-Developer---TS-SCI_R182648</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>VA, Herndon, R182648 | Software Engineering | new_grad</description>
-    </item>
-    <item>
-      <title>Software Engineer I at Zotec Partners</title>
-      <link>https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I</link>
-      <guid isPermaLink="true">https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Carmel, IN | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>SWE3 Software Engineer3 at Wyetech</title>
       <link>https://wyetech.applytojob.com/apply/k6Q0eDXHpZ/SWE3-Software-Engineer3</link>
       <guid isPermaLink="true">https://wyetech.applytojob.com/apply/k6Q0eDXHpZ/SWE3-Software-Engineer3</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Annapolis Junction, MD | Software Engineering | new_grad</description>
+    </item>
+    <item>
+      <title>Software Engineer I at Zotec Partners</title>
+      <link>https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I</link>
+      <guid isPermaLink="true">https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Carmel, IN | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Software Engineer I at Tap Engineering</title>
       <link>https://tapengineering.applytojob.com/apply/pEvOkP3F22/Software-Engineer-I</link>
       <guid isPermaLink="true">https://tapengineering.applytojob.com/apply/pEvOkP3F22/Software-Engineer-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Hanover, MD | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Entry Level Software Developer at Eai Technologies</title>
       <link>https://eaiti.applytojob.com/apply/Y16NUsHVnd/Entry-Level-Software-Developer</link>
       <guid isPermaLink="true">https://eaiti.applytojob.com/apply/Y16NUsHVnd/Entry-Level-Software-Developer</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Vienna, VA | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Entry Level .NET Software Developer at Eai Technologies</title>
       <link>https://eaiti.applytojob.com/apply/9RStfnAuq4/Entry-Level-NET-Software-Developer</link>
       <guid isPermaLink="true">https://eaiti.applytojob.com/apply/9RStfnAuq4/Entry-Level-NET-Software-Developer</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Vienna, VA | Software Engineering | new_grad</description>
-    </item>
-    <item>
-      <title>Physics/Math Graduate - Entry Level Software Developer at Eai Technologies</title>
-      <link>https://eaiti.applytojob.com/apply/04bnB7a43f/PhysicsMath-Graduate-Entry-Level-Software-Developer</link>
-      <guid isPermaLink="true">https://eaiti.applytojob.com/apply/04bnB7a43f/PhysicsMath-Graduate-Entry-Level-Software-Developer</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Vienna, VA | Research/Science | new_grad</description>
     </item>
     <item>
       <title>Software Engineer - Embedded Development at Aerotech Inc</title>
       <link>https://aerotech.applytojob.com/apply/qvl9WUuH2i/Software-Engineer-Embedded-Development</link>
       <guid isPermaLink="true">https://aerotech.applytojob.com/apply/qvl9WUuH2i/Software-Engineer-Embedded-Development</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Pittsburgh, PA | Hardware/Embedded | new_grad</description>
+    </item>
+    <item>
+      <title>Physics/Math Graduate - Entry Level Software Developer at Eai Technologies</title>
+      <link>https://eaiti.applytojob.com/apply/04bnB7a43f/PhysicsMath-Graduate-Entry-Level-Software-Developer</link>
+      <guid isPermaLink="true">https://eaiti.applytojob.com/apply/04bnB7a43f/PhysicsMath-Graduate-Entry-Level-Software-Developer</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Vienna, VA | Research/Science | new_grad</description>
     </item>
     <item>
       <title>Junior Software Developer at Omniscius Consulting</title>
       <link>https://omnisciusconsulting.applytojob.com/apply/etgWr93wfb/Junior-Software-Developer</link>
       <guid isPermaLink="true">https://omnisciusconsulting.applytojob.com/apply/etgWr93wfb/Junior-Software-Developer</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Annapolis Junction, MD | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Software Engineering, AI/Machine Learning, Ask Advisor Sales at Google</title>
       <link>https://www.google.com/about/careers/applications/jobs/results/143540492783493830</link>
       <guid isPermaLink="true">https://www.google.com/about/careers/applications/jobs/results/143540492783493830</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>United States | Data/ML/AI | new_grad</description>
-    </item>
-    <item>
-      <title>Large Language Model Inference System Engineer Graduate (Applied Machine Learning) - 2027 Start at Bytedance</title>
-      <link>https://joinbytedance.com/search/7667726338627356933</link>
-      <guid isPermaLink="true">https://joinbytedance.com/search/7667726338627356933</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>San Jose, California | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Machine Learning Backend Engineer Graduate (AML MLDev) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7669791940490168629</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7669791940490168629</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>San Jose, California | Data/ML/AI | new_grad</description>
+    </item>
+    <item>
+      <title>Large Language Model Inference System Engineer Graduate (Applied Machine Learning) - 2027 Start at Bytedance</title>
+      <link>https://joinbytedance.com/search/7667726338627356933</link>
+      <guid isPermaLink="true">https://joinbytedance.com/search/7667726338627356933</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Large Language Model Training System Engineer Graduate (Applied Machine Learning) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7667685712993650997</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7667685712993650997</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Data/ML/AI | new_grad</description>
-    </item>
-    <item>
-      <title>Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start at Google</title>
-      <link>https://www.google.com/about/careers/applications/jobs/results/123087196289671878</link>
-      <guid isPermaLink="true">https://www.google.com/about/careers/applications/jobs/results/123087196289671878</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>United States | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Artificial Intelligence/Machine Learning 2 at Wyetech</title>
       <link>https://wyetech.applytojob.com/apply/wrtJDUt773/Artificial-IntelligenceMachine-Learning-2</link>
       <guid isPermaLink="true">https://wyetech.applytojob.com/apply/wrtJDUt773/Artificial-IntelligenceMachine-Learning-2</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Annapolis Junction, MD | Data/ML/AI | new_grad</description>
+    </item>
+    <item>
+      <title>Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start at Google</title>
+      <link>https://www.google.com/about/careers/applications/jobs/results/123087196289671878</link>
+      <guid isPermaLink="true">https://www.google.com/about/careers/applications/jobs/results/123087196289671878</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>United States | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Artificial Intelligence Machine Learning Skill Level 3 at Wyetech</title>
       <link>https://wyetech.applytojob.com/apply/kHMk9einId/Artificial-Intelligence-Machine-Learning-Skill-Level-3</link>
       <guid isPermaLink="true">https://wyetech.applytojob.com/apply/kHMk9einId/Artificial-Intelligence-Machine-Learning-Skill-Level-3</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Annapolis Junction, MD | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Artificial Intelligence/Machine Learning 3 at Wyetech</title>
       <link>https://wyetech.applytojob.com/apply/x09UQikZSF/Artificial-IntelligenceMachine-Learning-3</link>
       <guid isPermaLink="true">https://wyetech.applytojob.com/apply/x09UQikZSF/Artificial-IntelligenceMachine-Learning-3</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Annapolis Junction, MD | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Visual Generation &amp; Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD) at Bytedance</title>
       <link>https://joinbytedance.com/search/7671103763276663045</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7671103763276663045</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Research/Science | new_grad</description>
-    </item>
-    <item>
-      <title>Visual Generation &amp; Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD) at Bytedance</title>
-      <link>https://joinbytedance.com/search/7672392998192154885</link>
-      <guid isPermaLink="true">https://joinbytedance.com/search/7672392998192154885</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Seattle, Washington | Research/Science | new_grad</description>
     </item>
     <item>
       <title>Quantitative Researcher at D E Shaw</title>
       <link>https://www.deshaw.com/careers/quantitative-researcher-2636</link>
       <guid isPermaLink="true">https://www.deshaw.com/careers/quantitative-researcher-2636</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>New York | Finance/Quant | new_grad</description>
     </item>
     <item>
-      <title>Research Scientist Graduates - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start at Bytedance</title>
-      <link>https://joinbytedance.com/search/7623552015124154629</link>
-      <guid isPermaLink="true">https://joinbytedance.com/search/7623552015124154629</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Seattle, Washington | Data/ML/AI | new_grad</description>
+      <title>Visual Generation &amp; Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD) at Bytedance</title>
+      <link>https://joinbytedance.com/search/7672392998192154885</link>
+      <guid isPermaLink="true">https://joinbytedance.com/search/7672392998192154885</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Seattle, Washington | Research/Science | new_grad</description>
     </item>
     <item>
       <title>Research Scientist Graduate (Seed Model-Alignment&amp;Preparedness) - 2027 Start (PhD) at Bytedance</title>
       <link>https://joinbytedance.com/search/7698902624389482757</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7698902624389482757</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Research/Science | new_grad</description>
+    </item>
+    <item>
+      <title>Research Scientist Graduates - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start at Bytedance</title>
+      <link>https://joinbytedance.com/search/7623552015124154629</link>
+      <guid isPermaLink="true">https://joinbytedance.com/search/7623552015124154629</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Seattle, Washington | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) at Bytedance</title>
       <link>https://joinbytedance.com/search/7668365756950137141</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7668365756950137141</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Data/ML/AI | new_grad</description>
     </item>
     <item>
       <title>Service Advisor at Tesla</title>
       <link>https://www.tesla.com/careers/search/job/294119</link>
       <guid isPermaLink="true">https://www.tesla.com/careers/search/job/294119</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Mount Kisco, NY, United States | Other | new_grad</description>
-    </item>
-    <item>
-      <title>Service Supervisor at Tesla</title>
-      <link>https://www.tesla.com/careers/search/job/294127</link>
-      <guid isPermaLink="true">https://www.tesla.com/careers/search/job/294127</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Albany, NY, United States | Other | new_grad</description>
     </item>
     <item>
       <title>Tesla Advisor, Sales at Tesla</title>
       <link>https://www.tesla.com/careers/search/job/294156</link>
       <guid isPermaLink="true">https://www.tesla.com/careers/search/job/294156</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, CA, United States | Sales/Business Dev | new_grad</description>
+    </item>
+    <item>
+      <title>Service Supervisor at Tesla</title>
+      <link>https://www.tesla.com/careers/search/job/294127</link>
+      <guid isPermaLink="true">https://www.tesla.com/careers/search/job/294127</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Albany, NY, United States | Other | new_grad</description>
     </item>
     <item>
       <title>Cryptologic Continuing Education Program Coordinator at Wyetech</title>
       <link>https://wyetech.applytojob.com/apply/XDJU0nwst8/Cryptologic-Continuing-Education-Program-Coordinator</link>
       <guid isPermaLink="true">https://wyetech.applytojob.com/apply/XDJU0nwst8/Cryptologic-Continuing-Education-Program-Coordinator</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Annapolis Junction, MD | Operations/Supply | new_grad</description>
     </item>
     <item>
       <title>Product / Account Manager at Eai Technologies</title>
       <link>https://eaiti.applytojob.com/apply/Bw0e5fa8Ee/Product-Account-Manager</link>
       <guid isPermaLink="true">https://eaiti.applytojob.com/apply/Bw0e5fa8Ee/Product-Account-Manager</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Vienna, VA | Product/Design | new_grad</description>
-    </item>
-    <item>
-      <title>Customer Success Manager at Jazzhr Webinars</title>
-      <link>https://jazzwebinars.applytojob.com/apply/LjjnBcx5m8/Customer-Success-Manager</link>
-      <guid isPermaLink="true">https://jazzwebinars.applytojob.com/apply/LjjnBcx5m8/Customer-Success-Manager</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Pittsburgh, PA | Sales/Business Dev | new_grad</description>
     </item>
     <item>
       <title>Customer Success Manager at Jazzhr Webinars</title>
       <link>https://jazzwebinars.applytojob.com/apply/w6DQ8p8HbS/Customer-Success-Manager</link>
       <guid isPermaLink="true">https://jazzwebinars.applytojob.com/apply/w6DQ8p8HbS/Customer-Success-Manager</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Charlottesville, VA | Sales/Business Dev | new_grad</description>
+    </item>
+    <item>
+      <title>Customer Success Manager at Jazzhr Webinars</title>
+      <link>https://jazzwebinars.applytojob.com/apply/LjjnBcx5m8/Customer-Success-Manager</link>
+      <guid isPermaLink="true">https://jazzwebinars.applytojob.com/apply/LjjnBcx5m8/Customer-Success-Manager</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Pittsburgh, PA | Sales/Business Dev | new_grad</description>
     </item>
     <item>
       <title>Business Development at Jazzhr Webinars</title>
       <link>https://jazzwebinars.applytojob.com/apply/8Yu0MHTHku/Business-Development</link>
       <guid isPermaLink="true">https://jazzwebinars.applytojob.com/apply/8Yu0MHTHku/Business-Development</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Tuscon, AZ | Sales/Business Dev | new_grad</description>
     </item>
     <item>
       <title>Construction Materials Technician at Tolunay Wong Engineers Inc</title>
       <link>https://tweinc.applytojob.com/apply/8mYNaWyv1p/Construction-Materials-Technician</link>
       <guid isPermaLink="true">https://tweinc.applytojob.com/apply/8mYNaWyv1p/Construction-Materials-Technician</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>New Orleans, LA | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Deep Foundation Testing Technician at Tolunay Wong Engineers Inc</title>
       <link>https://tweinc.applytojob.com/apply/r6sWmW63d8/Deep-Foundation-Testing-Technician</link>
       <guid isPermaLink="true">https://tweinc.applytojob.com/apply/r6sWmW63d8/Deep-Foundation-Testing-Technician</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Beaumont, TX | Other | new_grad</description>
     </item>
     <item>
       <title>Entry Level - Construction Materials Technician at Tolunay Wong Engineers Inc</title>
       <link>https://tweinc.applytojob.com/apply/tfw4FEJUfe/ENTRY-LEVEL-CONSTRUCTION-MATERIALS-TECHNICIAN</link>
       <guid isPermaLink="true">https://tweinc.applytojob.com/apply/tfw4FEJUfe/ENTRY-LEVEL-CONSTRUCTION-MATERIALS-TECHNICIAN</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Baton Rouge, LA | Hardware/Embedded | new_grad</description>
-    </item>
-    <item>
-      <title>Operations Generalist - Project Coordinator at Paradromics Inc</title>
-      <link>https://paradromicsinc.applytojob.com/apply/KgsScO2whv/Operations-Generalist-Project-Coordinator</link>
-      <guid isPermaLink="true">https://paradromicsinc.applytojob.com/apply/KgsScO2whv/Operations-Generalist-Project-Coordinator</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Austin, TX | Operations/Supply | new_grad</description>
     </item>
     <item>
       <title>Jobsite-Procurement Coordinator at Mmr Group</title>
       <link>https://mmrgroup.applytojob.com/apply/74zX6KztJt/JobsiteProcurement-Coordinator</link>
       <guid isPermaLink="true">https://mmrgroup.applytojob.com/apply/74zX6KztJt/JobsiteProcurement-Coordinator</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Austin, TX | Operations/Supply | new_grad</description>
+    </item>
+    <item>
+      <title>Operations Generalist - Project Coordinator at Paradromics Inc</title>
+      <link>https://paradromicsinc.applytojob.com/apply/KgsScO2whv/Operations-Generalist-Project-Coordinator</link>
+      <guid isPermaLink="true">https://paradromicsinc.applytojob.com/apply/KgsScO2whv/Operations-Generalist-Project-Coordinator</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Austin, TX | Operations/Supply | new_grad</description>
     </item>
     <item>
       <title>Jobsite-Procurement Coordinator at Mmr Group</title>
       <link>https://mmrgroup.applytojob.com/apply/RSGqOpp5vc/JobsiteProcurement-Coordinator</link>
       <guid isPermaLink="true">https://mmrgroup.applytojob.com/apply/RSGqOpp5vc/JobsiteProcurement-Coordinator</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Abilene, TX | Operations/Supply | new_grad</description>
     </item>
     <item>
       <title>Electrical HSE Technician- Boyce LA at Mmr Group</title>
       <link>https://mmrgroup.applytojob.com/apply/HEmdkNLmM8/Electrical-HSE-Technician-Boyce-LA</link>
       <guid isPermaLink="true">https://mmrgroup.applytojob.com/apply/HEmdkNLmM8/Electrical-HSE-Technician-Boyce-LA</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Boyce, LA | Hardware/Embedded | new_grad</description>
-    </item>
-    <item>
-      <title>Electromechanical Production Technician - Entry Level at Aerotech Inc</title>
-      <link>https://aerotech.applytojob.com/apply/qMtZCNhHJS/Electromechanical-Production-Technician-Entry-Level</link>
-      <guid isPermaLink="true">https://aerotech.applytojob.com/apply/qMtZCNhHJS/Electromechanical-Production-Technician-Entry-Level</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Pittsburgh, PA | Product/Design | new_grad</description>
     </item>
     <item>
       <title>Mechatronics Technician Trainee at Aerotech Inc</title>
       <link>https://aerotech.applytojob.com/apply/7VIRYywbsH/Mechatronics-Technician-Trainee</link>
       <guid isPermaLink="true">https://aerotech.applytojob.com/apply/7VIRYywbsH/Mechatronics-Technician-Trainee</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Pittsburgh, PA | Hardware/Embedded | new_grad</description>
+    </item>
+    <item>
+      <title>Electromechanical Production Technician - Entry Level at Aerotech Inc</title>
+      <link>https://aerotech.applytojob.com/apply/qMtZCNhHJS/Electromechanical-Production-Technician-Entry-Level</link>
+      <guid isPermaLink="true">https://aerotech.applytojob.com/apply/qMtZCNhHJS/Electromechanical-Production-Technician-Entry-Level</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Pittsburgh, PA | Product/Design | new_grad</description>
     </item>
     <item>
       <title>Electromechanical Production Technician - Experienced at Aerotech Inc</title>
       <link>https://aerotech.applytojob.com/apply/7J6o0PDMBd/Electromechanical-Production-Technician-Experienced</link>
       <guid isPermaLink="true">https://aerotech.applytojob.com/apply/7J6o0PDMBd/Electromechanical-Production-Technician-Experienced</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Pittsburgh, PA | Product/Design | new_grad</description>
-    </item>
-    <item>
-      <title>Electro-Mechanical Technician at Acutronic</title>
-      <link>https://theacutroniccompany.applytojob.com/apply/vDFY20V6KG/ElectroMechanical-Technician</link>
-      <guid isPermaLink="true">https://theacutroniccompany.applytojob.com/apply/vDFY20V6KG/ElectroMechanical-Technician</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Austin, TX | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Junior HR Generalist/Recruiter at Acutronic</title>
       <link>https://theacutroniccompany.applytojob.com/apply/LgJTUtA5N7/Junior-HR-GeneralistRecruiter</link>
       <guid isPermaLink="true">https://theacutroniccompany.applytojob.com/apply/LgJTUtA5N7/Junior-HR-GeneralistRecruiter</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Pittsburgh, PA | Human Resources | new_grad</description>
+    </item>
+    <item>
+      <title>Electro-Mechanical Technician at Acutronic</title>
+      <link>https://theacutroniccompany.applytojob.com/apply/vDFY20V6KG/ElectroMechanical-Technician</link>
+      <guid isPermaLink="true">https://theacutroniccompany.applytojob.com/apply/vDFY20V6KG/ElectroMechanical-Technician</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Austin, TX | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Desktop Support Technician at Omegahires</title>
       <link>https://omegahires.applytojob.com/apply/ASSez1YJlJ/Desktop-Support-Technician</link>
       <guid isPermaLink="true">https://omegahires.applytojob.com/apply/ASSez1YJlJ/Desktop-Support-Technician</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Dallas, TX | DevOps/SRE | new_grad</description>
     </item>
     <item>
       <title>Project Coordinator at Omegahires</title>
       <link>https://omegahires.applytojob.com/apply/MJ0CJxdQzd/Project-Coordinator</link>
       <guid isPermaLink="true">https://omegahires.applytojob.com/apply/MJ0CJxdQzd/Project-Coordinator</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Charlotte, NC | Other | new_grad</description>
     </item>
     <item>
       <title>Supply Chain and Logistics Project Manager at Omegahires</title>
       <link>https://omegahires.applytojob.com/apply/oCGBaf68e1/Supply-Chain-And-Logistics-Project-Manager</link>
       <guid isPermaLink="true">https://omegahires.applytojob.com/apply/oCGBaf68e1/Supply-Chain-And-Logistics-Project-Manager</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Charlotte, NC | Operations/Supply | new_grad</description>
-    </item>
-    <item>
-      <title>EDT PM Technician at Wgnstar</title>
-      <link>https://wgnstar.applytojob.com/apply/DDiH88119u/EDT-PM-Technician</link>
-      <guid isPermaLink="true">https://wgnstar.applytojob.com/apply/DDiH88119u/EDT-PM-Technician</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Chandler, AZ | Product/Design | new_grad</description>
     </item>
     <item>
       <title>Maintenance Technician 2 - Metrology at Wgnstar</title>
       <link>https://wgnstar.applytojob.com/apply/8jZhqyZgHa/Maintenance-Technician-2-Metrology</link>
       <guid isPermaLink="true">https://wgnstar.applytojob.com/apply/8jZhqyZgHa/Maintenance-Technician-2-Metrology</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Hillsboro, OR | Construction/Trades | new_grad</description>
+    </item>
+    <item>
+      <title>EDT PM Technician at Wgnstar</title>
+      <link>https://wgnstar.applytojob.com/apply/DDiH88119u/EDT-PM-Technician</link>
+      <guid isPermaLink="true">https://wgnstar.applytojob.com/apply/DDiH88119u/EDT-PM-Technician</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Chandler, AZ | Product/Design | new_grad</description>
     </item>
     <item>
       <title>Field Service Technicians Level 1 and Level 4 at Wgnstar</title>
       <link>https://wgnstar.applytojob.com/apply/YPUpDCCzVA/Field-Service-Technicians-Level-1-And-Level-4</link>
       <guid isPermaLink="true">https://wgnstar.applytojob.com/apply/YPUpDCCzVA/Field-Service-Technicians-Level-1-And-Level-4</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Sugarland, TX | Other | new_grad</description>
     </item>
     <item>
       <title>Prototype Project Coordinator I at Roush</title>
       <link>https://roush.applytojob.com/apply/iQacZIleqV/Prototype-Project-Coordinator-I</link>
       <guid isPermaLink="true">https://roush.applytojob.com/apply/iQacZIleqV/Prototype-Project-Coordinator-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Dearborn, MI | Other | new_grad</description>
-    </item>
-    <item>
-      <title>Prototype Project Coordinator I at Roush</title>
-      <link>https://roush.applytojob.com/apply/zThDI9wLex/Prototype-Project-Coordinator-I</link>
-      <guid isPermaLink="true">https://roush.applytojob.com/apply/zThDI9wLex/Prototype-Project-Coordinator-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Allen Park, MI | Other | new_grad</description>
     </item>
     <item>
       <title>Electrical Technician I at Roush</title>
       <link>https://roush.applytojob.com/apply/0jDzTbxWsp/Electrical-Technician-I</link>
       <guid isPermaLink="true">https://roush.applytojob.com/apply/0jDzTbxWsp/Electrical-Technician-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Allen Park, MI | Hardware/Embedded | new_grad</description>
+    </item>
+    <item>
+      <title>Prototype Project Coordinator I at Roush</title>
+      <link>https://roush.applytojob.com/apply/zThDI9wLex/Prototype-Project-Coordinator-I</link>
+      <guid isPermaLink="true">https://roush.applytojob.com/apply/zThDI9wLex/Prototype-Project-Coordinator-I</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Allen Park, MI | Other | new_grad</description>
     </item>
     <item>
       <title>IT Specialist at Omniscius Consulting</title>
       <link>https://omnisciusconsulting.applytojob.com/apply/SmsWjI8gco/IT-Specialist</link>
       <guid isPermaLink="true">https://omnisciusconsulting.applytojob.com/apply/SmsWjI8gco/IT-Specialist</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Fort Meade, MD | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Technical Surveillance Countermeasure (TSCM) Technician at Omniscius Consulting</title>
       <link>https://omnisciusconsulting.applytojob.com/apply/oOv2DmE5Tx/Technical-Surveillance-Countermeasure-TSCM-Technician</link>
       <guid isPermaLink="true">https://omnisciusconsulting.applytojob.com/apply/oOv2DmE5Tx/Technical-Surveillance-Countermeasure-TSCM-Technician</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Arlington, VA | Software Engineering | new_grad</description>
-    </item>
-    <item>
-      <title>Test Technician at Foxconn Industrial Internet Fii</title>
-      <link>https://foxconnassemblyllc.applytojob.com/apply/fpPlcjCdXR/Test-Technician</link>
-      <guid isPermaLink="true">https://foxconnassemblyllc.applytojob.com/apply/fpPlcjCdXR/Test-Technician</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Sunnyvale, CA | Other | new_grad</description>
     </item>
     <item>
       <title>Engineering Technician at Apex Engineering Group</title>
       <link>https://apexengineeringgroup.applytojob.com/apply/30hwDgQyG4/Engineering-Technician</link>
       <guid isPermaLink="true">https://apexengineeringgroup.applytojob.com/apply/30hwDgQyG4/Engineering-Technician</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>St. Cloud, MN | Software Engineering | new_grad</description>
+    </item>
+    <item>
+      <title>Test Technician at Foxconn Industrial Internet Fii</title>
+      <link>https://foxconnassemblyllc.applytojob.com/apply/fpPlcjCdXR/Test-Technician</link>
+      <guid isPermaLink="true">https://foxconnassemblyllc.applytojob.com/apply/fpPlcjCdXR/Test-Technician</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Sunnyvale, CA | Other | new_grad</description>
     </item>
     <item>
       <title>Engineering Technician at Apex Engineering Group</title>
       <link>https://apexengineeringgroup.applytojob.com/apply/XYk0kobkyr/Engineering-Technician</link>
       <guid isPermaLink="true">https://apexengineeringgroup.applytojob.com/apply/XYk0kobkyr/Engineering-Technician</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Minot, ND | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Facilities Technician, Data Operations, Optimus at Tesla</title>
       <link>https://www.tesla.com/careers/search/job/289139</link>
       <guid isPermaLink="true">https://www.tesla.com/careers/search/job/289139</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Fremont, CA, United States | Operations/Supply | new_grad</description>
     </item>
     <item>
       <title>Quality Technician, Cybercab, Battery at Tesla</title>
       <link>https://www.tesla.com/careers/search/job/293418</link>
       <guid isPermaLink="true">https://www.tesla.com/careers/search/job/293418</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>AUSTIN, TX, United States | Cybersecurity | new_grad</description>
-    </item>
-    <item>
-      <title>Electromechanical Technician, Energy, Service TPT at Tesla</title>
-      <link>https://www.tesla.com/careers/search/job/293902</link>
-      <guid isPermaLink="true">https://www.tesla.com/careers/search/job/293902</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>HAYWARD, CA, United States | Other | new_grad</description>
     </item>
     <item>
       <title>ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7670331401866692917</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7670331401866692917</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Hardware/Embedded | new_grad</description>
+    </item>
+    <item>
+      <title>Electromechanical Technician, Energy, Service TPT at Tesla</title>
+      <link>https://www.tesla.com/careers/search/job/293902</link>
+      <guid isPermaLink="true">https://www.tesla.com/careers/search/job/293902</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>HAYWARD, CA, United States | Other | new_grad</description>
     </item>
     <item>
       <title>ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start at Bytedance</title>
       <link>https://joinbytedance.com/search/7673667614757374213</link>
       <guid isPermaLink="true">https://joinbytedance.com/search/7673667614757374213</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, California | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Silicon Engineer, PhD, University Graduate, 2027 Start at Google</title>
       <link>https://www.google.com/about/careers/applications/jobs/results/127950560631366342</link>
       <guid isPermaLink="true">https://www.google.com/about/careers/applications/jobs/results/127950560631366342</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>United States | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Mechanical Engineer (Early Career, Exceptional Talent) at Boom Supersonic</title>
       <link>https://ats.rippling.com/boom-supersonic/jobs/3cb7c9fb-6dfe-4e72-b4a9-89deb9a1cbf2</link>
       <guid isPermaLink="true">https://ats.rippling.com/boom-supersonic/jobs/3cb7c9fb-6dfe-4e72-b4a9-89deb9a1cbf2</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Denver, CO | Hardware/Embedded | new_grad</description>
-    </item>
-    <item>
-      <title>Electrical or Embedded Controls Engineer (Early Career, Exceptional Talent) at Boom Supersonic</title>
-      <link>https://ats.rippling.com/boom-supersonic/jobs/dd8a32fb-b2d4-4052-a8e4-6aaab31af70c</link>
-      <guid isPermaLink="true">https://ats.rippling.com/boom-supersonic/jobs/dd8a32fb-b2d4-4052-a8e4-6aaab31af70c</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Denver, CO | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Propulsion Test Engineer at Impulse Space</title>
       <link>https://impulsespace.pinpointhq.com/en/postings/5d8505ef-5cc5-4894-99e4-2bc583ed8bc9</link>
       <guid isPermaLink="true">https://impulsespace.pinpointhq.com/en/postings/5d8505ef-5cc5-4894-99e4-2bc583ed8bc9</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Mojave, California | Software Engineering | new_grad</description>
+    </item>
+    <item>
+      <title>Electrical or Embedded Controls Engineer (Early Career, Exceptional Talent) at Boom Supersonic</title>
+      <link>https://ats.rippling.com/boom-supersonic/jobs/dd8a32fb-b2d4-4052-a8e4-6aaab31af70c</link>
+      <guid isPermaLink="true">https://ats.rippling.com/boom-supersonic/jobs/dd8a32fb-b2d4-4052-a8e4-6aaab31af70c</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Denver, CO | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Thermal Engineer at Impulse Space</title>
       <link>https://impulsespace.pinpointhq.com/en/postings/dd53c53a-b4a3-4278-85fe-c057724d10fc</link>
       <guid isPermaLink="true">https://impulsespace.pinpointhq.com/en/postings/dd53c53a-b4a3-4278-85fe-c057724d10fc</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Redondo Beach, California | Software Engineering | new_grad</description>
-    </item>
-    <item>
-      <title>Low Voltage Power Distribution Electrical Engineer - All Levels at Parsons</title>
-      <link>https://parsons.wd5.myworkdayjobs.com/search/job/US---CA-Pasadena/Low-Voltage-Power-Distribution-Electrical-Engineer---All-Levels_R181587</link>
-      <guid isPermaLink="true">https://parsons.wd5.myworkdayjobs.com/search/job/US---CA-Pasadena/Low-Voltage-Power-Distribution-Electrical-Engineer---All-Levels_R181587</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>CA, Pasadena, R181587 | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Junior Digital Signal Processing Engineer - TS/SCI at Parsons</title>
       <link>https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Herndon/Junior-Digital-Signal-Processing-Engineer---TS-SCI_R182652</link>
       <guid isPermaLink="true">https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Herndon/Junior-Digital-Signal-Processing-Engineer---TS-SCI_R182652</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>VA, Herndon, R182652 | Hardware/Embedded | new_grad</description>
+    </item>
+    <item>
+      <title>Low Voltage Power Distribution Electrical Engineer - All Levels at Parsons</title>
+      <link>https://parsons.wd5.myworkdayjobs.com/search/job/US---CA-Pasadena/Low-Voltage-Power-Distribution-Electrical-Engineer---All-Levels_R181587</link>
+      <guid isPermaLink="true">https://parsons.wd5.myworkdayjobs.com/search/job/US---CA-Pasadena/Low-Voltage-Power-Distribution-Electrical-Engineer---All-Levels_R181587</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>CA, Pasadena, R181587 | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Production Control Process Engineer, WOW, Last Mile at Tesla</title>
       <link>https://www.tesla.com/careers/search/job/292020</link>
       <guid isPermaLink="true">https://www.tesla.com/careers/search/job/292020</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>AUSTIN, TX, United States | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Electrical Engineer I at Tap Engineering</title>
       <link>https://tapengineering.applytojob.com/apply/EYFJ8hBSp4/Electrical-Engineer-I</link>
       <guid isPermaLink="true">https://tapengineering.applytojob.com/apply/EYFJ8hBSp4/Electrical-Engineer-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Columbia, MD | Hardware/Embedded | new_grad</description>
-    </item>
-    <item>
-      <title>Mechanical Engineer I at Aerotech Inc</title>
-      <link>https://aerotech.applytojob.com/apply/cUTJR9qP9E/Mechanical-Engineer-I</link>
-      <guid isPermaLink="true">https://aerotech.applytojob.com/apply/cUTJR9qP9E/Mechanical-Engineer-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Pittsburgh, PA | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Quality Engineer I at Acutronic</title>
       <link>https://theacutroniccompany.applytojob.com/apply/KYcpCkXd5G/Quality-Engineer-I</link>
       <guid isPermaLink="true">https://theacutroniccompany.applytojob.com/apply/KYcpCkXd5G/Quality-Engineer-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Austin, TX | Operations/Supply | new_grad</description>
+    </item>
+    <item>
+      <title>Mechanical Engineer I at Aerotech Inc</title>
+      <link>https://aerotech.applytojob.com/apply/cUTJR9qP9E/Mechanical-Engineer-I</link>
+      <guid isPermaLink="true">https://aerotech.applytojob.com/apply/cUTJR9qP9E/Mechanical-Engineer-I</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Pittsburgh, PA | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>NVH Test Engineer I at Roush</title>
       <link>https://roush.applytojob.com/apply/ENefclnNku/NVH-Test-Engineer-I</link>
       <guid isPermaLink="true">https://roush.applytojob.com/apply/ENefclnNku/NVH-Test-Engineer-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Dearborn, MI | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Manufacturing Engineer l at Roush</title>
       <link>https://roush.applytojob.com/apply/1s2WezUROe/Manufacturing-Engineer-L</link>
       <guid isPermaLink="true">https://roush.applytojob.com/apply/1s2WezUROe/Manufacturing-Engineer-L</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Livonia, MI | Operations/Supply | new_grad</description>
-    </item>
-    <item>
-      <title>Vehicle Test Engineer I at Roush</title>
-      <link>https://roush.applytojob.com/apply/5huS5TFkTr/Vehicle-Test-Engineer-I</link>
-      <guid isPermaLink="true">https://roush.applytojob.com/apply/5huS5TFkTr/Vehicle-Test-Engineer-I</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Livonia, MI | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Test Engineer at Foxconn Industrial Internet Fii</title>
       <link>https://foxconnassemblyllc.applytojob.com/apply/siGdhKEf34/Test-Engineer</link>
       <guid isPermaLink="true">https://foxconnassemblyllc.applytojob.com/apply/siGdhKEf34/Test-Engineer</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>San Jose, CA | Software Engineering | new_grad</description>
+    </item>
+    <item>
+      <title>Vehicle Test Engineer I at Roush</title>
+      <link>https://roush.applytojob.com/apply/5huS5TFkTr/Vehicle-Test-Engineer-I</link>
+      <guid isPermaLink="true">https://roush.applytojob.com/apply/5huS5TFkTr/Vehicle-Test-Engineer-I</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Livonia, MI | Software Engineering | new_grad</description>
     </item>
     <item>
       <title>Manufacturing Engineering Technician, Automation Development at Tesla</title>
       <link>https://www.tesla.com/careers/search/job/288728</link>
       <guid isPermaLink="true">https://www.tesla.com/careers/search/job/288728</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Lathrop, CA, United States | Operations/Supply | new_grad</description>
-    </item>
-    <item>
-      <title>Controls Engineer, Model Y at Tesla</title>
-      <link>https://www.tesla.com/careers/search/job/289123</link>
-      <guid isPermaLink="true">https://www.tesla.com/careers/search/job/289123</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>AUSTIN, TX, United States | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>All Positions in Quantitative Strategies at D E Shaw</title>
       <link>https://www.deshaw.com/careers/all-positions-in-quantitative-strategies-3456</link>
       <guid isPermaLink="true">https://www.deshaw.com/careers/all-positions-in-quantitative-strategies-3456</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>New York | Finance/Quant | new_grad</description>
+    </item>
+    <item>
+      <title>Controls Engineer, Model Y at Tesla</title>
+      <link>https://www.tesla.com/careers/search/job/289123</link>
+      <guid isPermaLink="true">https://www.tesla.com/careers/search/job/289123</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>AUSTIN, TX, United States | Hardware/Embedded | new_grad</description>
     </item>
     <item>
       <title>Quantitative Trader / Researcher - US at Tower Research Capital</title>
       <link>https://www.tower-research.com/open-positions/?gh_jid=16635</link>
       <guid isPermaLink="true">https://www.tower-research.com/open-positions/?gh_jid=16635</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>New York, Chicago, Charleston, ... | Finance/Quant | new_grad</description>
-    </item>
-    <item>
-      <title>University Recruiter, Software Engineering at Tesla</title>
-      <link>https://www.tesla.com/careers/search/job/292720</link>
-      <guid isPermaLink="true">https://www.tesla.com/careers/search/job/292720</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>AUSTIN, TX, United States | Human Resources | new_grad</description>
     </item>
     <item>
       <title>Product Manager at Mytra</title>
       <link>https://ats.rippling.com/mytra/jobs/2cc7b1be-68e5-4d19-a16b-7b578c18827b</link>
       <guid isPermaLink="true">https://ats.rippling.com/mytra/jobs/2cc7b1be-68e5-4d19-a16b-7b578c18827b</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Brisbane, CA | Product/Design | new_grad</description>
+    </item>
+    <item>
+      <title>University Recruiter, Software Engineering at Tesla</title>
+      <link>https://www.tesla.com/careers/search/job/292720</link>
+      <guid isPermaLink="true">https://www.tesla.com/careers/search/job/292720</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>AUSTIN, TX, United States | Human Resources | new_grad</description>
     </item>
     <item>
       <title>Systems Administrator (New York) at D E Shaw</title>
       <link>https://www.deshaw.com/careers/systems-administrator-new-york-2650</link>
       <guid isPermaLink="true">https://www.deshaw.com/careers/systems-administrator-new-york-2650</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>New York | DevOps/SRE | new_grad</description>
     </item>
     <item>
       <title>Jr System Administrator at Parsons</title>
       <link>https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Reston/Jr-System-Administrator_R187348</link>
       <guid isPermaLink="true">https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Reston/Jr-System-Administrator_R187348</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>VA, Reston, R187348 | Other | new_grad</description>
-    </item>
-    <item>
-      <title>Associate Product Manager (Hybrid - Oak Brook, IL) at Chamberlain Group</title>
-      <link>https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group/job/Oak-Brook-IL/Associate-Product-Manager--Hybrid---Oak-Brook--IL-_JR31753</link>
-      <guid isPermaLink="true">https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group/job/Oak-Brook-IL/Associate-Product-Manager--Hybrid---Oak-Brook--IL-_JR31753</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Oak Brook, IL | Product/Design | new_grad</description>
     </item>
     <item>
       <title>Product Manager I, Infrastructure, Google Cloud at Google</title>
       <link>https://www.google.com/about/careers/applications/jobs/results/135886569004245702</link>
       <guid isPermaLink="true">https://www.google.com/about/careers/applications/jobs/results/135886569004245702</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>United States | DevOps/SRE | new_grad</description>
+    </item>
+    <item>
+      <title>Associate Product Manager (Hybrid - Oak Brook, IL) at Chamberlain Group</title>
+      <link>https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group/job/Oak-Brook-IL/Associate-Product-Manager--Hybrid---Oak-Brook--IL-_JR31753</link>
+      <guid isPermaLink="true">https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group/job/Oak-Brook-IL/Associate-Product-Manager--Hybrid---Oak-Brook--IL-_JR31753</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Oak Brook, IL | Product/Design | new_grad</description>
     </item>
     <item>
       <title>SA2- Systems Administrator at Wyetech</title>
       <link>https://wyetech.applytojob.com/apply/oYMtFYdWN0/SA2-Systems-Administrator</link>
       <guid isPermaLink="true">https://wyetech.applytojob.com/apply/oYMtFYdWN0/SA2-Systems-Administrator</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
       <description>Annapolis Junction, MD | DevOps/SRE | new_grad</description>
     </item>
     <item>
-      <title>CSA2- Cloud System Administrator at Wyetech</title>
-      <link>https://wyetech.applytojob.com/apply/yHurp2QWMy/CSA2-Cloud-System-Administrator</link>
-      <guid isPermaLink="true">https://wyetech.applytojob.com/apply/yHurp2QWMy/CSA2-Cloud-System-Administrator</guid>
-      <pubDate>Thu, 31 Dec 2026 01:07:06 +0000</pubDate>
-      <description>Annapolis Junction, MD | DevOps/SRE | new_grad</description>
+      <title>CSA1- Cloud System Administrator at Wyetech</title>
+      <link>https://wyetech.applytojob.com/apply/4s7ERU7AOs/CSA1-Cloud-System-Administrator</link>
+      <guid isPermaLink="true">https://wyetech.applytojob.com/apply/4s7ERU7AOs/CSA1-Cloud-System-Administrator</guid>
+      <pubDate>Thu, 31 Dec 2026 01:24:51 +0000</pubDate>
+      <description>Laurel, MD | DevOps/SRE | new_grad</description>
     </item>
   </channel>
 </rss>
