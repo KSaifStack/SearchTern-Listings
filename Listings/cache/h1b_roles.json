@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-31T16:28:53Z",
+ "built_at": "2026-12-31T19:10:38Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -391,7 +391,7 @@
    "titles": []
   },
   "aces": {
-   "fetched_at": "2026-11-16T18:39:23Z",
+   "fetched_at": "2026-12-31T19:10:32Z",
    "label": "ACES",
    "titles": [
     {
@@ -11818,7 +11818,7 @@
    "titles": []
   },
   "cardinal": {
-   "fetched_at": "2026-11-16T18:39:26Z",
+   "fetched_at": "2026-12-31T19:10:33Z",
    "label": "Cardinal Group",
    "titles": [
     {
@@ -15467,7 +15467,7 @@
    ]
   },
   "cloudcommerce": {
-   "fetched_at": "2026-11-16T18:39:27Z",
+   "fetched_at": "2026-12-31T19:10:34Z",
    "label": "CloudCommerce",
    "titles": []
   },
@@ -15811,7 +15811,7 @@
    ]
   },
   "coldwell banker": {
-   "fetched_at": "2026-11-16T18:39:28Z",
+   "fetched_at": "2026-12-31T19:10:35Z",
    "label": "Coldwell Banker",
    "titles": []
   },
@@ -26575,7 +26575,7 @@
    ]
   },
   "genuine foods": {
-   "fetched_at": "2026-11-16T18:39:30Z",
+   "fetched_at": "2026-12-31T19:10:36Z",
    "label": "GENUINE FOODS",
    "titles": [
     {
@@ -51522,7 +51522,7 @@
    ]
   },
   "salas o brien": {
-   "fetched_at": "2026-11-16T18:39:33Z",
+   "fetched_at": "2026-12-31T19:10:38Z",
    "label": "Salas O\u2019Brien",
    "titles": [
     {
