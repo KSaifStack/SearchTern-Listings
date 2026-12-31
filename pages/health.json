@@ -1,36 +1,66 @@
 {
-  "generated_at": "2026-12-31T06:11:45Z",
+  "generated_at": "2026-12-31T07:11:25Z",
   "totals": {
-    "sources": 44,
-    "discovered": 65441,
+    "sources": 47,
+    "discovered": 65459,
     "valid": 33912,
-    "new": 9,
+    "new": 41,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 107,
-    "dead_links": 4
+    "closed": 396,
+    "dead_links": 9
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28150,
-      "searchtern": 89845
+      "listings": 28492,
+      "searchtern": 90430
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T061303Z-c297483494e2",
+    "generation": "20261231T071232Z-c2f1f27f2f27",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
+      "source": "ats",
       "rows": 0,
-      "new": 9,
-      "share_of_new_pct": 100.0,
+      "new": 27,
+      "share_of_new_pct": 65.85,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1983
+      "new_7d": 144
+    },
+    {
+      "source": "md",
+      "rows": 0,
+      "new": 8,
+      "share_of_new_pct": 19.51,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 1977
+    },
+    {
+      "source": "breadth",
+      "rows": 0,
+      "new": 3,
+      "share_of_new_pct": 7.32,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 20
+    },
+    {
+      "source": "freehire",
+      "rows": 0,
+      "new": 3,
+      "share_of_new_pct": 7.32,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 52
     },
     {
       "source": "jobhive",
@@ -303,7 +333,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -313,7 +343,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +494,11 @@
     }
   ],
   "stale": {
-    "checked": 3,
-    "dead": 0,
+    "checked": 2,
+    "dead": 2,
     "days": 14
   },
-  "linkless": 17662,
+  "linkless": 17724,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +538,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "93.1h since last data"
+      "detail": "94.1h since last data"
     }
   ],
   "healthy": false
