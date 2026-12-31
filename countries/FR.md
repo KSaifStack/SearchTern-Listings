@@ -43,14 +43,6 @@
 <tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://www.amazon.jobs/en/jobs/10637767/graduate-engineering-manager">🔥 <strong>Amazon</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Graduate Engineering Manager</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Ensisheim<br>Grand Est<br>FRA</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://www.amazon.jobs/en/jobs/10637767/graduate-engineering-manager" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">3d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://www.amazon.jobs/en/jobs/10637767/graduate-engineering-manager">↳ 🔥 <strong>Amazon</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Graduate Engineering Manager</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Lauwin-Planque<br>Hauts-de-France<br>FRA</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://www.amazon.jobs/en/jobs/10637767/graduate-engineering-manager" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">3d</td>
@@ -60,6 +52,14 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://www.amazon.jobs/en/jobs/10637767/graduate-engineering-manager">↳ 🔥 <strong>Amazon</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Graduate Engineering Manager</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Saran<br>Centre-Val de Loire<br>FRA</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://www.amazon.jobs/en/jobs/10637767/graduate-engineering-manager" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">3d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://www.amazon.jobs/en/jobs/10637767/graduate-engineering-manager">↳ 🔥 <strong>Amazon</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Graduate Engineering Manager</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Ensisheim<br>Grand Est<br>FRA</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://www.amazon.jobs/en/jobs/10637767/graduate-engineering-manager" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">3d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
@@ -137,6 +137,14 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.cisco.com/global/en/job/2035435"><strong>Cisco</strong></a></td>
+<td title="Technical Sales Intern - Summer Internship - France" style="word-break:break-word; overflow-wrap:anywhere;">Technical Sales Intern - Summer Internship - ...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.cisco.com/global/en/job/2035435" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">9d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://kering.eightfold.ai/careers/job/563705892754774"><strong>Kering</strong></a></td>
 <td title="BALENCIAGA - Global Client Data &amp; Insights: Business &amp; CRM Project Intern - January 2027 (F/M)" style="word-break:break-word; overflow-wrap:anywhere;">BALENCIAGA - Global Client Data &amp; Insights: B...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>IDF<br>France</td>
@@ -149,14 +157,6 @@
 <td title="Technical Sales Intern - Summer Internship - France" style="word-break:break-word; overflow-wrap:anywhere;">Technical Sales Intern - Summer Internship - ...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><details><summary><strong>8 locations</strong></summary>Paris<br>France | Mougins<br>France | Cesson Sevigne<br>France | Villeneuve-d&#x27;Ascq<br>France | Villeurbanne<br>France | Schiltigheim<br>France | Toulouse<br>France</details></td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Paris-France/Technical-Sales-Intern---Summer-Internship---France_2035435-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">9d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://careers.cisco.com/global/en/job/2035435">↳ <strong>Cisco</strong></a></td>
-<td title="Technical Sales Intern - Summer Internship - France" style="word-break:break-word; overflow-wrap:anywhere;">Technical Sales Intern - Summer Internship - ...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://careers.cisco.com/global/en/job/2035435" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">9d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -225,18 +225,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Edge---Networking_R108541"><strong>Tencent</strong></a></td>
-<td title="[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Edge &amp; Networking" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Prod...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Procurement-Business-Management-Intern--Cloud-Supply-Chain_R108522"><strong>Tencent</strong></a></td>
+<td title="[Tencent Cloud 2028 Bright Star Program] Procurement Business Management Intern, Cloud Supply Chain" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Proc...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">France-Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Edge---Networking_R108541" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Procurement-Business-Management-Intern--Cloud-Supply-Chain_R108522" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">10d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Procurement-Business-Management-Intern--Cloud-Supply-Chain_R108522">↳ <strong>Tencent</strong></a></td>
-<td title="[Tencent Cloud 2028 Bright Star Program] Procurement Business Management Intern, Cloud Supply Chain" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Proc...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Edge---Networking_R108541">↳ <strong>Tencent</strong></a></td>
+<td title="[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Edge &amp; Networking" style="word-break:break-word; overflow-wrap:anywhere;">[Tencent Cloud 2028 Bright Star Program] Prod...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">France-Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Procurement-Business-Management-Intern--Cloud-Supply-Chain_R108522" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/France-Paris/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Edge---Networking_R108541" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">10d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -417,18 +417,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Supplier-Carbon-Analyst-Intern---March-2027_JR-054828"><strong>Pernod Ricard</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Climate &amp; Nature analyst intern - March 2027</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Supplier-Carbon-Analyst-Intern---March-2027_JR-054828" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">16d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://flir.wd1.myworkdayjobs.com/flircareers/job/France---Grenoble/XMLNAME--INTERN--Industrial-Engineer_REQ36803-1"><strong>FLIR</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">[INTERN] Industrial Engineer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">France - Grenoble</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://flir.wd1.myworkdayjobs.com/flircareers/job/France---Grenoble/XMLNAME--INTERN--Industrial-Engineer_REQ36803-1" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">16d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Supplier-Carbon-Analyst-Intern---March-2027_JR-054828"><strong>Pernod Ricard</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Climate &amp; Nature analyst intern - March 2027</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Supplier-Carbon-Analyst-Intern---March-2027_JR-054828" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">16d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -481,18 +481,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://kearney.wd504.myworkdayjobs.com/External/job/Paris-France/Kearney-Business-Analyst-Intern-2027_JR100618"><strong>Kearney</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Kearney Business Analyst Intern 2027</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://kearney.wd504.myworkdayjobs.com/External/job/Paris-France/Kearney-Business-Analyst-Intern-2026_JR100621"><strong>Kearney</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Kearney Business Analyst Intern 2026</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://kearney.wd504.myworkdayjobs.com/External/job/Paris-France/Kearney-Business-Analyst-Intern-2027_JR100618" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://kearney.wd504.myworkdayjobs.com/External/job/Paris-France/Kearney-Business-Analyst-Intern-2026_JR100621" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">20d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://kearney.wd504.myworkdayjobs.com/External/job/Paris-France/Kearney-Business-Analyst-Intern-2026_JR100621">↳ <strong>Kearney</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Kearney Business Analyst Intern 2026</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://kearney.wd504.myworkdayjobs.com/External/job/Paris-France/Kearney-Business-Analyst-Intern-2027_JR100618">↳ <strong>Kearney</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Kearney Business Analyst Intern 2027</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://kearney.wd504.myworkdayjobs.com/External/job/Paris-France/Kearney-Business-Analyst-Intern-2026_JR100621" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://kearney.wd504.myworkdayjobs.com/External/job/Paris-France/Kearney-Business-Analyst-Intern-2027_JR100618" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">20d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -513,18 +513,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS---Platform-Engineer-AH--M-F-_JR10464775"><strong>Airbus</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">#DIGITALCAMPUS - Platform Engineer AH (M/F)</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS-AI-Platform-Engineer-H-F_JR10463408"><strong>Airbus</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">#DIGITALCAMPUS AI Platform Engineer H/F</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Marseille Area</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS---Platform-Engineer-AH--M-F-_JR10464775" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS-AI-Platform-Engineer-H-F_JR10463408" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">20d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS-AI-Platform-Engineer-H-F_JR10463408">↳ <strong>Airbus</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">#DIGITALCAMPUS AI Platform Engineer H/F</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS---Platform-Engineer-AH--M-F-_JR10464775">↳ <strong>Airbus</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">#DIGITALCAMPUS - Platform Engineer AH (M/F)</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Marseille Area</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS-AI-Platform-Engineer-H-F_JR10463408" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://ag.wd3.myworkdayjobs.com/airbus/job/Marseille-Area/XMLNAME--DIGITALCAMPUS---Platform-Engineer-AH--M-F-_JR10464775" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">20d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -729,10 +729,34 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://condenast.wd115.myworkdayjobs.com/condecareers/job/91-93-Rue-de-Richelieu-Paris-FR/Business-Analyst-Junior-Intern_R-25399"><strong>Cond Nast</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Business Analyst Junior Intern</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">91-93 Rue de Richelieu<br>Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://condenast.wd115.myworkdayjobs.com/condecareers/job/91-93-Rue-de-Richelieu-Paris-FR/Business-Analyst-Junior-Intern_R-25399" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Intraday-Trading-Intern--European-Power-Market-Research_JR1001546"><strong>Edf Trading</strong></a></td>
 <td title="Intraday Trading Intern, European Power Market Research" style="word-break:break-word; overflow-wrap:anywhere;">Intraday Trading Intern, European Power Marke...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Intraday-Trading-Intern--European-Power-Market-Research_JR1001546" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Short-Term-Analyst-Intern_JR1001545">↳ <strong>Edf Trading</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Short-Term Analyst Intern</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Short-Term-Analyst-Intern_JR1001545" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555">↳ <strong>Edf Trading</strong></a></td>
+<td title="Optimisation and Trading Analyst Intern (Long-Term Power)" style="word-break:break-word; overflow-wrap:anywhere;">Optimisation and Trading Analyst Intern (Long...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -749,30 +773,6 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Intraday Trading Intern, AI Integration</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Intraday-Trading-Intern--AI-Integration_JR1001547" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555">↳ <strong>Edf Trading</strong></a></td>
-<td title="Optimisation and Trading Analyst Intern (Long-Term Power)" style="word-break:break-word; overflow-wrap:anywhere;">Optimisation and Trading Analyst Intern (Long...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://condenast.wd115.myworkdayjobs.com/condecareers/job/91-93-Rue-de-Richelieu-Paris-FR/Business-Analyst-Junior-Intern_R-25399"><strong>Cond Nast</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Business Analyst Junior Intern</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">91-93 Rue de Richelieu<br>Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://condenast.wd115.myworkdayjobs.com/condecareers/job/91-93-Rue-de-Richelieu-Paris-FR/Business-Analyst-Junior-Intern_R-25399" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Short-Term-Analyst-Intern_JR1001545"><strong>Edf Trading</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Short-Term Analyst Intern</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Short-Term-Analyst-Intern_JR1001545" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -977,20 +977,20 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Quantitative-Analyst-Intern_JR1001542"><strong>Edf Trading</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Quantitative Analyst Intern</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Quantitative-Analyst-Intern_JR1001542" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://criteo.wd3.myworkdayjobs.com/criteo_career_site/job/Paris/Research-Intern_r19935"><strong>Criteo</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Research Intern</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris | Grenoble</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://criteo.wd3.myworkdayjobs.com/criteo_career_site/job/Paris/Research-Intern_r19935" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Quantitative-Analyst-Intern_JR1001542"><strong>Edf Trading</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Quantitative Analyst Intern</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Quantitative-Analyst-Intern_JR1001542" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://platform.sh/company/careers/job?gh_jid=8936004002"><strong>Upsun</strong></a></td>
@@ -1089,18 +1089,18 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Rennes-France/Intern--Multi-user-QoE-XR-Platform-Development_REQ26-1156" title="Interdigital Interdigital Intern">↳ <strong>Interdigital Inte...</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Intern, Multi-user QoE XR Platform Development</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Rennes<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Rennes-France/Intern--Multi-user-QoE-XR-Platform-Development_REQ26-1156" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Rennes-France/Intern--Deep-learning-and-Neural-Network-Optimization-and-Deployment-for-SDR-to-HDR-Conversion_REQ26-1162" title="Interdigital Interdigital Intern">↳ <strong>Interdigital Inte...</strong></a></td>
 <td title="Intern, Deep learning and Neural Network Optimization and Deployment for SDR-to-HDR Conversion" style="word-break:break-word; overflow-wrap:anywhere;">Intern, Deep learning and Neural Network Opti...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Rennes<br>France</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Rennes-France/Intern--Deep-learning-and-Neural-Network-Optimization-and-Deployment-for-SDR-to-HDR-Conversion_REQ26-1162" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Rennes-France/Intern--Multi-user-QoE-XR-Platform-Development_REQ26-1156" title="Interdigital Interdigital Intern">↳ <strong>Interdigital Inte...</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Intern, Multi-user QoE XR Platform Development</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Rennes<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Rennes-France/Intern--Multi-user-QoE-XR-Platform-Development_REQ26-1156" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
@@ -1262,6 +1262,46 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://enapply-danone.icims.com/jobs/29157/internship---global-marketing-content-developer---paris---march-2027---%28h-f%29/job" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
 <td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.apple.com/en-us/details/200695891-2911">🔥 <strong>Apple</strong></a></td>
+<td title="Graduate Systems Software Engineer - File Provider Sync - CoreOS" style="word-break:break-word; overflow-wrap:anywhere;">Graduate Systems Software Engineer - File Pro...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.apple.com/en-us/details/200695891-2911" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">1mo</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000168230232-devops-platform-engineer?oga=true"><strong>SIA</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">DevOps / Platform Engineer</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000168230232-devops-platform-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">10d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/MAZARS/744000166506090-analyste-junior-forward-deployed-software-engineer-2027-h-f?oga=true"><strong>Forvis</strong></a></td>
+<td title="Analyste Junior - Forward Deployed Software Engineer -2027 - H/F" style="word-break:break-word; overflow-wrap:anywhere;">Analyste Junior - Forward Deployed Software E...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Levallois-Perret<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/MAZARS/744000166506090-analyste-junior-forward-deployed-software-engineer-2027-h-f?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">21d</td>
+<td style="text-align:center; white-space:nowrap;">company</td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer?oga=true"><strong>SIA</strong></a></td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">27d</td>
+<td style="text-align:center; white-space:nowrap;"></td>
+</tr>
+<tr>
+<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Inetum2/744000164879069-chef-de-projet-sap-s-4hana-cloud-public-edition-h-f?oga=true"><strong>Inetum</strong></a></td>
+<td title="Chef de projet SAP S/4HANA Cloud Public Edition H/F" style="word-break:break-word; overflow-wrap:anywhere;">Chef de projet SAP S/4HANA Cloud Public Editi...</td>
+<td style="word-break:break-word; overflow-wrap:anywhere;">Saint-Ouen<br>France</td>
+<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Inetum2/744000164879069-chef-de-projet-sap-s-4hana-cloud-public-edition-h-f?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
+<td style="white-space:nowrap;">28d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -1449,46 +1489,6 @@
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.apple.com/en-us/details/200695891-2911">🔥 <strong>Apple</strong></a></td>
-<td title="Graduate Systems Software Engineer - File Provider Sync - CoreOS" style="word-break:break-word; overflow-wrap:anywhere;">Graduate Systems Software Engineer - File Pro...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.apple.com/en-us/details/200695891-2911" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">1mo</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000168230232-devops-platform-engineer?oga=true"><strong>SIA</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">DevOps / Platform Engineer</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000168230232-devops-platform-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">10d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/MAZARS/744000166506090-analyste-junior-forward-deployed-software-engineer-2027-h-f?oga=true"><strong>Forvis</strong></a></td>
-<td title="Analyste Junior - Forward Deployed Software Engineer -2027 - H/F" style="word-break:break-word; overflow-wrap:anywhere;">Analyste Junior - Forward Deployed Software E...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Levallois-Perret<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/MAZARS/744000166506090-analyste-junior-forward-deployed-software-engineer-2027-h-f?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">21d</td>
-<td style="text-align:center; white-space:nowrap;">company</td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer?oga=true"><strong>SIA</strong></a></td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Junior Software Engineer</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">27d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
-<td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Inetum2/744000164879069-chef-de-projet-sap-s-4hana-cloud-public-edition-h-f?oga=true"><strong>Inetum</strong></a></td>
-<td title="Chef de projet SAP S/4HANA Cloud Public Edition H/F" style="word-break:break-word; overflow-wrap:anywhere;">Chef de projet SAP S/4HANA Cloud Public Editi...</td>
-<td style="word-break:break-word; overflow-wrap:anywhere;">Saint-Ouen<br>France</td>
-<td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Inetum2/744000164879069-chef-de-projet-sap-s-4hana-cloud-public-edition-h-f?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">28d</td>
-<td style="text-align:center; white-space:nowrap;"></td>
-</tr>
-<tr>
 <td style="word-break:break-word; overflow-wrap:anywhere;"><a href="https://jobs.smartrecruiters.com/Sia/744000168231099-data-engineer?oga=true"><strong>SIA</strong></a></td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Data Engineer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Paris<br>France</td>
@@ -1570,4 +1570,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20261231T224250Z-2dd37c8f1630 -->
+<!-- searchtern:generation 20261231T231313Z-8e8592a2ffb5 -->

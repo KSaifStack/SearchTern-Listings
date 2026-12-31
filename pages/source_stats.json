@@ -92,7 +92,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2451,
       "valid": 0,
       "seconds": 0.0,
@@ -102,7 +102,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2451,
       "valid": 0,
       "seconds": 0.0,
@@ -313,7 +313,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 481,
+      "discovered": 480,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 232,
+      "discovered": 235,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -422,21 +422,21 @@
       "new_per_second": null
     },
     {
-      "source": "jobspy (indeed)",
-      "discovered": 57,
+      "source": "jobspy (linkedin)",
+      "discovered": 68,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
     },
     {
-      "source": "jobspy (linkedin)",
-      "discovered": 20,
+      "source": "jobspy (indeed)",
+      "discovered": 55,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 1,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65639,
+    "discovered": 65687,
     "valid": 33877,
     "new": 5,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 24,
+    "closed": 6,
     "dead_links": 3
   },
   "notes": [],
-  "generated_at": "2026-12-31T22:41:31Z",
-  "elapsed_seconds": 171.8,
+  "generated_at": "2026-12-31T23:11:55Z",
+  "elapsed_seconds": 187.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27972,
-      "searchtern": 89447
+      "listings": 28003,
+      "searchtern": 89516
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T224250Z-2dd37c8f1630",
+    "generation": "20261231T231313Z-8e8592a2ffb5",
     "publication_status": "published"
   }
 }
