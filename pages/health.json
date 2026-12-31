@@ -1,66 +1,36 @@
 {
-  "generated_at": "2026-12-31T07:11:25Z",
+  "generated_at": "2026-12-31T07:56:46Z",
   "totals": {
-    "sources": 47,
-    "discovered": 65459,
+    "sources": 44,
+    "discovered": 65431,
     "valid": 33912,
-    "new": 41,
+    "new": 3,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 396,
+    "closed": 41,
     "dead_links": 9
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28492,
-      "searchtern": 90430
+      "listings": 28630,
+      "searchtern": 90387
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T071232Z-c2f1f27f2f27",
+    "generation": "20261231T075754Z-a197aa067f6d",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "ats",
-      "rows": 0,
-      "new": 27,
-      "share_of_new_pct": 65.85,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 144
-    },
-    {
       "source": "md",
       "rows": 0,
-      "new": 8,
-      "share_of_new_pct": 19.51,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 1977
-    },
-    {
-      "source": "breadth",
-      "rows": 0,
       "new": 3,
-      "share_of_new_pct": 7.32,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 20
-    },
-    {
-      "source": "freehire",
-      "rows": 0,
-      "new": 3,
-      "share_of_new_pct": 7.32,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 52
+      "new_7d": 1960
     },
     {
       "source": "jobhive",
@@ -498,7 +468,7 @@
     "dead": 2,
     "days": 14
   },
-  "linkless": 17724,
+  "linkless": 17700,
   "alerts": [
     {
       "kind": "failing",
@@ -538,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "94.1h since last data"
+      "detail": "94.9h since last data"
     }
   ],
   "healthy": false
