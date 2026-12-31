@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-30T23:12:40Z",
+  "generated_at": "2026-12-31T00:12:59Z",
   "totals": {
     "sources": 44,
-    "discovered": 65294,
-    "valid": 33954,
-    "new": 29,
+    "discovered": 65347,
+    "valid": 33912,
+    "new": 43,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 113,
+    "closed": 342,
     "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 28134,
-      "searchtern": 90362
+      "listings": 27913,
+      "searchtern": 89726
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261230T231448Z-c141303616d2",
+    "generation": "20261231T001506Z-755035b2e97e",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 29,
+      "new": 43,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1876
+      "new_7d": 1915
     },
     {
       "source": "jobhive",
-      "rows": 33954,
+      "rows": 33912,
       "new": 0,
       "share_of_new_pct": 0.0,
       "new_per_second": null,
@@ -303,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -313,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 0,
+    "checked": 24,
     "dead": 0,
     "days": 14
   },
-  "linkless": 17683,
+  "linkless": 17696,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:TheMuse",
-      "detail": "86.1h since last data"
+      "detail": "87.1h since last data"
     }
   ],
   "healthy": false
