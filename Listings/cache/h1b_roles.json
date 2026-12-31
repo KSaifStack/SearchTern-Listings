@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-31T16:11:17Z",
+ "built_at": "2026-12-31T16:28:53Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -47613,7 +47613,7 @@
    "titles": []
   },
   "rdo equipment": {
-   "fetched_at": "2026-11-15T17:16:52Z",
+   "fetched_at": "2026-12-31T16:28:53Z",
    "label": "RDO Equipment",
    "titles": [
     {
