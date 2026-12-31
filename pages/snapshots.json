@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:12:17.045102+00:00",
+ "generated_at": "2026-12-31T01:04:13.957249+00:00",
  "policy": {
   "ttl_hours": {
    "priority_ats": 24,
@@ -65,8 +65,8 @@
   "echo",
   "heavy"
  ],
- "rows_fresh": 130075,
- "rows_eligible": 135072,
+ "rows_fresh": 130076,
+ "rows_eligible": 135073,
  "sources": {
   "ats_new": {
    "class": "direct_ats",
@@ -86,7 +86,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 2.12,
+   "age_hours": 2.99,
    "fresh": true,
    "servable": true
   },
@@ -108,16 +108,16 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 2.14,
+   "age_hours": 3.01,
    "fresh": true,
    "servable": true
   },
   "echo": {
    "class": "specialty",
    "etag": "",
-   "fetched_at": "2026-12-31T00:11:20.825099+00:00",
+   "fetched_at": "2026-12-31T01:03:22.002258+00:00",
    "provenance": "fetch",
-   "rejections": 533,
+   "rejections": 534,
    "rows": 92,
    "source": "echo",
    "status": "rejected:empty",
@@ -130,7 +130,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 0.02,
+   "age_hours": 0.01,
    "fresh": false,
    "servable": true
   },
@@ -152,7 +152,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 720.74,
+   "age_hours": 721.6,
    "fresh": false,
    "servable": false
   },
@@ -174,14 +174,14 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 2.1,
+   "age_hours": 2.96,
    "fresh": false,
    "servable": true
   },
   "jobhive": {
    "class": "jobhive",
    "etag": "",
-   "fetched_at": "2026-12-31T00:09:58.241339+00:00",
+   "fetched_at": "2026-12-31T01:02:01.038381+00:00",
    "provenance": "fetch",
    "rejections": 0,
    "rows": 81374,
@@ -203,10 +203,10 @@
   "jobspy": {
    "class": "aggregators",
    "etag": "",
-   "fetched_at": "2026-12-31T00:11:43.593332+00:00",
+   "fetched_at": "2026-12-31T01:03:40.785223+00:00",
    "provenance": "fetch",
    "rejections": 0,
-   "rows": 46,
+   "rows": 29,
    "source": "jobspy",
    "status": "ok",
    "ttl_hours": 72,
@@ -225,10 +225,10 @@
   "light": {
    "class": "markdown",
    "etag": "",
-   "fetched_at": "2026-12-31T00:10:34.733591+00:00",
+   "fetched_at": "2026-12-31T01:02:37.231035+00:00",
    "provenance": "fetch",
    "rejections": 0,
-   "rows": 47606,
+   "rows": 47624,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48,
@@ -262,7 +262,7 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 2.14,
+   "age_hours": 3.01,
    "fresh": true,
    "servable": true
   },
@@ -284,14 +284,14 @@
    "class_match": true,
    "ttl_match": true,
    "seeded": false,
-   "age_hours": 2.09,
+   "age_hours": 2.96,
    "fresh": true,
    "servable": true
   },
   "skill": {
    "class": "specialty",
    "etag": "",
-   "fetched_at": "2026-12-31T00:11:10.910626+00:00",
+   "fetched_at": "2026-12-31T01:03:12.226417+00:00",
    "provenance": "fetch",
    "rejections": 0,
    "rows": 9,
