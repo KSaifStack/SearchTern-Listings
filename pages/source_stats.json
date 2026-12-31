@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 3,
+      "new": 1,
       "new_per_second": null
     },
     {
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1821,
+      "discovered": 1814,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 251,
+      "discovered": 252,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 79,
+      "discovered": 77,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 30,
+      "discovered": 20,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 3,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65431,
+    "discovered": 65413,
     "valid": 33912,
-    "new": 3,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 41,
+    "closed": 47,
     "dead_links": 9
   },
   "notes": [],
-  "generated_at": "2026-12-31T07:56:46Z",
-  "elapsed_seconds": 154.8,
+  "generated_at": "2026-12-31T08:11:36Z",
+  "elapsed_seconds": 180.8,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 28630,
-      "searchtern": 90387
+      "listings": 28474,
+      "searchtern": 90408
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T075754Z-a197aa067f6d",
+    "generation": "20261231T081308Z-3115a044fa1f",
     "publication_status": "published"
   }
 }
