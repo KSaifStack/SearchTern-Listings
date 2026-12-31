@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 1,
+      "new": 9,
       "new_per_second": null
     },
     {
@@ -92,8 +92,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
-      "discovered": 2449,
+      "source": "md:vanshb03 New Grad 2027",
+      "discovered": 2450,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -102,8 +102,8 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2449,
+      "source": "md:cvrve New Grad",
+      "discovered": 2450,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -113,7 +113,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2262,
+      "discovered": 2246,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -123,7 +123,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 2243,
+      "discovered": 2228,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1810,
+      "discovered": 1809,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1448,
+      "discovered": 1433,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -193,7 +193,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 981,
+      "discovered": 976,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -303,7 +303,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 485,
+      "discovered": 484,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -333,7 +333,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Product",
-      "discovered": 287,
+      "discovered": 286,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 241,
+      "discovered": 244,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +353,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Quant",
-      "discovered": 177,
+      "discovered": 174,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 160,
+      "discovered": 162,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 73,
+      "discovered": 72,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 65,
+      "discovered": 64,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65403,
+    "discovered": 65351,
     "valid": 33912,
-    "new": 1,
+    "new": 9,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 41,
+    "closed": 43,
     "dead_links": 4
   },
   "notes": [],
-  "generated_at": "2026-12-31T13:10:54Z",
-  "elapsed_seconds": 151.0,
+  "generated_at": "2026-12-31T14:12:11Z",
+  "elapsed_seconds": 218.0,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27971,
-      "searchtern": 89851
+      "listings": 27908,
+      "searchtern": 89818
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T131200Z-d8d076452f1f",
+    "generation": "20261231T141409Z-6f8b3731b6cd",
     "publication_status": "published"
   }
 }
