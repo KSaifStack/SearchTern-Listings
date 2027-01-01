@@ -1,46 +1,46 @@
 {
-  "generated_at": "2027-01-01T18:11:07Z",
+  "generated_at": "2027-01-01T19:11:43Z",
   "totals": {
     "sources": 45,
-    "discovered": 65551,
+    "discovered": 65557,
     "valid": 33530,
-    "new": 7,
+    "new": 5,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 20,
-    "dead_links": 4
+    "closed": 41,
+    "dead_links": 3
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27593,
-      "searchtern": 87285
+      "listings": 27761,
+      "searchtern": 87289
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270101T181211Z-8486660b4789",
+    "generation": "20270101T191301Z-01c6b01ba026",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 6,
-      "share_of_new_pct": 85.71,
+      "new": 4,
+      "share_of_new_pct": 80.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2273
+      "new_7d": 2276
     },
     {
       "source": "ats",
       "rows": 0,
       "new": 1,
-      "share_of_new_pct": 14.29,
+      "share_of_new_pct": 20.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 214
+      "new_7d": 215
     },
     {
       "source": "jobhive",
@@ -123,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -133,7 +133,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -474,11 +474,11 @@
     }
   ],
   "stale": {
-    "checked": 1,
+    "checked": 4,
     "dead": 1,
     "days": 14
   },
-  "linkless": 18491,
+  "linkless": 18494,
   "alerts": [
     {
       "kind": "failing",
@@ -518,7 +518,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "63.3h since last data"
+      "detail": "64.3h since last data"
     }
   ],
   "healthy": false
