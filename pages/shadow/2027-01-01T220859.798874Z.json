@@ -4,7 +4,7 @@
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 9917,
+   "count": 9929,
    "kind": "ats_identity_split"
   },
   {
@@ -621,9 +621,9 @@
   }
  ],
  "base": {
-  "identities": 87289,
+  "identities": 87360,
   "path": "pages/searchtern.json",
-  "rows": 87289
+  "rows": 87360
  },
  "dropped_at_write": {
   "by_reason": {
@@ -657,7 +657,7 @@
    "ttl_hours": 168
   },
   {
-   "age_hours": 763.69,
+   "age_hours": 766.68,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
@@ -665,20 +665,20 @@
   },
   {
    "age_hours": -0.03,
-   "rows": 41,
+   "rows": 50,
    "source": "jobspy",
    "status": "ok",
    "ttl_hours": 72
   },
   {
    "age_hours": -0.01,
-   "rows": 47819,
+   "rows": 48018,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48
   },
   {
-   "age_hours": 26.7,
+   "age_hours": 29.7,
    "rows": 304,
    "source": "priority",
    "status": "ok",
@@ -707,7 +707,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2027-01-01T19:09:23.625132+00:00",
+ "generated_at": "2027-01-01T22:08:59.798874+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -735,7 +735,7 @@
  "source_contributions": [
   {
    "added": 0,
-   "age_hours": 2.28,
+   "age_hours": 5.27,
    "class": "direct_ats",
    "duplicates": 325,
    "rows": 637,
@@ -746,7 +746,7 @@
   },
   {
    "added": 0,
-   "age_hours": 2.15,
+   "age_hours": 5.14,
    "class": "direct_ats",
    "duplicates": 41,
    "rows": 3703,
@@ -757,7 +757,7 @@
   },
   {
    "added": 0,
-   "age_hours": 2.3,
+   "age_hours": 5.29,
    "class": "aggregators",
    "duplicates": 19,
    "rows": 30,
@@ -768,7 +768,7 @@
   },
   {
    "added": 0,
-   "age_hours": 2.3,
+   "age_hours": 5.29,
    "class": "aggregators",
    "duplicates": 0,
    "rows": 138,
@@ -784,10 +784,10 @@
   "dropped_at_write": 3989,
   "duplicates": 385,
   "expired_snapshots": 6,
-  "production_rows": 87289,
+  "production_rows": 87360,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 87289,
+  "shadow_rows": 87360,
   "unexplained_removed": 0
  }
 }

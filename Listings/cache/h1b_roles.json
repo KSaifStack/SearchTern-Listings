@@ -1,5 +1,5 @@
 {
- "built_at": "2027-01-01T20:11:22Z",
+ "built_at": "2027-01-01T22:11:18Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -34030,28 +34030,28 @@
    ]
   },
   "johns hopkins university": {
-   "fetched_at": "2026-11-17T21:43:32Z",
+   "fetched_at": "2027-01-01T22:11:18Z",
    "label": "Johns Hopkins University",
    "titles": [
     {
-     "count": 73,
+     "count": 76,
      "median_salary": 153750,
      "title": "ASSISTANT PROFESSOR"
     },
     {
-     "count": 58,
+     "count": 62,
      "median_salary": 72442,
      "title": "RESEARCH ASSOCIATE"
     },
     {
-     "count": 53,
-     "median_salary": 70000,
-     "title": "POSTDOCTORAL FELLOW"
-    },
-    {
-     "count": 53,
+     "count": 57,
      "median_salary": 68964,
      "title": "POSTDOCTORAL RESEARCH FELLOW"
+    },
+    {
+     "count": 56,
+     "median_salary": 70000,
+     "title": "POSTDOCTORAL FELLOW"
     },
     {
      "count": 25,
@@ -34069,9 +34069,14 @@
      "title": "RESIDENT"
     },
     {
-     "count": 9,
-     "median_salary": 72624,
+     "count": 10,
+     "median_salary": 72785,
      "title": "SR. RESEARCH DATA ANALYST"
+    },
+    {
+     "count": 8,
+     "median_salary": 70000,
+     "title": "SR. RESEARCH SPECIALIST"
     },
     {
      "count": 7,
@@ -34085,8 +34090,8 @@
     },
     {
      "count": 6,
-     "median_salary": 70000,
-     "title": "SR. RESEARCH SPECIALIST"
+     "median_salary": 82000,
+     "title": "SR. PROGRAMMER ANALYST"
     },
     {
      "count": 5,
@@ -34102,11 +34107,6 @@
      "count": 5,
      "median_salary": 210000,
      "title": "RESEARCH SOFTWARE ENGINEER"
-    },
-    {
-     "count": 5,
-     "median_salary": 82000,
-     "title": "SR. PROGRAMMER ANALYST"
     },
     {
      "count": 4,

@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 7,
+      "new": 16,
       "new_per_second": null
     },
     {
@@ -313,7 +313,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 473,
+      "discovered": 478,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 210,
+      "discovered": 220,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 57,
+      "discovered": 64,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 47,
+      "discovered": 46,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 39,
+      "discovered": 40,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 3,
+      "calls": 4,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65756,
+    "discovered": 65778,
     "valid": 33530,
-    "new": 7,
+    "new": 16,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 58,
+    "closed": 30,
     "dead_links": 2
   },
   "notes": [],
-  "generated_at": "2027-01-01T21:11:11Z",
-  "elapsed_seconds": 160.2,
+  "generated_at": "2027-01-01T22:11:42Z",
+  "elapsed_seconds": 188.9,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27670,
-      "searchtern": 87394
+      "listings": 27654,
+      "searchtern": 87360
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270101T211219Z-94395e4154e4",
+    "generation": "20270101T221311Z-40731d70cdee",
     "publication_status": "published"
   }
 }
