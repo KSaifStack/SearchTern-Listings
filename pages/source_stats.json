@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 222,
+      "new": 7,
       "new_per_second": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2027",
-      "discovered": 4739,
+      "discovered": 4740,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -63,7 +63,7 @@
     },
     {
       "source": "md:vanshb03 Summer 2026",
-      "discovered": 4739,
+      "discovered": 4740,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -113,7 +113,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2240,
+      "discovered": 2238,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1786,
+      "discovered": 1785,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -292,16 +292,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
-      "discovered": 500,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 500,
       "valid": 0,
@@ -312,8 +302,18 @@
       "new_per_second": null
     },
     {
+      "source": "md:GodlyDonuts keryx Internships",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 480,
+      "discovered": 481,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 218,
+      "discovered": 220,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +353,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Quant",
-      "discovered": 173,
+      "discovered": 172,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 157,
+      "discovered": 156,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 68,
+      "discovered": 66,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 50,
+      "discovered": 47,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65779,
+    "discovered": 65774,
     "valid": 33530,
-    "new": 222,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 162,
+    "closed": 43,
     "dead_links": 2
   },
   "notes": [],
-  "generated_at": "2027-01-01T20:12:02Z",
-  "elapsed_seconds": 208.3,
+  "generated_at": "2027-01-01T20:52:54Z",
+  "elapsed_seconds": 173.3,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27663,
-      "searchtern": 87356
+      "listings": 27713,
+      "searchtern": 87403
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270101T201343Z-718bf13a1abc",
+    "generation": "20270101T205412Z-fae1b6610371",
     "publication_status": "published"
   }
 }
