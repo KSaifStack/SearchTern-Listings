@@ -75,6 +75,7 @@ def test_case_is_repaired_only_when_it_is_shouting():
 
 def test_records_carry_canonical_identity_and_raw_value():
     """The publication, not just the helper, carries the canonical fields."""
+    from datetime import date
     import pandas as pd
     import readme_generation
 
@@ -82,7 +83,7 @@ def test_records_carry_canonical_identity_and_raw_value():
         "company": "Andurilindustries",
         "role": "  SOFTWARE   ENGINEER INTERN ",
         "location": "Seattle, WA",
-        "date": "2026-11-01",
+        "date": date.today().isoformat(),
         "link": "https://boards.greenhouse.io/acme/jobs/123456",
     }])
     records = readme_generation._build_json_records(frame)
