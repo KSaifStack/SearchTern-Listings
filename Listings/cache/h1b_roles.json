@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-31T19:10:38Z",
+ "built_at": "2027-01-01T00:00:06Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -62640,6 +62640,112 @@
     }
    ]
   },
+  "university of texas at austin": {
+   "fetched_at": "2027-01-01T00:00:05Z",
+   "label": "University of Texas at Austin",
+   "titles": [
+    {
+     "count": 1792,
+     "median_salary": 115000,
+     "title": "ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 377,
+     "median_salary": 74425,
+     "title": "POSTDOCTORAL SCHOLAR"
+    },
+    {
+     "count": 228,
+     "median_salary": 63000,
+     "title": "POSTDOCTORAL RESEARCH FELLOW"
+    },
+    {
+     "count": 226,
+     "median_salary": 61884,
+     "title": "POSTDOCTORAL RESEARCH ASSOCIATE"
+    },
+    {
+     "count": 196,
+     "median_salary": 84500,
+     "title": "ASSISTANT PROJECT SCIENTIST"
+    },
+    {
+     "count": 180,
+     "median_salary": 211421,
+     "title": "CLINICAL ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 166,
+     "median_salary": 63060,
+     "title": "POSTDOCTORAL ASSOCIATE"
+    },
+    {
+     "count": 133,
+     "median_salary": 62652,
+     "title": "POSTDOCTORAL FELLOW"
+    },
+    {
+     "count": 127,
+     "median_salary": 68182,
+     "title": "RESEARCH ASSOCIATE"
+    },
+    {
+     "count": 126,
+     "median_salary": 73684,
+     "title": "LECTURER"
+    },
+    {
+     "count": 120,
+     "median_salary": 80000,
+     "title": "RESEARCH ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 117,
+     "median_salary": 68869,
+     "title": "RESEARCH SCIENTIST"
+    },
+    {
+     "count": 112,
+     "median_salary": 139914,
+     "title": "ASSOCIATE PROFESSOR"
+    },
+    {
+     "count": 90,
+     "median_salary": 87620,
+     "title": "GLIDE TEAM REGISTERED NURSE 2 INPATIENT"
+    },
+    {
+     "count": 89,
+     "median_salary": 77030,
+     "title": "POSTDOCTORAL SCHOLAR EMPLOYEE"
+    },
+    {
+     "count": 77,
+     "median_salary": 68964,
+     "title": "INSTRUCTOR"
+    },
+    {
+     "count": 70,
+     "median_salary": 88351,
+     "title": "ASSISTANT RESEARCH SCIENTIST"
+    },
+    {
+     "count": 69,
+     "median_salary": 80700,
+     "title": "ASSOCIATE SPECIALIST"
+    },
+    {
+     "count": 68,
+     "median_salary": 74425,
+     "title": "POSTDOCTORAL SCHOLAR-EMPLOYEE"
+    },
+    {
+     "count": 63,
+     "median_salary": 64440,
+     "title": "POST-DOCTORAL ASSOCIATE"
+    }
+   ]
+  },
   "university of texas at austin https utaustin wd1 myworkdayjobs com utstudent job austin tx undergraduate research assistant r 00044725": {
    "fetched_at": "2026-11-13T13:08:28Z",
    "label": "[University of Texas at Austin](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Undergraduate-Research-Assistant_R_00044725)",
@@ -65351,8 +65457,8 @@
    "titles": []
   },
   "watts water": {
-   "fetched_at": "2026-10-27T20:57:02Z",
-   "label": "Watts Water",
+   "fetched_at": "2027-01-01T00:00:05Z",
+   "label": "Watts Water \ud83d\udec2",
    "titles": [
     {
      "count": 1,
