@@ -37,9 +37,9 @@
 <td style="word-break:break-word; overflow-wrap:anywhere;">Cloud Security Engineer</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">Nicosia<br>Cyprus</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://jobs.smartrecruiters.com/Playtech/744000164540149-cloud-security-engineer?oga=true" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">30d</td>
+<td style="white-space:nowrap;">1mo</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20270101T191301Z-01c6b01ba026 -->
+<!-- searchtern:generation 20270101T201343Z-718bf13a1abc -->

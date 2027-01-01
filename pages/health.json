@@ -1,46 +1,36 @@
 {
-  "generated_at": "2027-01-01T19:11:43Z",
+  "generated_at": "2027-01-01T20:12:02Z",
   "totals": {
-    "sources": 45,
-    "discovered": 65557,
+    "sources": 44,
+    "discovered": 65779,
     "valid": 33530,
-    "new": 5,
+    "new": 222,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 41,
-    "dead_links": 3
+    "closed": 162,
+    "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27761,
-      "searchtern": 87289
+      "listings": 27663,
+      "searchtern": 87356
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270101T191301Z-01c6b01ba026",
+    "generation": "20270101T201343Z-718bf13a1abc",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 4,
-      "share_of_new_pct": 80.0,
+      "new": 222,
+      "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2276
-    },
-    {
-      "source": "ats",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 20.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 215
+      "new_7d": 2497
     },
     {
       "source": "jobhive",
@@ -243,7 +233,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI 2027",
+      "source": "md:speedyapply SWE New Grad Intl",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -253,7 +243,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply SWE New Grad Intl",
+      "source": "md:speedyapply AI 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -283,16 +273,6 @@
       "new_7d": 0
     },
     {
-      "source": "md:speedyapply AI Intern Intl",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
       "source": "md:speedyapply AI New Grad Intl",
       "rows": 0,
       "new": 0,
@@ -303,7 +283,27 @@
       "new_7d": 0
     },
     {
+      "source": "md:speedyapply AI Intern Intl",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
       "source": "md:speedyapply AI New Grad USA",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply SWE 2027 Intern Intl",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -324,16 +324,6 @@
     },
     {
       "source": "md:GodlyDonuts keryx New Grad",
-      "rows": 0,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "md:speedyapply SWE 2027 Intern Intl",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -474,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 4,
+    "checked": 8,
     "dead": 1,
     "days": 14
   },
-  "linkless": 18494,
+  "linkless": 18493,
   "alerts": [
     {
       "kind": "failing",
@@ -518,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "64.3h since last data"
+      "detail": "65.3h since last data"
     }
   ],
   "healthy": false
