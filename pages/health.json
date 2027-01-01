@@ -1,319 +1,59 @@
 {
-  "generated_at": "2026-12-31T23:48:02Z",
+  "generated_at": "2027-01-01T16:12:45Z",
   "totals": {
-    "sources": 44,
-    "discovered": 27706,
-    "valid": 50098,
-    "new": 10,
-    "seconds": 225.317,
-    "failed": 7,
-    "closed": 7,
-    "dead_links": 4
+    "sources": 45,
+    "discovered": 65577,
+    "valid": 33530,
+    "new": 259,
+    "seconds": 0.0,
+    "failed": 0,
+    "closed": 796,
+    "dead_links": 8
   },
   "run": {
-    "tier": "medium",
+    "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27997,
-      "searchtern": 89530
+      "listings": 28447,
+      "searchtern": 89881
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20261231T234932Z-fca2a3cf505e",
+    "generation": "20270101T161452Z-8cc718c16c65",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "freehire",
-      "rows": 155,
-      "new": 5,
-      "share_of_new_pct": 50.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 61
-    },
-    {
-      "source": "breadth",
-      "rows": 0,
-      "new": 3,
-      "share_of_new_pct": 30.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 25
-    },
-    {
       "source": "jobhive",
-      "rows": 33877,
-      "new": 1,
-      "share_of_new_pct": 10.0,
+      "rows": 33530,
+      "new": 150,
+      "share_of_new_pct": 57.92,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1237
+      "new_7d": 1387
     },
     {
       "source": "md",
       "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 10.0,
+      "new": 77,
+      "share_of_new_pct": 29.73,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2179
+      "new_7d": 2249
     },
     {
-      "source": "freehire-pages",
-      "rows": 11022,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 52.89,
+      "source": "ats",
+      "rows": 0,
+      "new": 32,
+      "share_of_new_pct": 12.36,
+      "new_per_second": null,
+      "seconds": 0.0,
       "status": "ok",
-      "new_7d": 0
+      "new_7d": 166
     },
     {
-      "source": "oracle:WSP",
-      "rows": 2000,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 34.848,
-      "status": "truncated",
-      "new_7d": 0
-    },
-    {
-      "source": "oracle:Stantec",
-      "rows": 1597,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 22.076,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "adp:Carolina Power",
-      "rows": 302,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 6.255,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "adp:Pennoni",
-      "rows": 258,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 6.97,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "eightfold:Applied Materials",
-      "rows": 145,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 18.666,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "eightfold:CACI",
-      "rows": 119,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 17.197,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "eightfold:Qualcomm",
-      "rows": 118,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 17.171,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Intuitive Machines",
-      "rows": 97,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 2.265,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "eightfold:Arcadis",
-      "rows": 72,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 12.909,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:North Wind",
-      "rows": 56,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 1.161,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Veterinary United",
-      "rows": 44,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 1.245,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Community Care Plan",
-      "rows": 38,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.726,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Pathstone",
-      "rows": 35,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.758,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Drt Holdings",
-      "rows": 34,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.798,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Patriot Group International",
-      "rows": 33,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.858,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:The Bernard Group",
-      "rows": 25,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.97,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Steinberg Diagnostic Medical Imaging",
-      "rows": 15,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.251,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Arcadia",
-      "rows": 15,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.185,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Avalon",
-      "rows": 12,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.224,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Meazure Learning",
-      "rows": 10,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.261,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "bamboohr:Lunar Outpost",
-      "rows": 9,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 7.039,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "eightfold:Starbucks",
-      "rows": 4,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 2.842,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Curious Plot",
-      "rows": 3,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.153,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "wfn:Carlos Rosario Public Charter School",
-      "rows": 3,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.158,
-      "status": "ok",
-      "new_7d": 0
-    },
-    {
-      "source": "breadth:Arbeitnow",
+      "source": "md:aprameyak Summer 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -323,7 +63,7 @@
       "new_7d": 0
     },
     {
-      "source": "breadth:RemoteOK",
+      "source": "md:lilguy Live Feed",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -333,7 +73,7 @@
       "new_7d": 0
     },
     {
-      "source": "breadth:Jobicy",
+      "source": "md:SimplifyJobs Off-Season 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -343,7 +83,7 @@
       "new_7d": 0
     },
     {
-      "source": "breadth:Working Nomads",
+      "source": "md:vanshb03 Summer 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -353,7 +93,7 @@
       "new_7d": 0
     },
     {
-      "source": "breadth:WeWorkRemotely",
+      "source": "md:vanshb03 Summer 2026",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -363,7 +103,7 @@
       "new_7d": 0
     },
     {
-      "source": "breadth:Himalayas",
+      "source": "md:aprameyak New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -373,7 +113,7 @@
       "new_7d": 0
     },
     {
-      "source": "breadth:Remotive",
+      "source": "md:SimplifyJobs New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -383,7 +123,7 @@
       "new_7d": 0
     },
     {
-      "source": "breadth:TheMuse",
+      "source": "md:cvrve New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -393,82 +133,352 @@
       "new_7d": 0
     },
     {
-      "source": "icims:General Dynamics Mission Systems",
+      "source": "md:vanshb03 New Grad 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 2.211,
-      "status": "unreachable",
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
       "new_7d": 0
     },
     {
-      "source": "icims:Kimley-Horn",
+      "source": "md:SuryaHarikrishnan Other 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 2.691,
-      "status": "unreachable",
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
       "new_7d": 0
     },
     {
-      "source": "icims:Dewberry",
+      "source": "md:SuryaHarikrishnan DS/AI",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 2.234,
-      "status": "unreachable",
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
       "new_7d": 0
     },
     {
-      "source": "icims:Sargent & Lundy",
+      "source": "md:SimplifyJobs Summer 2027",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 2.936,
-      "status": "unreachable",
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
       "new_7d": 0
     },
     {
-      "source": "icims:Peraton",
+      "source": "md:aprameyak Off-Cycle/Co-op",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 2.867,
-      "status": "unreachable",
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
       "new_7d": 0
     },
     {
-      "source": "icims:Novelis",
+      "source": "md:SuryaHarikrishnan SWE Track",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 3.317,
-      "status": "unreachable",
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
       "new_7d": 0
     },
     {
-      "source": "wfn:Canaccord Genuity",
+      "source": "md:vanshb03 Off-Season",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
-      "new_per_second": 0.0,
-      "seconds": 0.185,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:zshah101 Summer 2027 US",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:negarprh Canada 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:SuryaHarikrishnan Hardware",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply SWE New Grad USA",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply AI 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply SWE New Grad Intl",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply SWE 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:zapplyjobs Internships 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply AI Intern Intl",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply AI New Grad Intl",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply AI New Grad USA",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:GodlyDonuts keryx Internships",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:GodlyDonuts keryx New Grad",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:speedyapply SWE 2027 Intern Intl",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:zapplyjobs New Grad 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:zshah101 Automated List",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:SuryaHarikrishnan Product",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:zapplyjobs New Grad SWE 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:SuryaHarikrishnan Quant",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:LorenzoLaCorte EU Internships 2026",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:ApplyGuy New Grad",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:sndsh404 Summer 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:summer2026internships",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:zapplyjobs Canada 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "md:zapplyjobs New Grad Data Science 2027",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 0
+    },
+    {
+      "source": "jobspy (indeed)",
+      "rows": 0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
+      "new_per_second": null,
+      "seconds": 0.0,
       "status": "ok",
       "new_7d": 0
     }
   ],
   "stale": {
-    "checked": 0,
-    "dead": 0,
+    "checked": 82,
+    "dead": 5,
     "days": 14
   },
-  "linkless": 17745,
+  "linkless": 17741,
   "alerts": [
     {
       "kind": "failing",
@@ -506,39 +516,9 @@
       "detail": "truncated"
     },
     {
-      "kind": "degraded",
-      "source": "oracle:WSP",
-      "detail": "truncated"
-    },
-    {
-      "kind": "degraded",
-      "source": "icims:General Dynamics Mission Systems",
-      "detail": "unreachable"
-    },
-    {
-      "kind": "degraded",
-      "source": "icims:Kimley-Horn",
-      "detail": "unreachable"
-    },
-    {
-      "kind": "degraded",
-      "source": "icims:Dewberry",
-      "detail": "unreachable"
-    },
-    {
-      "kind": "degraded",
-      "source": "icims:Sargent & Lundy",
-      "detail": "unreachable"
-    },
-    {
-      "kind": "degraded",
-      "source": "icims:Peraton",
-      "detail": "unreachable"
-    },
-    {
-      "kind": "degraded",
-      "source": "icims:Novelis",
-      "detail": "unreachable"
+      "kind": "quiet",
+      "source": "breadth:HN who-is-hiring",
+      "detail": "61.3h since last data"
     }
   ],
   "healthy": false

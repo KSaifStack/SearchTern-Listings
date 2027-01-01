@@ -1,5 +1,5 @@
 {
- "built_at": "2027-01-01T00:00:06Z",
+ "built_at": "2027-01-01T16:11:56Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -37955,6 +37955,112 @@
      "count": 2,
      "median_salary": 178950,
      "title": "GASTROENTEROLOGIST ASSISTANT PROFESSOR OF MEDICINE"
+    }
+   ]
+  },
+  "marshall sterling": {
+   "fetched_at": "2027-01-01T16:11:55Z",
+   "label": "MARSHALL+STERLING",
+   "titles": [
+    {
+     "count": 7,
+     "median_salary": 76000,
+     "title": "ASSISTANT PROFESSOR"
+    },
+    {
+     "count": 5,
+     "median_salary": 192300,
+     "title": "ASSISTANT PROFESSOR OF MEDICINE ENDOCRINOLOGIST"
+    },
+    {
+     "count": 4,
+     "median_salary": 74715,
+     "title": "COMPUTER SYSTEMS ANALYST"
+    },
+    {
+     "count": 4,
+     "median_salary": 225000,
+     "title": "INVESTMENT ANALYST"
+    },
+    {
+     "count": 3,
+     "median_salary": 192300,
+     "title": "ASSISTANT PROFESSOR OF MEDICINE PHYSICIAN"
+    },
+    {
+     "count": 3,
+     "median_salary": 192300,
+     "title": "ASSISTANT PROFESSOR OF PATHOLOGY PATHOLOGIST"
+    },
+    {
+     "count": 3,
+     "median_salary": 61797,
+     "title": "MEDICAL TECHNOLOGISTS"
+    },
+    {
+     "count": 2,
+     "median_salary": 168260,
+     "title": "ASSISTANT PROF. OF PEDIATRICS PED. CRITICAL CARE PHYSICIAN"
+    },
+    {
+     "count": 2,
+     "median_salary": 173080,
+     "title": "ELECTRICAL ENGINEERING PROSECUTION ASSOCIATE"
+    },
+    {
+     "count": 2,
+     "median_salary": 192300,
+     "title": "FACULTY OF NEUROSURGERY NEUROSURGEON"
+    },
+    {
+     "count": 2,
+     "median_salary": 178950,
+     "title": "GASTROENTEROLOGIST ASSISTANT PROFESSOR OF MEDICINE"
+    },
+    {
+     "count": 2,
+     "median_salary": 69066,
+     "title": "PROGRAMMER ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 200000,
+     "title": "QUANT DEVELOPER"
+    },
+    {
+     "count": 2,
+     "median_salary": 120000,
+     "title": "SENIOR MANAGER, TECHNICAL ACCOUNTING &AMP; FINANCIAL REPORTING"
+    },
+    {
+     "count": 2,
+     "median_salary": 125000,
+     "title": "SENIOR SUPPLY CHAIN ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 250000,
+     "title": "AI DATA ENGINEER"
+    },
+    {
+     "count": 1,
+     "median_salary": 192300,
+     "title": "ASSIS. PROF. OF SURGERY OTOLARYNGOLOGIST-HEAD &AMP; NECK PHYS."
+    },
+    {
+     "count": 1,
+     "median_salary": 192300,
+     "title": "ASSISTANT PROF. OF FAMILY &AMP; COMM. HEALTH FAM. MED. PHYS."
+    },
+    {
+     "count": 1,
+     "median_salary": 93274,
+     "title": "ASSISTANT PROFESSOR OF CYBER FORENSICS AND SECURITY"
+    },
+    {
+     "count": 1,
+     "median_salary": 90000,
+     "title": "ASSISTANT PROFESSOR OF ENGINEERING TENURE-TRACK"
     }
    ]
   },
