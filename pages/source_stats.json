@@ -292,16 +292,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 500,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
@@ -312,8 +302,18 @@
       "new_per_second": null
     },
     {
+      "source": "md:GodlyDonuts keryx New Grad",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 481,
+      "discovered": 473,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 220,
+      "discovered": 210,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 66,
+      "discovered": 57,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,7 +433,7 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 30,
+      "discovered": 39,
       "valid": 0,
       "seconds": 0.0,
       "calls": 3,
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65774,
+    "discovered": 65756,
     "valid": 33530,
     "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 43,
+    "closed": 58,
     "dead_links": 2
   },
   "notes": [],
-  "generated_at": "2027-01-01T20:52:54Z",
-  "elapsed_seconds": 173.3,
+  "generated_at": "2027-01-01T21:11:11Z",
+  "elapsed_seconds": 160.2,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27713,
-      "searchtern": 87403
+      "listings": 27670,
+      "searchtern": 87394
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270101T205412Z-fae1b6610371",
+    "generation": "20270101T211219Z-94395e4154e4",
     "publication_status": "published"
   }
 }

@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-01T20:52:54Z",
+  "generated_at": "2027-01-01T21:11:11Z",
   "totals": {
     "sources": 44,
-    "discovered": 65774,
+    "discovered": 65756,
     "valid": 33530,
     "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 43,
+    "closed": 58,
     "dead_links": 2
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27713,
-      "searchtern": 87403
+      "listings": 27670,
+      "searchtern": 87394
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270101T205412Z-fae1b6610371",
+    "generation": "20270101T211219Z-94395e4154e4",
     "publication_status": "published"
   },
   "sources": [
@@ -30,7 +30,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2503
+      "new_7d": 2500
     },
     {
       "source": "jobhive",
@@ -313,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -323,7 +323,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -468,7 +468,7 @@
     "dead": 1,
     "days": 14
   },
-  "linkless": 18492,
+  "linkless": 18496,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +508,7 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "66.0h since last data"
+      "detail": "66.3h since last data"
     }
   ],
   "healthy": false
