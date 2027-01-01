@@ -1,46 +1,76 @@
 {
-  "generated_at": "2027-01-01T22:11:42Z",
+  "generated_at": "2027-01-01T23:12:27Z",
   "totals": {
-    "sources": 44,
-    "discovered": 65778,
+    "sources": 47,
+    "discovered": 65729,
     "valid": 33530,
-    "new": 16,
+    "new": 17,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 30,
-    "dead_links": 2
+    "closed": 484,
+    "dead_links": 8
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27654,
-      "searchtern": 87360
+      "listings": 28708,
+      "searchtern": 89343
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270101T221311Z-40731d70cdee",
+    "generation": "20270101T231435Z-3ea9509696a7",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 16,
-      "share_of_new_pct": 100.0,
+      "new": 7,
+      "share_of_new_pct": 41.18,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2511
+      "new_7d": 2518
+    },
+    {
+      "source": "freehire",
+      "rows": 0,
+      "new": 6,
+      "share_of_new_pct": 35.29,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 72
+    },
+    {
+      "source": "breadth",
+      "rows": 0,
+      "new": 2,
+      "share_of_new_pct": 11.76,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 29
     },
     {
       "source": "jobhive",
       "rows": 33530,
-      "new": 0,
-      "share_of_new_pct": 0.0,
+      "new": 1,
+      "share_of_new_pct": 5.88,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1404
+      "new_7d": 1405
+    },
+    {
+      "source": "ats",
+      "rows": 0,
+      "new": 1,
+      "share_of_new_pct": 5.88,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 210
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -464,11 +494,11 @@
     }
   ],
   "stale": {
-    "checked": 2,
-    "dead": 1,
+    "checked": 5,
+    "dead": 4,
     "days": 14
   },
-  "linkless": 18502,
+  "linkless": 17675,
   "alerts": [
     {
       "kind": "failing",
@@ -508,7 +538,17 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "67.3h since last data"
+      "detail": "68.3h since last data"
+    },
+    {
+      "kind": "quiet",
+      "source": "priority",
+      "detail": "49.1h since last data"
+    },
+    {
+      "kind": "quiet",
+      "source": "priority-probe",
+      "detail": "49.1h since last data"
     }
   ],
   "healthy": false
