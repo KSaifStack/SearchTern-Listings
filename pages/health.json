@@ -1,36 +1,36 @@
 {
-  "generated_at": "2027-01-02T09:04:21Z",
+  "generated_at": "2027-01-02T10:11:25Z",
   "totals": {
     "sources": 44,
-    "discovered": 65684,
+    "discovered": 65700,
     "valid": 33028,
-    "new": 3,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 33,
+    "closed": 28,
     "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27656,
-      "searchtern": 87586
+      "listings": 27667,
+      "searchtern": 87592
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270102T090538Z-6aab4d48cfa9",
+    "generation": "20270102T101253Z-9772a05c327b",
     "publication_status": "published"
   },
   "sources": [
     {
       "source": "md",
       "rows": 0,
-      "new": 3,
+      "new": 7,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2455
+      "new_7d": 2452
     },
     {
       "source": "jobhive",
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 3,
+    "checked": 5,
     "dead": 3,
     "days": 14
   },
-  "linkless": 17949,
+  "linkless": 17964,
   "alerts": [
     {
       "kind": "failing",
@@ -508,17 +508,17 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "78.2h since last data"
+      "detail": "79.3h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "58.9h since last data"
+      "detail": "60.0h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority-probe",
-      "detail": "58.9h since last data"
+      "detail": "60.0h since last data"
     }
   ],
   "healthy": false
