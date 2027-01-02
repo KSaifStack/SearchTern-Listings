@@ -1,25 +1,372 @@
 {
   "sources": [
     {
+      "source": "jobhive",
+      "discovered": 0,
+      "valid": 32886,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "note": "60d README window / 90d listings window, age is its only liveness signal",
+      "new": 43,
+      "new_per_second": null
+    },
+    {
       "source": "md",
       "discovered": 0,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
+      "new": 7,
+      "new_per_second": null
+    },
+    {
+      "source": "ats",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 3,
+      "new_per_second": null
+    },
+    {
+      "source": "freehire",
+      "discovered": 10700,
+      "valid": 100,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
       "new": 2,
       "new_per_second": null
     },
     {
-      "source": "jobhive",
+      "source": "breadth",
       "discovered": 0,
-      "valid": 33028,
+      "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "note": "60d README window / 90d listings window, age is its only liveness signal",
+      "new": 1,
+      "new_per_second": null
+    },
+    {
+      "source": "jobhive-closure",
+      "discovered": 117399,
+      "valid": 116735,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "dropped": 664,
+      "boards_voted": 833,
+      "live_ids": 94125,
       "new": 0,
       "new_per_second": null
+    },
+    {
+      "source": "freehire-pages",
+      "discovered": 10700,
+      "valid": 10700,
+      "seconds": 61.845,
+      "calls": 2,
+      "status": "ok",
+      "truncated": 1,
+      "note": "search",
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "ats-probe",
+      "discovered": 125085,
+      "valid": 6631,
+      "seconds": 242.862,
+      "calls": 1,
+      "status": "ok",
+      "boards_ok": 1120,
+      "boards_tried": 1200,
+      "boards_skipped": 2902,
+      "truncated_boards": 11,
+      "note": "4102 boards in registry; 4710 postings beyond caps",
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "oracle:WSP",
+      "discovered": 2000,
+      "valid": 2000,
+      "seconds": 35.576,
+      "calls": 1,
+      "status": "truncated",
+      "truncated_boards": 1,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "oracle:Stantec",
+      "discovered": 1598,
+      "valid": 1598,
+      "seconds": 20.697,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "adp:Carolina Power",
+      "discovered": 302,
+      "valid": 302,
+      "seconds": 4.846,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "priority-probe",
+      "discovered": 10056,
+      "valid": 290,
+      "seconds": 10.623,
+      "calls": 1,
+      "status": "ok",
+      "boards_ok": 55,
+      "boards_tried": 56,
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "adp:Pennoni",
+      "discovered": 258,
+      "valid": 258,
+      "seconds": 4.367,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "eightfold:Applied Materials",
+      "discovered": 142,
+      "valid": 142,
+      "seconds": 18.243,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "eightfold:CACI",
+      "discovered": 119,
+      "valid": 119,
+      "seconds": 16.748,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "eightfold:Qualcomm",
+      "discovered": 118,
+      "valid": 118,
+      "seconds": 15.084,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Intuitive Machines",
+      "discovered": 97,
+      "valid": 97,
+      "seconds": 2.131,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "eightfold:Arcadis",
+      "discovered": 72,
+      "valid": 72,
+      "seconds": 12.217,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:North Wind",
+      "discovered": 56,
+      "valid": 56,
+      "seconds": 1.311,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Veterinary United",
+      "discovered": 44,
+      "valid": 44,
+      "seconds": 1.273,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Community Care Plan",
+      "discovered": 38,
+      "valid": 38,
+      "seconds": 0.7,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Drt Holdings",
+      "discovered": 33,
+      "valid": 33,
+      "seconds": 0.766,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Patriot Group International",
+      "discovered": 33,
+      "valid": 33,
+      "seconds": 0.816,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Pathstone",
+      "discovered": 24,
+      "valid": 24,
+      "seconds": 0.821,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "eightfold:Starbucks",
+      "discovered": 23,
+      "valid": 23,
+      "seconds": 4.192,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:The Bernard Group",
+      "discovered": 23,
+      "valid": 23,
+      "seconds": 0.78,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Steinberg Diagnostic Medical Imaging",
+      "discovered": 14,
+      "valid": 14,
+      "seconds": 0.215,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Arcadia",
+      "discovered": 13,
+      "valid": 13,
+      "seconds": 0.211,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Avalon",
+      "discovered": 11,
+      "valid": 11,
+      "seconds": 0.284,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Meazure Learning",
+      "discovered": 10,
+      "valid": 10,
+      "seconds": 0.148,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "bamboohr:Lunar Outpost",
+      "discovered": 9,
+      "valid": 9,
+      "seconds": 7.673,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Carlos Rosario Public Charter School",
+      "discovered": 3,
+      "valid": 3,
+      "seconds": 0.331,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Curious Plot",
+      "discovered": 2,
+      "valid": 2,
+      "seconds": 0.146,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -43,7 +390,7 @@
     },
     {
       "source": "md:SimplifyJobs Off-Season 2027",
-      "discovered": 5114,
+      "discovered": 5112,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -83,17 +430,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2596,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
-      "source": "md:vanshb03 New Grad 2027",
-      "discovered": 2454,
+      "discovered": 2594,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -103,6 +440,16 @@
     },
     {
       "source": "md:cvrve New Grad",
+      "discovered": 2454,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2454,
       "valid": 0,
       "seconds": 0.0,
@@ -173,7 +520,7 @@
     },
     {
       "source": "md:zshah101 Summer 2027 US",
-      "discovered": 1069,
+      "discovered": 1077,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -243,7 +590,7 @@
     },
     {
       "source": "md:zapplyjobs Internships 2027",
-      "discovered": 596,
+      "discovered": 597,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -313,7 +660,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 479,
+      "discovered": 480,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -324,6 +671,16 @@
     {
       "source": "md:zshah101 Automated List",
       "discovered": 421,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "breadth:Arbeitnow",
+      "discovered": 300,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +700,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 217,
+      "discovered": 216,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +730,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 154,
+      "discovered": 156,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -384,6 +741,16 @@
     {
       "source": "md:sndsh404 Summer 2027",
       "discovered": 124,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "breadth:RemoteOK",
+      "discovered": 100,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -422,8 +789,48 @@
       "new_per_second": null
     },
     {
+      "source": "breadth:Jobicy",
+      "discovered": 50,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "jobspy (indeed)",
       "discovered": 39,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "breadth:Working Nomads",
+      "discovered": 34,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "breadth:WeWorkRemotely",
+      "discovered": 25,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "breadth:Himalayas",
+      "discovered": 20,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -440,33 +847,123 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
+    },
+    {
+      "source": "breadth:Remotive",
+      "discovered": 9,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "icims:General Dynamics Mission Systems",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 3.132,
+      "calls": 1,
+      "status": "unreachable",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "icims:Kimley-Horn",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 3.132,
+      "calls": 1,
+      "status": "unreachable",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "icims:Dewberry",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 2.503,
+      "calls": 1,
+      "status": "unreachable",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "icims:Sargent & Lundy",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 2.584,
+      "calls": 1,
+      "status": "unreachable",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "icims:Peraton",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 2.567,
+      "calls": 1,
+      "status": "unreachable",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "icims:Novelis",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 2.956,
+      "calls": 1,
+      "status": "unreachable",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
+    },
+    {
+      "source": "wfn:Canaccord Genuity",
+      "discovered": 0,
+      "valid": 0,
+      "seconds": 0.359,
+      "calls": 1,
+      "status": "ok",
+      "truncated_boards": 0,
+      "new": 0,
+      "new_per_second": 0.0
     }
   ],
   "totals": {
-    "sources": 44,
-    "discovered": 65667,
-    "valid": 33028,
-    "new": 2,
-    "seconds": 0.0,
-    "failed": 0,
-    "closed": 39,
-    "dead_links": 1
+    "sources": 89,
+    "discovered": 345194,
+    "valid": 172384,
+    "new": 56,
+    "seconds": 482.139,
+    "failed": 7,
+    "closed": 477,
+    "dead_links": 9
   },
   "notes": [],
-  "generated_at": "2027-01-02T14:12:04Z",
-  "elapsed_seconds": 213.1,
+  "generated_at": "2027-01-02T15:28:10Z",
+  "elapsed_seconds": 591.0,
   "run": {
-    "tier": "light",
+    "tier": "all",
     "workers": 12,
     "tiers_run": [
-      "light"
+      "light",
+      "medium",
+      "heavy",
+      "priority"
     ],
     "published": {
-      "listings": 27629,
-      "searchtern": 87583
+      "listings": 27904,
+      "searchtern": 88016
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270102T141408Z-ae037080879b",
+    "generation": "20270102T152943Z-e3d014a8d425",
     "publication_status": "published"
   }
 }
