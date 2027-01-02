@@ -29,7 +29,7 @@
 <td title="Research Assistant for Mobile Applications - EUVAC Project" style="word-break:break-word; overflow-wrap:anywhere;">Research Assistant for Mobile Applications - ...</td>
 <td style="word-break:break-word; overflow-wrap:anywhere;">CYENS - Centre of Excellence</td>
 <td align="center" style="white-space:nowrap; overflow-wrap:anywhere; width:8%;"><a href="https://cyens-centre-of-excellence.jobs.personio.com/job/2943241" style="display:inline-block; max-width:100%;"><img src="https://i.imgur.com/fbjwDvo.png" width="60" alt="Apply" style="display:block; max-width:100%; height:auto; margin:0 auto;"></a></td>
-<td style="white-space:nowrap;">14d</td>
+<td style="white-space:nowrap;">15d</td>
 <td style="text-align:center; white-space:nowrap;"></td>
 </tr>
 <tr>
@@ -50,4 +50,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20270102T152943Z-e3d014a8d425 -->
+<!-- searchtern:generation 20270102T155546Z-2fd8cb23ca4f -->
