@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-02T02:00:53Z",
+  "generated_at": "2027-01-02T02:11:36Z",
   "totals": {
     "sources": 44,
-    "discovered": 65737,
+    "discovered": 65746,
     "valid": 33028,
     "new": 2,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 25,
+    "closed": 31,
     "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27791,
-      "searchtern": 88288
+      "listings": 27781,
+      "searchtern": 88369
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270102T020305Z-924d37a15d4f",
+    "generation": "20270102T021253Z-aef4105a7a54",
     "publication_status": "published"
   },
   "sources": [
@@ -30,7 +30,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 1391
+      "new_7d": 1392
     },
     {
       "source": "md",
@@ -40,7 +40,7 @@
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2527
+      "new_7d": 2525
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -313,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -323,7 +323,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 2,
+    "checked": 3,
     "dead": 1,
     "days": 14
   },
-  "linkless": 17678,
+  "linkless": 17675,
   "alerts": [
     {
       "kind": "failing",
@@ -508,17 +508,17 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "71.2h since last data"
+      "detail": "71.3h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "51.9h since last data"
+      "detail": "52.0h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority-probe",
-      "detail": "51.9h since last data"
+      "detail": "52.0h since last data"
     }
   ],
   "healthy": false
