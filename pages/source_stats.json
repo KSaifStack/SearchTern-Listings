@@ -1,24 +1,24 @@
 {
   "sources": [
     {
+      "source": "jobhive",
+      "discovered": 0,
+      "valid": 33028,
+      "seconds": 0.0,
+      "calls": 2,
+      "status": "ok",
+      "note": "60d README window / 90d listings window, age is its only liveness signal",
+      "new": 1,
+      "new_per_second": null
+    },
+    {
       "source": "md",
       "discovered": 0,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 19,
-      "new_per_second": null
-    },
-    {
-      "source": "jobhive",
-      "discovered": 0,
-      "valid": 33028,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 0,
+      "new": 1,
       "new_per_second": null
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2605,
+      "discovered": 2603,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -113,7 +113,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2239,
+      "discovered": 2240,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -123,7 +123,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 2212,
+      "discovered": 2211,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1777,
+      "discovered": 1776,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +153,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1422,
+      "discovered": 1424,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -193,7 +193,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 969,
+      "discovered": 968,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -292,16 +292,6 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
-      "discovered": 500,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
-    },
-    {
       "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
@@ -312,8 +302,18 @@
       "new_per_second": null
     },
     {
+      "source": "md:GodlyDonuts keryx New Grad",
+      "discovered": 500,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 478,
+      "discovered": 479,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 216,
+      "discovered": 220,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -373,7 +373,7 @@
     },
     {
       "source": "md:ApplyGuy New Grad",
-      "discovered": 154,
+      "discovered": 156,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 64,
+      "discovered": 65,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -433,10 +433,10 @@
     },
     {
       "source": "jobspy (linkedin)",
-      "discovered": 40,
+      "discovered": 20,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 3,
+      "calls": 2,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65751,
+    "discovered": 65737,
     "valid": 33028,
-    "new": 19,
+    "new": 2,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 56,
-    "dead_links": 2
+    "closed": 25,
+    "dead_links": 1
   },
   "notes": [],
-  "generated_at": "2027-01-02T01:12:20Z",
-  "elapsed_seconds": 228.0,
+  "generated_at": "2027-01-02T02:00:53Z",
+  "elapsed_seconds": 240.6,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27780,
-      "searchtern": 88286
+      "listings": 27791,
+      "searchtern": 88288
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270102T011425Z-897c4e7222c1",
+    "generation": "20270102T020305Z-924d37a15d4f",
     "publication_status": "published"
   }
 }
