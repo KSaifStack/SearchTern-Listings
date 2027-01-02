@@ -1,46 +1,46 @@
 {
-  "generated_at": "2027-01-02T02:11:36Z",
+  "generated_at": "2027-01-02T03:12:13Z",
   "totals": {
     "sources": 44,
     "discovered": 65746,
     "valid": 33028,
-    "new": 2,
+    "new": 7,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 31,
+    "closed": 54,
     "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27781,
-      "searchtern": 88369
+      "listings": 27800,
+      "searchtern": 88334
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270102T021253Z-aef4105a7a54",
+    "generation": "20270102T031417Z-2d066d345d7a",
     "publication_status": "published"
   },
   "sources": [
     {
+      "source": "md",
+      "rows": 0,
+      "new": 7,
+      "share_of_new_pct": 100.0,
+      "new_per_second": null,
+      "seconds": 0.0,
+      "status": "ok",
+      "new_7d": 2528
+    },
+    {
       "source": "jobhive",
       "rows": 33028,
-      "new": 1,
-      "share_of_new_pct": 50.0,
+      "new": 0,
+      "share_of_new_pct": 0.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
       "new_7d": 1392
-    },
-    {
-      "source": "md",
-      "rows": 0,
-      "new": 1,
-      "share_of_new_pct": 50.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 2525
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -464,11 +464,11 @@
     }
   ],
   "stale": {
-    "checked": 3,
+    "checked": 2,
     "dead": 1,
     "days": 14
   },
-  "linkless": 17675,
+  "linkless": 17678,
   "alerts": [
     {
       "kind": "failing",
@@ -508,17 +508,17 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "71.3h since last data"
+      "detail": "72.3h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "52.0h since last data"
+      "detail": "53.1h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority-probe",
-      "detail": "52.0h since last data"
+      "detail": "53.1h since last data"
     }
   ],
   "healthy": false
