@@ -1,6 +1,6 @@
 # 🇦🇹 Austria — SearchTern Listings
 
-**27 listings** as of January 02, 2027
+**26 listings** as of January 02, 2027
 
 [← Back to all listings](https://github.com/KSaifStack/SearchTern-Listings/blob/main/README.md)
 
@@ -234,4 +234,4 @@
 </tr>
 </tbody>
 </table>
-<!-- searchtern:generation 20270102T065253Z-c4c3719bfd0d -->
+<!-- searchtern:generation 20270102T070728Z-eb8a2f386d0e -->
