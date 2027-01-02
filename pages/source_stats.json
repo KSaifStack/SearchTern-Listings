@@ -1,24 +1,14 @@
 {
   "sources": [
     {
-      "source": "md",
-      "discovered": 0,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 1,
-      "status": "ok",
-      "new": 4,
-      "new_per_second": null
-    },
-    {
       "source": "jobhive",
       "discovered": 0,
       "valid": 33028,
       "seconds": 0.0,
-      "calls": 1,
+      "calls": 2,
       "status": "ok",
       "note": "60d README window / 90d listings window, age is its only liveness signal",
-      "new": 0,
+      "new": 1,
       "new_per_second": null
     },
     {
@@ -83,7 +73,7 @@
     },
     {
       "source": "md:SimplifyJobs New Grad",
-      "discovered": 2604,
+      "discovered": 2596,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -113,7 +103,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Other 2027",
-      "discovered": 2240,
+      "discovered": 2238,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -123,7 +113,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan DS/AI",
-      "discovered": 2211,
+      "discovered": 2206,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -153,7 +143,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan SWE Track",
-      "discovered": 1424,
+      "discovered": 1418,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -193,7 +183,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Hardware",
-      "discovered": 968,
+      "discovered": 967,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -292,7 +282,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -302,7 +292,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "discovered": 500,
       "valid": 0,
       "seconds": 0.0,
@@ -333,7 +323,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Product",
-      "discovered": 284,
+      "discovered": 282,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +333,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 218,
+      "discovered": 215,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -353,7 +343,7 @@
     },
     {
       "source": "md:SuryaHarikrishnan Quant",
-      "discovered": 172,
+      "discovered": 171,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,10 +403,20 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 65,
+      "discovered": 66,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
+      "status": "ok",
+      "new": 0,
+      "new_per_second": null
+    },
+    {
+      "source": "jobspy (linkedin)",
+      "discovered": 50,
+      "valid": 0,
+      "seconds": 0.0,
+      "calls": 3,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -430,31 +430,21 @@
       "status": "ok",
       "new": 0,
       "new_per_second": null
-    },
-    {
-      "source": "jobspy (linkedin)",
-      "discovered": 30,
-      "valid": 0,
-      "seconds": 0.0,
-      "calls": 2,
-      "status": "ok",
-      "new": 0,
-      "new_per_second": null
     }
   ],
   "totals": {
-    "sources": 44,
-    "discovered": 65703,
+    "sources": 43,
+    "discovered": 65696,
     "valid": 33028,
-    "new": 4,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 37,
+    "closed": 56,
     "dead_links": 1
   },
   "notes": [],
-  "generated_at": "2027-01-02T12:11:01Z",
-  "elapsed_seconds": 156.5,
+  "generated_at": "2027-01-02T13:12:42Z",
+  "elapsed_seconds": 231.1,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +452,11 @@
       "light"
     ],
     "published": {
-      "listings": 27824,
-      "searchtern": 87599
+      "listings": 27669,
+      "searchtern": 87620
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270102T121206Z-2cd093fb553e",
+    "generation": "20270102T131445Z-088893219f5e",
     "publication_status": "published"
   }
 }

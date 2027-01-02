@@ -1,46 +1,36 @@
 {
-  "generated_at": "2027-01-02T12:11:01Z",
+  "generated_at": "2027-01-02T13:12:42Z",
   "totals": {
-    "sources": 44,
-    "discovered": 65703,
+    "sources": 43,
+    "discovered": 65696,
     "valid": 33028,
-    "new": 4,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 37,
+    "closed": 56,
     "dead_links": 1
   },
   "run": {
     "tier": "light",
     "workers": 12,
     "published": {
-      "listings": 27824,
-      "searchtern": 87599
+      "listings": 27669,
+      "searchtern": 87620
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270102T121206Z-2cd093fb553e",
+    "generation": "20270102T131445Z-088893219f5e",
     "publication_status": "published"
   },
   "sources": [
     {
-      "source": "md",
-      "rows": 0,
-      "new": 4,
+      "source": "jobhive",
+      "rows": 33028,
+      "new": 1,
       "share_of_new_pct": 100.0,
       "new_per_second": null,
       "seconds": 0.0,
       "status": "ok",
-      "new_7d": 2426
-    },
-    {
-      "source": "jobhive",
-      "rows": 33028,
-      "new": 0,
-      "share_of_new_pct": 0.0,
-      "new_per_second": null,
-      "seconds": 0.0,
-      "status": "ok",
-      "new_7d": 1151
+      "new_7d": 1152
     },
     {
       "source": "md:aprameyak Summer 2027",
@@ -313,7 +303,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx Internships",
+      "source": "md:GodlyDonuts keryx New Grad",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -323,7 +313,7 @@
       "new_7d": 0
     },
     {
-      "source": "md:GodlyDonuts keryx New Grad",
+      "source": "md:GodlyDonuts keryx Internships",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -443,7 +433,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (indeed)",
+      "source": "jobspy (linkedin)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -453,7 +443,7 @@
       "new_7d": 0
     },
     {
-      "source": "jobspy (linkedin)",
+      "source": "jobspy (indeed)",
       "rows": 0,
       "new": 0,
       "share_of_new_pct": 0.0,
@@ -464,11 +454,11 @@
     }
   ],
   "stale": {
-    "checked": 6,
+    "checked": 3,
     "dead": 3,
     "days": 14
   },
-  "linkless": 17965,
+  "linkless": 17973,
   "alerts": [
     {
       "kind": "failing",
@@ -508,17 +498,17 @@
     {
       "kind": "quiet",
       "source": "breadth:HN who-is-hiring",
-      "detail": "81.3h since last data"
+      "detail": "82.3h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority",
-      "detail": "62.0h since last data"
+      "detail": "63.1h since last data"
     },
     {
       "kind": "quiet",
       "source": "priority-probe",
-      "detail": "62.0h since last data"
+      "detail": "63.1h since last data"
     }
   ],
   "healthy": false
