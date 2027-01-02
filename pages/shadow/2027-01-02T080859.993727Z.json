@@ -4,7 +4,7 @@
   {
    "ats_id": "nan",
    "ats_type": "nan",
-   "count": 10626,
+   "count": 10547,
    "kind": "ats_identity_split"
   },
   {
@@ -612,86 +612,66 @@
   }
  ],
  "base": {
-  "identities": 87287,
+  "identities": 87649,
   "path": "pages/searchtern.json",
-  "rows": 87287
+  "rows": 87649
  },
  "dropped_at_write": {
-  "by_reason": {},
-  "by_source": {},
-  "count": 0,
+  "by_reason": {
+   "inactive": 480,
+   "no_apply_link": 1977,
+   "non_english": 229
+  },
+  "by_source": {
+   "ats_new": 150,
+   "breadth": 4,
+   "heavy": 2338,
+   "medium": 105,
+   "priority": 89
+  },
+  "count": 2686,
   "reason": "rows readme_generation._build_json_records refuses: no apply link, non-English text, inactive posting date, or a canonical URL already published"
  },
  "duplicates": {
-  "by_source": {},
-  "count": 0
+  "by_source": {
+   "ats_new": 287,
+   "breadth": 10,
+   "heavy": 485,
+   "priority": 194
+  },
+  "count": 976
  },
  "expired": [
   {
-   "age_hours": -0.04,
-   "rows": 634,
-   "source": "ats_new",
-   "status": "ok",
-   "ttl_hours": 48
-  },
-  {
    "age_hours": -0.02,
-   "rows": 17,
-   "source": "breadth",
-   "status": "ok",
-   "ttl_hours": 72
-  },
-  {
-   "age_hours": -0.11,
    "rows": 92,
    "source": "echo",
    "status": "rejected:empty",
    "ttl_hours": 168
   },
   {
-   "age_hours": 774.52,
+   "age_hours": 776.68,
    "rows": 5187,
    "source": "ecr",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.09,
-   "rows": 2920,
-   "source": "heavy",
-   "status": "ok",
-   "ttl_hours": 48
-  },
-  {
-   "age_hours": -0.17,
-   "rows": 698,
+   "age_hours": -0.03,
+   "rows": 49,
    "source": "jobspy",
    "status": "ok",
    "ttl_hours": 72
   },
   {
-   "age_hours": -0.1,
-   "rows": 48002,
+   "age_hours": -0.01,
+   "rows": 47973,
    "source": "light",
    "status": "ok",
    "ttl_hours": 48
   },
   {
    "age_hours": -0.02,
-   "rows": 145,
-   "source": "medium",
-   "status": "ok",
-   "ttl_hours": 72
-  },
-  {
-   "age_hours": -0.09,
-   "rows": 290,
-   "source": "priority",
-   "status": "ok",
-   "ttl_hours": 24
-  },
-  {
-   "age_hours": -0.11,
    "rows": 16,
    "source": "skill",
    "status": "ok",
@@ -713,7 +693,7 @@
    "unexplained": 0
   }
  },
- "generated_at": "2027-01-02T05:59:16.759244+00:00",
+ "generated_at": "2027-01-02T08:08:59.993727+00:00",
  "policy": {
   "keep_runs": 4,
   "precedence": [
@@ -738,17 +718,73 @@
   "reason": "production base is merged first, so a loss here is a bug",
   "samples": []
  },
- "source_contributions": [],
+ "source_contributions": [
+  {
+   "added": 0,
+   "age_hours": 1.33,
+   "class": "direct_ats",
+   "duplicates": 287,
+   "rows": 537,
+   "rows_after_scope": 437,
+   "rows_publishable": 287,
+   "source": "ats_new",
+   "stale": false
+  },
+  {
+   "added": 0,
+   "age_hours": 1.07,
+   "class": "direct_ats",
+   "duplicates": 485,
+   "rows": 2920,
+   "rows_after_scope": 2823,
+   "rows_publishable": 485,
+   "source": "heavy",
+   "stale": true
+  },
+  {
+   "added": 0,
+   "age_hours": 2.07,
+   "class": "priority_ats",
+   "duplicates": 194,
+   "rows": 290,
+   "rows_after_scope": 283,
+   "rows_publishable": 194,
+   "source": "priority",
+   "stale": false
+  },
+  {
+   "added": 0,
+   "age_hours": 1.35,
+   "class": "aggregators",
+   "duplicates": 10,
+   "rows": 17,
+   "rows_after_scope": 14,
+   "rows_publishable": 10,
+   "source": "breadth",
+   "stale": false
+  },
+  {
+   "added": 0,
+   "age_hours": 1.35,
+   "class": "aggregators",
+   "duplicates": 0,
+   "rows": 112,
+   "rows_after_scope": 105,
+   "rows_publishable": 0,
+   "source": "medium",
+   "stale": false
+  }
+ ],
  "summary": {
   "added": 0,
   "ats_conflicts": 68,
-  "dropped_at_write": 0,
-  "duplicates": 0,
-  "expired_snapshots": 10,
-  "production_rows": 87287,
+  "dropped_at_write": 2686,
+  "duplicates": 976,
+  "expired_snapshots": 5,
+  "production_rows": 87649,
   "removed": 0,
   "samples_published": false,
-  "shadow_rows": 87287,
+  "shadow_rows": 87649,
   "unexplained_removed": 0
  }
 }
