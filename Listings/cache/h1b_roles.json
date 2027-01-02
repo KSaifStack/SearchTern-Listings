@@ -1,5 +1,5 @@
 {
- "built_at": "2027-01-02T00:11:07Z",
+ "built_at": "2027-01-02T15:34:03Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -2814,6 +2814,112 @@
      "count": 1,
      "median_salary": 130200,
      "title": "SENIOR TECHNICAL ARCHITECT"
+    }
+   ]
+  },
+  "american axle manufacturing": {
+   "fetched_at": "2027-01-02T15:34:02Z",
+   "label": "American Axle & Manufacturing",
+   "titles": [
+    {
+     "count": 100,
+     "median_salary": 109672,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 78,
+     "median_salary": 130000,
+     "title": "ENGINEER"
+    },
+    {
+     "count": 70,
+     "median_salary": 154600,
+     "title": "SENIOR ENGINEER"
+    },
+    {
+     "count": 65,
+     "median_salary": 105997,
+     "title": "SR. DEVELOPER, IT APPLICATIONS"
+    },
+    {
+     "count": 44,
+     "median_salary": 156900,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 35,
+     "median_salary": 97100,
+     "title": "SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 24,
+     "median_salary": 144514,
+     "title": "SENIOR DATA ENGINEER"
+    },
+    {
+     "count": 22,
+     "median_salary": 105998,
+     "title": "DATA ENGINEER"
+    },
+    {
+     "count": 18,
+     "median_salary": 112923,
+     "title": "SR. ENGINEER, IT SOFTWARE"
+    },
+    {
+     "count": 16,
+     "median_salary": 196524,
+     "title": "SENIOR ENGINEERING MANAGER"
+    },
+    {
+     "count": 15,
+     "median_salary": 112923,
+     "title": "ENGINEER SR. ENGINEER, IT SOFTWARE"
+    },
+    {
+     "count": 14,
+     "median_salary": 105997,
+     "title": "DEVELOPER, IT APPLICATIONS"
+    },
+    {
+     "count": 13,
+     "median_salary": 135300,
+     "title": "MANAGER, DATA SCIENCE"
+    },
+    {
+     "count": 13,
+     "median_salary": 111072,
+     "title": "SR. DATA ENGINEER, IT ANALYTICS"
+    },
+    {
+     "count": 13,
+     "median_salary": 128899,
+     "title": "SR. SOFTWARE ENGINEER"
+    },
+    {
+     "count": 12,
+     "median_salary": 81328,
+     "title": "BUSINESS ANALYST"
+    },
+    {
+     "count": 12,
+     "median_salary": 108534,
+     "title": "ENGINEER, IT SOFTWARE"
+    },
+    {
+     "count": 11,
+     "median_salary": 105997,
+     "title": "DEVELOPER SR. DEVELOPER, IT APPLICATIONS"
+    },
+    {
+     "count": 11,
+     "median_salary": 134347,
+     "title": "LEAD SOFTWARE ENGINEER"
+    },
+    {
+     "count": 10,
+     "median_salary": 124720,
+     "title": "MANAGER, RISK MANAGEMENT"
     }
    ]
   },
