@@ -1,5 +1,5 @@
 {
- "built_at": "2027-01-01T22:11:18Z",
+ "built_at": "2027-01-02T00:11:07Z",
  "companies": {
   "00002 martin marietta materials": {
    "fetched_at": "2026-12-11T05:29:45Z",
@@ -17563,6 +17563,112 @@
     }
    ]
   },
+  "crown": {
+   "fetched_at": "2027-01-02T00:11:06Z",
+   "label": "Crown Holdings",
+   "titles": [
+    {
+     "count": 5,
+     "median_salary": 79851,
+     "title": "SOFTWARE DEVELOPER"
+    },
+    {
+     "count": 4,
+     "median_salary": 82066,
+     "title": "SOFTWARE QUALITY ASSURANCE ANALYST"
+    },
+    {
+     "count": 3,
+     "median_salary": 64293,
+     "title": "COMPUTER SYSTEM ANALYST"
+    },
+    {
+     "count": 3,
+     "median_salary": 83658,
+     "title": "COMPUTER SYSTEM ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 128378,
+     "title": "SENIOR RF ENGINEER"
+    },
+    {
+     "count": 3,
+     "median_salary": 91250,
+     "title": "SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 116000,
+     "title": "BUSINESS INTELLIGENCE ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 99258,
+     "title": "CYBERSECURITY ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 100000,
+     "title": "DATA ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 135496,
+     "title": "DATABASE ADMINISTRATOR III"
+    },
+    {
+     "count": 2,
+     "median_salary": 116688,
+     "title": "FIELD SERVICES PROCESS MANAGER"
+    },
+    {
+     "count": 2,
+     "median_salary": 95000,
+     "title": "FINANCIAL RESEARCH ANALYST"
+    },
+    {
+     "count": 2,
+     "median_salary": 76710,
+     "title": "IT CONSULTANT NETWORK AND COMPUTER SYSTEMS ADMINISTRATOR"
+    },
+    {
+     "count": 2,
+     "median_salary": 83193,
+     "title": "MECHANICAL ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 154000,
+     "title": "SAP APP DEVELOPER III"
+    },
+    {
+     "count": 2,
+     "median_salary": 155000,
+     "title": "SAP APPLICATIONS DEVELOPER III"
+    },
+    {
+     "count": 2,
+     "median_salary": 103958,
+     "title": "SCIENTIST, DATA SCIENCE &AMP; BIOINFORMATICS"
+    },
+    {
+     "count": 2,
+     "median_salary": 133000,
+     "title": "SENIOR SOFTWARE ENGINEER"
+    },
+    {
+     "count": 2,
+     "median_salary": 155000,
+     "title": "SENIOR SYSTEMS ANALYST, EPM"
+    },
+    {
+     "count": 1,
+     "median_salary": 60174,
+     "title": "BUSINESS DEVELOPMENT ASSOCIATE"
+    }
+   ]
+  },
   "crusoe": {
    "fetched_at": "2026-11-19T02:11:40Z",
    "label": "Crusoe",
@@ -31615,7 +31721,7 @@
    ]
   },
   "inl": {
-   "fetched_at": "2026-11-17T22:58:21Z",
+   "fetched_at": "2027-01-02T00:11:06Z",
    "label": "INL",
    "titles": []
   },
