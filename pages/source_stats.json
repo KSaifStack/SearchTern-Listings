@@ -7,7 +7,7 @@
       "seconds": 0.0,
       "calls": 1,
       "status": "ok",
-      "new": 2,
+      "new": 1,
       "new_per_second": null
     },
     {
@@ -92,7 +92,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:vanshb03 New Grad 2027",
+      "source": "md:cvrve New Grad",
       "discovered": 2454,
       "valid": 0,
       "seconds": 0.0,
@@ -102,7 +102,7 @@
       "new_per_second": null
     },
     {
-      "source": "md:cvrve New Grad",
+      "source": "md:vanshb03 New Grad 2027",
       "discovered": 2454,
       "valid": 0,
       "seconds": 0.0,
@@ -133,7 +133,7 @@
     },
     {
       "source": "md:SimplifyJobs Summer 2027",
-      "discovered": 1774,
+      "discovered": 1771,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -313,7 +313,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad 2027",
-      "discovered": 480,
+      "discovered": 479,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -343,7 +343,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad SWE 2027",
-      "discovered": 222,
+      "discovered": 221,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -403,7 +403,7 @@
     },
     {
       "source": "md:zapplyjobs Canada 2027",
-      "discovered": 76,
+      "discovered": 74,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -413,7 +413,7 @@
     },
     {
       "source": "md:zapplyjobs New Grad Data Science 2027",
-      "discovered": 64,
+      "discovered": 63,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -423,7 +423,7 @@
     },
     {
       "source": "jobspy (indeed)",
-      "discovered": 41,
+      "discovered": 40,
       "valid": 0,
       "seconds": 0.0,
       "calls": 1,
@@ -436,7 +436,7 @@
       "discovered": 20,
       "valid": 0,
       "seconds": 0.0,
-      "calls": 2,
+      "calls": 1,
       "status": "ok",
       "new": 0,
       "new_per_second": null
@@ -444,17 +444,17 @@
   ],
   "totals": {
     "sources": 44,
-    "discovered": 65730,
+    "discovered": 65721,
     "valid": 33028,
-    "new": 2,
+    "new": 1,
     "seconds": 0.0,
     "failed": 0,
-    "closed": 33,
+    "closed": 29,
     "dead_links": 1
   },
   "notes": [],
-  "generated_at": "2027-01-02T05:11:52Z",
-  "elapsed_seconds": 169.1,
+  "generated_at": "2027-01-02T06:11:17Z",
+  "elapsed_seconds": 170.9,
   "run": {
     "tier": "light",
     "workers": 12,
@@ -462,11 +462,11 @@
       "light"
     ],
     "published": {
-      "listings": 27829,
-      "searchtern": 88357
+      "listings": 27796,
+      "searchtern": 88305
     },
     "manifest": "pages/feed-manifest.json",
-    "generation": "20270102T051309Z-7a3c7979ebfc",
+    "generation": "20270102T061245Z-0e9f4699c22e",
     "publication_status": "published"
   }
 }
